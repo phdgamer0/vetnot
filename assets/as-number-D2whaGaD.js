@@ -1,0 +1,1 @@
+import{Kt as e}from"./index-CCJ43FcM.js";function t(t){return e(t)&&`ownerSVGElement`in t}var n=e=>typeof e==`number`?e:parseFloat(e);export{t as n,n as t};

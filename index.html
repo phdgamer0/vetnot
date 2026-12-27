@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Vetnot: veteriner ders notları</title>
+    <meta name="description" content="Biyokimya, fizyoloji, viroloji ve mikrobiyoloji için etkileşimli ders notları, sorular ve süreli sınavlar." />
+    <meta name="theme-color" content="#f1f3f7" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      try {
+        var t = localStorage.getItem('vn-tema')
+        if (t !== 'acik' && t !== 'koyu') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'koyu' : 'acik'
+        document.documentElement.dataset.tema = t
+      } catch (e) { document.documentElement.dataset.tema = 'acik' }
+    </script>
+    <script type="module" crossorigin src="./assets/index-CCJ43FcM.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DI3ia5yg.css">
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Bu site JavaScript ile çalışır. Tarayıcı ayarlarından JavaScript'i açıp sayfayı yenileyin.</noscript>
+  </body>
+</html>
