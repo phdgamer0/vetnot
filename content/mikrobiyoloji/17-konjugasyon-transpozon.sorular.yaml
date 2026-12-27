@@ -1,0 +1,64 @@
+dy:
+  - { s: "Normal piluslar (fimbria) da konjugasyonda gen aktarımı yapar.", c: false, a: "Gen aktarımında yalnızca seks pilusu görev alır." }
+  - { s: "F⁺ × F⁻ çaprazının sonunda iki hücre de F⁺ olur.", c: true, a: "Verici plazmidini dönen çemberle korur, alıcı da bir kopya kazanır." }
+  - { s: "Hfr hücresinde F faktörü sitoplazmada bağımsız plazmid olarak durur.", c: false, a: "Hfr'de F faktörü konak kromozomuna katılmıştır (epizom)." }
+  - { s: "F' plazmidi konak kromozomundan bir parça taşır.", c: true, a: "F faktörü kromozomdan ayrılırken yanındaki parçayı da birlikte alır." }
+  - { s: "IS elementleri antibiyotik direnç genleri taşır.", c: false, a: "IS elementleri yalnızca transpozisyon için gerekenleri taşır. Direnç genlerini transpozonlar taşır." }
+  - { s: "Yer değiştirebilen elementlerin hareketi transpozaz enzimine bağlıdır.", c: true, a: "Enzimin geni tersine tekrarların arasındadır." }
+  - { s: "Direkt tekrarlar (DR), IS elementinin kendi uçlarıdır.", c: false, a: "DR'ler girilen hedef bölgenin kopyalarıdır. Elementin uçları tersine tekrarlardır (IR)." }
+  - { s: "Replikatif transpozisyonda transpozon eski yerinde de kalır.", c: true, a: "Hedefe elementin kopyası gider." }
+bosluk:
+  - { s: "F faktöründe aktarımın başladığı bölgeye ___ denir.", c: ["oriT|ori T"], a: "Bir iplikçik bu bölgeden kopar. oriV ise replikasyon orijinidir." }
+  - { s: "Kromozoma katılabilen F faktörü gibi elementlere ___ denir.", c: ["epizom|episom"], a: "Hfr hücresinde F faktörü bu durumdadır." }
+  - { s: "Pilus yapımını ve aktarımı kodlayan 21 genlik bölge ___ operonudur.", c: ["tra"], a: "F plazmidinde bulunur." }
+  - { s: "Yer değiştirebilen elementleri hareket ettiren enzim ___ adını taşır.", c: ["transpozaz|transposase|transposaz"], a: "Elementin sınırlarını tanır." }
+  - { s: "ABCDEFG ve GFEDCBA dizileri IS elementinin ___ tekrarlarına örnektir.", c: ["tersine|ters|inverted|IR"], a: "İki uçta ters yönde bulunurlar." }
+  - { s: "İki ucunda IS elementi bulunan transpozona ___ transpozon denir.", c: ["komposit|kompozit"], a: "Direnç geni iki IS arasında yer alır." }
+  - { s: "\"Dev transpozon\" diye anılan *E. coli* fajı ___ fajıdır.", c: ["Mu|mutator"], a: "Mutasyon oluşturmak için kullanılır." }
+  - { s: "*Salmonella*'da H1 ve H2 antijenleri arasındaki değişime ___ varyasyonu denir.", c: ["faz"], a: "İki flagella geni arasındaki IS elementi hangi genin çalışacağını değiştirir." }
+test:
+  - { s: "Hfr × F⁻ çaprazından sonra alıcı için hangisi doğrudur?", o: ["Her zaman F⁺ olur", "F' olur, verici ise F⁻ hâline geçer", "F⁻ kalır, kromozom geni kazanabilir", "Seks pilusu yapmaya başlar", "Plazmidini kaybeder"], c: 2, a: "Aktarılan esas olarak kromozom parçasıdır. Homolog rekombinasyonla yeni gen kazanılabilir." }
+  - { s: "Hfr hücrelerinde gen transferinin yüksek olmasının nedeni nedir?", o: ["Hücrenin birden çok seks pilusu taşıması", "Aktarıma kromozom genlerinin katılması", "Faj içermesi", "Kapsül taşıması", "Transpozaz üretmesi"], c: 1, a: "F faktörü kromozoma katılı olduğundan ardındaki genler de aktarılır." }
+  - { s: "F⁺ hücresinden alıcıya geçen DNA'nın biçimi nedir?", o: ["Çift iplikçikli doğrusal parça", "Çift iplikçikli halka", "mRNA", "Tek iplikçik, 3' ucu önde", "Tek iplikçik, 5' ucu önde"], c: 4, a: "Tamamlayıcı iplikçik alıcıda sentezlenir, DNA sonra halkalaşır." }
+  - { s: "Kesintili konjugasyonda gal geninin lac geninden daha geç ortaya çıkması neyi gösterir?", o: ["gal geninin kromozomda iki kopya hâlinde bulunduğunu", "lac geninin mutant olduğunu", "gal geninin plazmidde olduğunu", "gal geninin aktarım başlangıcına daha uzak olduğunu", "lac geninin daha büyük olduğunu"], c: 3, a: "Kromozom hep aynı sırayla geçer. Geç ortaya çıkan gen başlangıca daha uzaktır." }
+  - { s: "F'-lac⁺ plazmidini alan lac⁻ hücrenin genotipi nasıl olur?", o: ["lac⁺/lac⁻", "F⁻ lac⁻", "Yalnızca lac⁻", "Yalnızca lac⁺", "Hfr lac⁺"], c: 0, a: "Bir kopya plazmidde, bir kopya kromozomda bulunur." }
+  - { s: "Bir IS elementinde dıştan içe doğru sıralanış nasıldır?", o: ["Transpozaz geni, IR, DR", "DR, IR, transpozaz geni", "IR, transpozaz geni, DR", "IR, DR, transpozaz geni", "DR, transpozaz geni, IR"], c: 1, a: "En dışta hedefin direkt tekrarları, sonra elementin tersine tekrarları, ortada transpozaz geni vardır." }
+  - { s: "Direkt tekrarlar nasıl oluşur?", o: ["Pilusun köprü kurmasıyla", "İki IS elementinin birleşmesiyle", "Transpozaz geninin kopyalanmasıyla", "Hedefin kaydırılmış kesilip boşlukların doldurulmasıyla", "Kromozomun tümüyle kopyalanıp ikiye bölünmesiyle"], c: 3, a: "Asimetrik kesimde kalan tek iplikçikli uçlar tamamlanınca hedef dizi iki yanda birer kez bulunur." }
+  - { s: "Transpozonu IS elementinden ayıran temel özellik nedir?", o: ["Direnç gibi ek belirteç genleri taşıması", "Çift iplikçikli olması", "Uçlarında IR bulunması", "Girdiği hedefte direkt tekrar oluşturması", "Transpozaz geni taşıması"], c: 0, a: "Diğer özellikler ikisinde de vardır." }
+  - { s: "Bir transpozon genin tam ortasına yerleşirse beklenen ilk sonuç nedir?", o: ["Plazmidin elimine edilmesi", "Ribozom sayısının artması", "Genin inaktive olması", "Seks pilusunun uzaması", "Hücrenin F⁺ olması"], c: 2, a: "Genin bütünlüğü bozulur. Araya stop dizisi girerse eksik peptid de oluşabilir." }
+  - { s: "Lambda fajında olduğu gibi karşılıklı diziler arasında çapraz rekombinasyonla integrasyona ne denir?", o: ["Kointegrasyon", "Replikatif transpozisyon", "Konjugasyon", "Nonreplikatif transpozisyon", "Konservatif transpozisyon"], c: 4, a: "Replikatif biçimde kopya, nonreplikatif biçimde elementin kendisi hedefe gider." }
+  - { s: "İntegronlar için hangisi doğrudur?", o: ["F faktörünün aktarım orijinidir", "Birçok direnç geni taşıyan hareketli elementlerdir", "Yalnızca *Mycoplasma* türlerinde bulunan fajlardır", "Seks pilusunun yapı proteinidir", "Tek iplikçikli RNA'dır"], c: 1, a: "Enterobacteriaceae ve pseudomonaslarda bildirilmiştir. Plazmidlerde veya Tn21 ailesi içinde bulunur." }
+uzun:
+  - s: "F⁺ × F⁻, Hfr × F⁻ ve F' × F⁻ çaprazlarını aktarılan DNA ve alıcının son durumu yönünden karşılaştırın."
+    c: |
+      | Çapraz | Aktarılan | Alıcı |
+      |---|---|---|
+      | F⁺ × F⁻ | F plazmidi | F⁺ olur, kromozomu değişmez |
+      | Hfr × F⁻ | F'nin başlattığı kromozom parçası | F⁻ kalır, homolog rekombinasyonla yeni gen kazanabilir |
+      | F' × F⁻ | F plazmidi + konak geni | F' olur, o genden iki kopya taşır |
+
+      Üçünde de çift oluşumu, köprü, oriT'den aktarım ve dönen çember replikasyonu ortaktır.
+    olcut: ["Aktarılan DNA'yı doğru yazma", "Alıcının son durumunu doğru yazma", "Hfr'de homolog rekombinasyonu belirtme", "Ortak aşamaları anma"]
+  - s: "Bir IS elementinin yapısını çizerek ya da sözle anlatın ve hedef bölgeye yerleşmesini basamaklarıyla açıklayın."
+    c: |
+      Yapı: DR – IR – transpozaz geni – IR – DR. IR'ler elementin uçlarındaki ters yönlü tekrarlardır. DR'ler hedefe aittir ve aynı yönlüdür.
+
+      1. Hedefte kısa bir dizi tek kopya hâlindedir.
+      2. Dizi iki iplikçikte kaydırılmış noktalardan kesilir.
+      3. Element açılan aralığa girer.
+      4. Tek iplikçikli uçların karşısı tamamlanır, hedef dizi iki yanda birer kez bulunur (DR).
+    olcut: ["IR ve DR'yi ayırma", "Transpozaz geninin yerini gösterme", "Asimetrik kesimi ve duplikasyonu açıklama"]
+  - s: "Yer değiştiren elementlerin bakteri için doğurduğu sonuçları açıklayın."
+    c: |
+      - Baz sırası değişir, yeni kodonlar oluşur ve mutasyon ortaya çıkar.
+      - mRNA ve protein değişir.
+      - Araya stop veya terminatör dizisi girerse eksik peptid oluşur ya da transkripsiyon durur.
+      - Gen içine giren element geni inaktive eder.
+      - Yeni promotor getiren element bir geni etkinleştirebilir.
+      - Direnç geni taşıyan transpozonlar tek veya çoklu direnç kazandırır.
+      - IS elementleri plazmidin kromozoma katılmasını ve faz varyasyonunu sağlar.
+    olcut: ["En az beş sonuç yazma", "İnaktivasyon ve aktivasyonu ayırma", "Direnç ile ilişki kurma"]
+  - s: "Kesintili konjugasyonla gen haritasının nasıl çıkarıldığını açıklayın."
+    c: |
+      Hfr hücresinin kromozomu alıcıya F faktörünün katıldığı noktadan başlayarak hep aynı sırayla geçer. Çiftleşme belirli dakikalarda kesilir ve alıcıda hangi genlerin bulunduğuna bakılır. Bir gen ne kadar erken ortaya çıkıyorsa başlangıca o kadar yakındır. Örnekte thr-leu genlerinden sonra azi, ton, lac ve gal sırasıyla görülür; genlerin kromozomdaki sırası da budur.
+    olcut: ["Aktarımın sıralı olduğunu belirtme", "Çiftleşmenin kesilmesini açıklama", "Zaman ile konum ilişkisini kurma", "Örnek sırayı verme"]

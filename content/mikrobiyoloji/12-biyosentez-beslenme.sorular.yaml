@@ -1,0 +1,68 @@
+dy:
+  - { s: "Peptidoglikan sentezinde NAM-pentapeptidin amino asitleri ribozomda birbirine bağlanır.", c: false, a: "Amino asitler UDP-NAM'a sırayla eklenir. ATP harcanır ama ribozom ve tRNA kullanılmaz." }
+  - { s: "Baktoprenol, membran lipidi yapısında bir taşıyıcıdır.", c: true, a: "Peptidoglikan ve LPS birimlerini taşır." }
+  - { s: "Kapsül polimerlerinin sentezinde yağ yapılı taşıyıcı molekül kullanılmaz.", c: true, a: "Kapsül sentezini çevresel faktörler belirler ve lipid taşıyıcı yer almaz." }
+  - { s: "Dipikolinik asit hücre duvarının yapısına girer.", c: false, a: "Dipikolinik asit sporlarda bulunur. Hücre duvarında kullanılan diaminopimelik asittir." }
+  - { s: "Depo besin taneciklerinin türü bakteri türüne özgüdür.", c: true, a: "Nişasta, glikojen, poli-beta-hidroksibütirat ve volutin başlıca örneklerdir." }
+  - { s: "Fotoheterotroflar karbon kaynağı olarak CO₂ kullanır.", c: false, a: "Enerjiyi ışıktan alırlar ama karbonu organik bileşiklerden sağlarlar." }
+  - { s: "Bakterilerin çoğu kemoheterotroftur.", c: true, a: "Tüm protozoonlar, tüm mantarlar ve hayvanlar da bu gruptadır." }
+  - { s: "Glutamin, arjinin ve prolin aspartattan türer.", c: false, a: "Bu üç amino asit glutamattan türer. Aspartattan asparajin, treonin, metiyonin ve lizin oluşur." }
+bosluk:
+  - { s: "Peptidoglikan zincirleri arasındaki peptid çapraz bağları ___ ile kurulur.", c: ["transpeptidasyon"], a: "Sentezin sekizinci ve son basamağıdır." }
+  - { s: "NAM-pentapeptid ile baktoprenol fosfat ___ bağıyla birleşir.", c: ["pirofosfat"], a: "Bu birleşme üçüncü basamakta gerçekleşir." }
+  - { s: "Fosfat deposu olan bakteri taneciğine ___ denir.", c: ["volutin"], a: "Besin bittiğinde yıkılıp kullanılır." }
+  - { s: "Diaminopimelik asitten CO₂ çıkınca ___ amino asidi oluşur.", c: ["lizin|lysine"], a: "Lizin proteinlerin yapısına girer." }
+  - { s: "Enerjisini ışıktan, karbonunu CO₂'den alan canlılara ___ denir.", c: ["fotoototrof|foto-ototrof|fotoototroflar|foto ototrof"], a: "Siyanobakteriler ve yeşil bitkiler örnektir." }
+  - { s: "NAM ve NAG, sentezin başında ___ türevleri hâlinde hazırlanır.", c: ["UDP|üridin difosfat|uridin difosfat"], a: "UDP-NAM'a amino asitler eklenir, UDP-NAG ise NAG'ı komplekse taşır." }
+  - { s: "LPS birimlerinde galaktozu UDP, ramnozu TDP, mannozu ___ taşır.", c: ["GDP"], a: "Şekerler baktoprenol üzerindeki birime bu sırayla eklenir." }
+  - { s: "Birçok bakteri asetatı ___ aside çevirerek depolar.", c: ["poli-beta-hidroksibütirik|polibetahidroksibütirik|poli-beta-hidroksibutirik|poli beta hidroksi bütirik"], a: "Bu madde aynı zamanda depo besin taneciklerindendir." }
+test:
+  - { s: "Aşağıdakilerden hangisi amino asitlerin köken aldığı dört molekülden biri değildir?", o: ["3-fosfogliserat", "Okzaloasetat", "Asetaldehit", "Pirüvat", "Alfa-ketoglutarat"], c: 2, a: "Asetaldehit alkol fermantasyonunun ara ürünüdür." }
+  - { s: "Aspartattan türeyen ve amino asit olmayan molekül hangisidir?", o: ["Metiyonin", "Urasil", "Prolin", "Treonin", "Asparajin"], c: 1, a: "Urasil RNA'nın pirimidin bazıdır. Prolin ise glutamattan türer." }
+  - { s: "Peptidoglikan birimini membranın dışına taşıyan molekül hangisidir?", o: ["Permeaz", "Pentaglisin", "Lipid A", "Teikoik asit", "Baktoprenol"], c: 4, a: "Baktoprenol membran lipidi yapısında bir taşıyıcıdır." }
+  - { s: "Vankomisin peptidoglikan sentezinin hangi olayını engeller?", o: ["Birimin uzayan zincire bağlanmasını", "Baktoprenolün fosfat kaybetmesini", "L-alaninin D-alanine dönüşmesini", "Pentaglisin köprüsünün kurulmasını", "UDP türevlerinin sentezini"], c: 0, a: "D-alanin yapımını sikloserin, baktoprenolün yenilenmesini basitrasin engeller." }
+  - { s: "Basitrasin uygulanınca hangi molekül yeniden kullanılamaz ve sentez durur?", o: ["UDP-NAG", "D-alanin", "Lizin", "Baktoprenol", "Volutin"], c: 3, a: "Basitrasin, geri dönen baktoprenolün fosfatını kaybedip baktoprenol fosfata dönmesini engeller." }
+  - { s: "Aşağıdakilerden hangisi lipid A'nın bileşenlerinden biridir?", o: ["Etanolamin", "Glukozamin", "Galaktoz", "Mannoheptoz", "NAGA"], c: 1, a: "Lipid A'da glukozamin, yağ asitleri ve fosfat bulunur. Diğerleri merkez polisakkarittedir." }
+  - { s: "Bir bakteri NH₃'ü oksitleyerek ATP üretiyor, karbonu CO₂'den alıyor. Beslenme tipi nedir?", o: ["Yalnızca heterotrof", "Kemoheterotrof", "Fotoototrof", "Kemoototrof", "Fotoheterotrof"], c: 3, a: "Enerji inorganik kimyasaldan, karbon CO₂'den gelir." }
+  - { s: "Fotoheterotroflara örnek hangisidir?", o: ["Mor kükürt bakterileri", "Mantarlar", "Mor kükürtsüz bakteriler", "Siyanobakteriler", "Nitrifikasyon bakterileri"], c: 2, a: "Yeşil ve mor kükürtsüz bakteriler ışığı enerji, organik bileşikleri karbon kaynağı olarak kullanır." }
+  - { s: "Kemoheterotroflarda glikozun görevi hangisidir?", o: ["Son elektron alıcısıdır", "CO₂'nin indirgenmesini sağlar", "Yalnızca enerji kaynağıdır", "Yalnızca karbon kaynağıdır", "Hem enerji hem karbon kaynağıdır"], c: 4, a: "Glikoz oksitlenince elektronlarından enerji sağlanır, karbonu da kullanılır." }
+  - { s: "Peptidoglikan sentezinde pentaglisin ara köprüsü nerede kurulur?", o: ["Membranda", "Sitoplazmada", "Kapsülde", "Nükleoidde", "Ribozomda"], c: 0, a: "Dördüncü basamakta, membranda oluşturulur." }
+  - { s: "Sentez basamaklarının doğru sırası hangisidir?", o: ["UDP türevleri, pentapeptid, baktoprenole aktarım, NAG eklenmesi", "Baktoprenole aktarım, UDP türevleri, pentapeptid, NAG eklenmesi", "UDP türevleri, NAG eklenmesi, transpeptidasyon, pentapeptid", "Pentapeptid, UDP türevleri, NAG eklenmesi, baktoprenole aktarım", "NAG eklenmesi, baktoprenole aktarım, pentapeptid, UDP türevleri"], c: 0, a: "Önce şeker türevleri, sonra peptid, sonra taşıyıcı, ardından NAG gelir." }
+uzun:
+  - s: "Peptidoglikan sentezini basamaklarıyla anlatın. Baktoprenolün neden döngüsel kullanıldığını açıklayın."
+    c: |
+      1. NAM ve NAG'ın UDP türevleri sentezlenir.
+      2. UDP-NAM'a amino asitler sırayla eklenir, NAM-pentapeptid oluşur (ATP harcanır).
+      3. NAM-pentapeptid baktoprenol fosfata pirofosfat bağıyla aktarılır.
+      4. UDP, NAG'ı bu komplekse taşır; pentaglisin ara köprüsü membranda kurulur.
+      5. Baktoprenol, tamamlanan birimi membrandan geçirir.
+      6. Birim uzayan zincirin ucuna bağlanır, zincir bir birim uzar.
+      7. Baktoprenol geri döner ve bir fosfat kaybederek baktoprenol fosfat olur.
+      8. Zincirler arası çapraz bağlar transpeptidasyonla kurulur.
+
+      Baktoprenol tükenmez. Birimi bıraktıktan sonra yeniden baktoprenol fosfata dönerek yeni birimi taşır.
+    olcut: ["Basamakları doğru sırayla verme", "Pirofosfat bağı ve UDP'yi belirtme", "Transpeptidasyonu son basamak olarak yazma", "Taşıyıcının yenilenmesini açıklama"]
+  - s: "Sikloserin, vankomisin ve basitrasinin peptidoglikan sentezini hangi noktada durdurduğunu açıklayın."
+    c: |
+      - **Sikloserin:** L-alaninin D-alanine, D-alaninin de D-alanin-D-alanine dönüşmesini engeller. Pentapeptid tamamlanamaz.
+      - **Vankomisin:** NAG-NAM-pentapeptid biriminin uzayan zincire bağlanmasını engeller. Zincir uzayamaz.
+      - **Basitrasin:** Baktoprenolün bir fosfat kaybedip baktoprenol fosfata dönmesini engeller. Taşıyıcı yenilenemez, döngü durur.
+    olcut: ["Üç antibiyotiğin hedefini doğru eşleştirme", "Her birinin sonucunu yazma"]
+  - s: "Beslenme tiplerini enerji ve karbon kaynağına göre sınıflandırın, her birine örnek verin."
+    c: |
+      | Tip | Enerji | Karbon | Örnek |
+      |---|---|---|---|
+      | Fotoototrof | Işık | CO₂ | Siyanobakteriler, yeşil ve mor kükürt bakterileri |
+      | Fotoheterotrof | Işık | Organik bileşik | Yeşil ve mor kükürtsüz bakteriler |
+      | Kemoototrof | İnorganik bileşik (H₂S, NH₃) | CO₂ | Demir, kükürt, hidrojen ve nitrifikasyon bakterileri |
+      | Kemoheterotrof | Organik bileşik | Organik bileşik | Bakterilerin çoğu, mantarlar, protozoonlar, hayvanlar |
+    olcut: ["Dört tipi doğru adlandırma", "Enerji ve karbon kaynaklarını ayırma", "Her tipe örnek verme"]
+  - s: "Aspartat semialdehitten başlayan yolun bakteri için neden önemli olduğunu, ürünlerin kullanım yerlerini belirterek anlatın."
+    c: |
+      Aspartat semialdehit pirüvatla birleşip dihidropikolinik asidi oluşturur. Buradan iki kol çıkar.
+
+      - **Dipikolinik asit:** sporlarda bulunur.
+      - **Tetrahidropikolinik asit → diaminopimelik asit (DAP):** DAP hücre duvarında kullanılır. DAP'tan CO₂ çıkınca **lizin** oluşur ve proteinlere girer.
+
+      Yani tek yol; spor, hücre duvarı ve protein için malzeme sağlar.
+    olcut: ["Dipikolinik asidi sporla ilişkilendirme", "DAP'ı hücre duvarıyla ilişkilendirme", "Lizinin DAP'tan oluştuğunu belirtme"]

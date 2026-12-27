@@ -1,0 +1,149 @@
+dy:
+  - { s: "Gram boyamada lugol solüsyonu mordan olarak kullanılır ve 1-2 dakika bekletilir.", c: true, a: "Kristal viyoletten sonra lugol konur ve 1-2 dakika beklenir." }
+  - { s: "Gram boyamada dekolorasyon absolut alkolle 10-15 dakika yapılır.", c: false, a: "Dekolorasyon 10-15 saniye sürer; dakika değil." }
+  - { s: "Kültürler eskidikçe mikroorganizmalar Gram negatif boyanır.", c: true, a: "Bu nedenle Gram boyamada taze kültür kullanmak gerekir." }
+  - { s: "Ziehl-Neelsen boyamasında preparat ısıtılırken kaynatılmalı ve kurutulmalıdır.", c: false, a: "Isıtma sırasında preparatın kaynamamasına ve kurumamasına dikkat edilir." }
+  - { s: "Giemsa boyasının bileşiminde hem asidik hem bazik boya bulunur.", c: true, a: "Azur-eozin ve metilen mavisinden oluşur." }
+  - { s: "Spor boyamada sporlar pembe, bakteriler yeşil görülür.", c: false, a: "Tam tersi: bakteriler pembe-kırmızı, sporlar yeşildir." }
+  - { s: "Mycoplasma'lar hücre duvarı bulunmadığı için Gram boyama ile boyanmaz.", c: true, a: "Gram ayrımı hücre duvarı yapısına dayanır." }
+  - { s: "Spor oluşumu Bacillaceae familyasının tipik özelliğidir ve Bacillus ile Clostridium cinslerinde görülür.", c: true, a: "Endospor bu familyanın ayırt edici özelliğidir." }
+  - { s: "Ziehl-Neelsen boyamada karşıt boya olarak safranin kullanılır.", c: false, a: "Karşıt boya metilen mavisidir, 10-15 saniye uygulanır." }
+  - { s: "Giemsa boyamada yayma, ikinci bir lam ile 30-35 derecelik açı oluşturularak yapılır.", c: true, a: "Lamın uç kısmına yakın damlatılan kan bu açıyla yayılır." }
+
+bosluk:
+  - { s: "Gram boyamada kristal viyolet ___ dakika uygulanır.", c: ["2-3|2|3"], a: "Ana boya basamağıdır." }
+  - { s: "Gram pozitif bakteriler ___ renkte, Gram negatif bakteriler ___ renkte boyanır.", c: ["mavi-mor|mor|mavi mor", "kırmızı|pembe|kırmızı veya pembe"], a: "Renk farkı dekolorasyon basamağından doğar." }
+  - { s: "Ziehl-Neelsen boyamada dekolorasyon ___ ile yapılır.", c: ["asit-alkol|asit alkol"], a: "Bileşimi %5 asit ve %95 alkoldür." }
+  - { s: "Ziehl-Neelsen boyamada preparat alttan ___ dakika ısıtılır.", c: ["4-5|4|5"], a: "Isı, boyanın lipid tabakasını aşmasını sağlar." }
+  - { s: "Giemsa ile boyamada %5'lik solüsyon ile ___ dakika, %10'luk solüsyon ile ___ dakika boyama yapılır.", c: ["20-30|20|30", "5-10|5|10"], a: "Derişim arttıkça süre kısalır." }
+  - { s: "Spor boyamada ana boya olarak %5'lik ___ kullanılır.", c: ["malaşit yeşili|malasit yesili|malaşit yeşili boyası"], a: "Preparat kaynar su banyosu üzerinde 5-6 dakika boyanır." }
+  - { s: "Spor boyamada karşıt boya olarak bazik fuksin ya da ___ kullanılır.", c: ["safranin"], a: "Karşıt boya %0.5 derişimde, 20-30 saniye uygulanır." }
+  - { s: "Antraksta kapsül Giemsa ile ___ renkte bir hâle olarak görülür, bakterinin diğer unsurları ise ___ renkte boyanır.", c: ["kırmızı", "eflatun"], a: "Kapsül gösterimi Giemsa'nın tipik kullanımlarından biridir." }
+  - { s: "Veba etkeni ___ Giemsa ile bipolar tarzda boyanır.", c: ["Yersinia pestis|Y. pestis"], a: "Pastörellozis etkenleri de bipolar boyanır." }
+  - { s: "Gram boyamada karşıt boya ___ saniye uygulanır.", c: ["30|otuz"], a: "Safranin-eozin ya da sulu fuksin kullanılır." }
+
+test:
+  - s: "Gram boyamanın hangi basamağında pozitif ile negatif ayrımı gerçekleşir?"
+    o: ["Kristal viyolet uygulaması", "Lugol solüsyonu", "Absolut alkolle dekolorasyon", "Safranin uygulaması", "Son yıkama"]
+    c: 2
+    a: "Gram negatif hücre alkolde boyayı bırakır ve renksiz kalır; ayrım burada oluşur."
+  - s: "Aşağıdaki bakterilerden hangisi Gram negatif grupta sayılır?"
+    o: ["Listeria", "Enterococcus", "Clostridium", "Brucella", "Bacillus"]
+    c: 3
+    a: "Brucella Gram negatiftir; diğerleri Gram pozitif grupta verilmiştir."
+  - s: "Gram boyama ile boyanmayan bakteriler arasında aşağıdakilerden hangisi yoktur?"
+    o: ["Mycoplasma", "Nocardia", "Treponema", "Coxiella", "Staphylococcus"]
+    c: 4
+    a: "Staphylococcus Gram pozitif boyanır; diğerleri Gram ile boyanmayan gruplardandır."
+  - s: "Ziehl-Neelsen boyamada diğer bakterilerin mavi görünmesinin nedeni nedir?"
+    o: ["Karbol fuksini sıkıca tutmaları", "Asit-alkolde karbol fuksini bırakıp metilen mavisiyle boyanmaları", "Isıtma sırasında kurumaları", "Lugol ile bağ kurmaları", "Hücre duvarlarının kalın olması"]
+    c: 1
+    a: "Renksiz kalan hücreler karşıt boya olan metilen mavisini alır."
+  - s: "Bir preparatta mavi zeminde kırmızı, küçük, çomak tarzında etkenler görülüyor. Hangi boyama yapılmıştır ve ne düşünülür?"
+    o: ["Gram boyama, Gram negatif basil", "Giemsa boyama, kapsüllü bakteri", "Ziehl-Neelsen boyama, aside dirençli etken", "Spor boyama, serbest spor", "Negatif boyama, spiroket"]
+    c: 2
+    a: "Ziehl-Neelsen boyamada aside dirençli etkenler kırmızı, diğer bakteriler mavi görülür."
+  - s: "Giemsa boyamada tespit nasıl yapılır?"
+    o: ["Alevden üç kez geçirilerek", "Metanol ile kimyasal olarak", "Lugol ile", "Kaynar su banyosunda", "Tespit yapılmaz"]
+    c: 1
+    a: "Kan yayması metanolle kimyasal olarak tespit edilir."
+  - s: "Spor boyamada kurutma kâğıdının görevi nedir?"
+    o: ["Preparatı kurutmak", "Boya çözeltisini çekip preparatın üzerinde ıslak kalmasını sağlamak", "Sporları lamdan ayırmak", "Fazla boyayı silmek", "Isıyı engellemek"]
+    c: 1
+    a: "Kâğıt boyayı çeker; ıslaklığı azaldıkça üzerine malaşit yeşili damlatılarak 5-6 dakika boyanır."
+  - s: "Üzüm salkımı gibi düzensiz kümeler yapan Gram pozitif koklar hangi etkeni düşündürür?"
+    o: ["Streptococcus agalactiae", "Staphylococcus aureus", "Escherichia coli", "Bacillus anthracis", "Clostridium"]
+    c: 1
+    a: "S. aureus üzüm salkımı gibi kümelenir; S. agalactiae tespih taneleri gibi yan yana dizilir."
+  - s: "Aşağıdaki süre eşleştirmelerinden hangisi yanlıştır?"
+    o: ["Kristal viyolet, 2-3 dakika", "Lugol, 1-2 dakika", "Absolut alkol, 10-15 saniye", "Safranin, 30 saniye", "Metilen mavisi (Ziehl-Neelsen), 10-15 dakika"]
+    c: 4
+    a: "Ziehl-Neelsen'de metilen mavisi 10-15 saniye uygulanır."
+  - s: "Bir öğrenci spor boyama yapıyor. Aşağıdaki basamaklardan hangisi yöntemde yer almaz?"
+    o: ["Preparatı kaynar su banyosuna yerleştirme", "%5 malaşit yeşili ile kaplama", "Asit-alkol ile dekolorasyon", "Kurutma kâğıdını pensle kaldırma", "Safranin ile 20-30 saniye karşıt boyama"]
+    c: 2
+    a: "Asit-alkol dekolorasyonu Ziehl-Neelsen boyamasına aittir."
+  - s: "Giemsa boyamanın kullanım alanları arasında aşağıdakilerden hangisi yoktur?"
+    o: ["Bacillus anthracis kapsülünün gösterilmesi", "Spiroketaların gösterilmesi", "Yersinia pestis'te bipolar boyanmanın gösterilmesi", "Eritrosit ve akyuvarlardaki mikroorganizmaların gösterilmesi", "Bakterinin antibiyotik duyarlılığının belirlenmesi"]
+    c: 4
+    a: "Duyarlılık ayrı bir test grubudur; boyama ile belirlenmez."
+  - s: "I. Kristal viyolet, II. Safranin, III. Lugol, IV. Absolut alkol. Gram boyamanın doğru sırası hangisidir?"
+    o: ["I, II, III, IV", "I, III, IV, II", "III, I, IV, II", "I, IV, III, II", "III, IV, I, II"]
+    c: 1
+    a: "Ana boya, mordan, dekolorasyon, karşıt boya sırası izlenir."
+  - s: "Pastörellozis şüpheli bir hayvandan hazırlanan kan frotisinde etkenlerin iki ucunun boyalı, ortasının soluk göründüğü bildiriliyor. Bu görünüm nasıl adlandırılır?"
+    o: ["Metakromatik boyanma", "Bipolar boyanma", "Aside dirençli boyanma", "Negatif boyanma", "Mukoid boyanma"]
+    c: 1
+    a: "Giemsa ile Y. pestis ve pastörellozis etkenleri bipolar tarzda boyanır."
+  - s: "Gram boyama ile boyanmayan bakteri grupları arasında 'zorunlu hücre içi, besiyerinde üretilemeyen bakteriler' başlığında hangileri verilir?"
+    o: ["Treponema, Borrelia, Leptospira", "Chlamydia, Rickettsia, Coxiella", "Mycobacteria, Nocardia", "Mycoplasma", "Bacillus, Clostridium"]
+    c: 1
+    a: "Spiroketler ayrı bir başlıkta, aside dirençliler ayrı başlıkta verilir."
+
+uzun:
+  - s: "Gram boyamanın tüm basamaklarını süreleriyle yazın, ayrımın hangi basamakta gerçekleştiğini ve sonucun nasıl okunduğunu açıklayın."
+    c: |
+      **Basamaklar:**
+
+      1. Kültürden preparat hazırlanır, kurutulur ve ısı ile tespit edilir.
+      2. Preparatın üzerine kristal viyolet dökülür, 2-3 dakika boyanması sağlanır.
+      3. Boya dökülür, üzerine lugol solüsyonu (mordan) konarak 1-2 dakika beklenir.
+      4. Lugol dökülerek absolut alkolde 10-15 saniye dekolore edilir.
+      5. Su ile yıkanır.
+      6. Safranin-eozin veya sulu fuksin ile 30 saniye boyanır.
+      7. Su ile yıkanarak boya giderilir.
+      8. Preparat kurutma kâğıdında ya da havada kurutulur.
+      9. Sedir yağı konularak x100 büyütme ile incelenir.
+
+      **Ayrım:** Dekolorasyon basamağında gerçekleşir. Gram negatif hücreler absolut alkolde boyayı bırakır ve renksiz kalır; Gram pozitif hücreler kristal viyoleti tutmaya devam eder. Renksiz kalan hücreler sonraki karşıt boya ile pembe-kırmızıya boyanır.
+
+      **Sonuç:** Gram pozitif mikroorganizmalar mavi-mor, Gram negatif mikroorganizmalar kırmızı veya pembe renkte görülür. Kültürler eskidikçe mikroorganizmalar Gram negatif boyandığı için taze kültür kullanmak gerekir.
+    olcut: ["Dokuz basamağı doğru sırayla vermesi", "Sürelerin tamamını doğru yazması", "Ayrımın dekolorasyonda olduğunu açıklaması", "Sonuç renklerini ve kültür yaşı uyarısını belirtmesi"]
+  - s: "Ziehl-Neelsen boyamanın amacını, uygulama basamaklarını ve sonucun neden iki renkli olduğunu açıklayın."
+    c: |
+      **Amaç:** Tüberküloz, paratüberküloz gibi aside dirençli bakterilerin hücre duvarı yapısına sahip olan mikobakterilerin boyanması. Numune olarak daha çok çeşitli dokulardaki tüberküloz lezyonlarından (tüberkellerden) froti hazırlanır. Bu bakterilerin boyanması için yoğun fenollü eriyiklerin ısı ile birlikte uygulanması gerekir.
+
+      **Basamaklar:**
+
+      1. Preparat tespit edilir.
+      2. Lam üzerine karbol fuksin solüsyonu ilave edilir.
+      3. Preparat alttan 4-5 dakika ısıtılarak boyanın lipid tabakasını aşarak içeriye girmesi sağlanır. Bu sırada preparatın kaynamamasına ve kurumamasına dikkat edilir.
+      4. Boya dökülür, preparat asit-alkol (%5 asit + %95 alkol) ile dekolore edilir, lam su ile yıkanır.
+      5. Metilen mavisi dökülerek 10-15 saniye boyanır, lam su ile yıkanır.
+      6. Preparat kurutulur ve immersiyon objektifi ile incelenir.
+
+      **Sonuç:** Tüberküloz etkenleri kırmızı renkte, küçük, çomaklar tarzında; diğer bakteriler mavi görülür. İki renklilik şuradan gelir: diğer bakteriler asit-alkol ilavesinde karbol fuksini bırakır, renksiz kalır ve metilen mavisi ilavesiyle maviye boyanır. Aside dirençli bakteriler lipidden zengin duvarları nedeniyle boyayı bırakmaz ve kırmızı kalır.
+    olcut: ["Amacı ve numune kaynağını belirtmesi", "Altı basamağı sürelerle doğru yazması", "Isıtmanın gerekçesini açıklaması", "İki rengin oluşum mekanizmasını anlatması"]
+  - s: "Spor boyamayı, endospor kavramını da tanımlayarak baştan sona açıklayın."
+    c: |
+      **Endospor:** Bazı bakteriler belirli koşullarda, hücre içinde dış etmenlere karşı daha dirençli olan özel formlar oluşturur; bunlara endospor denir. Endospor oluşumundan sonra bakteri hücresi ölebilir veya lize olarak dağılabilir; bu durumda endosporlar serbest hâle geçer ve serbest spor, kısaca spor adını alır. Spor oluşumu Bacillaceae familyasının tipik özelliğidir ve bu familyanın üyeleri olan Bacillus ile Clostridium cinsi bakterilerde görülür.
+
+      **Basamaklar:**
+
+      1. İncelenecek bakteri kültürü ile preparat hazırlanır (yayma, kurutma, tespit).
+      2. Preparat kaynar su banyosu düzeneği üzerine yerleştirilir.
+      3. Preparatın üzeri %5'lik malaşit yeşili boya çözeltisi ile kaplanır.
+      4. Üzerine lamdan daha küçük kesilmiş bir kurutma kâğıdı yerleştirilir; kâğıt boyayı çekerek ıslanır.
+      5. Kâğıdın üzerine malaşit yeşili damlatılır, ıslaklığı azaldıkça boya eklenir ve preparat 5-6 dakika boyanır.
+      6. Süre sonunda kurutma kâğıdı pensle kaldırılıp atılır, preparat yıkanır.
+      7. Karşıt boya olarak bazik fuksin ya da safranin (%0.5) ile 20-30 saniye boyanır.
+      8. Preparat yıkanır ve havada kurutulur.
+      9. İmmersiyon merceğinde (100X objektif) incelenir.
+
+      **Sonuç:** Bakteriler pembe-kırmızı, sporlar yeşil görülür.
+    olcut: ["Endospor ve serbest spor tanımını vermesi", "Bacillaceae, Bacillus ve Clostridium ilişkisini belirtmesi", "Dokuz basamağı süreleriyle doğru sıralaması", "Sonuç renklerini doğru yazması"]
+  - s: "Giemsa boyamanın bileşimini, kullanım alanlarını ve uygulama basamaklarını açıklayın."
+    c: |
+      **Bileşim:** Giemsa boyasının bileşiminde asidik ve bazik boya birlikte bulunur; azur-eozin ve metilen mavisinden ibarettir. Bu boya ile asit unsurlar bazik, bazik unsurlar ise asidik boya ile boyanır.
+
+      **Kullanım alanları:**
+
+      - Dokudaki hücrelerin (eritrositler, akyuvarlar vb.) ve bu hücrelerde yer alan mikroorganizmaların tespiti.
+      - Antraksta *Bacillus anthracis*'te kapsül varlığının gösterilmesi: kapsül kırmızı renkte bir hâle olarak görülür, bakterinin diğer unsurları eflatun renkte boyanır.
+      - Spiroketaların gösterilmesi.
+      - Veba etkeni *Yersinia pestis*'te ve pastörellozisde etkenlerin bipolar tarzda boyanmasının gösterilmesi.
+
+      **Basamaklar:** Lam üzerine, lamın uç kısmına yakın olarak antikoagülanlı ya da antikoagülansız bir damla kan damlatılır. İkinci bir lam, birinciyle 30-35 derece açı oluşturacak şekilde tutularak yayma yapılır. Preparat metanol ile kimyasal olarak tespit edilir. Giemsa boya çözeltisi (azur eozin metilen mavisi) lamın üzerini kaplayacak şekilde konur. %5'lik solüsyonla 20-30 dakika, çok acil durumlarda %10'luk solüsyonla 5-10 dakika boyama yapılır. Hafif akan su ile yıkanır, kurutulur ve immersiyon objektifi ile incelenir.
+
+      Giemsa, dokulardan yapılan boyamalarda sıkça kullanılan bir yöntemdir.
+    olcut: ["Boyanın bileşimini ve asidik-bazik ilişkisini açıklaması", "Dört kullanım alanını sayması", "Kapsül ve bipolar boyanmanın görünümünü belirtmesi", "Yayma, tespit, boyama sürelerini doğru vermesi"]

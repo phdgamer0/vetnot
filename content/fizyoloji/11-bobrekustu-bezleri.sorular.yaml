@@ -1,0 +1,63 @@
+dy:
+  - { s: "Aldosteron zona fasikülatada, kortizol zona glomerulozada üretilir.", c: false, a: "Tam tersi: aldosteron glomerulozada, kortizol fasikülatada yapılır." }
+  - { s: "Bütün korteks hormonlarının ortak başlangıç maddesi kolesteroldür.", c: true, a: "Kolesterol önce pregnenolona çevrilir." }
+  - { s: "Kortizol hücrelerin glikoz kullanım hızını artırarak kan glikozunu düşürür.", c: false, a: "Kullanım hızını azaltır, glikoneogenezi artırır ve kan glikozunu yükseltir." }
+  - { s: "Kortizol karaciğer proteinlerini artırırken kas proteinini azaltır.", c: true, a: "Karaciğer, kortizolün protein azaltıcı etkisinin dışında kalır." }
+  - { s: "Kanda K⁺ yükselmesi aldosteron salınımını artırır.", c: true, a: "Aldosteron idrarla K⁺ atılımını yükseltir." }
+  - { s: "Aldosteron eksikliğinde hipokalemi görülür.", c: false, a: "K⁺ atılamadığı için hiperkalemi gelişir. Hipokalemi aldosteron fazlalığının sonucudur." }
+  - { s: "Addison hastalığı adrenal korteksin hipofonksiyonudur.", c: true, a: "Cushing sendromu ise glikokortikoit fazlalığıdır." }
+  - { s: "Epinefrin kas damarlarını genişletirken norepinefrin daraltır.", c: true, a: "Bu, iki hormonun en belirgin farklarından biridir." }
+  - { s: "Bradikinin ve atriyal natriüretik peptit artınca aldosteron salınımı artar.", c: false, a: "Bu maddeler aldosteronu azaltır." }
+bosluk:
+  - { s: "Adrenal korteksin en dış katmanı zona ___ adını taşır.", c: ["glomeruloza|glomerulosa"], a: "Aldosteron burada yapılır." }
+  - { s: "Kolesterolü pregnenolona çeviren enzim kolesterol ___ enzimidir.", c: ["desmolaz"], a: "Steroit yapımının ilk basamağıdır." }
+  - { s: "ACTH salınımını hipotalamustan gelen ___ uyarır.", c: ["CRH|kortikotropin salgılatıcı hormon"], a: "Stres, ateş ve hipoglisemi CRH'yi artırır." }
+  - { s: "Glikokortikoit fazlalığıyla ortaya çıkan tabloya ___ sendromu denir.", c: ["Cushing"], a: "Aşırı kortizolde yağ göğüs ve baş bölgesinde toplanır." }
+  - { s: "Kortizol ___ maddesini azaltarak ateşi düşürür.", c: ["IL-1|IL1|interlökin-1|interlökin 1"], a: "Antiinflamatuvar etkilerinden biridir." }
+  - { s: "Anjiyotensin I'i anjiyotensin II'ye anjiyotensin ___ enzim çevirir.", c: ["dönüştürücü"], a: "Anjiyotensin II adrenal korteksten aldosteron salınımını uyarır." }
+  - { s: "Katekolaminlerin sentezi ___ amino asidinden başlar.", c: ["tirozin"], a: "Sıra: tirozin, DOPA, dopamin, norepinefrin, epinefrin." }
+  - { s: "Aldosteron fazlalığında H⁺ atılımı arttığı için ___ eğilimi doğar.", c: ["alkaloz"], a: "Aynı anda K⁺ kaybı hipokalemi yapar." }
+  - { s: "Epinefrin ve norepinefrin adrenal bezin ___ bölümünden salgılanır.", c: ["medulla"], a: "Medulla ile sempatik sistem birlikte sempatiko-adrenal sistemi oluşturur." }
+test:
+  - { s: "Zona retikülarisin başlıca ürünü hangisidir?", o: ["Aldosteron", "Androjenler", "Epinefrin", "ACTH", "Renin"], c: 1, a: "Androjenlerin yanında seks hormonları da üretilir." }
+  - { s: "11β-hidroksilaz eksik olursa hangi iki hormonun yapımı doğrudan aksar?", o: ["Androstenedion ve epinefrin", "Progesteron ve pregnenolon", "Kortizol ve kortikosteron", "Dopamin ve norepinefrin", "ACTH ve CRH"], c: 2, a: "Enzim 11-deoksikortizolü kortizole, 11-deoksikortikosteronu kortikosterona çevirir." }
+  - { s: "Aşağıdakilerden hangisi CRH salgısını azaltır?", o: ["Ağrı", "Hipoglisemi", "Ateş", "Norepinefrin", "Kanda kortizolün yükselmesi"], c: 4, a: "Negatif geri bildirimdir. Diğerleri CRH'yi artırır." }
+  - { s: "Aşırı kortizol salgısında beklenmeyen bulgu hangisidir?", o: ["Aydede yüz", "Bufalo hörgücü", "Kan glikozunda artış", "Lenfosit sayısında artış", "Kemik oluşumunda azalma"], c: 3, a: "Kortizol lenfosit ve eozinofil sayısını azaltır." }
+  - { s: "Kortizolün yangıyı azaltma yollarından biri hangisidir?", o: ["Kılcal geçirgenliğini artırmak", "Lizozom zarlarını sağlamlaştırmak", "Fagositozu hızlandırmak", "IL-1'i artırmak", "Lenfosit yapımını artırmak"], c: 1, a: "Ayrıca kılcal geçirgenliğini, kemotaksisi, fagositozu ve IL-1'i azaltır." }
+  - { s: "Kan hacmi azalan bir hayvanda olayların doğru sırası hangisidir?", o: ["Aldosteron artar, renin artar, anjiyotensin II artar", "Renin artar, anjiyotensin II artar, aldosteron artar", "ACTH azalır, renin azalır, su tutulur", "Anjiyotensin II artar, renin artar, Na⁺ atılır", "Renin azalır, aldosteron artar, Na⁺ tutulur"], c: 1, a: "Zincir reninle başlar, aldosteronun Na⁺ ve su tutmasıyla biter." }
+  - { s: "Aldosteronun hiç salgılanmadığı bir hayvanda ölümcül tehlike en doğrudan hangisinden kaynaklanır?", o: ["Hipokalemi ve paraliz", "Alkaloz", "Hiperkalemi ile Na⁺ ve su kaybı", "Hipoglisemi", "Hipertansiyon"], c: 2, a: "K⁺ yükselmesi kalp bloğu ve fibrilasyona, Na⁺, Cl⁻ ve su kaybı şoka yol açar." }
+  - { s: "Bronşları genişletme ve kalp hızını artırma gücü belirgin olarak yüksek olan hormon hangisidir?", o: ["Norepinefrin", "Kortizol", "Aldosteron", "Epinefrin", "Dopamin"], c: 3, a: "Epinefrin tabloda her iki etki için ++++ değerindedir." }
+  - { s: "Norepinefrin verilen bir hayvanda en belirgin beklenen değişim hangisidir?", o: ["Kas damarlarının genişlemesi", "Çevresel direncin ve kan basıncının yükselmesi", "Bronşların güçlü biçimde genişlemesi", "Tiroidin uyarılması", "Kan glikozunun en yüksek düzeyde artması"], c: 1, a: "Damar daraltıcı etkisi güçlüdür, kan basıncı üzerindeki etkisi ++++ olarak verilmiştir." }
+  - { s: "Norepinefrini epinefrine çeviren enzim hangisidir?", o: ["Tirozin hidroksilaz", "DOPA dekarboksilaz", "Dopamin β-hidroksilaz", "Feniletanolamin-N-metiltransferaz", "Aldosteron sentaz"], c: 3, a: "Katekolamin sentezinin son basamağıdır." }
+  - { s: "İki hormonun eşit güçte etkilediği olay hangisidir?", o: ["Lipoliz", "Kan basıncı", "Bronş genişlemesi", "Kan glikozu", "Pupilla genişlemesi"], c: 0, a: "Lipoliz ikisinde de +++'dır." }
+uzun:
+  - s: "Adrenal korteksin katmanlarını, ürettikleri hormonları ve kolesterolden bu hormonlara giden ana yolları açıkla."
+    c: |
+      Kolesterol, kolesterol desmolazla pregnenolona çevrilir.
+
+      - **Zona glomeruloza:** pregnenolon → progesteron → 11-deoksikortikosteron → kortikosteron → **aldosteron** (son basamak aldosteron sentaz).
+      - **Zona fasikülata:** 17α-hidroksilaz etkisiyle 17-hidroksiprogesteron → 11-deoksikortizol → **kortizol** (11β-hidroksilaz).
+      - **Zona retikülaris:** 17,20-liyazla dehidroepiandrosteron → **androstenedion** ve diğer androjenler.
+    olcut: ["Üç katman ve hormonları doğru", "Ortak başlangıç yazılmış", "En az üç enzim doğru yerde"]
+  - s: "Uzun süren stresin kortizol üzerinden karbonhidrat, protein ve yağ metabolizmasına etkisini açıkla."
+    c: |
+      Stres CRH'yi, o da ACTH'yi ve kortizolü artırır.
+
+      **Karbonhidrat:** Glikoneogenez artar, hücrelerin glikoz kullanımı azalır, insüline duyarlılık düşer. Kan glikozu yükselir (adrenal diyabet).
+      **Protein:** Karaciğer dışı dokularda protein azalır, kanda amino asit artar. Karaciğer ve plazma proteinleri artar.
+      **Yağ:** Yağ dokusundan yağ asidi salınır, oksidasyonu artar. Aşırı salgıda yağ göğüs ve başta toplanır.
+
+      Kortizol ayrıca kemik oluşumunu ve bağışıklığı baskılar.
+    olcut: ["Eksen kısaca verilmiş", "Üç metabolizma alanı doğru", "Karaciğerin farkı belirtilmiş"]
+  - s: "Aldosteron salınımını düzenleyen etkenleri ve renin-anjiyotensin döngüsünün nasıl kapandığını anlat."
+    c: |
+      **Artıranlar:** Kanda K⁺ artışı, kan hacminin azalması (anjiyotensin II üzerinden), Na⁺ azalması. **Azaltanlar:** Bradikinin, atriyal natriüretik peptit.
+
+      **Döngü:** Jukstaglomerüler aygıt renin salgılar → anjiyotensinojenden anjiyotensin I → dönüştürücü enzimle anjiyotensin II → adrenal korteksten aldosteron → Na⁺ ve su atılımı azalır → hücre dışı sıvı hacmi ve böbrek arter basıncı artar → renin baskılanır.
+    olcut: ["Artıran ve azaltan etkenler ayrılmış", "Döngünün sırası doğru", "Negatif geri bildirim vurgulanmış"]
+  - s: "Epinefrin ve norepinefrini dolaşım, solunum ve metabolizma üzerindeki etkileriyle karşılaştır."
+    c: |
+      **Dolaşım:** Norepinefrin damarları güçlü daraltır, çevresel direnci (+++) ve kan basıncını (++++) yükseltir. Epinefrin kalp atım sayısını artırır (++++) ve kas damarlarını genişletir.
+      **Solunum:** Epinefrin bronşları genişletir (++++) ve solunum merkezini güçlü uyarır (+++). Norepinefrinin solunum merkezine etkisi zayıftır (+).
+      **Metabolizma:** Epinefrin kan glikozunu ve glikolizi daha güçlü artırır (++++). Lipoliz ikisinde eşittir (+++).
+    olcut: ["Damar ve kalp etkileri ayrılmış", "Bronş etkisi doğru", "Metabolik benzerlik ve fark yazılmış"]

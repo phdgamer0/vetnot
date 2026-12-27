@@ -1,0 +1,70 @@
+dy:
+  - { s: "Kapsülünü yitiren bir bakteri genellikle virülansını da yitirir.", c: true, a: "Kapsül fagositozu önlediği için kaybı bakteriyi savunmasız bırakır." }
+  - { s: "Bacillus anthracis'in kapsülü polisakkarit yapıdadır.", c: false, a: "Protein yapıdadır; poli-D-glutamik asitten oluşur." }
+  - { s: "Bakterinin tüm çevresinde flagella varsa bakteri peritriştir.", c: true, a: "Her iki kutupta birer tane olsaydı amfitriş denirdi." }
+  - { s: "Aksial filament hücrenin en dışında, kapsülün üzerinde yer alır.", c: false, a: "Dış membran ile sitoplazmik membran arasında bulunur." }
+  - { s: "Fimbria başlıca gram negatif bakterilerde bulunur.", c: true, a: "Özellikle Enterobacteriaceae familyasında görülür." }
+  - { s: "Sporun mRNA içeriği vejetatif hücreden fazladır.", c: false, a: "Metabolizma çok yavaştır; sentez ve mRNA oranı çok düşüktür." }
+  - { s: "Clostridium cinsi bakteriler anaeroptur ve spor yapar.", c: true, a: "Bacillus cinsi ise aeroptur." }
+  - { s: "Hareketsiz bir bakteride H antijeni bulunmaz.", c: true, a: "H antijeni flagellanın antijenidir." }
+  - { s: "Glikokaliks bakterinin plastik ve metal yüzeylere tutunmasını sağlar.", c: true, a: "Bu sayede biyofilm oluşur; koagülaz negatif stafilokoklarda belirgindir." }
+bosluk:
+  - { s: "Kapsül, çini mürekkebi ya da nigrosinle yapılan ___ boyama ile gösterilir.", c: ["negatif"], a: "Zemin boyanır, kapsül açık bir halka gibi kalır." }
+  - { s: "Kapsüllü bakterilerin tiplendirilmesinde kullanılan kapsül şişme deneyine ___ denir.", c: ["Quellung|Quellung deneyi|Quellung reaksiyonu"], a: "Kapsül serolojik ayrımda kullanılır." }
+  - { s: "Flagella ___ adlı protein alt birimlerinden oluşur ve ___ yöntemiyle boyanır.", c: ["flagellin", "Leifson"], a: "Antijeni H antijenidir." }
+  - { s: "Tek kutbunda tek flagella taşıyan bakteriye ___, hiç flagella taşımayana ___ denir.", c: ["monotriş", "atriş"], a: "Her iki kutupta birer tane varsa amfitriştir." }
+  - { s: "Konjugasyonda gen aktarımını sağlayan uzantıya ___ denir.", c: ["seks pilusu|sex pilus|seks pilus"], a: "Yapısı fimbriayla aynıdır." }
+  - { s: "Sporun yeniden vejetatif hâle dönmesine ___ denir.", c: ["germinasyon"], a: "Uygun koşullar sağlanınca olur." }
+  - { s: "Sporda bulunan ve kalsiyumu bağlayan maddenin adı ___ asittir.", c: ["dipikolinik"], a: "Metabolik yavaşlık ve direnç bu maddeyle ilgilidir." }
+  - { s: "Sporun uçta yerleşmesiyle \"davul tokmağı\" görünümü veren bakteri ___'dir.", c: ["Clostridium tetani|C. tetani"], a: "Yerleşim terminaldir." }
+  - { s: "Salmonella Typhi'de O antijenini örterek aglütinasyonu engelleyen antijen ___ antijenidir.", c: ["Vi"], a: "Isı ile etkisizleştirilebilir." }
+test:
+  - { s: "Kapsülün en belirgin koruyucu etkisi hangisidir?", o: ["Isıya direnç", "Fagositozu önleme", "Besin depolama", "Gen aktarma", "Hareket"], c: 1, a: "Isıya direnç sporun, gen aktarma seks pilusunun, hareket flagellanın özelliğidir." }
+  - { s: "Aşağıdakilerden hangisinin kapsülü polisakkarit yapıda değildir?", o: ["Klebsiella pneumoniae", "Pasteurella multocida", "Streptococcus pneumoniae", "Bacillus anthracis", "Clostridium welchii"], c: 3, a: "B. anthracis'in kapsülü poli-D-glutamik asittir." }
+  - { s: "Katı besiyerinde M tipi (mukoid) koloni yapan bir bakteride öncelikle hangi yapı düşünülür?", o: ["Spor", "Flagella", "Mezozom", "Kapsül", "Volutin"], c: 3, a: "Kapsüllü bakteriler mukoid koloni oluşturur." }
+  - { s: "Bir kateterde biyofilm oluşturan koagülaz negatif stafilokokta tutunmayı sağlayan yapı hangisidir?", o: ["Glikokaliks", "Seks pilusu", "Peritriş flagella", "Aksial filament", "Lipid A"], c: 0, a: "Slime faktörü plastik, cam ve metale tutunmayı sağlar." }
+  - { s: "Her iki kutbunda birer flagella bulunan bakteri nasıl adlandırılır?", o: ["Monotriş", "Lofotriş", "Amfitriş", "Peritriş", "Atriş"], c: 2, a: "Lofotrişte kutuplardaki flagella sayısı çoktur." }
+  - { s: "Spiroketlerin hareketi için hangisi doğrudur?", o: ["Peritriş flagella ile yüzerler", "Fimbriaları kasılarak çeker", "Hareketsizdirler", "Kapsüllerini kendi çevrelerinde döndürürler", "Aksial filament etrafında dönerek ilerlerler"], c: 4, a: "Aksial filament dış membran ile sitoplazmik membran arasındadır; spiral biçimi de o verir." }
+  - { s: "Üropatojenik E. coli'nin ürogenital hücrelere bağlanmasını sağlayan yapı hangisidir?", o: ["Fimbria", "Spor", "Endotoksin", "Granül", "Plazmid"], c: 0, a: "ETEC'in bağırsak epiteline bağlanması da fimbria iledir." }
+  - { s: "Fimbria ile seks pilusunu ayıran özellik hangisidir?", o: ["Protein yapıda olma", "Tutunmaya katılma", "Konjugasyonda gen aktarımı", "Yüzeyden dışarı uzanma", "Gram negatiflerde bulunma"], c: 2, a: "Yapıları aynıdır; gen aktarımı seks pilusuna özgüdür." }
+  - { s: "Santral spor oluşturan bakteri hangisidir?", o: ["Clostridium tetani", "Bacillus anthracis", "Clostridium botulinum", "Escherichia coli", "Staphylococcus aureus"], c: 1, a: "C. tetani'de terminal, C. botulinum'da subterminaldir; son ikisi spor yapmaz." }
+  - { s: "Sporun katları içten dışa hangi sıradadır?", o: ["Korteks, spor duvarı, manto, protoplast, ekzosporium", "Protoplast, korteks, spor duvarı, ekzosporium, manto", "Ekzosporium, manto, korteks, spor duvarı, protoplast", "Protoplast, spor duvarı, korteks, manto, ekzosporium", "Protoplast, manto, korteks, spor duvarı, ekzosporium"], c: 3, a: "Üçüncü seçenek dıştan içe sıradır." }
+  - { s: "Sporogenezde septum tamamlandıktan sonraki olay hangisidir?", o: ["Ana hücrenin parçalanıp sporu bırakması", "Ekzosporiumun dökülmesi", "DNA'nın yıkılması", "Germinasyon", "Küçük bölmenin iki membranla kuşatılması"], c: 4, a: "Ardından membranların arasında korteks oluşur, en son ana hücre parçalanır." }
+  - { s: "Salmonella Typhi suşu O antiserumuyla aglütine olmadı, ısıtıldıktan sonra oldu. En iyi açıklama hangisidir?", o: ["Isı O antijenini oluşturdu", "Bakteri ısınınca flagellasını ve H antijenini yitirdi", "Isı, O antijenini örten Vi antijenini etkisizleştirdi", "Bakteri spora dönüştü", "Suşun O antijeni yoktu"], c: 2, a: "Vi antijeni hücre duvarı antijenlerini gizler ve ısıyla inaktive olabilir." }
+uzun:
+  - s: "Endosporun oluşum basamaklarını ve sporun dayanıklılığını sağlayan özellikleri açıklayın."
+    c: |
+      **Oluşum (sporogenez):**
+      1. DNA iki kopyadır; membran ve peptidoglikan bir uca yakın yerden içe kıvrılır.
+      2. Septum hücreyi küçük ve büyük iki bölmeye ayırır.
+      3. Küçük bölme kuşatılır, iki membranla çevrilir.
+      4. Membranların arasında peptidoglikandan korteks oluşur.
+      5. Ana hücre parçalanır, endospor serbest kalır.
+
+      **Dayanıklılık:** Su çok azdır. Metabolizma, sentez ve mRNA çok düşüktür. Bol kalsiyum ve kalsiyumu bağlayan dipikolinik asit bulunur. Korteks, manto ve ekzosporium koruyucu katlardır. Bu yüzden spor kuruluğa, ısıya ve kimyasal maddelere dayanır, doğada yıllarca canlı kalır; koşullar düzelince germinasyonla vejetatif hâle döner.
+    olcut: ["Basamakların doğru sırası", "Su, metabolizma, dipikolinik asit", "Germinasyon kavramı"]
+  - s: "Bakterilerde tutunmayı sağlayan yapıları (kapsül, glikokaliks, fimbria) karşılaştırın ve enfeksiyondaki rollerini örneklerle açıklayın."
+    c: |
+      - **Kapsül:** Düzenli dış kat, genellikle polisakkarit. Tutunmaya katılır, asıl önemi fagositozu önlemesidir. Kaybı virülans kaybı demektir. Örnek: *S. pneumoniae*.
+      - **Glikokaliks:** Tam ve homojen olmayan yapışkan kat. Plastik, cam, metale tutunma ve biyofilm. Örnek: *S. epidermidis* (yabancı cisim), *S. mutans* (diş).
+      - **Fimbria:** Yüzlerce küçük protein tüycük, adezindir. Konak epiteline tutunmayı sağlar. Örnek: ETEC bağırsakta, UPEC ürogenital sistemde.
+
+      Tutunma enfeksiyonun ilk aşamasıdır; ardından üreme, kolonizasyon ve hastalık gelir.
+    olcut: ["Üç yapının tanımı", "Uygun örnekler", "Tutunma ile enfeksiyon ilişkisi"]
+  - s: "Flagella dizilişlerini tanımlayın; hareketin laboratuvarda nasıl araştırıldığını ve spiroketlerin hareketinin neden farklı olduğunu açıklayın."
+    c: |
+      **Dizilişler:** atriş (yok), monotriş (tek kutupta tek), amfitriş (iki kutupta birer), lofotriş (bir ya da iki kutupta çok sayıda), peritriş (tüm çevrede).
+
+      **Araştırma:** Flagella Leifson yöntemiyle boyanır. Hareket özel besiyerinde, lam-lamel arası preparatta ve daha iyisi çukur lamda aranır. Bazı bakteriler H antijeniyle tanımlanır.
+
+      **Spiroketler:** Dışarı uzanan flagella yerine dış membran ile sitoplazmik membran arasında aksial filament taşırlar. Gövde filamentin etrafına sarılıdır; bakteri onun etrafında dönerek ilerler.
+    olcut: ["Beş dizilişin tanımı", "En az iki inceleme yöntemi", "Aksial filamentin yeri ve işleyişi"]
+  - s: "Bakterilerin yapısal antijenlerini (O, K, Vi, H) bulundukları yapı ve tanıdaki önemleriyle açıklayın."
+    c: |
+      | Antijen | Yapı | Önemi |
+      |---|---|---|
+      | O | Gram negatif hücre duvarı, LPS polisakkariti | Tanımlamada sık kullanılır |
+      | K | Kapsül | Tür içindeki kökenleri ayırır |
+      | Vi | *Salmonella* Typhi | Duvar antijenlerini örter, aglütinasyonu engeller, ısıyla etkisizleşebilir |
+      | H | Flagella (flagellin) | Hareketli bakterileri ayırır, hareketsizlerde bulunmaz |
+    olcut: ["Dört antijenin yeri", "Vi antijeninin örtücü etkisi", "H antijeni ile hareket ilişkisi"]

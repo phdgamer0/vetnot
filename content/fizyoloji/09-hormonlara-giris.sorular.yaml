@@ -1,0 +1,63 @@
+dy:
+  - { s: "Endokrin yanıt sinirsel yanıta göre daha yavaş başlar ama daha uzun sürer.", c: true, a: "Hormon kanla taşınır, yanıtı daha çok metaboliktir." }
+  - { s: "Parakrin etkide haberci kana karışıp uzaktaki organa ulaşır.", c: false, a: "Parakrin haberci komşu hücreye geçer. Kanla uzağa giden endokrin habercidir." }
+  - { s: "Aldosteron hücre içi reseptöre bağlanarak etki eder.", c: true, a: "Steroit hormonların reseptörü hücre içindedir." }
+  - { s: "FSH ve LH steroit yapılı hormonlardır.", c: false, a: "Glikoprotein yapıdadırlar. TSH ve HCG de bu gruptadır." }
+  - { s: "Down-regülasyonda hedef hücre reseptör sayısını azaltır.", c: true, a: "Up-regülasyon bunun tersidir." }
+  - { s: "İnsülin ile glukagon sinerjik etki gösterir.", c: false, a: "Birbirinin tersi yönde çalışırlar, yani antagonisttirler." }
+  - { s: "Kalp ve böbrek de hormon üreten organlar arasındadır.", c: true, a: "Plasenta ve bağırsaklar da bu listededir." }
+  - { s: "Kandaki hormon düzeyi yalnızca salınım hızına bağlıdır.", c: false, a: "İnaktivasyon ve uzaklaştırılma hızı da belirleyicidir." }
+bosluk:
+  - { s: "Hücrenin salgıladığı maddeyle kendisini etkilemesine ___ etki denir.", c: ["otokrin"], a: "Komşu hücreyi etkilemesi parakrin etkidir." }
+  - { s: "İnsülin ve IGF-1 ___ kinaz yoluyla etki eder.", c: ["tirozin"], a: "Tabloda bu yolu kullanan iki hormondur." }
+  - { s: "ACTH, TSH, FSH ve LH hedef hücrede ikinci haberci olarak ___ kullanır.", c: ["cAMP|siklik AMP"], a: "Adenilat siklaz yolunun habercisidir." }
+  - { s: "Leptin ile GnRH arasındaki ilişki ___ etkiye örnektir.", c: ["permisif"], a: "Bir hormon ötekinin etki edebilmesine olanak verir." }
+  - { s: "Kan Ca²⁺ düzeyinin düşmesiyle parathormon salınması ___ uyarıya örnektir.", c: ["humoral"], a: "Uyaran, kandaki bir maddenin düzeyidir." }
+  - { s: "Hormonların kandan temizlenmesine metabolik ___ denir.", c: ["klirens|clearance"], a: "Enzimler, karaciğer ve böbrekler bu işi yapar." }
+  - { s: "Prostaglandinler, tromboksanlar ve lökotrienler ___ grubunda yer alır.", c: ["eikozanoit|eikozanoid|eikozanoitler|eikozanoidler"], a: "Hormon çeşitleri arasında ayrı bir gruptur." }
+  - { s: "Ovulasyonu başlatan ani ve yüksek LH artışına preovulatör LH ___ denir.", c: ["piki|pik|dalgası"], a: "Pulsatil LH salınımı ise ovaryum gelişimini ve steroit salgısını sağlar." }
+test:
+  - { s: "Endokrin sistemde uyarının şiddetini hangisi belirler?", o: ["Hormonun dozu, süresi ve reseptör sayısı", "Sinir lifi sayısı", "Uyarım frekansı", "Sinir telinin uzunluğu", "Lif sayısı ile frekansın çarpımı"], c: 0, a: "Lif sayısı ve frekans sinir sistemine aittir." }
+  - { s: "Aşağıdaki hormonlardan hangisi amino asit türevidir?", o: ["Oksitosin", "Kortizol", "T₃", "FSH", "Kalsitonin"], c: 2, a: "Adrenalin, noradrenalin, dopamin, T₃ ve T₄ amino asit türevidir." }
+  - { s: "Aşağıdakilerden hangisi hücre içi reseptöre bağlanmaz?", o: ["Östrojen", "Tiroit hormonları", "Glikokortikoitler", "Glukagon", "1,25-(OH)₂D₃"], c: 3, a: "Glukagon adenilat siklaz (cAMP) yolunu kullanır." }
+  - { s: "ADH'nin V₂ reseptörü hangi yolla çalışır?", o: ["Tirozin kinaz", "Adenilat siklaz", "Guanilat siklaz", "Fosfolipaz C", "Hücre içi reseptör"], c: 1, a: "V₂ adenilat siklazı, V₁ fosfolipaz C yolunu kullanır." }
+  - { s: "Hem metabolizmaya hem morfogeneze etkili hormonlar arasında sayılan hangisidir?", o: ["Sekretin", "GH", "Oksitosin", "Glukagon", "Progesteron"], c: 1, a: "GH iki grupta da yer alır." }
+  - { s: "Sempatik uyarıyla adrenal medulladan katekolamin salınması hangi düzenlemeye örnektir?", o: ["Humoral", "Hormonal", "Nöral", "Otokrin", "Negatif geri bildirim"], c: 2, a: "Uyaran doğrudan sinirdir." }
+  - { s: "Yemek sonrası endokrin refleksin efferent sinyali hangisidir?", o: ["Kan glikozu", "Gerilme reseptörü", "Merkezi sinir sistemi", "İnsülin", "Dokunun glikoz alması"], c: 3, a: "Endokrin reflekste efferent sinyal hormondur." }
+  - { s: "Büyüme hormonunun gün içindeki en yüksek tepeleri ne zaman görülür?", o: ["Sabah saatlerinde", "Öğlen", "Uyku sırasında", "Akşamüstü", "Gün boyu eşit yükseklikte"], c: 2, a: "Gündüz küçük atımlar, uykuda yüksek tepeler oluşur." }
+  - { s: "Hedef hücre reseptörlerini azaltırsa aynı hormon düzeyinde ne beklenir?", o: ["Yanıtın zayıflaması", "Yanıtın güçlenmesi", "Hücrenin hormon üretmesi", "Hormonun yapısının değişmesi", "Kan düzeyinin sıfırlanması"], c: 0, a: "Down-regülasyonda hormonun bağlanabileceği reseptör azalır." }
+  - { s: "Karaciğerin hormonları uzaklaştırma hızı düşerse, salınım hızı değişmediği hâlde ne beklenir?", o: ["Reseptör sayısının artması", "Kandaki hormon düzeyinin yükselmesi", "Hormonun daha hızlı yapılması", "Kandaki hormon düzeyinin düşmesi", "Sinyalin elektriksele dönmesi"], c: 1, a: "Kandaki düzey salınım ile uzaklaştırma hızına bağlıdır." }
+uzun:
+  - s: "Sinir ve endokrin sistemlerini sinyal türü, taşıma yolu, hız, süre ve şiddet belirleyicileri açısından karşılaştır."
+    c: |
+      **Sinir:** Elektriksel sinyal, sinir telleriyle taşınır. Hızlı ve kısa sürelidir. Daha çok somatik yanıt verir. Şiddeti lif sayısı ve uyarım frekansı belirler.
+
+      **Endokrin:** Kimyasal haberci, kan ve doku sıvısıyla taşınır. Yavaş ve uzun sürelidir. Daha çok metabolik yanıt verir. Şiddeti hormonun dozu, süresi ve reseptör sayısı belirler.
+    olcut: ["Beş ölçütün tümü karşılaştırılmış", "Şiddet belirleyicileri doğru ayrılmış"]
+  - s: "Hormonların beş etki mekanizmasını, her birine en az iki hormon veya madde örneği vererek açıkla."
+    c: |
+      1. **Adenilat siklaz (cAMP):** ACTH, TSH, FSH, LH, PTH, glukagon
+      2. **Fosfolipaz C (IP₃/Ca²⁺):** GnRH, TRH, oksitosin, anjiyotensin II
+      3. **Hücre içi reseptör:** glikokortikoitler, östrojen, aldosteron, tiroit hormonları
+      4. **Tirozin kinaz:** insülin, IGF-1
+      5. **Guanilat siklaz (cGMP):** ANF, NO, EDRF
+
+      ADH reseptörüne göre iki farklı yol kullanır (V₂: adenilat siklaz, V₁: fosfolipaz C).
+    olcut: ["Beş yol adıyla yazılmış", "Örnekler doğru yola yerleştirilmiş", "Haberci molekülleri belirtilmiş"]
+  - s: "Yemek sonrası insülin salınımını endokrin refleks basamaklarıyla anlat."
+    c: |
+      1. **Uyaran:** Yemek yenir, kan glikozu yükselir, sindirim kanalı gerilir.
+      2. **Afferent sinyal:** Gerilme reseptörleri merkezi sinir sistemini uyarır. Glikoz pankreası doğrudan da uyarır.
+      3. **Bütünleştirme:** Merkezi sinir sistemi.
+      4. **Efferent sinyal:** İnsülin.
+      5. **Etki:** Dokular glikozu alıp kullanır, kan glikozu düşer.
+      6. **Negatif geri bildirim:** Glikoz düşünce uyaran kalkar.
+    olcut: ["Basamaklar sırayla verilmiş", "Doğrudan ve sinirsel yol ayrılmış", "Negatif geri bildirim açıklanmış"]
+  - s: "Hormon salınımını başlatan üç uyarı türünü örnekleriyle açıkla. Bir hedef hücrenin yanıtının gücünü neler belirler?"
+    c: |
+      - **Humoral:** Kan Ca²⁺ düzeyi düşünce parathormon salınır.
+      - **Nöral:** Sempatik sinir aktivasyonuyla katekolaminler salınır.
+      - **Hormonal:** GnRH, LH salınımını uyarır.
+
+      Hedef hücrenin yanıtı hormonun kan düzeyine, reseptörüne ilgisine ve reseptör sayısına bağlıdır. Up-regülasyon reseptörü artırır, down-regülasyon azaltır.
+    olcut: ["Üç uyarı ve örneği doğru", "Üç belirleyici yazılmış", "Up ve down-regülasyon açıklanmış"]

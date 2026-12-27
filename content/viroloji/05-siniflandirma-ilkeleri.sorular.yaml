@@ -1,0 +1,72 @@
+dy:
+  - { s: "ICTV'nin 2026 raporunda tanımlanan aile sayısı 427'dir.", c: true, a: "Aynı raporda 105 takım, 232 alt aile, 4149 cins ve 17.554 tür bulunur." }
+  - { s: "Aile adları -virinae ekiyle biter.", c: false, a: "Aile -viridae, alt aile -virinae ekini alır." }
+  - { s: "Deltavirus cinsi serbest cins (floating genus) örneğidir.", c: true, a: "Henüz aile düzeyinde sınıflandırılmamıştır; hepatitis D virüsü bu cinste yer alır." }
+  - { s: "Virüs suşlarına ilişkin bilgiler de tür adıyla birlikte italik yazılır.", c: false, a: "Tür adı italik, suş bilgisi düz karakterde yazılır: Bovine viral diarrhea virus NADL suşu." }
+  - { s: "Şap virüsü 7 serotipe sahiptir ve bu serotipler içinde 50 alt tip bulunur.", c: true, a: "Alt tipler aynı serotip içindeki küçük serolojik farklılıklardır." }
+  - { s: "Bovine viral diarrhea virus sitopatojen ve non-sitopatojen olmak üzere iki biyotipe sahiptir.", c: true, a: "Biyotip biyolojik özelliklere dayanır." }
+  - { s: "Sınıflandırma ölçütleri arasında konakçı spektrumu ve doku tropizmi de yer alır.", c: true, a: "Yedi ölçüt grubundan altıncısıdır." }
+  - { s: "Taksonomik sıralamada alt aile, cinsten sonra gelir.", c: false, a: "Sıralama takım, aile, alt aile, cins, tür şeklindedir." }
+  - { s: "ICTV raporlarında tür sayısı her yıl mutlaka artmıştır.", c: false, a: "1999 raporunda tür sayısı 2220'den 1551'e inmiştir." }
+bosluk:
+  - { s: "Virüslerin sınıflandırılmasını yapan komitenin kısaltması ___ şeklindedir.", c: ["ICTV"], a: "International Committee on Taxonomy of Viruses." }
+  - { s: "Takım adları ___ ekiyle, alt aile adları ___ ekiyle biter.", c: ["-virales|virales", "-virinae|virinae"], a: "Aile -viridae, cins -virus ekini alır." }
+  - { s: "Henüz aile düzeyinde sınıflandırılmamış cinslere ___ cins denir.", c: ["serbest|floating"], a: "Örnek: Deltavirus." }
+  - { s: "Karakteristik özellikleri belirlenerek tiplendirilmiş izolatlara ___ adı verilir.", c: ["suş|sus|strain"], a: "Yoğun kullanılanlara referans suş denir." }
+  - { s: "Bir virüs türünün farklı serolojik özelliklere sahip suşlarının oluşturduğu gruplara ___ denir.", c: ["serotip"], a: "Aynı serotip içindeki küçük farklar alt tiptir." }
+  - { s: "Mavi dil virüsü ile aynı serogrupta yer alan ve 10 serotipi bulunan virüs ___ virusudur.", c: ["Epizootic haemorrhagic disease|EHD|epizootic hemorrhagic disease"], a: "Serogrup, suşlar arasındaki serolojik benzerliği anlatır." }
+  - { s: "Orthobunyavirus cinsinde ___ serogrup bulunur.", c: ["19|on dokuz"], a: "Büyük çoğunluğu Bunyamwera ve Simbu serogrubundadır." }
+  - { s: "Genetik farklılaşma ile oluşan gruplara ___ denir.", c: ["genotip"], a: "Örnek: BVDV genotip 1 ve 2." }
+  - { s: "İngilizcede at anlamına gelen ve virüs adlarında kullanılan sözcük ___ şeklindedir.", c: ["equine"], a: "Sığır bovine, köpek canine, kedi feline." }
+test:
+  - { s: "Taksonomik basamakların doğru sıralaması hangisidir?", o: ["Aile, takım, cins, alt aile, tür", "Takım, aile, alt aile, cins, tür", "Takım, alt aile, aile, cins, tür", "Cins, tür, aile, alt aile, takım", "Aile, alt aile, takım, cins, tür"], c: 1, a: "Order, familya, subfamilya, genus, species." }
+  - { s: "Aşağıdakilerden hangisi derste adı geçen takımlardan biri değildir?", o: ["Herpesvirales", "Bunyavirales", "Picornavirales", "Nidovirales", "Parvovirales"], c: 4, a: "Beşinci takım Mononegavirales'tir." }
+  - { s: "Sınıflandırma ölçütlerinden 'viral genom özellikleri' başlığı altında aşağıdakilerden hangisi yer almaz?", o: ["Polarite", "Segment durumu", "Replikasyon stratejisi", "Kapsid simetrisi", "Baz dizilimi"], c: 3, a: "Kapsid simetrisi, viriona ait morfolojik özellikler başlığındadır." }
+  - { s: "Aşağıdaki yazımlardan hangisi kurallara uygundur?", o: ["Morbilli virus", "bovine viral diarrhea virus NADL Suşu", "Bovine viral diarrhea virus NADL suşu", "Köpek Gençlik Hastalığı Virusu", "alphaherpesvirinae"], c: 2, a: "Tür adı italik ve ilk harfi büyük, suş bilgisi düz karakterde yazılır." }
+  - { s: "Herpes simplex virus tip 1 için doğru sıralama hangisidir?", o: ["Mononegavirales / Paramyxoviridae / Orthoparamyxovirinae / Respirovirus", "Herpesvirales / Herpesviridae / Alphaherpesvirinae / Simplexvirus", "Herpesvirales / Alloherpesviridae / Betaherpesvirinae / Cytomegalovirus", "Picornavirales / Picornaviridae / Caphthovirinae / Aphthovirus", "Nidovirales / Coronaviridae / Orthocoronavirinae / Alphacoronavirus"], c: 1, a: "Birinci örnekte verilen sıralama Respirovirus bovis içindir." }
+  - { s: "Bir laboratuvar sahadan aldığı virüsü serolojik, biyolojik ve genetik olarak tiplendirmiştir. Bu örnek artık nasıl adlandırılır?", o: ["İzolat", "Suş", "Serogrup", "Biyotip", "Serbest cins"], c: 1, a: "Tiplendirilmiş izolata suş denir; yoğun kullanılana referans suş." }
+  - { s: "Aynı serotip içindeki suşlar arasında küçük serolojik farklılıklar bulunan gruplara ne ad verilir?", o: ["Serogrup", "Genotip", "Alt tip", "Biyotip", "Topotip"], c: 2, a: "Şap virüsünde 7 serotip içinde 50 alt tip vardır." }
+  - { s: "BVDV'nin sitopatojen ve non-sitopatojen olarak ikiye ayrılması hangi kavramın örneğidir?", o: ["Serotip", "Genotip", "Biyotip", "Serogrup", "Alt tip"], c: 2, a: "Üreme özellikleri ve sitopatojenite biyolojik özelliklerdir." }
+  - { s: "ICTV tablosunda 2020 ile 2026 arasında takım sayısı nasıl değişmiştir?", o: ["9'dan 105'e çıkmıştır", "7'den 81'e çıkmıştır", "9'dan 93'e çıkmıştır", "105'ten 9'a inmiştir", "Değişmemiştir"], c: 0, a: "2020'de 9, 2024'te 81, 2025'te 93, 2026'da 105 takım vardır." }
+  - { s: "Cins adlarıyla ilgili kural aşağıdakilerden hangisidir?", o: ["-virus eki ayrı yazılır", "-virus eki bitişik yazılır", "İlk harf küçük yazılır", "Düz karakterde yazılır", "Yalnız İngilizce yazılır"], c: 1, a: "Cinste Morbillivirus bitişik; tür adında virusu ayrı yazılır." }
+  - { s: "Bir virüs cinsi henüz hiçbir aileye yerleştirilmemişse bu durum nasıl adlandırılır?", o: ["Alt tip", "Referans suş", "Serbest cins", "Quasispecies", "Topotip"], c: 2, a: "Floating genus; hepatitis D virüsünün yer aldığı Deltavirus örnektir." }
+  - { s: "Aşağıdaki konak adı eşleştirmelerinden hangisi yanlıştır?", o: ["Ovine: koyun", "Porcine: domuz", "Avian: kanatlı", "Feline: köpek", "Calf: buzağı"], c: 3, a: "Feline kedi, canine köpek demektir." }
+uzun:
+  - s: "ICTV'nin sınıflandırmada kullandığı yedi ölçüt grubunu alt başlıklarıyla yazın."
+    c: |
+      1. **Viral genom özellikleri:** nükleik asit tipi, zincir durumu (ss, ds), form (lineer, sirküler), polarite, segment durumu, baz dizilimi, replikasyon stratejisi.
+      2. **Viriona ait morfolojik özellikler:** kapsid simetrisi, zarf durumu, virion ve kapsid büyüklüğü.
+      3. **Fiziksel ve kimyasal etkilere duyarlılık.**
+      4. **Antijenik ve serolojik özellikler.**
+      5. **Biyolojik özellikler.**
+      6. **Konakçı spektrumu, doku ve hücre tropizmi.**
+      7. **Bulaşma şekli, patolojik ve klinik değişiklikler.**
+    olcut: ["Yedi başlığı eksiksiz verme", "Genom ve morfoloji alt başlıklarını sayma"]
+  - s: "Virüs adlandırma kurallarını yazıp her kurala örnek verin."
+    c: |
+      1. Takım, aile, alt aile, cins ve tür adları **italik** yazılır ve ilk harfleri büyüktür.
+      2. Cins adında **-virus** eki bitişik (*Morbillivirus*), tür adında ayrı yazılır (Sığır vebası virusu).
+      3. Tür adında ilk kelimenin ilk harfi büyüktür: Köpek gençlik hastalığı virusu.
+      4. Özel isim varsa tür adındaki diğer kelimelerde de büyük harf kullanılabilir: Batı Nil virusu, Kırım-Kongo kanamalı ateşi virusu.
+      5. Belirteçler büyük harfle yazılır: İnfluenza A virusu.
+      6. Suşa ilişkin bilgiler **düz** karakterde yazılır: *Bovine viral diarrhea virus* NADL suşu.
+    olcut: ["Altı kuralı verme", "Her kurala uygun örnek", "İtalik ve düz yazım ayrımını belirtme"]
+  - s: "İzolat, suş, referans suş, serotip, alt tip, serogrup, biyotip ve genotip kavramlarını tanımlayıp örneklendirin."
+    c: |
+      - **İzolat:** Sahadan ya da belirli bir kaynaktan elde edilen örnek.
+      - **Suş:** Serolojik, biyolojik ve genetik özellikleri belirlenerek tiplendirilmiş izolat.
+      - **Referans suş:** Yoğun kullanılan, iyi tanımlanmış laboratuvar suşu. Örnek: BVDV NADL suşu, HSV KOS suşu.
+      - **Serotip:** Farklı serolojik özellik gösteren suş grupları. Şap virüsü 7, mavi dil virüsü 30 serotip.
+      - **Alt tip:** Aynı serotip içindeki küçük serolojik farklar. Şap virüsünde 50 alt tip.
+      - **Serogrup:** Suşlar arasındaki serolojik benzerlik. Mavi dil virüsü ile EHD virüsü aynı serogrupta; *Orthobunyavirus* cinsinde 19 serogrup bulunur.
+      - **Biyotip:** Biyolojik özellik farkı. BVDV'de cp ve ncp.
+      - **Genotip:** Genomik farklılık. BVDV genotip 1 ve 2.
+    olcut: ["Sekiz kavramın tanımı", "Serolojik, biyolojik ve genetik ölçütleri ayırma", "Her kavrama uygun örnek"]
+  - s: "ICTV takson sayıları tablosundaki değişimi 1971'den 2026'ya kadar özetleyin."
+    c: |
+      1971'de 2 aile, 43 cins ve 290 tür tanımlıydı; takım ve alt aile hiç yoktu. Sayılar yıllar içinde artmıştır: 1991'de ilk takım, 1979'da ilk alt aileler raporlanmıştır.
+
+      2020 raporunda 9 takım, 189 aile, 136 alt aile, 2224 cins ve 9110 tür bulunurken, 2026 raporunda bu sayılar 105 takım, 427 aile, 232 alt aile, 4149 cins ve 17.554 türe çıkmıştır.
+
+      Tek istisna 1999 raporudur: tür sayısı 2220'den 1551'e inmiştir.
+    olcut: ["Başlangıç ve son yılın sayılarını doğru verme", "2020 sonrası hızlı artışı belirtme", "1999'daki düşüşü fark etme"]

@@ -1,0 +1,64 @@
+dy:
+  - { s: "Semikonservatif replikasyonda yeni moleküllerden birinin iki iplikçiği de eskidir.", c: false, a: "Oluşan her molekülün bir iplikçiği eski, bir iplikçiği yenidir." }
+  - { s: "Bakteri kromozomunun replikasyonu tek bir orijinden başlar.", c: true, a: "Sentez bu noktadan iki yöne ilerler." }
+  - { s: "DNA polimeraz III yeni zinciri 3' → 5' yönünde sentezler.", c: false, a: "Sentez her zaman 5' → 3' yönündedir. Kesintili sentezin nedeni de budur." }
+  - { s: "RNA primeri, DNA polimerazın ihtiyaç duyduğu serbest 3'-OH ucunu sağlar.", c: true, a: "Primerleri primaz sentezler." }
+  - { s: "Okazaki fragmentlerini birbirine DNA helikaz bağlar.", c: false, a: "Parçaları DNA ligaz birleştirir. Helikaz çift iplikçiği açar." }
+  - { s: "DNA polimeraz I hem primeri uzaklaştırır hem de oluşan boşluğu doldurur.", c: true, a: "5' → 3' ekzonükleaz aktivitesiyle primeri çıkarır, polimeraz aktivitesiyle boşluğu doldurur." }
+  - { s: "Dönen çember replikasyonunda çentiği açan enzim ligazdır.", c: false, a: "Çentiği endonükleaz açar, ligaz ise sonunda kapatır." }
+  - { s: "Dönen çember replikasyonunda açılan 3'-OH ucu primer görevi görür.", c: true, a: "Polimeraz III nükleotidleri bu uca ekler." }
+bosluk:
+  - { s: "Replikasyonun başladığı noktaya ___ denir.", c: ["orijin|replikasyon orijini"], a: "Bakteri genomu bu noktadan tutunur ve iplikçikler burada ayrılır." }
+  - { s: "Süpersarmalı ters yönde açan enzim DNA ___ adını taşır.", c: ["giraz|topoizomeraz"], a: "Giraz bir topoizomerazdır." }
+  - { s: "Kesintili sentezde oluşan 1000-2000 nükleotidlik parçalara ___ fragmentleri denir.", c: ["Okazaki"], a: "Polimeraz III bu parçaları primerden başlayarak yapar." }
+  - { s: "DNA ligaz, 3'-hidroksil ile 5'-___ grupları arasında ___ bağı kurar.", c: ["fosfat", "fosfodiester|kovalent fosfodiester"], a: "Böylece DNA parçaları tek zincir hâline gelir." }
+  - { s: "DNA polimerazın çalışması için ortamda ___ iyonları bulunmalıdır.", c: ["magnezyum|Mg|Mg2+"], a: "Ayrıca kalıp DNA ve dört deoksinükleozid trifosfat gerekir." }
+  - { s: "Polimeraz I'in yanlış bazı koparan düzeltme okumasına ___ → ___ ekzonükleaz aktivitesi denir.", c: ["3'|3", "5'|5"], a: "Enzim geriye dönerek kontrol eder." }
+  - { s: "Tek iplikçikli DNA'ya bağlanıp yeniden birleşmeyi önleyen proteinlere ___ proteinler denir.", c: ["stabilizan|SSB|tek iplikçik bağlayan"], a: "DNA'yı sentez için açık tutarlar." }
+  - { s: "Sentezin orijinden iki yöne birden ilerlemesine ___ replikasyon denir.", c: ["bidireksiyonel|çift yönlü|iki yönlü|bidireksiyonal"], a: "İki yöndeki sentez bir noktada sona erer." }
+test:
+  - { s: "Replikasyon çatalının ilerlemesini sağlayan enzim hangisidir?", o: ["Polimeraz I", "Ligaz", "Helikaz", "Endonükleaz", "Primaz"], c: 2, a: "Helikaz çift iplikçikteki açılmayı sürdürür." }
+  - { s: "İki iplikçikten birinin kesintili sentezlenmesinin nedeni nedir?", o: ["Magnezyumun sentez sırasında tükenmesi", "Primazın yalnızca bir iplikçiği tanıyabilmesi", "Girazın iplikçiklerden yalnız birini açması", "İplikçiklerin antiparalel, polimerazın tek yönlü olması", "Ligazın hücrede yetersiz miktarda bulunması"], c: 3, a: "Polimeraz III yalnızca 5' → 3' yönünde sentez yapar. Çatala ters düşen iplikçik parça parça yapılır." }
+  - { s: "Kesintisiz sentezlenen yeni iplikçiğin kalıbı hangi yöndedir?", o: ["Her iki yönde", "5' → 3'", "Orijine göre değişir", "Yönü yoktur", "3' → 5'"], c: 4, a: "3' → 5' yönündeki kalıp, 5' → 3' yönünde kesintisiz sentezi sağlar." }
+  - { s: "Polimeraz I'in 5' → 3' ekzonükleaz aktivitesi çalışmasaydı ne görülürdü?", o: ["RNA primerleri DNA'da kalırdı", "Çatal açılmazdı", "Primer yapılamazdı", "Okazaki fragmentleri hiç başlamazdı", "Süpersarmal çözülmezdi"], c: 0, a: "Primerleri bu aktivite uzaklaştırır." }
+  - { s: "Aşağıdakilerden hangisi DNA polimerazın substratlarından biridir?", o: ["Amino açil-AMP", "dTTP", "UTP", "NADP", "UDP-NAG"], c: 1, a: "Substratlar dATP, dGTP, dCTP ve dTTP'dir." }
+  - { s: "Dönen çember replikasyonu aşağıdakilerin hangisinde görülür?", o: ["Yalnızca ökaryot kromozomunda", "Transfer RNA'da", "Ribozomal RNA'da", "Yalnızca bakteri kromozomunda", "Fajlarda ve plazmidlerde"], c: 4, a: "Bazı hayvan virüsleri, fajlar ve plazmidler bu yolla çoğalır." }
+  - { s: "Dönen çember replikasyonunda başlangıç proteinini kim kodlar?", o: ["Bakterinin kapsül geni", "tRNA", "Plazmid veya faj DNA'sı", "Alıcı hücrenin ribozomu", "RNA primeri"], c: 2, a: "Replikasyonu, molekülün kendi kodladığı bir protein başlatır." }
+  - { s: "Replikasyonda enzimlerin iş görme sırası hangi seçenekte doğrudur?", o: ["Primaz, ligaz, helikaz, polimeraz I, polimeraz III", "Ligaz, helikaz, primaz, polimeraz III, polimeraz I", "Polimeraz I, helikaz, ligaz, primaz, polimeraz III", "Helikaz, primaz, polimeraz III, polimeraz I, ligaz", "Polimeraz III, primaz, polimeraz I, helikaz, ligaz"], c: 3, a: "Önce açılma, sonra primer, sonra sentez, ardından primerin çıkarılması ve birleştirme gelir." }
+  - { s: "Bir hücrede ligaz işlevsiz kalırsa hangi iplikçik en çok etkilenir?", o: ["Kesintili sentezlenen iplikçik", "tRNA", "mRNA", "Eski kalıp iplikçik", "Kesintisiz sentezlenen iplikçik"], c: 0, a: "Okazaki fragmentleri birleşemez ve iplikçik parçalı kalır." }
+  - { s: "Aşağıdakilerden hangisi DNA polimeraz I'in aktivitelerinden biri değildir?", o: ["Düzeltme okuması", "RNA primeri sentezi", "3' → 5' ekzonükleaz", "5' → 3' polimeraz", "5' → 3' ekzonükleaz"], c: 1, a: "RNA primerini primaz sentezler." }
+uzun:
+  - s: "Replikasyon çatalında kesintisiz ve kesintili sentezi nedenleriyle birlikte karşılaştırın."
+    c: |
+      DNA iplikçikleri antiparaleldir. DNA polimeraz III ise yalnızca 5' → 3' yönünde sentez yapar ve çatal tek yönde ilerler.
+
+      - **Kesintisiz sentez:** Kalıp 3' → 5' yönündedir. Yeni iplikçik çatalla aynı yönde, durmadan uzar.
+      - **Kesintili sentez:** Kalıp 5' → 3' yönündedir. Sentez çatala ters düştüğü için parça parça yapılır. Her parça bir RNA primeriyle başlar ve 1000-2000 nükleotid uzunluğundadır (Okazaki fragmenti). Primerleri polimeraz I çıkarıp boşluğu doldurur, ligaz parçaları birleştirir.
+    olcut: ["Antiparalelliği ve polimerazın yönünü belirtme", "Kalıp yönlerini doğru yazma", "Okazaki fragmentini açıklama", "Polimeraz I ve ligazın görevini belirtme"]
+  - s: "Replikasyonda görev alan en az altı proteini görevleriyle yazın."
+    c: |
+      - **Giraz:** süpersarmalı çözer.
+      - **Helikaz:** çift iplikçiği açar, çatalı ilerletir.
+      - **Stabilizan proteinler:** ayrılan iplikçikleri açık tutar.
+      - **Primaz:** RNA primeri yapar, 3'-OH ucu sağlar.
+      - **Polimeraz III:** yeni DNA'yı 5' → 3' yönünde sentezler.
+      - **Polimeraz I:** primeri çıkarır, boşluğu doldurur, hatalı bazı düzeltir.
+      - **Ligaz:** 3'-OH ile 5'-fosfat arasında fosfodiester bağı kurar.
+    olcut: ["En az altı proteini adlandırma", "Her birinin görevini doğru yazma", "Polimeraz I ile III'ü ayırma"]
+  - s: "Dönen çember replikasyonunu basamaklarıyla anlatın."
+    c: |
+      1. Plazmid veya faj DNA'sının kodladığı başlangıç proteini olayı başlatır.
+      2. Endonükleaz artı iplikte çentik açar.
+      3. Açılan 3'-OH ucu primer görevi görür, polimeraz III buraya nükleotid ekler.
+      4. Çentik açılmamış iplik kalıp olur, sentez halka boyunca sürer.
+      5. Oluşan doğrusal DNA nükleazla kesilip ayrılır.
+      6. Parça halkalaşır, ligaz çentiği kapatır.
+
+      Bu model bazı hayvan virüsleri, fajlar ve plazmidlerde görülür.
+    olcut: ["Çentik ve endonükleazı belirtme", "3'-OH ucunun primer görevini açıklama", "Kesim, halkalaşma ve ligazı sırayla yazma", "Görüldüğü yerleri sayma"]
+  - s: "Semikonservatif replikasyonu tanımlayın. Kopyalama hatalarının nasıl düzeltildiğini açıklayın."
+    c: |
+      Çift sarmal açılır ve her eski iplikçik yeni iplikçik için kalıp olur. Oluşan iki molekülün her biri bir eski, bir yeni iplikçik taşır.
+
+      DNA polimeraz I, 3' → 5' ekzonükleaz aktivitesiyle geriye dönüp kontrol okuması yapar, yanlış bazı koparıp doğrusunu koyar. Ayrıca tamir enzimleri mutasyonları önlemek için görev alır.
+    olcut: ["Eski ve yeni iplikçik dağılımını açıklama", "Kalıp kavramını kullanma", "Düzeltme okumasını yönüyle belirtme", "Tamir enzimlerini anma"]

@@ -1,0 +1,60 @@
+dy:
+  - { s: "Kolesterol suda iyi, organik çözücülerde az çözünür.", c: false, a: "Organik çözücülerde, sıcak alkolde ve yağlarda çözünür; molekülün büyük kısmı hidrofobiktir." }
+  - { s: "Kolesterol yağ asidiyle 3. karbonundaki hidroksil üzerinden esterleşir.", c: true, a: "Ürün kolesterol esteridir." }
+  - { s: "Kolesterol sentezi mitokondri matriksinde yürür.", c: false, a: "Mitokondri dışında olur; HMG-KoA redüktaz düz ER zarındadır." }
+  - { s: "HMG-KoA redüktaz fosforlanınca etkinleşir.", c: false, a: "Fosforlanınca inaktif, defosforillenince aktiftir." }
+  - { s: "Sterol halkası vücutta CO₂ ve suya kadar yıkılır.", c: false, a: "Halka parçalanmadan atılır; yarısı safra asidi olarak, kalanı nötral steroid olarak çıkar." }
+  - { s: "Deoksikolik asit sekonder safra asididir.", c: true, a: "Kolik asitten 7. karbondaki hidroksilin kaybıyla oluşur." }
+  - { s: "Safra asitleri 27 karbonludur.", c: false, a: "24 karbonludur; yan zincirden propiyonil-KoA ayrılır." }
+  - { s: "Safra asitlerinin büyük bölümü ileumdan emilip karaciğere döner.", c: true, a: "Buna enterohepatik dolanım denir." }
+  - { s: "Litokolik asit bağırsaktan en iyi emilen safra asididir.", c: false, a: "Çözünür olmadığı için önemli miktarda geri emilmez." }
+  - { s: "Safra asitleri safradaki kolesterolün çökmesini önler.", c: true, a: "Kolesterol/safra asidi oranı 5/80'i aşınca kolesterol çözünür kalamaz." }
+bosluk:
+  - { s: "Kolesterol sentezinin hız sınırlayıcı enzimi ___ olarak bilinir.", c: ["HMG-KoA redüktaz|HMG KoA redüktaz|HMG-CoA redüktaz"], a: "HMG-KoA'yı 2 NADPH ile mevalonata çevirir." }
+  - { s: "Altı izopren biriminden oluşan 30 karbonlu düz zincirli ara ürün ___ adını alır.", c: ["squalen|skualen"], a: "İki farnesil pirofosfattan squalen sentazla oluşur." }
+  - { s: "Dört halkayı taşıyan ilk ara ürün ___ olarak adlandırılır.", c: ["lanosterol"], a: "Squalen-2,3-epoksidin halkalaşmasıyla oluşur." }
+  - { s: "Primer safra asitleri ___ asit ve ___ asittir.", c: ["kolik", "kenodeoksikolik|kenodezoksikolik"], a: "Karaciğerde sentezlenirler." }
+  - { s: "Safra asitleri amino asit türevi olarak glisin ya da ___ ile konjuge edilir.", c: ["taurin|taurinle"], a: "Taurin sistein türevidir." }
+  - { s: "Safra asidi yapımının ilk basamağı kolesterolün ___ hidroksilasyonudur.", c: ["7α|7-alfa|7 alfa|7alfa"], a: "O₂, NADPH ve sitokrom P-450 gerektirir." }
+  - { s: "Kanda safra asitlerinin yükselmesine ___, idrara geçmesine ___ denir.", c: ["kolemi", "kolüri"], a: "Koledok tıkanıklığında görülür, kaşıntıya yol açar." }
+  - { s: "Dışkıdaki başlıca nötr steroid ___ olarak bilinir.", c: ["koprosterin"], a: "Emilemeyen safra asidi türevleriyle birlikte atılır." }
+  - { s: "Derideki 7-dehidrokolesterol UV ışığıyla ___ dönüşür.", c: ["kolekalsiferole|kolekalsiferol|vitamin D3|D3 vitaminine|D3 vitamini|vitamin D₃"], a: "Vitamin D₃'ün diğer adıdır." }
+test:
+  - { s: "Kolesterol sentezinin dört evresi hangi sıradadır?", o: ["Squalen → mevalonat → izopren → kolesterol", "Mevalonat → squalen → izopren → kolesterol", "Mevalonat → izopren → squalen → kolesterol", "İzopren → mevalonat → squalen → kolesterol", "Lanosterol → squalen → mevalonat → kolesterol"], c: 2, a: "6C mevalonat, 5C izopren, 30C squalen, 27C kolesterol." }
+  - { s: "Mevalonatın aktif izoprene dönüşümünde kaç ATP harcanır?", o: ["1", "2", "3", "4", "6"], c: 2, a: "Üç ATP kullanılır, son tepkimede CO₂ ayrılır." }
+  - { s: "Aşağıdakilerden hangisi HMG-KoA redüktazı etkin tutar?", o: ["Glukagon", "Mevalonat", "Yüksek hücre içi kolesterol", "Fosforilasyon", "İnsülin"], c: 4, a: "İnsülin defosforilasyonla aktivasyona yardım eder." }
+  - { s: "Hücre içi kolesterol yükselince beklenmeyen değişim hangisidir?", o: ["ACAT etkinleşmesi", "HMG-KoA redüktaz sentezinin yavaşlaması", "LDL alımının azalması", "HMG-KoA redüktaz etkinliğinin artması", "Kolesterol esterinin artması"], c: 3, a: "Enzim baskılanır." }
+  - { s: "Safra asidi yapımında propiyonil-KoA'nın ayrılması neyi açıklar?", o: ["Halkanın açılmasını", "27 karbondan 24 karbona inilmesini", "Taurinle birleşmeyi", "7. karbona hidroksil eklenmesini", "Sodyum tuzu oluşmasını"], c: 1, a: "Propiyonil üç karbonludur: 27 - 3 = 24." }
+  - { s: "Litokolik asidin hidroksil grubu hangi karbonlardadır?", o: ["3, 7, 12", "3, 7", "3, 12", "Yalnız 3", "7, 12"], c: 3, a: "Kenodeoksikolik asitten 7-OH'nin kaybıyla oluşur." }
+  - { s: "Primer safra asitlerini sekonder safra asitlerine çeviren nedir?", o: ["Bağırsak bakterileri", "Safra kesesi epiteli", "Pankreas esterazı", "Karaciğer mikrozomları", "Adrenal korteks"], c: 0, a: "Dönüşüm ileumda gerçekleşir." }
+  - { s: "7α-hidroksilasyonu azaltan etken hangisidir?", o: ["Kolesterolle beslenme", "NADPH bolluğu", "Oksijen", "Sitokrom P-450", "Safra asitlerinin karaciğere dönmesi"], c: 4, a: "Safra asitleri geri bildirimle inhibe eder." }
+  - { s: "İleumu cerrahi olarak çıkarılan bir hayvanda ilk beklenen nedir?", o: ["Kolik asidin primer yapısını yitirmesi", "Safra asidi kaybının artması", "Kolesterol sentezinin durması", "Safranın taurinsiz kalması", "Kolemi gelişmesi"], c: 1, a: "Safra asitlerinin emilim yeri ileumdur; geri dönüş azalır, dışkıyla kayıp artar." }
+  - { s: "Koledok taşı olan hastadaki kaşıntının nedeni hangisidir?", o: ["Kanda kolesterol azalması", "Laktat birikmesi", "Safra asitlerinin kanda artması", "Koprosterin atılımı", "Aseton artışı"], c: 2, a: "Kolemi kaşıntıya yol açar." }
+  - { s: "Squalenin epoksitlenmesi için gerekenler hangileridir?", o: ["ATP ve biotin", "NAD⁺ ve KoA", "NADPH ve O₂", "FAD ve su", "GTP ve CO₂"], c: 2, a: "Squalen monooksijenaz moleküler oksijenden bir atomu squalene ekler." }
+  - { s: "İzopentenil pirofosfattan türemeyen madde hangisidir?", o: ["Karotenoidler", "Ubikinon", "K vitamini", "C vitamini", "Dolikol"], c: 3, a: "C vitamini glikozdan, glukuronik asit üzerinden yapılır." }
+uzun:
+  - s: "Asetil-KoA'dan kolesterole giden yolu dört evreye ayırarak, kilit enzimler ve harcanan maddelerle anlatın."
+    c: |
+      1. **Mevalonat:** 3 asetil-KoA → HMG-KoA (tiyolaz, HMG-KoA sentaz) → mevalonat (HMG-KoA redüktaz, 2 NADPH, hız sınırlayıcı).
+      2. **Aktif izopren:** Mevalonat 3 ATP ile izopentenil ve dimetilallil pirofosfata çevrilir, CO₂ ayrılır.
+      3. **Squalen:** İzoprenler geranil ve farnesil pirofosfatı verir; iki farnesil pirofosfat squalen sentazla (NADPH) 30 karbonlu squalen olur.
+      4. **Halkalaşma:** Squalen monooksijenaz (O₂, NADPH) → squalen-2,3-epoksid → lanosterol → çok basamakla kolesterol.
+    olcut: ["Dört evre", "HMG-KoA redüktaz ve 2 NADPH", "3 ATP", "Squalen, epoksid, lanosterol"]
+  - s: "HMG-KoA redüktazın denetimini ve hücre kolesterolü yükseldiğinde başlayan üç yanıtı açıklayın."
+    c: |
+      Enzim fosforillenince inaktif, defosforillenince aktiftir. Glukagon inaktivasyonu, insülin aktivasyonu destekler. Mevalonat ve kolesterol türevleri allosterik inhibitördür.
+
+      Kolesterol yükselince: (1) redüktaz inhibe olur ve yeni enzim sentezi yavaşlar, (2) ACAT etkinleşir, fazla kolesterol ester olarak depolanır, (3) LDL'nin hücreye alınması azalır.
+    olcut: ["Fosforilasyon ve hormonlar", "Allosterik inhibisyon", "ACAT", "LDL alımı"]
+  - s: "Kolesterolden safra tuzu yapımını ve safra asitlerinin enterohepatik dolanımını anlatın."
+    c: |
+      Kolesterol mikrozomda 7α-hidroksilasyona uğrar (O₂, NADPH, sitokrom P-450; hız sınırlayıcı). Çok basamakla propiyonil-KoA ayrılır; kolil-KoA ve kenodeoksikolil-KoA oluşur. Glisin ya da taurinle konjuge edilir, sodyum tuzu hâlinde safra kesesinde toplanır.
+
+      Yemekten sonra duodenuma dökülür, lipidleri emülsifiye eder. İleumda bakteriler bir kısmını deoksikolik ve litokolik aside çevirir. Safra asitlerinin %98-99'u ileumdan emilir, portal venle karaciğere döner. Günde 15-30 g dolaşır, yaklaşık 0,5 g dışkıyla atılır ve karaciğerce yerine konur.
+    olcut: ["7α-hidroksilasyon", "Konjugasyon", "İleumdan emilim ve portal ven", "Günlük miktarlar"]
+  - s: "Vücut kolesterolü yakamadığına göre fazlasından nasıl kurtulur? Atılım aksarsa hangi sonuçlar doğar?"
+    c: |
+      Sterol halkası CO₂ ve suya parçalanamaz. Günde yaklaşık 1 g kolesterol atılır: yarısı safra asidine çevrilerek, kalanı nötral steroid (başlıca koprosterin) olarak dışkıyla.
+
+      Yapım ve alım gereksinimi aşarsa damarlarda aterosklerotik plak oluşabilir. Safrada kolesterol/safra asidi oranı 5/80'i aşarsa kolesterol çözünür kalamaz, çöker. Safra yolu tıkanırsa safra asitleri kana geçer: kolemi, kaşıntı, kolüri.
+    olcut: ["Halkanın parçalanmaması", "İki atılım yolu", "Ateroskleroz", "Çökme veya kolemi"]

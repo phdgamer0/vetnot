@@ -1,0 +1,89 @@
+- no: 1
+  sorular:
+    - { t: test, s: "Mikrobiyolojinin kurucusu sayılan bilim insanı kimdir?", o: ["Robert Koch", "Joseph Lister", "Shibasaburo Kitasato", "Paul Ehrlich", "Antony van Leeuwenhoek"], c: 4, a: "200 kattan fazla büyüten aletleriyle 1676'da bakterileri ilk gören odur." }
+    - { t: dy, s: "Bacillus anthracis çomak biçimli bir bakteridir.", c: true, a: "Basildir; bilinen en büyük basil olarak geçer." }
+    - { t: bosluk, s: "Kendi kendine çoğalabilen, kromozom dışındaki dairesel DNA'ya ___ denir.", c: ["plazmid"], a: "Toksin ve antibiyotik direnci genleri taşıyabilir." }
+    - { t: test, s: "Bakterinin hareketini sağlayan yapı hangisidir?", o: ["Fimbria", "Kapsül", "Mezozom", "Flagella", "Spor"], c: 3, a: "Fimbria tutunma, kapsül korunma, mezozom bölünme ile ilgilidir." }
+    - { t: dy, s: "Bir maddenin steril sayılması için sporların da yok edilmiş olması gerekir.", c: true, a: "Sterilizasyon sporlar dahil bütün mikroorganizmaların yok edilmesidir." }
+    - { t: bosluk, s: "Bir bakteri popülasyonunun ikiye katlanması için geçen zamana ___ süresi denir.", c: ["jenerasyon|generasyon"], a: "Türe ve besiyerine göre değişir." }
+    - { t: test, s: "Gram boyamada gram pozitif bakteriler hangi renkte görünür?", o: ["Kırmızı", "Yeşil", "Mor", "Sarı", "Renksiz"], c: 2, a: "Gram negatifler kırmızı görünür." }
+- no: 2
+  sorular:
+    - { t: test, s: "Koch'un \"saf kültür\" koşulu hangi soruyu yanıtlamaya yarar?", o: ["Hastalığı yapan hangi mikroorganizmadır?", "Hastalığın mevsimi nedir?", "Aşı ne zaman uygulanır?", "Hastalık hangi hayvan ırkında görülür?", "Besiyeri kaç derecede hazırlanır?"], c: 0, a: "Karışık kültürde birden çok mikroorganizma bulunduğundan sorumlu etken belirlenemez." }
+    - { t: test, s: "Aşağıdaki hücre tiplerinden hangisinin ribozomu 70S'tir?", o: ["Maya", "Protozoon", "Kamçılı alg", "Küf", "Siyanobakteri"], c: 4, a: "Siyanobakteriler prokaryottur, öbürleri ökaryottur." }
+    - { t: dy, s: "Virüsler ışık mikroskobunda şekilleriyle ayırt edilebilir.", c: false, a: "Virüsler 20-300 nm'dir; elektron mikroskobu gerekir." }
+    - { t: bosluk, s: "Bakterinin genetik materyali zarla çevrili olmadığı için çekirdek yerine ___ denir.", c: ["nükleoid|nukleoid"], a: "Tek ve kapalı DNA zinciridir." }
+    - { t: test, s: "Hangi yapı yalnız gram negatif bakterilerde bulunur?", o: ["Teikoik asit", "Sitoplazmik membran", "Peptidoglikan", "Dış membran", "Ribozom"], c: 3, a: "Dış membran LPS ve porin taşır." }
+    - { t: test, s: "\"Davul tokmağı\" görünümü sporun hangi yerleşimini anlatır?", o: ["Terminal", "Subterminal", "Santral", "Periplazmik", "Hücre dışı"], c: 0, a: "C. tetani'de spor uçtadır." }
+    - { t: dy, s: "Üreme eğrisinde canlı sayısının sabit kaldığı, ama metabolizmanın arttığı ilk dönem latent dönemdir.", c: true, a: "Sayının sabit kaldığı öbür dönem durma dönemidir, o eğrinin ilerisindedir." }
+    - { t: bosluk, s: "Bulaşıcı hastalık tehlikesi altındaki canlıları belirli bir bölgede izole eden geçici tedbirlere ___ denir.", c: ["karantina"], a: "Amaç hastalığın yayılmasını önlemektir." }
+    - { t: test, s: "Pastör fırınında uygulanan yöntem hangisidir?", o: ["Basınçlı buhar", "Süzme", "Sıcak su", "Işın", "Kuru sıcak hava"], c: 4, a: "Cam ve metal malzeme için uygundur." }
+- no: 3
+  sorular:
+    - { t: test, s: "Bir araştırmacı kaynatılmış besiyerini iki şişeye koyuyor: biri ağzı açık, biri kapalı. Yalnız açık şişede üreme görüyor. Bu sonuç hangi görüşle çelişir?", o: ["Jerm teorisi", "Canlının canlıdan geldiği görüşü", "Spontan jenerasyon", "Havada mikrop bulunduğu görüşü", "Kaynatmanın mikropları öldürdüğü görüşü"], c: 2, a: "Canlı kendiliğinden oluşsaydı kapalı şişede de üreme beklenirdi." }
+    - { t: test, s: "A ve B bakterilerinin %G+C değerleri aynı, DNA hibridizasyon oranları ise çok düşük bulundu. En uygun yorum hangisidir?", o: ["Aynı türdendirler", "Aralarında yalnız faj duyarlılığı farkı vardır", "İkisi de ökaryottur", "Ölçümlerden biri mutlaka hatalıdır", "Baz bileşimleri benzer ama baz sıraları farklıdır"], c: 4, a: "G+C yalnızca miktarı verir, dizilişi göstermez. Hibridizasyon dizilişin yakınlığını yansıtır." }
+    - { t: test, s: "Hangi taşıma biçiminde enerji harcanır ama taşınan madde içeride kimyasal olarak değişmiş bulunur?", o: ["Pasif difüzyon", "Gliserol uniport sistemi", "Primer aktif taşıma", "Grup translokasyonu", "Sekonder aktif taşıma"], c: 3, a: "Fosfotransferaz sistemi glukozu fosforilleyerek içeri alır." }
+    - { t: dy, s: "Vankomisin ile penisilin peptidoglikan sentezini aynı moleküle bağlanarak durdurur.", c: false, a: "Penisilin transpeptidaza (enzime), vankomisin D-Ala-D-Ala ucuna bağlanır." }
+    - { t: bosluk, s: "Gram negatifte lizozim ve duvar etkili antibiyotik sonrası duvarını yitiren, dış membran kalıntısı taşıyan hücreye ___, gram pozitifteki karşılığına ___ denir.", c: ["sferoplast", "protoplast"], a: "Üreme yeteneğini koruyan duvarsız bakterilere L-formu denir." }
+    - { t: test, s: "Bir bakteri suşu kapsülünü yitirdikten sonra fare dokusunda çoğalamıyor. En olası açıklama hangisidir?", o: ["Spor yapamaması", "Zarının geçirgenliğini yitirmesi", "Ribozomlarının azalması", "Fagositlerce kolayca yutulması", "Isıya duyarlı hâle gelmesi"], c: 3, a: "Kapsül fagositozu önler; kaybı genellikle virülans kaybıdır." }
+    - { t: test, s: "Kültür 20 °C'de çok iyi, 0 °C'de yavaş da olsa ürüyor, 40 °C'de üremiyor. Hangi gruptadır?", o: ["Psikrotrof", "Psikrofil", "Mezofil", "Termofil", "Hipertermofil"], c: 0, a: "Psikrotrofun optimumu 15-30 °C, en düşük üreme ısısı 0 °C'dir. Psikrofil 20 °C'de üreyemez." }
+    - { t: test, s: "Otoklav denetiminde biyolojik tüpün \"ısının en zor ulaştığı yere\" konmasının nedeni nedir?", o: ["Tüpün kırılmasını önlemek", "Bandın rengini değiştirmek", "En elverişsiz noktada bile sterilizasyonun sağlandığını görmek", "Bakterinin sterilizasyondan sonra daha hızlı üremesini sağlamak", "Basıncı düşürmek"], c: 2, a: "En zor noktada sporlar öldüyse öbür noktalarda da ölmüş kabul edilir." }
+    - t: uzun
+      s: "Kaynatma, tindalizasyon ve otoklavı sporlara etkileri açısından karşılaştırın. Hangi yöntem sporla nasıl baş eder?"
+      c: |
+        **Kaynatma:** 100 °C, 30 dakika. Isıya dayanıklı sporlar canlı kalabilir; güvenilir değildir.
+
+        **Tindalizasyon:** 56-100 °C, 30-60 dakika, üç gün. Sporu doğrudan öldürmeye çalışmaz; gece bekletmede sporun açılmasını sağlar, vejetatif hâle geçeni ertesi gün öldürür.
+
+        **Otoklav:** 120 °C, 1 atmosfer, 15-45 dakika. Basınçlı buharla sporu da öldürür. Etkinliği sporlu *B. stearothermophilus* ile denetlenir.
+
+        **Sonuç:** Kaynatma sporu atlar, tindalizasyon onu açılmaya bırakıp yakalar, otoklav doğrudan yok eder.
+      olcut: ["Üç yöntemin koşulları", "Sporun kaynatmada kalabilmesi", "Tindalizasyonda gece bekletmenin işlevi", "Otoklavın sporlu bakteriyle denetimi"]
+- no: 4
+  sorular:
+    - { t: test, s: "Bir hastadan izole edilen bakteri saf kültür hâlinde sağlıklı hayvana verildi ve aynı hastalık gelişti. Koch postulatlarını tamamlamak için ne yapılmalıdır?", o: ["Hastanın serumu incelenmeli", "Bakteri başka bir besiyerine yeniden ekilip saklanmalı", "Hayvana aşı yapılmalı", "Etken bu hayvandan yeniden saf olarak izole edilmeli", "Bakteri Gram ile boyanmalı"], c: 3, a: "Dördüncü koşul yeniden izolasyondur; hastalığı verilen mikroorganizmanın yaptığını doğrular." }
+    - { t: test, s: "I. Zar lipidleri eter bağlıdır. II. Duvarında peptidoglikan yoktur. III. Ribozomu 80S'tir. Arkebakteriler için hangileri doğrudur?", o: ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Ribozomları 70S'tir; yalnızca yapısı 80S'e benzer." }
+    - { t: test, s: "Sitokromları etkisizleşen bir bakteride ilk olarak hangi işlev aksar?", o: ["Solunum", "Protein sentezi", "Fagositozdan korunma", "Konjugasyon", "Duvarın Gram boyanması"], c: 0, a: "Sitokromlar sitoplazmik membranda solunumu yürütür; bakteride mitokondrinin işini bu zar görür." }
+    - { t: test, s: "Beta-laktam antibiyotiğe direnç gösteren iki suştan birinde doz artırılınca bakteri ölüyor, öbüründe değişiklik olmuyor. İki suş da beta-laktamaz üretiyorsa hangisi doğrudur?", o: ["Ölen suş gram negatiftir", "Ölmeyen suşun enzimi periplazmik aralıktadır", "Ölmeyen suş enzimini hücre dışına salar", "Ölen suşta PBP yoktur", "İki suş da L-formudur"], c: 1, a: "Periplazmadaki yoğun enzim tüketilemez. Gram pozitifte çevreye dağılan enzimi yüksek doz tüketir." }
+    - { t: bosluk, s: "Spirokette hareketi sağlayan ___ filament, dış membran ile ___ membran arasında bulunur.", c: ["aksial|aksiyal", "sitoplazmik|iç"], a: "Bakteri bu filamentin etrafında dönerek ilerler." }
+    - { t: test, s: "Jenerasyon süresi 20 dakika olan bakteriden 10³ hücre ekildi, 40 dakika latent dönem geçirdi. Ekimden 100 dakika sonra kaç hücre beklenir?", o: ["2 × 10³", "4 × 10³", "6 × 10³", "8 × 10³", "32 × 10³"], c: 3, a: "Latent dönemde artış yoktur. Kalan 60 dakikada 3 jenerasyon olur: 10³ × 2³ = 8 × 10³." }
+    - { t: test, s: "Bir su örneğinde plak yöntemi 200 cfu/ml, fluoresan boyayla toplam sayım 2.000 hücre/ml veriyor. En uygun yorum hangisidir?", o: ["Fluoresan sayım hatalıdır", "Bakterilerin tümü canlıdır", "Plak yöntemi canlıların yanında ölüleri de sayar", "Hücrelerin bir bölümü ölü ya da küme hâlinde olabilir", "Örnekte yalnız virüs vardır"], c: 3, a: "Plak yöntemi yalnız canlı hücreyi sayar, kümeler de tek koloni yapar; bu yüzden sayı daha düşük çıkar." }
+    - { t: dy, s: "SOD ve katalaz pozitif bir bakteri, tüpün her yerinde ve üstte daha yoğun ürüyorsa fakültatif anaerobdur.", c: true, a: "Obligat aerob da iki enzimi taşır ama yalnız yüzeyde ürer." }
+    - { t: test, s: "Isıya dayanıksız bir serum süzülerek steril ediliyor. Sterilizasyonun başarısı nasıl anlaşılır?", o: ["Süzüntüden yapılan ekimde üreme olmaz", "Filtrenin rengi değişir", "Süzüntü bulanıklaşır", "Filtrede kalan bakterilerin hepsi ölür", "Süzüntünün ısısı yükselir"], c: 0, a: "Süzme bakteriyi öldürmez, ayırır; başarı ekimle denetlenir." }
+    - { t: test, s: "I. Üriner kateter II. Anjiyografi kateteri III. EKG elektrodu. Kritik, yarı kritik, kritik olmayan sırası hangisidir?", o: ["I, II, III", "I, III, II", "II, I, III", "II, III, I", "III, I, II"], c: 2, a: "Anjiyografi kateteri steril dokuya, üriner kateter mukozaya, elektrot sağlam deriye temas eder." }
+    - t: uzun
+      s: "Bir çiftlikte alınan örnekte gram negatif, fimbrialı, kapsüllü ve hareketli bir bakteri bulundu. Bu dört özelliğin her biri bakteriye ne kazandırır ve laboratuvarda nasıl gösterilir ya da tanıda nasıl kullanılır?"
+      c: |
+        - **Gram negatif duvar:** Dış membran safra tuzu ve hidrolitik enzimlerden korur; lipid A endotoksindir; periplazmada beta-laktamaz bulunabilir. Gram boyamada kırmızı görünür, O antijeniyle tanımlanır.
+        - **Fimbria:** Konak epiteline tutunmayı, kolonizasyonu sağlar; virülans faktörüdür. Elektron mikroskobunda görülür, antijeniktir.
+        - **Kapsül:** Fagositozu önler, tutunmaya katılır. Negatif boyama (çini mürekkebi, nigrosin) ile gösterilir, mukoid koloni yapar, Quellung deneyiyle tiplendirilir.
+        - **Flagella:** Hareket ve kemotaksi sağlar. Leifson yöntemiyle boyanır, hareket çukur lamda izlenir, H antijeniyle tanımlanır.
+      olcut: ["Dört yapının bakteriye yararı", "Her yapı için bir gösterme yöntemi", "O, K, H antijenlerinin yerinde kullanımı"]
+- no: 5
+  sorular:
+    - { t: test, s: "I. Redi'nin bezle örtülü kavanozu II. Joblot'un kapalı kabı III. Pasteur'ün sağlam boyunlu şişesi. Bu üç düzeneğin ortak işlevi nedir?", o: ["Besini azaltmak", "Oksijeni tümüyle uzaklaştırmak", "Isıyı korumak", "Sporları açmak", "Dışarıdan canlı girişini önlemek"], c: 4, a: "Üçünde de ortam elverişlidir; canlının dışarıdan ulaşması önlendiğinde üreme görülmez." }
+    - { t: test, s: "Bir izolatta şu bilgiler var: Zarında sterol bulunuyor, Gram ile iyi boyanmıyor, penisilinden etkilenmiyor, koşullar değişse de duvar yapmıyor. Hangisidir?", o: ["Gram pozitif bakterinin L-formu", "Arkebakteri", "Sferoplast", "Mycoplasma", "Mycobacterium"], c: 3, a: "L-formu ve sferoplast duvarını sonradan yitirir. Mycobacterium'un duvarı vardır, arkebakteride sterol yoktur." }
+    - { t: test, s: "I. Lizozim II. Vankomisin III. Beta-laktam IV. Kloramfenikol. Hangileri hücre duvarını ya da yapımını hedefler?", o: ["I ve II", "II ve III", "I, II ve III", "II, III ve IV", "I, II, III ve IV"], c: 2, a: "Lizozim glikan bağını koparır, öbür ikisi sentezi durdurur. Kloramfenikol ribozoma etki eder." }
+    - { t: test, s: "Proton itici gücü çöken ama ATP'si yeterli bir bakteride hangisi en çok etkilenir?", o: ["Sekonder aktif taşıma", "Basit difüzyon", "Primer aktif taşıma", "Gliserolün kolaylaştırılmış difüzyonu", "Porinden pasif geçiş"], c: 0, a: "Sekonder aktif taşımanın enerjisi PMF'dir. Primer olan doğrudan ATP kullanır, difüzyon enerji istemez." }
+    - { t: test, s: "Isıtılmış toprak örneğinden üretilen gram pozitif basil yalnız anaerobik jarda ürüyor, sporu uca yakın yerleşmiş. En uygun aday hangisidir?", o: ["Bacillus anthracis", "Clostridium tetani", "Escherichia coli", "Corynebacterium", "Clostridium botulinum"], c: 4, a: "Anaerop ve sporlu olması Clostridium'u, subterminal yerleşim C. botulinum'u gösterir. C. tetani'de spor terminaldir." }
+    - { t: test, s: "10² hücre/ml ile başlayan kültür 5 saatte 10⁸ hücre/ml'ye ulaştı ve bütün süre logaritmik geçti. Jenerasyon süresi tablodaki hangi bakteriyle uyumludur? (log 2 = 0,3)", o: ["E. coli, 17 dakika", "B. megaterium, 25 dakika", "S. lactis (laktozlu buyyon), 48 dakika", "L. acidophilus, 66-87 dakika", "M. tuberculosis, 792-932 dakika"], c: 0, a: "N = (8 - 2) / 0,3 = 20; G = 300 / 20 = 15 dakika. En yakın değer E. coli'nin 17 dakikasıdır." }
+    - { t: bosluk, s: "Kemostat hücreleri uzun süre ___ fazda tutar; ___ kültür ise hücrelerin aynı anda bölünmesini sağlar.", c: ["log|logaritmik", "senkron"], a: "Kemostatta besin eklenip atık uzaklaştırılır; senkron kültürde üreme kısa süre durdurulup birden başlatılır." }
+    - { t: test, s: "Yüksek tuzlu bir besiyerinde A bakterisi yavaş ürüyor, tuz azaltılınca hızlanıyor; B bakterisi yalnız yüksek tuzda ürüyor. Hangisi doğrudur?", o: ["A halofil, B ozmotolerant", "A ozmotolerant, B halofil", "İkisi de halofil", "İkisi de ozmotolerant", "A barofil, B halofil"], c: 1, a: "A tuza dayanır, B tuza gereksinim duyar." }
+    - { t: dy, s: "%70 alkolde %8 formalin 20 dakika uygulanırsa bakteri sporlarına karşı güvenilir sonuç verir.", c: false, a: "10-30 dakikalık uygulama orta düzeydir ve spora etkisizdir. Aynı çözelti 18 saatte yüksek düzeye çıkar." }
+    - { t: test, s: "Üzerinde kan kalmış bir alet doğrudan dezenfektana daldırıldı ve bakteri üremesi sürdü. I. Kan mikropla teması engellemiştir. II. Kan dezenfektanın yapısını bozmuştur. III. Kan dezenfektanın derişimini artırmıştır. Hangileri açıklama olabilir?", o: ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Organik madde bu iki yolla etkiyi azaltır; önce sabunlu suyla temizlik şarttır." }
+    - t: uzun
+      s: "Laboratuvarda şu işler yapılacak: (a) cam pipetler, (b) sıvı besiyeri, (c) ısıya dayanıksız bir serum, (d) polietilen paketli plastik malzeme, (e) boş çalışma odasının havası, (f) kullanılmış öze. Her biri için sterilizasyon yöntemini, koşulunu ve seçme nedenini yazın; ikisinin denetim yöntemini açıklayın."
+      c: |
+        | Malzeme | Yöntem | Koşul | Neden |
+        |---|---|---|---|
+        | Cam pipet | Pastör fırını | 180 °C, 30 dakika (170 °C 1 saat, 160 °C 2-2,5 saat) | Kuru ısıya dayanır |
+        | Sıvı besiyeri | Otoklav | 120 °C, 1 atmosfer, 15-45 dakika | Kuru ısı uygun değil, basınçlı buhar sporu da öldürür |
+        | Serum | Süzme | Filtreden geçirme | Isıyla bozulur |
+        | Paketli plastik | Etilen oksit | Hava boşaltılır, nemli ısı ve gaz verilir, sonunda steril hava geçirilir | Gaz ambalajı geçer |
+        | Oda havası | Ultraviyole | Odada kimse yokken | Derine ulaşmaz, hava ve yüzey için yeterlidir |
+        | Öze | Kızıl dereceye kadar yakma | 45 derece açıyla, önce uzaktan sonra alevde | Sıçramayı önler, materyali yakar |
+
+        **Denetim:**
+        - Otoklav: indikatör bant ısıya çıkıldığını, *B. stearothermophilus* sporları ölümün gerçekleştiğini gösterir.
+        - Süzme: süzüntüden ekim yapılır; üreme olmaması sterilliği gösterir.
+      olcut: ["Altı doğru yöntem", "Koşulların doğruluğu", "Gerekçeler", "İki denetim yöntemi"]

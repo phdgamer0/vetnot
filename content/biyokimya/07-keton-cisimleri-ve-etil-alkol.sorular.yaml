@@ -1,0 +1,58 @@
+dy:
+  - { s: "Keton cisimleri yalnız hastalıkta oluşan anormal maddelerdir.", c: false, a: "Karaciğerde yağ asidi oksidasyonunun normal son ürünleridir; hastalıkta miktarları artar." }
+  - { s: "Karaciğerde ilk oluşan keton cismi asetoasetattır.", c: true, a: "HMG-KoA liyaz tepkimesiyle serbestleşir." }
+  - { s: "HMG-KoA liyaz hem mitokondride hem sitozolde bulunur.", c: false, a: "Yalnız mitokondride bulunur; sitozolde HMG-KoA kolesterol yoluna gider." }
+  - { s: "β-hidroksibütirat oluşurken NADH harcanır.", c: true, a: "Asetoasetat β-hidroksibütirat dehidrojenazla indirgenir." }
+  - { s: "Aseton sağlıklı bireyde hiç oluşmaz.", c: false, a: "Asetoasetatın karboksil grubunu yitirmesiyle çok küçük miktarda oluşur." }
+  - { s: "Şiddetli açlıkta karaciğer mitokondrisinde oksaloasetat derişimi düşer.", c: true, a: "Glikoneojenez oksaloasetatı tüketir." }
+  - { s: "Alkol dehidrojenaz mitokondride bulunur.", c: false, a: "Alkol dehidrojenaz sitozoliktir; aldehit dehidrojenaz mitokondridedir." }
+  - { s: "Antabus asetaldehit birikmesine yol açar.", c: true, a: "Asetaldehitten asetik asit oluşumunu engeller." }
+  - { s: "Alkol yıkımı sırasında NADH/NAD⁺ oranı düşer.", c: false, a: "İki basamakta da NADH üretilir, oran artar." }
+bosluk:
+  - { s: "Keton cisimleri asetoasetat, β-hidroksibütirat ve ___ olarak sayılır.", c: ["aseton"], a: "Aseton uçucudur ve nefesle atılır." }
+  - { s: "Kanda keton cismi artışına ___, idrarda keton cismi bulunmasına ___ denir.", c: ["ketonemi", "ketonüri"], a: "İkisi birlikte ketozis tablosunu oluşturur." }
+  - { s: "Asetoasetil-KoA'nın bir asetil-KoA ile birleşmesinden ___ oluşur.", c: ["HMG-KoA|HMG KoA|HMG-CoA|β-hidroksi-β-metilglutaril-KoA"], a: "Tepkimeyi HMG-KoA sentaz katalizler." }
+  - { s: "Asetil-KoA'nın sitrik asit döngüsüne girmesi için ___ gerekir.", c: ["oksaloasetat|okzaloasetat"], a: "Bu madde azalınca asetil-KoA keton cismine yönelir." }
+  - { s: "Asidoz ile ketozisin birlikte bulunmasına ___ denir.", c: ["ketoasidoz|ketoasidozis"], a: "Asetoasetat ve β-hidroksibütirat kan pH'sını düşürür." }
+  - { s: "Etil alkol ilk basamakta ___ maddesine oksitlenir.", c: ["asetaldehit|asetaldehide|asetaldehid"], a: "Enzim alkol dehidrojenaz, koenzim NAD⁺'dir." }
+  - { s: "Peroksizomlarda etil alkolü oksitleyebilen enzim ___ olarak bilinir.", c: ["katalaz"], a: "H₂O₂ kullanır." }
+  - { s: "Emilen etil alkolün yaklaşık yüzde ___ kadarı karaciğerde yıkılır.", c: ["90|%90"], a: "Alınan alkolün %20'si mideden, %50'si ince bağırsaktan emilir." }
+test:
+  - { s: "Keton cisimlerinin sentezlendiği yer hangisidir?", o: ["Kas sitozolü", "Karaciğer mitokondrisi", "Böbrek peroksizomu", "Yağ dokusu mikrozomu", "Beyin mitokondrisi"], c: 1, a: "HMG-KoA sentaz ve liyaz karaciğer mitokondrisi matriksindedir." }
+  - { s: "Yolun doğru sırası hangisidir?", o: ["HMG-KoA → asetoasetil-KoA → asetoasetat", "Asetoasetat → HMG-KoA → aseton", "Asetil-KoA → asetoasetil-KoA → HMG-KoA → asetoasetat", "Asetil-KoA → mevalonat → HMG-KoA → aseton", "Aseton → asetoasetat → HMG-KoA"], c: 2, a: "Asetoasetattan sonra β-hidroksibütirat ve aseton oluşur." }
+  - { s: "Açlıkta ketozisi doğrudan kolaylaştıran değişim hangisidir?", o: ["Malonil-KoA artışı", "Glikojen artışı", "İnsülin artışı", "Asetil-KoA azalması", "Oksaloasetat azalması"], c: 4, a: "Asetil-KoA sitrata katılamaz, keton cismine gider." }
+  - { s: "HMG-KoA'nın sitozolde keton cismi vermemesinin nedeni nedir?", o: ["Sitozolde KoA bulunmaması", "HMG-KoA liyazın sitozolde bulunmaması", "Sitozol pH'sının düşük olması", "HMG-KoA'nın sitozolde oluşmaması", "Asetonun uçucu olması"], c: 1, a: "Sitozolde yol HMG-KoA redüktazla mevalonata gider." }
+  - { s: "Tedavi edilmemiş diyabetlide aseton üretimini artıran enzim hangisidir?", o: ["Tiyolaz", "HMG-KoA redüktaz", "Asetoasetat dekarboksilaz", "Alkol dehidrojenaz", "Sitrat sentaz"], c: 2, a: "Asetoasetatın karboksil grubunu CO₂ olarak ayırır." }
+  - { s: "Kan pH'sını düşüren keton cisimleri hangileridir?", o: ["Yalnız aseton", "Asetoasetat ve β-hidroksibütirat", "Aseton ve asetaldehit", "Asetil-KoA ve HMG-KoA", "Aseton ve asetoasetil-KoA"], c: 1, a: "İkisi asit yapısındadır; asidoza yol açarlar." }
+  - { s: "Antabus hangi dönüşümü engeller?", o: ["Etanol → asetaldehit", "Asetat → asetil-KoA", "Piruvat → laktat", "Asetaldehit → asetik asit", "Asetoasetat → aseton"], c: 3, a: "Asetaldehit birikir ve rahatsız edici belirtiler doğar." }
+  - { s: "NADH/NAD⁺ artışının sonucu olmayan hangisidir?", o: ["Laktat artışı", "Hipoglisemi", "Kollajen sentezinde artış", "Karaciğer yağlanması", "Yağ asidi oksidasyonunda artış"], c: 4, a: "Yağ asidi oksidasyonu azalır." }
+  - { s: "Alkol alan bireyde hiperürisemi nasıl gelişir?", o: ["Ürik asit sentezi durur", "Artan laktat ürik asidin idrarla atılmasını azaltır", "Aseton ürik asidi parçalar", "Glikoneojenez ürik asit üretir", "Katalaz ürik asidi oksitler"], c: 1, a: "Laktat, piruvatın NADH ile indirgenmesinden gelir." }
+  - { s: "Mikrozomal etanol oksitleyici sistemin kullandığı koenzim hangisidir?", o: ["FAD", "NAD⁺", "NADPH", "Biotin", "KoA"], c: 2, a: "MEOS NADPH ve O₂ kullanır; alkol dehidrojenaz ise NAD⁺ kullanır." }
+  - { s: "Alkolden gelen asetatın büyük bölümü nerede asetil-KoA'ya çevrilir?", o: ["Karaciğer dışı dokularda", "Karaciğer mikrozomunda", "Mide mukozasında", "Safra kesesinde", "Eritrositte"], c: 0, a: "Asetat karaciğerden çıkar; karaciğerde kalan kısım lipid ve steroid öncülü olur." }
+uzun:
+  - s: "Keton cisimlerinin biyosentezini basamak, enzim ve ürünleriyle yazın."
+    c: |
+      1. 2 asetil-KoA → asetoasetil-KoA + KoA-SH (tiyolaz)
+      2. Asetoasetil-KoA + asetil-KoA + H₂O → HMG-KoA + KoA-SH (HMG-KoA sentaz)
+      3. HMG-KoA → asetoasetat + asetil-KoA (HMG-KoA liyaz)
+      4. a) Asetoasetat + NADH + H⁺ → β-hidroksibütirat + NAD⁺ (β-hidroksibütirat dehidrojenaz)
+         b) Asetoasetat → aseton + CO₂ (kendiliğinden; diyabette asetoasetat dekarboksilazla da)
+
+      Tepkimeler karaciğer mitokondrisi matriksinde olur.
+    olcut: ["Dört basamak", "Enzim adları", "Yer: karaciğer mitokondrisi", "Asetonun oluşumu"]
+  - s: "Uzun süre aç kalan bir hayvanda ketozisin nasıl geliştiğini oksaloasetat üzerinden açıklayın."
+    c: |
+      Açlıkta kan glikozunu korumak için glikoneojenez artar ve sitrik asit döngüsünden oksaloasetat çeker. Lipolizle gelen yağ asitleri β-oksidasyonla bol asetil-KoA üretir. Asetil-KoA'nın döngüye girmesi oksaloasetatla sitrat oluşturmasına bağlıdır; oksaloasetat çok düşünce ancak az miktarı girer. Kalan asetil-KoA asetoasetat, β-hidroksibütirat ve asetona çevrilir. Üretim kullanımı aşınca ketonemi ve ketonüri, pH düşerse ketoasidoz gelişir.
+    olcut: ["Glikoneojenez ve oksaloasetat", "Asetil-KoA artışı", "Keton cismi yönelimi", "Klinik sonuç"]
+  - s: "Etil alkolün karaciğerdeki yıkımını ve antabusun etki noktasını anlatın."
+    c: |
+      Etil alkol sitozolde alkol dehidrojenazla asetaldehide (NAD⁺ → NADH), asetaldehit mitokondride aldehit dehidrojenazla asetik aside (NAD⁺ → NADH) çevrilir. Mikrozomal sistem (NADPH, O₂) ve peroksizomdaki katalaz da ilk basamağı yapabilir. Asetatın çoğu karaciğer dışında asetil-KoA ve CO₂ olur.
+
+      Antabus ikinci basamağı engeller; asetaldehit birikir, hoşa gitmeyen belirtiler alkole karşı tiksinti doğurur.
+    olcut: ["İki basamak ve yerleri", "NADH oluşumu", "Yan yollar", "Antabusun hedefi"]
+  - s: "NADH/NAD⁺ oranının artması karaciğeri neden yağlandırır ve kan şekerini neden düşürür?"
+    c: |
+      Alkolün iki oksidasyonu da NADH üretir. β-oksidasyon NAD⁺ gerektirdiği için yavaşlar; yakılamayan ve kanda artan yağ asitleri trigliserid yapımına gider, karaciğerde birikir. Karaciğerde kalan asetil-KoA da lipid sentezine katılır.
+
+      Glikoneojenez baskılanır; piruvat laktata çevrilir. Karaciğer glikoz üretemediği için hipoglisemi gelişebilir. Laktat ayrıca ürik asit atılımını azaltır.
+    olcut: ["NADH kaynağı", "β-oksidasyonun azalması", "Trigliserid birikimi", "Glikoneojenezin baskılanması"]

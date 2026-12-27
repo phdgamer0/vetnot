@@ -1,0 +1,69 @@
+dy:
+  - { s: "β-oksidasyon enzimleri mitokondri matriksinde bulunur.", c: true, a: "Yağ asitlerinin matrikse alınması için karnitin mekiği gerekir." }
+  - { s: "Yağ açil-KoA iç mitokondri zarını doğrudan geçer.", c: false, a: "Açil grubu karnitine aktarılır, translokazla geçer." }
+  - { s: "β-oksidasyonun ilk oksidasyon basamağında NADH oluşur.", c: false, a: "İlk basamakta FADH₂, ikinci oksidasyonda NADH oluşur." }
+  - { s: "Malonil-KoA, karnitin palmitoil transferaz I'i inhibe eder.", c: true, a: "Sentez sürerken oksidasyon kapısı kapanır." }
+  - { s: "Palmitoil-KoA'nın tümüyle yıkılması için sekiz tur gerekir.", c: false, a: "Yedi tur gerekir; son kesim iki asetil-KoA verir." }
+  - { s: "Peroksizomda yağ asitlerinin β-oksidasyonu için karnitin gerekir.", c: false, a: "Peroksizoma girişte karnitine gerek yoktur." }
+  - { s: "Tek karbon sayılı yağ asitlerinin yıkımı sonunda propiyonil-KoA kalır.", c: true, a: "Propiyonil-KoA üç basamakta süksinil-KoA'ya çevrilir." }
+  - { s: "α-oksidasyonda her seferinde iki karbon ayrılır.", c: false, a: "Karboksil ucundan tek karbon ayrılır." }
+  - { s: "Yağ asidi sentezinde CO₂ kullanılır, β-oksidasyonda kullanılmaz.", c: true, a: "Sentezde CO₂, malonil-KoA yapımına girer." }
+  - { s: "AMP artışı yağ asidi oksidasyonunu yavaşlatır.", c: false, a: "AMP-bağımlı kinaz malonil-KoA'yı düşürür, oksidasyon hızlanır." }
+bosluk:
+  - { s: "Açil grubunu iç zardan geçiren küçük taşıyıcı molekül ___ adını alır.", c: ["karnitin"], a: "Açil karnitin translokazla matrikse girer." }
+  - { s: "Matrikste açil karnitinden yağ açil-KoA'yı yeniden oluşturan enzim ___ olarak bilinir.", c: ["karnitin palmitoil transferaz II|CPT-II|CPT II|karnitin palmitoiltransferaz II"], a: "CPT-I ise açil grubunu karnitine bağlar." }
+  - { s: "β-oksidasyonda zinciri kesip asetil-KoA ayıran enzim ___ olarak adlandırılır.", c: ["tiyolaz|tiolaz"], a: "Kesim sırasında yeni bir KoA-SH kullanılır." }
+  - { s: "Palmitoil-KoA'nın β-oksidasyonundan ___ asetil-KoA, ___ FADH₂ ve ___ NADH oluşur.", c: ["8|sekiz", "7|yedi", "7|yedi"], a: "Tur sayısı 16/2 - 1 = 7'dir." }
+  - { s: "Oleil-KoA'daki cis-Δ³ bağını trans-Δ²'ye çeviren enzim enoil-KoA ___ enzimidir.", c: ["izomeraz"], a: "Hidrataz ancak trans-Δ² bağına su ekler." }
+  - { s: "Propiyonil-KoA karboksilaz ___, metilmalonil-KoA mutaz ise koenzim ___ gerektirir.", c: ["biotin|biyotin", "B12|B₁₂|kobalamin"], a: "Son ürün süksinil-KoA'dır." }
+  - { s: "ω-oksidasyonda oluşan, iki ucunda karboksil bulunan ürün ___ asittir.", c: ["dikarboksilik"], a: "Sonra β veya α oksidasyonla yıkılır." }
+  - { s: "Palmitatın tam oksidasyonundan net ___ ATP kazanılır.", c: ["129"], a: "14 + 21 + 96 = 131; etkinleştirme için 2 düşülür." }
+test:
+  - { s: "Karnitin mekiğindeki doğru sıra hangisidir?", o: ["CPT-II → translokaz → CPT-I", "Açil-KoA sentetaz → CPT-I → translokaz → CPT-II", "CPT-I → açil-KoA sentetaz → translokaz", "Translokaz → CPT-I → CPT-II", "Açil-KoA sentetaz → translokaz → CPT-I → CPT-II"], c: 1, a: "Önce etkinleşme, sonra karnitine bağlanma, geçiş ve KoA'ya dönüş olur." }
+  - { s: "β-oksidasyonda ara ürünlerin doğru sırası hangisidir?", o: ["Ketoaçil → hidroksiaçil → enoil", "Enoil → ketoaçil → hidroksiaçil", "Hidroksiaçil → enoil → ketoaçil", "Enoil → hidroksiaçil → ketoaçil", "Ketoaçil → enoil → hidroksiaçil"], c: 3, a: "Oksidasyon, hidrasyon, oksidasyon, tiyoliz sırası izlenir." }
+  - { s: "18 karbonlu doymuş bir yağ açil-KoA kaç turda yıkılır ve kaç asetil-KoA verir?", o: ["9 tur, 9 asetil-KoA", "8 tur, 8 asetil-KoA", "8 tur, 9 asetil-KoA", "9 tur, 8 asetil-KoA", "7 tur, 9 asetil-KoA"], c: 2, a: "Asetil-KoA = n/2, tur = n/2 - 1." }
+  - { s: "Karnitin yetersizliğinde en çok hangi olay aksar?", o: ["Kısa zincirli yağ asidinin emilimi", "Trigliserid sentezi", "Peroksizomal zincir kısalması", "Uzun zincirli yağ asidinin mitokondride oksidasyonu", "Glikolizin son basamağı"], c: 3, a: "Açil grubu iç zarı geçemez; dokularda trigliserid birikir." }
+  - { s: "Hangi eşleştirme yanlıştır?", o: ["Açil-KoA dehidrojenaz: FAD", "Hidroksiaçil-KoA dehidrojenaz: NAD⁺", "Enoil-KoA hidrataz: H₂O", "Tiyolaz: KoA-SH", "Açil-KoA dehidrojenaz: NADP⁺"], c: 4, a: "NADP⁺ β-oksidasyonun koenzimi değildir." }
+  - { s: "Linoleoil-KoA yıkımında NADPH harcayan enzim hangisidir?", o: ["2,4-dienoil-KoA redüktaz", "Enoil-KoA izomeraz", "Tiyolaz", "Enoil-KoA hidrataz", "CPT-I"], c: 0, a: "trans-Δ², cis-Δ⁴ yapısını tek trans-Δ³ bağına indirger." }
+  - { s: "Peroksizomda oksitlenmeye en uygun yağ asidi hangisidir?", o: ["16 karbonlu doymuş", "4 karbonlu", "24 karbonlu", "12 karbonlu", "2 karbonlu"], c: 2, a: "20-26 karbonlu, dallı ya da hidroksillenmiş yağ asitleri peroksizomda oksitlenir." }
+  - { s: "ATP düştüğünde oksidasyonun hızlanmasını açıklayan zincir hangisidir?", o: ["AMP artar → ACC etkinleşir → malonil-KoA artar", "AMP artar → kinaz etkinleşir → ACC inhibe olur → malonil-KoA azalır", "AMP azalır → CPT-I inhibe olur", "ATP azalır → insülin artar → CPT-I kapanır", "AMP artar → tiyolaz fosforlanır"], c: 1, a: "Malonil-KoA azalınca CPT-I üzerindeki engel kalkar." }
+  - { s: "α-oksidasyon için hangisi doğrudur?", o: ["Yağ asidi önce KoA ile etkinleşir", "Her turda FADH₂ oluşur", "C vitamini, demir ve O₂ gerekir", "Mitokondri matriksinde olur", "Dikarboksilik asit oluşur"], c: 2, a: "Mikrozomlarda olur, etkinleşme gerektirmez, her seferinde bir karbon ayrılır." }
+  - { s: "Sentezi yıkımdan ayıran özellik hangisidir?", o: ["Açil taşıyıcının ACP olması", "Ara ürünün L yapısında olması", "Elektronları FAD'nin alması", "Asetil-KoA ayrılması", "Matrikste yürümesi"], c: 0, a: "Diğer dört özellik β-oksidasyona aittir." }
+  - { s: "14 karbonlu doymuş yağ asidinin net ATP kazancı kaçtır? (FADH₂ 2, NADH 3, asetil-KoA 12 ATP)", o: ["129", "114", "112", "110", "95"], c: 2, a: "6 tur: 12 + 18 + (7 × 12 = 84) = 114; etkinleştirme 2 → 112." }
+  - { s: "Süksinil-KoA'ya çevrilen propiyonil-KoA hangi yola girer?", o: ["Glikolize", "TCA döngüsüne", "Pentoz fosfat yoluna", "Kolesterol sentezine", "Glikojeneze"], c: 1, a: "Süksinil-KoA bir TCA ara ürünüdür." }
+uzun:
+  - s: "Sitozoldeki palmitatın mitokondri matriksine girişini açıklayın ve bu girişin nasıl denetlendiğini yazın."
+    c: |
+      1. Dış zardaki yağ açil-KoA sentetaz palmitatı KoA'ya bağlar (ATP → AMP + PPᵢ).
+      2. CPT-I açil grubunu karnitine aktarır, KoA ayrılır.
+      3. Translokaz açil karnitini matrikse alır, karşılığında bir karnitin çıkarır.
+      4. CPT-II açil grubunu KoA'ya geri bağlar.
+
+      **Denetim:** Malonil-KoA CPT-I'i inhibe eder. ATP azalıp AMP artınca AMP-bağımlı kinaz asetil-KoA karboksilazı fosforlayıp durdurur; malonil-KoA düşer, giriş ve oksidasyon hızlanır. Bu taşıma, β-oksidasyonun hız sınırlayıcı basamağıdır.
+    olcut: ["Dört basamak ve enzimler", "Malonil-KoA etkisi", "AMP-kinaz zinciri"]
+  - s: "Bir β-oksidasyon turunu enzim, koenzim ve ürünleriyle yazın; palmitat için ATP hesabını gösterin."
+    c: |
+      | Basamak | Enzim | Koenzim/katılan | Ürün |
+      |---|---|---|---|
+      | 1. oksidasyon | Açil-KoA dehidrojenaz | FAD → FADH₂ | trans-Δ²-enoil-KoA |
+      | Hidrasyon | Enoil-KoA hidrataz | H₂O | L-3-hidroksiaçil-KoA |
+      | 2. oksidasyon | L-3-hidroksiaçil-KoA dehidrojenaz | NAD⁺ → NADH | β-ketoaçil-KoA |
+      | Tiyoliz | Tiyolaz | KoA-SH | Asetil-KoA + (n-2) açil-KoA |
+
+      Palmitat 7 tur: 7 × 2 = 14, 7 × 3 = 21, 8 × 12 = 96. Toplam 131, etkinleştirme 2 → **129 ATP**.
+    olcut: ["Dört basamak", "Koenzimler", "7 tur ve 8 asetil-KoA", "129 ATP hesabı"]
+  - s: "Yağ asidi sentezi ile β-oksidasyonu altı başlıkta karşılaştırın."
+    c: |
+      | | Sentez | Oksidasyon |
+      |---|---|---|
+      | Yer | Sitoplazma | Mitokondri |
+      | Taşıyıcı | ACP | KoA |
+      | 2C birimi | Malonil-KoA ile eklenir | Asetil-KoA olarak ayrılır |
+      | Hidroksiaçil | D | L |
+      | Elektron taşıyıcı | NADPH | FAD, NAD⁺ |
+      | CO₂ | Katılır | Kullanılmaz |
+    olcut: ["Altı farkın tümü", "Terimlerin doğru kullanımı"]
+  - s: "Tek karbon sayılı bir yağ asidinin yıkımı çift karbonludan nasıl ayrılır? Son ürünün TCA döngüsüne girişini anlatın."
+    c: |
+      Zincir ikişer karbon kısalır ve sonda üç karbonlu propiyonil-KoA kalır. Propiyonil-KoA karboksilaz (biotin, ATP, HCO₃⁻) onu D-metilmalonil-KoA yapar. Metilmalonil-KoA epimeraz L yapısına çevirir. Metilmalonil-KoA mutaz (koenzim B₁₂) süksinil-KoA oluşturur. Süksinil-KoA TCA ara ürünü olduğundan döngüye girer. Asetil-KoA'lar ise olağan yoldan oksitlenir.
+    olcut: ["Propiyonil-KoA kalması", "Üç enzim", "Biotin ve B₁₂", "Süksinil-KoA ve TCA"]

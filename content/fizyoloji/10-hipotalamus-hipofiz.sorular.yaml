@@ -1,0 +1,60 @@
+dy:
+  - { s: "Ön hipofizin hipotalamusla bağlantısı portal damar sistemiyle sağlanır.", c: true, a: "Doğrudan sinirsel bağlantı yoktur." }
+  - { s: "ADH ve oksitosin arka hipofizin kendi hücrelerinde sentezlenir.", c: false, a: "Hipotalamus çekirdeklerinde yapılır, arka hipofizde yalnızca depolanıp salınır." }
+  - { s: "TRH hem TSH hem prolaktin salınımını uyarır.", c: true, a: "Bu nedenle TRH iki eksene birden etki eder." }
+  - { s: "Primer kortizol aşırı salgısında CRH ve ACTH düşüktür.", c: true, a: "Bez kendi başına çalışır, yüksek kortizol üst basamakları baskılar." }
+  - { s: "Akromegali, büyüme plakları kapanmadan önce GH'nin aşırı salgılanmasıyla oluşur.", c: false, a: "Bu gigantizmdir. Akromegali plaklar kapandıktan sonra gelişir." }
+  - { s: "Büyüme hormonu yağın enerji için kullanımını artırır.", c: true, a: "Bu yüzden yağsız vücut ağırlığı yükselir." }
+  - { s: "Oksitosin süt yapımını, prolaktin alveollerin kasılmasını sağlar.", c: false, a: "Tam tersi: prolaktin sütü yaptırır, oksitosin alveolleri kasar." }
+  - { s: "Alkol (etanol) ADH salınımını baskılar.", c: true, a: "ADH azalınca idrarla su kaybı artar." }
+  - { s: "Melatonin salgısı aydınlıkta artar ve öğlen en yüksek düzeye çıkar.", c: false, a: "Karanlıkta artar, gece yarısı en yüksek düzeye ulaşır." }
+bosluk:
+  - { s: "Hipofizin bez dokusundan oluşan ön lobuna ___ denir.", c: ["adenohipofiz"], a: "Arka lob ve infundibulum nörohipofizi oluşturur." }
+  - { s: "Prolaktin salınımını baskılayan PIH'nin kimyasal kimliği ___ maddesidir.", c: ["dopamin"], a: "PRH ise prolaktin salınımını uyarır." }
+  - { s: "ADH hipotalamusun ___ çekirdeğinde sentezlenir.", c: ["supraoptik"], a: "Oksitosin paraventriküler çekirdekte yapılır." }
+  - { s: "GH'nin karaciğerde ürettirdiği ve etkilerinin çoğuna aracılık eden maddelere ___ denir.", c: ["somatomedin|somatomedinler|IGF|IGF'ler"], a: "Diğer adı insülin benzeri büyüme faktörüdür (IGF)." }
+  - { s: "Laktotrop hücrelerin salgıladığı hormon ___ adını taşır.", c: ["prolaktin|PRL"], a: "Ön hipofiz hormonudur." }
+  - { s: "ADH, toplayıcı kanallarda ___ denen su kanallarının oluşumunu sağlar.", c: ["aquaporin|akuaporin|aquaporinler"], a: "Bu etki V₂ reseptörü üzerindendir." }
+  - { s: "Melatonin ___ amino asidinden sentezlenir.", c: ["triptofan"], a: "Pineal bezde yapılır." }
+  - { s: "Sirkadiyen ritimleri yöneten birincil merkez ___ çekirdektir.", c: ["suprakiyazmatik|supraşiyazmatik|SCN"], a: "Hipotalamusta bulunur ve melatonin yapımını uyarır." }
+  - { s: "Dekapeptit yapıda olup FSH ve LH salınımını uyaran hipotalamus hormonu ___ hormonudur.", c: ["GnRH|gonadotropin salgılatıcı"], a: "TRH ise tripeptittir." }
+test:
+  - { s: "Salgılatıcı hormonların ön hipofize ulaşırken izlediği yol hangisidir?", o: ["Akson demeti, arka lob, ön lob", "Sekonder pleksus, portal ven, primer pleksus", "Genel dolaşım, böbrek, ön lob", "Primer pleksus, portal ven, sekonder pleksus", "Beyin omurilik sıvısı, pineal bez, ön lob"], c: 3, a: "Hormonlar median eminenste primer kapillere verilir, portal venle ön loba iner." }
+  - { s: "Kortizolü ve ACTH'si yüksek, CRH'si düşük bir hayvanda sorun nerededir?", o: ["Ön hipofiz", "Hipotalamus", "Adrenal korteks", "Tiroit", "Arka hipofiz"], c: 0, a: "Yükselme ACTH basamağında başlıyor. Yüksek kortizol CRH'yi baskılamış, ama hipofizi durduramamıştır." }
+  - { s: "Uzun süre dışarıdan kortizol verilen bir hayvanda ACTH düzeyi için ne beklenir?", o: ["Yükselir, çünkü bez uyarılır", "Değişmez", "Düşer, çünkü negatif geri bildirim çalışır", "Önce yükselir, sonra CRH ile birlikte artar", "Yalnızca gece artar"], c: 2, a: "Dış kortizol CRH ve ACTH'yi baskılar, bezin kendi üretimi de azalır." }
+  - { s: "Kısa erimli negatif geri bildirim hangisidir?", o: ["Hedef hormonun hipotalamusu baskılaması", "Hedef hormonun ön hipofizi baskılaması", "Ön hipofiz hormonunun hipotalamusu baskılaması", "Hedef dokunun reseptörünü azaltması", "Hipotalamusun arka hipofizi uyarması"], c: 2, a: "İlk iki şık uzun erimli geri bildirimdir." }
+  - { s: "Büyüme hormonunun karbonhidrat metabolizmasına etkisi hangisidir?", o: ["Glikoz tutulumunu artırır", "Karaciğerde glikoz yapımını azaltır", "İnsülin salgısını durdurur", "Glikoz tutulumunu azaltır, karaciğerde glikoz yapımını artırır", "Glikozu tümüyle glikojene çevirir"], c: 3, a: "Bu nedenle aşırı GH insülin direncine yol açabilir (diyabetojenik etki)." }
+  - { s: "Aşağıdakilerden hangisi GH salınımını uyarır?", o: ["Obezite", "Açlık", "Glikoz artışı", "Somatomedinler", "Kortizol"], c: 1, a: "Diğerleri baskılayan etkenlerdir." }
+  - { s: "FSH ve LH için hangisi doğrudur?", o: ["Puberta öncesinde kan düzeyleri çok yüksektir", "TRH tarafından uyarılırlar", "Arka hipofizden salınırlar", "FSH eşey hücrelerinin üretimini uyarır", "LH yalnızca erkekte bulunur"], c: 3, a: "LH ise eşey hücrelerinin gelişiminde ve ovulasyonda rol alır." }
+  - { s: "Emme uyarısının prolaktin üzerindeki etkisi nasıl gerçekleşir?", o: ["PIH salınımını artırarak", "PRH salınımını uyararak", "GnRH'yi artırarak", "ADH'yi baskılayarak", "Dopamini artırarak"], c: 1, a: "PRH prolaktini uyarır, süt yapımı sürer." }
+  - { s: "ADH salınımını artıran durum hangisidir?", o: ["Sıvı hacminin artması", "Hücre dışı sıvı ozmolalitesinin azalması", "ANP artışı", "Kan basıncının azalması", "Isı azalması"], c: 3, a: "Hacim ve basınç düşünce ADH yükselir, su tutulur." }
+  - { s: "ADH'nin kan basıncını artıran etkisi hangi reseptör üzerindendir?", o: ["V₂", "β₁", "V₁", "α", "β₂"], c: 2, a: "V₁ damarlar üzerinde vazopressör etki yapar, V₂ böbrekte su emilimini sağlar." }
+  - { s: "Oksitosinin etkileri arasında hangisi yer almaz?", o: ["Uterusu kasmak", "Meme alveollerini kasmak", "Ejekülasyona katılmak", "Beslenme davranışını etkilemek", "Böbrekte su kanalı oluşturmak"], c: 4, a: "Su kanalı oluşumu ADH'nin etkisidir." }
+  - { s: "Işık bilgisinin pineal beze ulaşma yolu hangi sırayla verilmiştir?", o: ["Göz, suprakiyazmatik çekirdek, sempatik sinirler, pineal bez", "Göz, ön hipofiz, portal ven, pineal bez", "Göz, tiroit, sempatik sinirler, pineal bez", "Pineal bez, göz, suprakiyazmatik çekirdek", "Göz, supraoptik çekirdek, arka hipofiz, pineal bez"], c: 0, a: "Retinohipotalamik yol bilgiyi SCN'ye taşır." }
+uzun:
+  - s: "Ön ve arka hipofizin hipotalamusla ilişkisini doku, bağlantı ve hormon yapımı açısından karşılaştır."
+    c: |
+      **Ön hipofiz (adenohipofiz):** Bez dokusudur. Hipotalamusla sinirsel bağlantısı yoktur. Salgılatıcı ve baskılayıcı hormonlar primer pleksus, portal ven ve sekonder pleksus yoluyla gelir. GH, ACTH, TSH, FSH, LH ve PRL'yi kendi hücreleri yapar.
+
+      **Arka hipofiz (nörohipofiz):** Hipotalamus sinir dokusunun devamıdır. Bağlantı sinirseldir. ADH supraoptik, oksitosin paraventriküler çekirdekte yapılır, nörofizinlerle aksonda taşınır, arka lobda depolanır ve nöroendokrin reflekslerle salınır.
+    olcut: ["Doku farkı yazılmış", "Portal sistem doğru sıralanmış", "Hormonların yapım yeri doğru"]
+  - s: "Üç hayvanda da kortizol yüksek. A: CRH yüksek, ACTH yüksek. B: CRH düşük, ACTH yüksek. C: CRH düşük, ACTH düşük. Her birinde sorunun yerini bul ve gerekçelendir."
+    c: |
+      - **A: Hipotalamus** (sekonder). Zincirin en üstü aşırı çalışıyor, geri bildirim CRH'yi düşüremiyor.
+      - **B: Ön hipofiz** (sekonder). Yüksek kortizol CRH'yi baskılamış, ama hipofiz kendi başına ACTH salgılıyor.
+      - **C: Adrenal korteks** (primer). Bez kendi başına kortizol üretiyor, yüksek kortizol hem CRH'yi hem ACTH'yi baskılamış.
+    olcut: ["Üç yer doğru", "Primer ve sekonder ayrımı yapılmış", "Negatif geri bildirimle gerekçelendirilmiş"]
+  - s: "Büyüme hormonunun protein, yağ ve karbonhidrat metabolizmasına etkilerini açıkla. Aşırı salgının sonuçlarını ekle."
+    c: |
+      **Protein:** Amino asit taşınması, transkripsiyon ve translasyon artar, yıkım azalır, protein birikir.
+      **Yağ:** Enerji için kullanımı artar, yağsız vücut ağırlığı yükselir.
+      **Karbonhidrat:** Glikoz tutulumu azalır, karaciğerde yapımı artar, insülin salgısı artar.
+
+      **Aşırı salgı:** Ketoz, karaciğer yağlanması ve insülin direnci (diyabetojenik etki). Büyüme plakları açıksa gigantizm, kapandıysa akromegali gelişir.
+    olcut: ["Üç metabolizma alanı doğru", "Diyabetojenik etki açıklanmış", "Gigantizm ve akromegali ayrılmış"]
+  - s: "Susuz kalmış bir hayvanda ADH salınımını ve sonuçlarını adım adım anlat."
+    c: |
+      Su kaybıyla hücre dışı sıvının ozmolalitesi artar, sıvı hacmi ve kan basıncı azalır. Bunlar ADH salınımını uyarır. ADH supraoptik çekirdekte yapılıp arka hipofizden salınmıştır.
+
+      V₂ reseptörüyle distal tubul ve toplayıcı kanallarda aquaporin oluşur, su geri emilir, idrar azalır. V₁ reseptörüyle vazopressör etki doğar, kan basıncı yükselir. Ozmolalite düşüp hacim artınca uyaran kalkar ve ADH azalır.
+    olcut: ["Uyaranlar doğru", "V₁ ve V₂ etkileri ayrılmış", "Negatif geri bildirimle tamamlanmış"]

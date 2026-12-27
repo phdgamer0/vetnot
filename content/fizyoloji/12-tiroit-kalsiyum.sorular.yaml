@@ -1,0 +1,72 @@
+dy:
+  - { s: "TSH tiroit hücresinde cAMP aracılığıyla etki eder.", c: true, a: "Yüzey reseptörüne bağlanır ve protein kinazları etkinleştirir." }
+  - { s: "Tiroit hormonlarının kanda proteine bağlı biçimi biyolojik olarak etkin olanıdır.", c: false, a: "Yalnızca serbest biçim etkindir." }
+  - { s: "Dolaşımda T₃, T₄'ten daha fazladır ama daha zayıftır.", c: false, a: "Dolaşımın %93'ü T₄'tür. T₃ az bulunur ama 4 kat güçlüdür." }
+  - { s: "Tiroit hormonları diyastolik basıncı azaltır, nabız basıncını artırır.", c: true, a: "Sistolik basınç yükselir, diyastolik basınç düşer." }
+  - { s: "İyot eksikliğinde TSH düşük olduğu için bez büyür.", c: false, a: "T₃ ve T₄ düşük olduğundan fren zayıflar, TSH yükselir ve bezi büyütür." }
+  - { s: "Vücuttaki kalsiyumun %98,9'u kemiktedir.", c: true, a: "Hücre dışı sıvıda yalnızca %0,1 bulunur." }
+  - { s: "Hipokalsemide nöron zarının Na⁺ geçirgenliği artar ve uyarılabilirlik yükselir.", c: true, a: "Sonuç iskelet kasında tetanik kasılmalardır." }
+  - { s: "Plazmada iyonize kalsiyum yükselince parathormon salgısı artar.", c: false, a: "İlişki terstir: iyonize Ca²⁺ artarsa PTH azalır." }
+  - { s: "Kalsitonin osteoklast etkinliğini azaltır, osteoblast etkinliğini artırır.", c: true, a: "PTH ise tersini yapar." }
+bosluk:
+  - { s: "Tiroidin parafoliküler hücreleri ___ hormonunu üretir.", c: ["kalsitonin"], a: "Bu hücrelere C hücreleri de denir." }
+  - { s: "Folikül boşluğunu dolduran, tiroglobülin ve iyottan oluşan maddeye ___ denir.", c: ["kolloit|kolloid"], a: "Tiroit hormonlarının öncülüdür." }
+  - { s: "İyodürün oksitlenmesini, organifikasyonu ve MIT ile DIT'in eşleşmesini ___ enzimi yürütür.", c: ["peroksidaz"], a: "Propiltiyourasil bu enzimin çalıştığı üç basamağı durdurur." }
+  - { s: "Hedef dokuda T₄'ten bir iyot koparıp T₃'e çeviren enzim ___ adını taşır.", c: ["deiyodinaz"], a: "Tiroksinin hemen hemen tamamı bu yolla dönüşür." }
+  - { s: "Otoimmün kökenli hipertiroidinin tipik örneği ___ hastalığıdır.", c: ["Graves"], a: "TSI antikorlarıyla ilişkilidir." }
+  - { s: "D vitamininin etkin biçimi olan 1,25-dihidroksikolekalsiferol ___ organında oluşur.", c: ["böbrek|böbrekte|böbrekler"], a: "25-hidroksilasyon ise karaciğerdedir." }
+  - { s: "D vitamini, bağırsak hücresinde kalsiyum bağlayan ___ proteininin yapımını artırır.", c: ["kalbindin|kalbindin D"], a: "Kalsiyum hücre içinde bu proteinle taşınır." }
+  - { s: "Kan kalsiyumu ___ mg/dL'ye düştüğünde tetani görülür.", c: ["6|altı"], a: "4 mg/dL ise yaşamı tehlikeye sokar." }
+  - { s: "Plazma kalsiyumunun yaklaşık yarısı ___ biçimdedir.", c: ["iyonize|serbest"], a: "%41'i proteine, %9'u anyonlara bağlıdır." }
+test:
+  - { s: "İyodür pompasını durduran madde hangisidir?", o: ["Propiltiyourasil", "Tiroksin", "Perklorat", "Kalsitonin", "Deiyodinaz"], c: 2, a: "Tiyosiyanat da aynı basamağı durdurur. Propiltiyourasil peroksidaz basamaklarını etkiler." }
+  - { s: "Tiroit hormonunun tiroglobülinden ayrılması hangi yapıda olur?", o: ["Bazal membran", "Golgi", "Çekirdek", "Lizozom", "Kılcal damar"], c: 3, a: "Endositozla alınan kolloit lizozomla birleşir, proteinazlar hormonu ayırır." }
+  - { s: "T₃'ün asıl etkili biçim sayılmasının nedenleri hangi seçenekte doğru verilmiştir?", o: ["Daha güçlüdür ve reseptöre ilgisi en yüksektir", "Kanda daha uzun kalır ve daha boldur", "Yalnızca proteine bağlı taşınır", "Dört iyot taşır", "Hücre zarı reseptörüne bağlanır"], c: 0, a: "T₃, T₄'ün 4 katı güçtedir, kanda ise daha kısa kalır." }
+  - { s: "Aşağıdakilerden hangisi tiroit hormonlarının etkisiyle azalır?", o: ["Kalp debisi", "Bazal metabolizma hızı", "Plazma kolesterolü", "Lipoliz", "Motilite"], c: 2, a: "Plazma kolesterolü, fosfolipit ve trigliserit azalır. Diğerleri artar." }
+  - { s: "Bradikardi, kabızlık, üşüme ve kilo artışı olan bir hastada T₃ ve T₄ düşük, TSH yüksektir. Sorun büyük olasılıkla nerededir?", o: ["Hipotalamus", "Ön hipofiz", "Tiroit bezi", "Paratiroit", "Adrenal korteks"], c: 2, a: "Hormon düşükken TSH yükselebildiğine göre hipofiz çalışıyor, bez yanıt veremiyordur." }
+  - { s: "Hipotiroidide hipertiroididen farklı olarak uygulanan tanı yöntemi hangisidir?", o: ["Plazma T₃ ölçümü", "TRH yükleme testi", "Plazma TSH ölçümü", "Bazal metabolizma hızı", "Plazma T₄ ölçümü"], c: 1, a: "Diğer yöntemler iki tabloda da kullanılır." }
+  - { s: "Endemik guatrın oluşma sırası hangisidir?", o: ["Aşırı iyot, T₄ artışı, TSH artışı, büyüme", "İyot eksikliği, T₃ ve T₄ düşüşü, TSH artışı, büyüme", "TSH düşüşü, T₄ artışı, büyüme", "İyot eksikliği, TSH düşüşü, büyüme", "TRH düşüşü, iyot artışı, büyüme"], c: 1, a: "Zayıflayan negatif geri bildirim TSH'yi yükseltir, TSH bezi büyütür." }
+  - { s: "Hiperkalsemide beklenen bulgu hangisidir?", o: ["Tetani", "Reflekslerin hızlanması", "Q-T aralığının uzaması", "Sindirim kanalında aşırı kasılma", "Kabızlık ve iştahsızlık"], c: 4, a: "Sinir sistemi baskılanır, Q-T aralığı kısalır, sindirim kanalı kasılması azalır." }
+  - { s: "D vitamini etkinleşirken izlenen organ sırası hangisidir?", o: ["Böbrek, karaciğer, deri", "Deri, böbrek, karaciğer", "Karaciğer, deri, böbrek", "Deri, karaciğer, böbrek", "Bağırsak, karaciğer, kemik"], c: 3, a: "Kolekalsiferol, 25-hidroksi ve 1,25-dihidroksi biçimleri sırayla oluşur." }
+  - { s: "PTH'nin etkisi hangisidir?", o: ["İdrarla kalsiyum kaybını artırır", "Osteoblast etkinliğini artırır", "Etkin D vitamini sentezini artırır", "Osteoklast etkinliğini azaltır", "Kan kalsiyumunu düşürür"], c: 2, a: "PTH kan Ca'yı yükseltir: osteoklastı, böbrekten geri emilimi ve D hormonu yapımını artırır." }
+  - { s: "Böbrek hastalığında D vitamini yeterli alınsa bile bağırsaktan kalsiyum emilimi azalabilir. Nedeni nedir?", o: ["Kolekalsiferol deride yapılamaz", "Etkin 1,25-(OH)₂D₃ oluşamaz", "Kalsitonin artar ve kalbindini parçalar", "Karaciğerde 25-hidroksilasyon durur", "TSH kalsiyumu bağlar"], c: 1, a: "Son etkinleşme basamağı böbrektedir. Etkin biçim olmazsa kalbindin yapımı azalır." }
+  - { s: "Kan kalsiyumu 13 mg/dL olan bir hayvanda salgısı artması beklenen hormon hangisidir?", o: ["PTH", "TSH", "Kalsitonin", "Aldosteron", "GnRH"], c: 2, a: "Kalsiyum 12 mg/dL'yi aşmıştır, C hücreleri kalsitonin salgılar." }
+uzun:
+  - s: "Tiroit hormonlarının yapımını, iyodürün kandan alınmasından hormonun kana verilmesine kadar enzim ve yer belirterek anlat."
+    c: |
+      1. Tiroglobülin folikül hücresinde yapılıp lümene verilir.
+      2. I⁻ bazal zardan aktif taşımayla alınır (perklorat ve tiyosiyanat durdurur).
+      3. Apikal zarda peroksidaz I⁻'yi I₂'ye çevirir.
+      4. Peroksidaz iyodu tirozinlere bağlar: MIT ve DIT.
+      5. MIT ve DIT eşleşir: T₃ ve T₄ (peroksidaz).
+      6. Kolloit endositozla alınır, lizozomda proteinazlar hormonu ayırır.
+      7. T₃ ve T₄ bazal yüzden fenestralı kılcala geçer. Artan MIT ve DIT deiyodinazla ayrıştırılıp iyot geri kazanılır.
+    olcut: ["Basamak sırası doğru", "Peroksidazın üç görevi yazılmış", "Yerler doğru", "En az bir inhibitör verilmiş"]
+  - s: "Hipertiroidi ve hipotiroidiyi belirtileri üzerinden karşılaştır. Belirtileri tiroit hormonunun etkileriyle gerekçelendir."
+    c: |
+      Tiroit hormonları metabolizmayı hızlandırır, bu yüzden iki tablo birbirinin aynadaki görüntüsüdür.
+
+      - **Metabolizma:** hiperde kilo kaybı ve ısıya dayanıksızlık, hipoda kilo artışı ve üşüme.
+      - **Kalp:** taşikardi / bradikardi.
+      - **Bağırsak:** motilite artışıyla ishal / kabızlık.
+      - **Sinir sistemi:** sinirlilik, uykusuzluk, tremor / zihinsel yavaşlık, uyku hâli.
+      - **Tipik bulgu:** egzoftalmus / miksödem.
+
+      Tedavide hiperde kısmi cerrahi veya radyoaktif iyot, hipoda tiroksin kullanılır.
+    olcut: ["En az dört belirti çifti doğru", "Hormon etkisiyle açıklanmış", "Tedavi farkı yazılmış"]
+  - s: "Kan kalsiyumu düşen bir hayvanda dengenin nasıl yeniden kurulduğunu hormonları ve hedef organlarıyla anlat."
+    c: |
+      İyonize Ca²⁺ düşünce paratiroit bezleri PTH salgılar.
+
+      - **Kemik:** Osteoklast etkinliği artar, Ca²⁺ kana geçer.
+      - **Böbrek:** Ca²⁺ geri emilimi artar, idrarla kayıp azalır. Etkin D vitamini yapımı artar.
+      - **Bağırsak:** D vitamini kalbindin yapımını artırır, Ca²⁺ emilimi yükselir.
+
+      Ca²⁺ normale dönünce PTH azalır. Aşırı yükselirse C hücrelerinden kalsitonin salınır ve kemik yıkımını engelleyip idrarla atılımı artırarak düzeyi düşürür.
+    olcut: ["PTH'nin üç etki yolu yazılmış", "D vitamininin rolü açıklanmış", "Kalsitonin karşıt etkiyle verilmiş"]
+  - s: "Hipokalsemi ve hiperkalseminin sinir, kas ve kalp üzerindeki sonuçlarını kritik değerlerle birlikte açıkla."
+    c: |
+      **Hipokalsemi:** Nöron zarı Na⁺'a daha geçirgen olur, merkezi sinir sisteminin uyarılabilirliği artar, iskelet kasında tetanik kasılma oluşur. 6 mg/dL'de (%35 azalma) tetani, 4 mg/dL'de yaşam tehlikesi vardır.
+
+      **Hiperkalsemi:** Sinir sistemi baskılanır, refleksler yavaşlar. Kalpte Q-T aralığı kısalır. Sindirim kanalı kasılması azalır, kabızlık ve iştahsızlık olur. 12 mg/dL üstü hiperkalsemidir, 15'te bulgular belirginleşir, 17'de CaPO₄ çökmeye başlar.
+    olcut: ["Mekanizma (Na⁺ geçirgenliği) yazılmış", "Kalp ve sindirim bulguları var", "Kritik değerler doğru"]

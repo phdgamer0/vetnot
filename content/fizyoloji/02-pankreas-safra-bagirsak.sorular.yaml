@@ -1,0 +1,61 @@
+dy:
+  - { s: "Pankreasın duktus hücreleri sindirim enzimlerini, asinus hücreleri bikarbonatı salgılar.", c: false, a: "Tam tersi: enzimler asinus, bikarbonat duktus hücrelerinden gelir." }
+  - { s: "Amilaz etkinleşmek için tripsine ihtiyaç duymaz.", c: true, a: "Amilaz aktif biçimde depolanır ve salgılanır." }
+  - { s: "Enterokinaz ince bağırsak epitelinin fırça kenarında bulunur.", c: true, a: "Tripsinojeni hidrolizle tripsine çevirir." }
+  - { s: "Pankreas sıvısı asidiktir, bu nedenle duodenumda pepsinin etkisini sürdürür.", c: false, a: "Pankreas sıvısının pH'sı 8,0'dır, mide asidini nötrler." }
+  - { s: "Safra tuzlarının büyük bölümü dışkıyla atılır.", c: false, a: "Yaklaşık %90'ı geri emilip karaciğere döner. Büyük bölümü dışkıyla atılan safra pigmentleridir." }
+  - { s: "Uçucu yağ asitleri ince bağırsaktan değil, kalın bağırsaktan emilir.", c: true, a: "Slayta göre UYA ince bağırsakta emilemez." }
+  - { s: "Glikozun bağırsak hücresine girişi ATP'nin doğrudan harcandığı bir taşımadır.", c: false, a: "Giriş Na⁺ gradyentine dayanır. Enerji dolaylı kullanıldığı için sekonder aktif transport denir." }
+  - { s: "Şilomikronlar bağırsak hücresinden çıkınca laktealle lenfe geçer.", c: true, a: "Kan kılcallarına giremez, lenf yoluyla vena kavaya ulaşır." }
+  - { s: "Yenidoğanda protein makromolekülleri hücreye pinositozla alınıp ekzositozla kana verilir.", c: true, a: "Yenidoğan bağırsağı büyük molekülleri bütün hâlde geçirebilir." }
+bosluk:
+  - { s: "Duktus hücrelerinden bikarbonat salgısını ___ hormonu uyarır.", c: ["sekretin"], a: "Enzim salgısının hormonu ise CCK'dır." }
+  - { s: "Tripsinojen, ___ enziminin etkisiyle tripsine dönüşür.", c: ["enterokinaz|enteropeptidaz"], a: "Aynı enzimin iki adıdır." }
+  - { s: "Safranın yaklaşık yüzde ___ kadarı sudur.", c: ["97"], a: "Kalan bölümde safra tuzları, pigmentler ve diğer maddeler bulunur." }
+  - { s: "Bilirubin karaciğerde ___ asitle birleşerek suda çözünür hâle gelir.", c: ["glukuronik|glukuronik asit"], a: "Oluşan bileşik bilirubin glukuronittir." }
+  - { s: "Safra asitleri bağırsağın ___ bölümünden geri emilir.", c: ["ileum"], a: "Geri emilen oran %90'dır." }
+  - { s: "Bağırsak epitelinde mukus salgılayan hücrelere ___ hücreleri denir.", c: ["goblet|kadeh"], a: "Emilimi ise kolumnar hücreler yapar." }
+  - { s: "Pankreatik lipaz bir trigliseridi bir ___ ve iki serbest yağ asidine ayırır.", c: ["monogliserit|monogliserid"], a: "Bu ürünler misellerle taşınır." }
+  - { s: "Glikoz bazal zardan kana ___ taşıyıcısıyla, kolaylaştırılmış difüzyonla geçer.", c: ["GLUT2|GLUT 2|GLUT-2"], a: "Lümen yüzündeki taşıyıcı ise Na⁺ ile birlikte çalışır." }
+  - { s: "Laktoz, laktaz etkisiyle ___ ve glikoza ayrılır.", c: ["galaktoz"], a: "Sükrozdan ise glikoz ve fruktoz çıkar." }
+test:
+  - { s: "Duodenuma yağ ve protein ulaştığında enzim salgısını başlatan zincir hangisidir?", o: ["Gastrin, duktus hücresi, bikarbonat", "CCK, asinus hücresi, enzim", "Sekretin, asinus hücresi, enzim", "Somatostatin, asinus hücresi, enzim", "CCK, duktus hücresi, bikarbonat"], c: 1, a: "Yağ ve protein CCK salınımını uyarır, CCK asinus hücrelerinden enzim çıkışını artırır." }
+  - { s: "Proteazların inaktif biçimde salgılanmasının yararı nedir?", o: ["Pankreas dokusunun kendi enzimleriyle sindirilmesini önler", "Enzimlerin midede etki etmesini sağlar", "Safra salgısını hızlandırır", "Bikarbonat yapımını artırır", "Yağların emülsiyonunu kolaylaştırır"], c: 0, a: "Akut pankreatitiste bu güvenlik bozulur ve enzimler erken etkinleşir." }
+  - { s: "Aşağıdakilerden hangisi tripsinin etkinleştirdiği proenzimlerden değildir?", o: ["Kimotripsinojen", "Prokarboksipeptidaz", "Amilaz", "Prokolipaz", "Profosfolipaz"], c: 2, a: "Amilaz zaten aktif biçimde salgılanır." }
+  - { s: "NaHCO₃ ile HCl tepkimesinden oluşan karbonik asit duodenumda ne olur?", o: ["Kana geçip asidoz yapar", "Kalsiyumla çöker", "Safra tuzuna bağlanır", "Su ve karbondioksite ayrılır", "Pepsinojeni etkinleştirir"], c: 3, a: "Karbonik asit kararsızdır, hemen H₂O ve CO₂'ye dönüşür." }
+  - { s: "Bağırsak yüzeyini tek başına en çok katlayan yapı hangisidir?", o: ["Kıvrımlar", "Villuslar", "Goblet hücreleri", "Mikrovilluslar", "Laktealler"], c: 3, a: "Mikrovilluslar alanı 20 kat artırır. Villuslar 10, kıvrımlar 3 kat artırır." }
+  - { s: "Safra pigmentlerinin kökeni hangisidir?", o: ["Kolesterol sentezi", "Alyuvarların yıkımıyla ortaya çıkan hem", "Pankreas nükleazları", "Glikojen yıkımı", "Amino asitlerin deaminasyonu"], c: 1, a: "Hemoglobindeki hem yıkılınca bilirubin oluşur." }
+  - { s: "Sükrozun fırça kenarda parçalanmasıyla oluşan ürünler hangileridir?", o: ["Galaktoz ve glikoz", "İki glikoz", "Glikoz ve fruktoz", "Maltoz ve glikoz", "Fruktoz ve galaktoz"], c: 2, a: "Sükraz, sükrozu glikoz ve fruktoza ayırır." }
+  - { s: "Di- ve tripeptitler bağırsak hücresine hangi iyonla birlikte girer?", o: ["K⁺", "Cl⁻", "Na⁺", "HCO₃⁻", "H⁺"], c: 4, a: "Serbest amino asitler Na⁺ ile, di- ve tripeptitler H⁺ ile birlikte taşınır." }
+  - { s: "Miselin yağ emilimindeki işlevi nedir?", o: ["Trigliseridi yeniden sentezlemek", "Şilomikronu kana vermek", "Lipazı etkisizleştirmek", "Sindirilmiş yağı sulu ortamda taşımak", "Safra tuzlarını dışkıyla atmak"], c: 3, a: "Dış yüzü suyu, iç yüzü yağı sever, yağ asitleri ve monogliseritleri epitele ulaştırır." }
+  - { s: "Şemadaki değerlere göre ince bağırsaktan emilen su kaç mL'dir?", o: ["1400", "6700", "8200", "100", "1200"], c: 1, a: "Toplam 8200 mL girer; ince bağırsak 6700, kolon 1400 mL emer, 100 mL dışkıyla atılır." }
+  - { s: "Na⁺-K⁺ ATPaz çalışmazsa glikoz emilimi neden aksar?", o: ["GLUT2 yalnızca K⁺ taşır", "Pinositoz durur", "Lümenle hücre arasındaki Na⁺ gradyenti kaybolur", "Sükraz etkisini yitirir", "Glikoz lenfe yönelir"], c: 2, a: "Glikoz girişi Na⁺ gradyentinden güç alır, pompa bu gradyenti korur." }
+  - { s: "Ağır hipotansiyonda bağırsak mukozasında ilk beklenen değişim hangisidir?", o: ["Villusların uzaması", "Mukozal hipoksi", "Safra salgısının artması", "Mikrovillus sayısının artması", "Şilomikron üretiminin artması"], c: 1, a: "Mezenterik kan akımı ve ters akımla madde değişimi azalınca mukoza oksijensiz kalır, ardından villus nekrozu gelişir." }
+uzun:
+  - s: "Pankreasın iki tip salgısını; kaynak hücre, uyaran, bileşim ve görev açısından karşılaştırın."
+    c: |
+      **Sulu salgı:** Duktus hücrelerinden gelir, sekretinle uyarılır. Sodyum bikarbonattan zengindir, pH'yı 8,0 yapar. Mide asidini nötrler, duodenum mukozasını korur ve enzimlere alkali ortam hazırlar.
+
+      **Enzim salgısı:** Asinus hücrelerinden gelir. Duodenumdaki yağ ve protein CCK salınımını sağlar, CCK da salgıyı uyarır. Vagus uyarımı üretimi artırır. İçinde proteaz, amilaz, lipaz ve nükleazlar vardır, büyük molekülleri parçalar.
+    olcut: ["Hücre ve hormon eşleşmesi doğru", "Bikarbonatın iki yararı yazılmış", "Enzim grupları sayılmış"]
+  - s: "Tripsinin 'anahtar enzim' sayılmasının nedenini zimojen kavramıyla birlikte açıklayın."
+    c: |
+      Hücre zarına zarar verebilecek proteazlar zimojen granüllerde inaktif durur, örneğin tripsinojen. Böylece pankreas kendi enzimlerinden korunur. Tripsinojen ince bağırsağa gelince fırça kenardaki enterokinaz onu tripsine çevirir.
+
+      Tripsin zinciri sürdürür: yeni tripsinojenleri, kimotripsinojeni, prokarboksipeptidazı, prokolipazı ve profosfolipazı etkinleştirir. Bu yüzden tek bir enzimin etkinleşmesi tüm sistemi başlatır. Enzimler bağırsağa ulaşmadan etkinleşirse akut pankreatitis gelişir.
+    olcut: ["Zimojen biçimin koruyucu anlamı açıklanmış", "Enterokinazın yeri ve etkisi doğru", "En az üç proenzim sayılmış", "Akut pankreatitisle bağ kurulmuş"]
+  - s: "Bir trigliserit molekülünün duodenumdan lenfe kadar geçirdiği yolculuğu yazın."
+    c: |
+      1. Safra tuzları yağ damlalarını küçültüp emülsiyon yapar.
+      2. Lipaz ve kolipaz trigliseridi monogliserit ve iki yağ asidine ayırır.
+      3. Ürünler safra tuzlarıyla misel oluşturur ve epitele taşınır.
+      4. Monogliserit ve yağ asitleri miselden ayrılıp hücreye girer, safra tuzları yeniden kullanılır.
+      5. Hücre içinde trigliserit yeniden kurulur, kolesterol ve proteinle birleşip şilomikron olur.
+      6. Golgi'de paketlenen şilomikron ekzositozla çıkar, laktealden lenfe ve vena kavaya ulaşır.
+    olcut: ["Emülsiyon ve misel birbirinden ayrılmış", "Lipazın ürünleri doğru", "Şilomikron ve lakteal basamağı var"]
+  - s: "Safra tuzları ile safra pigmentlerinin kaynağını ve akıbetini karşılaştırın."
+    c: |
+      **Safra tuzları:** Karaciğerde kolesterolden sentezlenir. Günde yaklaşık 4 g salgılanır. %90'ı ileumdan geri emilir ve enterohepatik dolaşımla karaciğere döner.
+
+      **Safra pigmentleri:** Alyuvar yıkımıyla açığa çıkan hem'den oluşan bilirubinden gelir. Karaciğerde glukuronik asitle birleşir, sarı renkli ve suda çözünür olur. Günde yaklaşık 1,5 g salgılanır. Büyük bölümü dışkıyla, kalanı idrarla atılır ve bu atıklara renk verir.
+    olcut: ["Kolesterol ve hem kökenleri doğru", "Günlük miktarlar yazılmış", "Enterohepatik dolaşım ve atılım yolları açıklanmış"]

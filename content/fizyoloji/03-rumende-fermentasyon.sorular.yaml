@@ -1,0 +1,62 @@
+dy:
+  - { s: "Memeliler selülozu kendi selülaz enzimleriyle sindirir.", c: false, a: "Memelilerde selülaz yoktur. Bu enzimi rumen mikroorganizmaları sağlar." }
+  - { s: "Atta sindirim kanalı hacminin en büyük bölümü kolon ve rektumdadır.", c: true, a: "Atta kolon ve rektum %45, mide yalnızca %9'dur." }
+  - { s: "Sekonder bakteriler, primer bakterilerin yıkım ürünlerini kullanır.", c: true, a: "Laktik asit bakterileri ve metanojenler bu gruptadır." }
+  - { s: "Rumen bakterileri yağı başlıca enerji kaynağı olarak kullanır.", c: false, a: "Bakteriler yağdan enerji sağlayamaz. Yağ ayrıca yem parçasını sararak tutunmayı zorlaştırır." }
+  - { s: "Nişastadaki glikoz birimleri α-(1,4) bağıyla, selülozdakiler β-(1,4) bağıyla bağlanır.", c: true, a: "Memeli amilazı α bağını kesebilir, β bağı için mikroorganizma enzimi gerekir." }
+  - { s: "Asetat ve bütirat da propiyonat gibi glikoza çevrilebilir.", c: false, a: "UYA içinde yalnızca propiyonik asit glikoza çevrilir." }
+  - { s: "Karaciğerde oluşan ürenin bir kısmı tükürükle rumene geri döner.", c: true, a: "Ruminohepatik dolaşımda üre parotis salgısı ve kan yoluyla rumene ulaşır." }
+  - { s: "Tane yem ağırlıklı rasyonda asetat : propiyonat oranı kuru ota göre yükselir.", c: false, a: "Oran kuru otta 3:1 iken tane yemde 1:1'e düşer." }
+  - { s: "Rumen protozoonlarının büyük bölümünü siliatalar oluşturur.", c: true, a: "Siliataların payı %99,47'dir." }
+bosluk:
+  - { s: "Ruminant midesinin gerçek, bezli bölmesi ___ adını alır.", c: ["abomazum|abomasum"], a: "Rumen, retikulum ve omazum ön midedir." }
+  - { s: "Rumenin 1 mL'sinde yaklaşık 10-50 ___ bakteri bulunur.", c: ["milyar"], a: "Protozoon sayısı ise 1 milyon/mL'dir." }
+  - { s: "Fermentasyonun sürmesi için rumen pH'sı 6,2 ile ___ arasında tutulmalıdır.", c: ["6,8|6.8"], a: "Sıcaklık, ozmotik basınç ve redoks potansiyeli de sabit kalmalıdır." }
+  - { s: "Mikroorganizmaların yeni bir yeme alışması ___ hafta sürer.", c: ["3-4|3 - 4|üç dört|3 ila 4"], a: "Bu yüzden yem aniden değiştirilmez." }
+  - { s: "Bütün karbonhidratların fermentasyonu glikozdan sonra ___ basamağında birleşir.", c: ["pirüvat|piruvat"], a: "Pirüvattan asetat, propiyonat, bütirat ve gazlar oluşur." }
+  - { s: "Rumende üreyi amonyağa çeviren enzim ___ adını taşır.", c: ["üreaz"], a: "Bu enzim mikrobiyal kaynaklıdır." }
+  - { s: "Uçucu yağ asitleri ruminantın enerji ihtiyacının yüzde ___ kadarını karşılar.", c: ["70|yetmiş"], a: "Neredeyse tamamı rumenden emilir." }
+  - { s: "Rumende bozulmadan bağırsağa geçen yem proteinine ___ proteini denir.", c: ["baypas|bypass|by-pass"], a: "Mikrop proteiniyle birlikte bağırsakta amino asitlere ayrılır." }
+  - { s: "Rumen gazlarının yaklaşık %60'ı ___ gazıdır.", c: ["CO₂|CO2|karbondioksit"], a: "Metanın payı %30-40'tır." }
+test:
+  - { s: "Aşağıdaki türlerden hangisinde mide, sindirim kanalı hacminin en büyük payını tutar?", o: ["At", "Domuz", "Koyun", "Sığır", "Köpek"], c: 3, a: "Sığırda mide payı %71'dir. Kedide %69, koyun ve keçide %67, köpekte %63'tür." }
+  - { s: "Bakterilerin bitki parçasına tutunmasının sağladığı yararlardan biri hangisidir?", o: ["Rumen pH'sının yükselmesi", "Protozoonlarca avlanmanın kısıtlanması", "Gaz oluşumunun durması", "Yağın enerjiye çevrilmesi", "Üre üretiminin artması"], c: 1, a: "Ayrıca enzim ile substrat bir arada kalır." }
+  - { s: "Yavru ruminant protozoonları neden yetişkinle temas ederek edinir?", o: ["Protozoonlar yalnızca sütte yaşar", "Protozoonlar rumende kendiliğinden oluşur", "Protozoonlar bakterilerden türer", "Protozoonlar dış koşullara dayanıksızdır", "Protozoonlar plasentadan geçer"], c: 3, a: "Dışarıda uzun süre yaşayamadıkları için aktarım yakın temasla olur." }
+  - { s: "Laktik, süksinik ve malik asidi kullanan rumen bakterileri hangi grupta yer alır?", o: ["Asit kullananlar", "Proteolitikler", "Hemiselülolitikler", "Şeker kullananlar", "Amonyak üretenler"], c: 0, a: "Bu bakteriler laktik asidin birikmesini önler." }
+  - { s: "Gebeliğin son döneminde ruminantın propiyonik aside daha çok gereksinmesinin nedeni nedir?", o: ["Tek gaz kaynağı olması", "Rumen papillalarını küçültmesi", "Glikoza çevrilebilen tek UYA olması", "Tükürük salgısını durdurması", "Üreyi parçalaması"], c: 2, a: "Bu dönemde glikoz ihtiyacı artar. Glikoza dönüşebilen UYA propiyonik asittir." }
+  - { s: "Mikrop proteini yapılırken karbon iskeletini hangisi sağlar?", o: ["Metan", "UYA", "Üre", "H₂S", "Elektrolitler"], c: 1, a: "Amonyak azotu, karbonhidrat enerjiyi, UYA karbon iskeletini verir." }
+  - { s: "UYA'ların rumenden emilmesi için hangisi doğrudur?", o: ["Tamamı aktif taşımayla emilir", "Yarısı Na⁺ ile birlikte taşınır", "Tamamı ince bağırsaktan emilir", "Yalnızca lenfe geçer", "Yarısı pasif difüzyonla, yarısı bikarbonatla değişerek emilir"], c: 4, a: "Emilen UYA portal dolaşımla karaciğere gider." }
+  - { s: "Kuru ot ağırlıklı beslenen sığırda baskın UYA hangisidir?", o: ["Bütirat", "Propiyonat", "Laktat", "Asetat", "Süksinat"], c: 3, a: "Kuru otta asetat %65, propiyonat %20, bütirat %12'dir." }
+  - { s: "Ruminohepatik azot dolaşımında ürenin izleyebileceği yollardan biri hangisi değildir?", o: ["Tükürükle rumene dönmek", "Kandan rumene geçmek", "Rumende amonyağa parçalanmak", "Böbrekten atılmak", "Bağırsakta glikoza çevrilmek"], c: 4, a: "Üre glikoza dönüşmez. Rumene geri döner ya da idrarla atılır." }
+  - { s: "Metan rumende hangi maddelerden oluşur?", o: ["Asetat ve bütirat", "CO₂ ve H₂", "Üre ve NH₃", "Laktat ve süksinat", "N₂ ve O₂"], c: 1, a: "Metanojenler karbondioksiti hidrojenle indirger." }
+  - { s: "Aşağıdakilerden hangisi ruminant sindiriminin avantajıdır?", o: ["Yemin sürekli verilmesi gereği", "Fazla miktarda gaz oluşması", "Bitki proteininin yüksek değerli mikrop proteinine çevrilmesi", "Yem parçalarının 2-4 mm'ye inmesi gereği", "Yüksek lifin tüketimi düşürmesi"], c: 2, a: "Diğerleri bu sistemin bedelidir." }
+  - { s: "Protozoonların *Isotricha* ile aynı kolda verilen cinsi hangisidir?", o: ["*Epidinium*", "*Ophryoscolex*", "*Dasytricha*", "*Diplodinium*", "*Entodinia*"], c: 2, a: "Siliatalar iki kola ayrılmıştır. Birinci kolda Isotricha ve Dasytricha bulunur." }
+uzun:
+  - s: "Ruminantın selülozdan enerji elde etmesini, gerekli enzimin kaynağından son ürünün emilmesine kadar açıklayın."
+    c: |
+      Selüloz β-(1,4) bağlı glikozlardan oluşur, memelide bu bağı kesen selülaz yoktur. Selülolitik bakteriler bitki parçasına tutunur ve selülazla glikozu açığa çıkarır. Glikoz pirüvata, pirüvat asetat, propiyonat ve bütirata çevrilir. Yan ürün olarak CO₂ ve metan oluşur.
+
+      UYA'ların neredeyse tamamı rumenden emilir: yarısı pasif difüzyonla, yarısı bikarbonatla yer değiştirerek. Portal dolaşımla karaciğere gider ve enerji ihtiyacının %70'ini karşılar.
+    olcut: ["β bağı ve selülaz eksikliği açıklanmış", "Glikoz ve pirüvat ara basamakları var", "Üç UYA sayılmış", "Emilim yolu ve %70 değeri doğru"]
+  - s: "Ruminohepatik azot dolaşımını anlatın. Bu dolaşım hayvana ne kazandırır?"
+    c: |
+      Protein ve NPN rumende mikroorganizmalarca NH₃'e parçalanır. NH₃ mikrop proteinine katılır, fazlası kana geçip karaciğerde enerji harcanarak üreye çevrilir. Üre tükürükle ve kandan rumene döner, üreaz onu yine NH₃ yapar. Kalan üre idrarla atılır.
+
+      Kazanç: azot kaybı azalır. Düşük değerli bitki proteini ve NPN, esansiyel amino asit içeren mikrop proteinine çevrilir. Bu protein ince bağırsakta sindirilir, sığırda günde yaklaşık 3 kg emilir.
+    olcut: ["NH₃ ve üre dönüşümlerinin yeri doğru", "Ürenin iki dönüş yolu yazılmış", "Mikrop proteininin değeri vurgulanmış"]
+  - s: "Rasyonun kuru ottan tane yeme çevrilmesi rumen ürünlerini nasıl değiştirir? Bu değişim ani yapılırsa ne olur?"
+    c: |
+      Kuru otta asetat baskındır (%65 asetat, %20 propiyonat, %12 bütirat, oran 3:1). Tane yemde propiyonat artar (%40, %37, yaklaşık %20, oran 1:1).
+
+      Mikroorganizmaların yeni yeme alışması 3-4 hafta sürer. Değişim ani olursa nişasta hızla sindirilir, amilolitik bakteriler laktik asit yapar, pH düşer. Propiyonat üreten bakteriler etkisizleşir, laktik asit birikir ve pH daha da iner.
+    olcut: ["Oranlar iki rasyon için doğru", "Alışma süresi yazılmış", "Laktik asit birikimi mekanizması açıklanmış"]
+  - s: "Rumende fermentasyonun sürmesi için gerekli koşulları gruplandırarak yazın."
+    c: |
+      **Girdi:** Yeni ve parçalanmış substratın sürekli gelmesi, uygun sayı ve tipte mikroorganizma.
+
+      **Karıştırma ve boşaltma:** Düzenli karıştırma, son ürünlerin uzaklaştırılması, fermente olmayan materyalin abomazuma iletilmesi.
+
+      **Ortam:** Anaerobik ortam, sabit sıcaklık, ozmotik basınç, redoks potansiyeli ve pH 6,2-6,8.
+
+      Ön midelerin hareket ve salgı işlevleri bu koşulları karşılamalıdır.
+    olcut: ["En az altı koşul sayılmış", "pH aralığı doğru", "Karıştırmanın iki yararı belirtilmiş"]

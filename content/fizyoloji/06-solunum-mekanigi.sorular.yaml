@@ -1,0 +1,74 @@
+dy:
+  - { s: "Trakeanın bir bölümü ekstratorasik, bir bölümü intratorasik hava yoluna girer.", c: true, a: "Boyundaki kısmı üst, göğüs boşluğundaki kısmı alt solunum yoludur." }
+  - { s: "Terminal bronşiyoller gaz değişiminin yapıldığı solunum bölgesine aittir.", c: false, a: "İletici bölgenin son basamağıdır. Solunum bölgesi solunum bronşiyolleriyle başlar." }
+  - { s: "Normal bir solunum döngüsünde intrapleural basınç hep atmosferin altındadır.", c: true, a: "Dinlenirken −4, inspirasyon sonunda −7 mmHg'dır." }
+  - { s: "Ekspirasyon sırasında alveol içi basınç atmosfer basıncının altına düşer.", c: false, a: "Ekspirasyonda yaklaşık +1 mmHg'ya çıkar, böylece hava dışarı akar." }
+  - { s: "Polypnea, solunumun hem sık hem derin olmasıdır.", c: false, a: "Polypneada solunum sık ama yüzeyseldir. Sayısı ve derinliği birlikte artan solunum hyperpneadır." }
+  - { s: "Vital kapasite rezidüel volümü içerir.", c: false, a: "Rezidüel volüm en güçlü ekspirasyonla bile çıkarılamaz. Vital kapasite ile toplanınca total kapasite bulunur." }
+  - { s: "Pulmoner arter akciğere venöz kan getirir.", c: true, a: "Kan sağ ventrikülden gelir. Oksijenlenen kan pulmoner venlerle sol atriyuma döner." }
+  - { s: "Memelilerde vücut ağırlığı arttıkça dinlenme solunum frekansı düşer.", c: true, a: "Frekans denkleminde ağırlığın üssü −0,25'tir." }
+  - { s: "Sürfektan alveoldeki tip I hücrelerden salgılanır.", c: false, a: "Sürfektanı tip II hücreler salgılar." }
+bosluk:
+  - { s: "Akciğerin üzerini saran pleura yaprağına ___ pleura denir.", c: ["viseral|visceral|visseral"], a: "Göğüs duvarını döşeyen yaprak parietal pleuradır." }
+  - { s: "İnspirasyonun iki etkeni ___ kasılması ve kostaların hareketidir.", c: ["diyafram|diyaframın|diyaframanın"], a: "İkisi birlikte göğüs boşluğunu genişletir." }
+  - { s: "Abdominal solunumda asıl iş ___ tarafından yapılır.", c: ["diyafram"], a: "Torakal solunumda ise kostalar öne çıkar." }
+  - { s: "Dinlenirken normal solunuma ___ adı verilir.", c: ["eupnea|öpne|eupne"], a: "Güç solunuma dyspnea denir." }
+  - { s: "En kuvvetli ekspirasyondan sonra akciğerde kalan gaza ___ volüm denir.", c: ["rezidüel|rezidual"], a: "Atta yaklaşık 10 litredir." }
+  - { s: "Fonksiyonel rezidüel kapasite, ekspirasyon ___ volümü ile rezidüel volümün toplamıdır.", c: ["yedek"], a: "Ekspirasyon sonunda akciğerde bulunan havadır." }
+  - { s: "İletici yollarda kalıp gaz değişimine katılmayan hava bölümüne ölü ___ denir.", c: ["boşluk"], a: "İnsan örneğinde 150 mL alınmıştır." }
+  - { s: "Alveol zarı ile kılcal damar endotelinin toplam kalınlığı yaklaşık ___ µm'dir.", c: ["0,5|0.5"], a: "Gazlar bu ince engeli geçer." }
+  - { s: "Alveolar yüzey gerilimini azaltan maddeye ___ denir.", c: ["sürfektan|surfaktan"], a: "Alveolün çökmesini ve içine plazma dolmasını engeller." }
+test:
+  - { s: "Aşağıdakilerden hangisi alt (intratorasik) solunum yolunda yer alır?", o: ["Larinks", "Farinks", "Burun boşluğu", "Bronşiyoller", "Ağız boşluğu"], c: 3, a: "Diğerleri ekstratorasik yoldur." }
+  - { s: "İnspirasyonun sonunda intrapleural ve intrapulmoner basınçlar sırasıyla hangi değerlerdedir (mmHg)?", o: ["−4 ve −1", "−7 ve 0", "0 ve −7", "−4 ve +1", "+1 ve −7"], c: 1, a: "Pleura basıncı en negatif değerine iner. Alveol basıncı ise akış durduğu için yeniden sıfırdır." }
+  - { s: "Göğüs duvarı delinen bir köpekte akciğerin sönmesinin nedeni nedir?", o: ["Pleura boşluğundaki negatif basıncın kaybolması", "Diyaframın sürekli kasılması", "Sürfektanın artması", "Rezidüel volümün artması", "Trakeanın genişlemesi"], c: 0, a: "Akciğeri göğüs duvarına bağlayan negatif basınç kaybolunca akciğer söner." }
+  - { s: "Transpulmoner basınç neyi ifade eder?", o: ["Trakea ile atmosfer arasındaki farkı", "Pulmoner arter ile ven arasındaki farkı", "Alveol basıncı ile pleura basıncı arasındaki farkı", "Göğüs boşluğu ile karın boşluğu arasındaki farkı", "Kapiller ile alveol PO₂ farkını"], c: 2, a: "İnspirasyonda pleura basıncı düştüğü için bu fark büyür." }
+  - { s: "Atta inspirasyon kapasitesi kaç litredir? (İYV 24 L, TV 6 L, EYV 15 L, RV 10 L)", o: ["24", "25", "45", "30", "55"], c: 3, a: "İnspirasyon kapasitesi = tidal + inspirasyon yedek = 6 + 24 = 30 L." }
+  - { s: "20 kg'lık köpekte total akciğer kapasitesi kaç litredir? (VK 2 L, RV 0,5 L)", o: ["1,5", "2,0", "2,5", "3,0", "1,2"], c: 2, a: "Total kapasite vital kapasite ile rezidüel volümün toplamıdır." }
+  - { s: "Tidal volümü 500 mL, ölü boşluğu 150 mL olan bir insan dakikada 20 kez solursa alveolar ventilasyonu kaç mL/dk olur?", o: ["10 000", "7 000", "6 000", "4 200", "3 000"], c: 1, a: "(500 − 150) × 20 = 7000 mL/dk." }
+  - { s: "Torakal solunumda inspirasyona katılan kas hangisidir?", o: ["M. intercostalis externus", "M. masseter", "M. rectus abdominis", "M. gluteus", "M. detrusor"], c: 0, a: "M. intercostalis internus'un kıkırdaklar arasındaki bölümü de inspirasyona katılır." }
+  - { s: "Bronşiyollere doğru ilerledikçe duvarda hangi değişim görülür?", o: ["Kıkırdak artar", "Titrek tüylü epitel kalınlaşır", "Düz kas tümüyle kaybolur", "Kıkırdak ve titrek tüylü epitel azalır", "Çizgili kas ortaya çıkar"], c: 3, a: "Terminal bronşiyolde düz kas bulunur ve hava akışını ayarlar." }
+  - { s: "Dinlenme tidal volümü en büyük olan hangisidir?", o: ["Sığır", "İnsan", "At", "Keçi", "Köpek"], c: 2, a: "At 6000, sığır 3800, insan 500, keçi 350, köpek 200 mL'dir." }
+  - { s: "Visköz solunum dirençlerini hangi ikili oluşturur?", o: ["Yüzey gerilimi ve elastik yapılar", "Akım direnci ve doku direnci", "Akım direnci ve yüzey gerilimi", "Doku direnci ve sürfektan", "Pleura sıvısı ve elastik yapılar"], c: 1, a: "Elastik yapılar ile yüzey gerilimi elastik dirençlerdir." }
+  - { s: "Sürfektan eksikliğinde beklenen bulgu hangisidir?", o: ["Alveol duvarının çökmeye yatkın olması", "Kostaların kırılması", "Diyaframın kalınlaşması", "Trakeanın daralması", "Rezidüel volümün sınırsız artması"], c: 0, a: "Sürfektan kollapsı, plazma dolmasını ve alveol kararsızlığını engeller." }
+uzun:
+  - s: "Bir inspirasyon ve ekspirasyon boyunca intrapleural ve intrapulmoner basınçların değişimini, havanın hareketiyle ilişkilendirerek anlat."
+    c: |
+      **Dinlenme:** Alveol basıncı 0 (760 mmHg), pleura basıncı −4 mmHg'dır. Hava akmaz.
+
+      **İnspirasyon:** Diyafram kasılır, kostalar hareket eder, göğüs genişler. Pleura basıncı −7 mmHg'ya iner, akciğer açılır. Alveol basıncı −1 mmHg olur ve hava içeri girer. İnspirasyon sonunda alveol basıncı 0'a döner.
+
+      **Ekspirasyon:** Göğüs ve akciğer küçülür. Alveol basıncı +1 mmHg olur, hava çıkar. Pleura basıncı −4 mmHg'ya döner.
+
+      Pleura basıncı hep negatif kalır. Alveol ile pleura arasındaki fark transpulmoner basınçtır.
+    olcut: ["Sayısal değerler doğru", "Basınç farkı ile hava akışı bağlanmış", "Transpulmoner basınç tanımlanmış"]
+  - s: "Akciğer volümlerini ve kapasitelerini tanımla. Atın değerlerini kullanarak dört kapasiteyi hesapla."
+    c: |
+      **Volümler (at):** tidal 6 L, inspirasyon yedek 24 L, ekspirasyon yedek 15 L, rezidüel 10 L.
+
+      **Kapasiteler:**
+      - İnspirasyon kapasitesi = 6 + 24 = **30 L**
+      - Fonksiyonel rezidüel kapasite = 15 + 10 = **25 L**
+      - Vital kapasite = 24 + 6 + 15 = **45 L**
+      - Total akciğer kapasitesi = 45 + 10 = **55 L**
+
+      Volüm tek parçadır, kapasite volümlerin toplamıdır.
+    olcut: ["Dört volüm tanımlı", "Dört hesap doğru", "Volüm ve kapasite ayrımı yapılmış"]
+  - s: "Aynı dakika volümüne sahip iki hayvandan biri derin ve seyrek, öteki yüzeysel ve sık soluyor. Hangisinin alveolar ventilasyonu daha yüksektir? Sayısal örnekle göster."
+    c: |
+      Derin ve seyrek soluyanınki yüksektir, çünkü ölü boşluk her solukta yeniden harcanır.
+
+      Ölü boşluk 150 mL olsun:
+      - 500 mL × 12 = 6000 mL/dk. Alveolar: (500 − 150) × 12 = **4200 mL/dk**
+      - 250 mL × 24 = 6000 mL/dk. Alveolar: (250 − 150) × 24 = **2400 mL/dk**
+
+      Dakika volümü aynı olduğu hâlde ikinci hayvanda alveole çok daha az hava ulaşır.
+    olcut: ["Ölü boşluk kavramı kullanılmış", "İki hesap doğru", "Sonuç yorumlanmış"]
+  - s: "Eupnea, hyperpnea, polypnea, apnea ve dyspnea kavramlarını birbirinden ayırarak açıkla."
+    c: |
+      - **Eupnea:** Dinlenirken normal solunum.
+      - **Hyperpnea:** Solunumun sayısı, derinliği ya da ikisi birden artmıştır.
+      - **Polypnea:** Solunum sık ama yüzeyseldir. Hyperpneadan derinliğin azalmasıyla ayrılır.
+      - **Apnea:** Solunumun kısa bir süre durmasıdır.
+      - **Dyspnea:** Solunum güçlüğüdür, çok çeşitli biçimleri vardır.
+    olcut: ["Beş terim doğru tanımlı", "Hyperpnea ve polypnea farkı açık"]

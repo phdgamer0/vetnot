@@ -1,0 +1,65 @@
+dy:
+  - { s: "Lipid sindirimi ilk olarak duodenumda başlar.", c: false, a: "Lingual ve gastrik lipazla midede başlar; duodenum asıl sindirim yeridir." }
+  - { s: "Lingual ve gastrik lipaz asidik ortama dayanıklıdır.", c: true, a: "İkisi de en iyi pH 4-6 arasında çalışır." }
+  - { s: "Sekretin, safra kesesini kasarak safra akışını artıran başlıca hormondur.", c: false, a: "Bu etki CCK'ye aittir. Sekretin pankreastan HCO₃⁻'tan zengin sıvı salgılatır." }
+  - { s: "Karma miseller enterosite bütün hâlinde alınır.", c: false, a: "Lipid fırçamsı kenarda miselden ayrılır; misel hücreye girmez." }
+  - { s: "Fosfolipaz A₂ sfingolipidleri de parçalar.", c: false, a: "Sfingolipidlere etkisizdir, başka enzimler görev alır." }
+  - { s: "Kısa zincirli yağ asitleri enterositten çıkarken şilomikrona paketlenir.", c: false, a: "Esterleşmeden portal kana geçer ve albüminle taşınırlar." }
+  - { s: "Olgunlaşmamış şilomikronun temel apoproteini apoB-48'dir.", c: true, a: "ApoC-II ve apoE sonradan HDL'den alınır." }
+  - { s: "Kolipaz yetersizliği pankreatik lipazın etkisini azaltır.", c: true, a: "Kolipaz lipazı lipid-su ara yüzeyine bağlar." }
+  - { s: "LPL etkisiyle açığa çıkan gliserolü esas olarak yağ dokusu yeniden kullanır.", c: false, a: "Gliserolü karaciğer dolaşımdan alır ve gliserol-3-fosfat yapımında kullanır." }
+  - { s: "Emilim hiperlipidemisi besin alımından 5-6 saat sonra en üst düzeye çıkar.", c: true, a: "Plazma yaklaşık 10-12 saat sonra berraklaşır." }
+bosluk:
+  - { s: "Pankreatik lipaz bir TAG'den iki yağ asidi ve bir ___ oluşturur.", c: ["2-monoaçilgliserol|2-monoasilgliserol|monoaçilgliserol|2-MAG|monogliserid"], a: "Enzim 1. ve 3. karbondaki ester bağlarını koparır." }
+  - { s: "Prokolipazı ve profosfolipaz A₂'yi etkinleştiren enzim ___ adını alır.", c: ["tripsin"], a: "Her iki öncül de pankreastan inaktif salgılanır." }
+  - { s: "Şilomikron yüzeyindeki ___, lipoprotein lipazı etkinleştirir.", c: ["apoC-II|apo C-II|apoCII|apoC-2"], a: "ApoE ise kalıntının karaciğerde tanınmasını sağlar." }
+  - { s: "Büyük yağ damlacıklarının küçüklere ayrılmasına ___ denir.", c: ["emülsifikasyon|emülsiyonlaşma|emülsifiye olma"], a: "Yüzey alanı artar, hidroliz hızlanır." }
+  - { s: "Dışkıda anormal miktarda yağ bulunmasına ___ denir.", c: ["steatore"], a: "Safra asidi veya pankreas enzimi yetmezliği başlıca nedenlerdendir." }
+  - { s: "Yağ asidinin enterositte etkinleşmesini ___ enzimi katalizler ve bu işlem ___ harcar.", c: ["açil-KoA sentetaz|açil KoA sentetaz|açil-CoA sentetaz|yağ açil-KoA sentetaz", "ATP"], a: "Oluşan açil-KoA, açiltransferazlarla aktarılır." }
+  - { s: "Duodenumdaki S hücrelerinden salgılanan hormon ___ hormonudur.", c: ["sekretin"], a: "Asidik kimus tarafından uyarılır." }
+  - { s: "Kolin, metiyonin ve betain gibi karaciğer yağlanmasını önleyen maddelere ___ maddeler denir.", c: ["lipotropik"], a: "Metil grubu sağlayarak karnitin sentezini destekleyen maddelerle ilişkilidir." }
+  - { s: "Şilomikronlar enterositten lenf kılcallarına ___ yoluyla verilir.", c: ["ekzositoz"], a: "Sonra lenften genel dolaşıma geçerler." }
+test:
+  - { s: "Yenidoğanda lingual ve gastrik lipazın önemli olmasının nedeni nedir?", o: ["Safra tuzunun hiç bulunmaması", "Mide pH'sının çok alkali olması", "Pankreatik lipaz etkinliğinin düşük, süt yağı alımının yüksek olması", "Enterositlerin gelişmemiş olması", "Şilomikron yapılamaması"], c: 2, a: "Süt yağı sindirimi büyük ölçüde mide lipazlarına kalır." }
+  - { s: "CCK'nin etkisi olmayan seçenek hangisidir?", o: ["Oddi sfinkterinin gevşemesi", "Pankreas enzim salgısının artması", "Safra kesesinin kasılması", "Mide boşalmasının hızlanması", "Mide hareketinin azalması"], c: 3, a: "CCK mide boşalmasını yavaşlatır." }
+  - { s: "Kolipazın çözdüğü sorun hangisidir?", o: ["Lipazın asitte bozulması", "Safra tuzlarının lipazın ara yüzeye bağlanmasını zorlaştırması", "Fosfolipidin 2. karbonunun korunması", "Miselin hücreye girememesi", "Kolesterolün esterleşmesi"], c: 1, a: "Kolipaz hem ara yüzeye hem lipaza bağlanarak engeli aşar." }
+  - { s: "Fosfatidilkolinin fosfolipaz A₂ ve lizofosfolipazla tam hidrolizinde yağ asitlerinin yanında ne oluşur?", o: ["Gliserofosfoserin", "Serbest gliserol", "2-monoaçilgliserol", "Gliserofosfokolin", "Fosfatidik asit"], c: 3, a: "Fosfatidilkolinden gliserofosfokolin, fosfatidilserinden gliserofosfoserin oluşur." }
+  - { s: "Karma miselin dış yüzeyinde hangi özellik bulunur?", o: ["Hidrofilik kısımlar", "Hidrofobik kısımlar", "ApoB-48", "Kolesterol esteri çekirdeği", "Lipoprotein lipaz"], c: 0, a: "Hidrofobik kısımlar içeridedir; bu yapı suda taşınmayı sağlar." }
+  - { s: "Yağ emiliminin büyük bölümü nerede olur?", o: ["Mide", "Kolon", "Jejunum", "İleumun son bölümü", "Rektum"], c: 2, a: "Eğri jejunumda dikleşir; yağın yaklaşık %5'i emilmeden kalır." }
+  - { s: "HDL, olgunlaşmamış şilomikrona hangilerini verir?", o: ["ApoB-48 ve apoA", "ApoB-100 ve apoE", "ApoA ve apoB-48", "Yalnız apoE", "ApoC-II ve apoE"], c: 4, a: "ApoC-II LPL'yi etkinleştirir, apoE karaciğer reseptörüyle tanınır." }
+  - { s: "Pankreas enzimleri için sekretinin asıl katkısı nedir?", o: ["Proenzimleri doğrudan kesmesi", "Asidik kimusu nötrleştiren bikarbonatı artırması", "Kolipaz sentezlemesi", "Safra tuzunu geri emmesi", "Enterositte TAG yapması"], c: 1, a: "Pankreatik lipaz pH 8 dolayında çalışır; asit nötrleşmeden etkin olamaz." }
+  - { s: "Aşağıdaki sıralamalardan hangisi doğrudur?", o: ["Misel → emülsifikasyon → şilomikron → lenf", "Emülsifikasyon → misel → enterosit → şilomikron → lenf", "Emülsifikasyon → şilomikron → misel → lenf", "Misel → lenf → enterosit → şilomikron", "Enterosit → misel → şilomikron → portal kan"], c: 1, a: "Misel lümende, şilomikron enterositte oluşur." }
+  - { s: "Safra yolu tıkanan bir hayvanda hangisi beklenmez?", o: ["Dışkının renksizleşmesi", "Dışkıda yağın artması", "K vitamini emiliminin azalması", "Lipid emiliminin artması", "Steatore"], c: 3, a: "Safra yoksa emülsifikasyon ve misel oluşumu bozulur, emilim azalır." }
+  - { s: "Bir hastada metil grubu yetersizliği var. Beklenen zincir hangisidir?", o: ["Karnitin artar, yağ asidi oksidasyonu hızlanır", "Karnitin azalır, dokularda trigliserid birikir", "Kolipaz azalır, steatore gelişir", "Albümin artar, SYA azalır", "CCK artar, mide boşalır"], c: 1, a: "Karnitin sentezi 3 metil grubu ister; karnitin azalınca uzun zincirli yağ asidi oksidasyonu düşer." }
+  - { s: "Heparinin yemek sonrası bulanık plazmayı berraklaştırması hangi etkisine dayanır?", o: ["Şilomikron sentezini durdurması", "Safra tuzunu bağlaması", "Lipoprotein lipazı etkinleştirmesi", "Albümini artırması", "Kolesterol esterazı baskılaması"], c: 2, a: "LPL şilomikron TAG'sini parçalar, plazma berraklaşır." }
+uzun:
+  - s: "Besinle alınan bir trigliseridin ağızdan lenfe kadar izlediği yolu, enzim ve taşıyıcıları belirterek anlatın."
+    c: |
+      1. **Mide:** Lingual ve gastrik lipaz (pH 4-6) kısa ve orta zincirli TAG'lerin bir kısmını parçalar; mide hareketi yağı kısmen emülsifiye eder.
+      2. **Duodenum:** CCK safra ve pankreas enzimi, sekretin HCO₃⁻ salgılatır. Safra tuzları yağı emülsifiye eder.
+      3. **Hidroliz:** Kolipaz, pankreatik lipazı ara yüzeye bağlar; lipaz 1. ve 3. karbon bağlarını koparır. Ürün: 2 yağ asidi + 2-MAG.
+      4. **Karma misel:** Ürünler, kolesterol, ADEK vitaminleri ve safra tuzları misel oluşturur, hareketsiz su tabakasını geçer.
+      5. **Enterosit:** Lipid miselden ayrılıp hücreye girer. Açil-KoA sentetaz (ATP) ve açiltransferazlarla TAG yeniden yapılır.
+      6. **Şilomikron:** TAG ve kolesterol esteri fosfolipid, serbest kolesterol ve apoB-48 ile paketlenir, ekzositozla lakteallere verilir.
+    olcut: ["Mide ve duodenum basamakları", "Kolipaz ve safra tuzunun görevi", "2 YA + 2-MAG ürünleri", "Açil-KoA ve ATP", "ApoB-48 ve lenf"]
+  - s: "Uzun zincirli yağ asitleri ile kısa ve orta zincirli yağ asitlerinin emilim ve taşınmasını karşılaştırın."
+    c: |
+      | | Uzun zincirli | Kısa ve orta zincirli |
+      |---|---|---|
+      | Misel gereksinimi | Gerekir | Gerekmez |
+      | Mideden emilim | Yok | Bir kısmı mideden emilir |
+      | Enterositte | Açil-KoA olup TAG'ye girer | Önemli ölçüde esterleşmez |
+      | Taşıyıcı | Şilomikron | Albümin |
+      | Yol | Lenf, sonra kan | Portal kan |
+      | İlk uğrak | Başta kas ve yağ dokusu | Karaciğer |
+    olcut: ["Misel farkı", "Taşıyıcı farkı", "Lenf ve portal yol ayrımı"]
+  - s: "Steatorenin başlıca nedenlerini ve bir hastada nasıl diyareye kadar gidebileceğini açıklayın."
+    c: |
+      **Nedenler:** safra asidi yetmezliği, pankreas enzimi yetmezliği, şilomikron sentez sorunu, lenf dolaşımının tıkanması.
+
+      **Zincir:** Lipid miselleri azalır → yağda çözünen vitamin noksanlığı. Yağ asidi alımı azalır → kalori noksanlığı. Kolona geçen yağ artar → hacimli, yağlı, kötü kokulu dışkı (steatore). Bakteriyel lipazlar net su salgısını artırır → diyare.
+    olcut: ["Dört nedeni yazmak", "Vitamin ve kalori noksanlığını bağlamak", "Diyare mekanizması"]
+  - s: "Olgun şilomikronun kandaki sonunu apoC-II ve apoE üzerinden anlatın."
+    c: |
+      Şilomikron HDL'den apoC-II ve apoE alarak olgunlaşır. **ApoC-II**, kas ve yağ dokusu kapillerlerinin endotel yüzeyindeki lipoprotein lipazı etkinleştirir; TAG yağ asitleri ve gliserole ayrılır. Yağ asitleri yağ dokusunda depolanır, kasta oksitlenir; hemen alınmayanlar albümine bağlanır. Gliserol karaciğerde gliserol-3-fosfata çevrilir. Geride kalan şilomikron kalıntısını hepatositler **apoE** reseptörleriyle tanır, endositozla alıp sindirir.
+    olcut: ["ApoC-II ve LPL ilişkisi", "Yağ asidi ve gliserolün akıbeti", "ApoE ve karaciğer"]

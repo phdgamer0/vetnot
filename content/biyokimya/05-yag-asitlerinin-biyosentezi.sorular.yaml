@@ -1,0 +1,65 @@
+dy:
+  - { s: "De novo yağ asidi sentezi mitokondri matriksinde gerçekleşir.", c: false, a: "Sentez sitoplazmadadır; mitokondride asetil-KoA eklenerek zincir uzatılabilir." }
+  - { s: "Asetil-KoA karboksilazın prostetik grubu biotindir.", c: true, a: "Biotin CO₂'yi taşır ve asetil-KoA'ya aktarır." }
+  - { s: "Asetil-KoA'nın malonil-KoA'ya dönüşmesi geri dönüşlü bir tepkimedir.", c: false, a: "Tepkime geri dönüşsüzdür (irreversibl)." }
+  - { s: "Malonil-KoA, yağ asitlerinin mitokondriye girişini engeller.", c: true, a: "Karnitin açiltransferaz I'i inhibe eder; sentez ve yıkım aynı anda yürümez." }
+  - { s: "Kondenzasyonda ayrılan CO₂, asetil grubunun kendi karbonudur.", c: false, a: "Daha önce asetil-KoA'ya bikarbonattan eklenen CO₂'dir." }
+  - { s: "Sentezde oluşan 3-hidroksiaçil ara ürünü D yapısındadır.", c: true, a: "β-oksidasyondaki ara ürün ise L yapısındadır." }
+  - { s: "Palmitatın C-16 ve C-15 atomları malonil-KoA'dan gelir.", c: false, a: "Bu iki karbon asetil grubundan, ötekiler malonil-KoA'dan gelir." }
+  - { s: "Mitokondride zincir uzaması için ACP ve malonil-KoA gerekir.", c: false, a: "Mitokondride asetil-KoA kullanılır, ACP gerekmez." }
+  - { s: "Açlık yağ asidi sentezini azaltır.", c: true, a: "Glukagon artar, asetil-KoA karboksilaz baskılanır." }
+  - { s: "Memeliler oleattan linoleat sentezleyebilir.", c: false, a: "Bu basamak yalnız bitkilerde vardır; linoleat esansiyeldir." }
+bosluk:
+  - { s: "De novo sentezin ilk basamağında asetil-KoA ___ dönüşür.", c: ["malonil-KoA'ya|malonil-KoA|malonil KoA|malonil KoA'ya|malonil-CoA"], a: "Tepkimeyi asetil-KoA karboksilaz katalizler." }
+  - { s: "Yağ asidi sentezinde elektron vericisi ___ molekülüdür.", c: ["NADPH|NADPH + H+|NADPH+H+|NADPH + H⁺"], a: "Bir palmitat için 14 NADPH harcanır." }
+  - { s: "Asetil-KoA mitokondriden sitozole ___ biçiminde çıkar.", c: ["sitrat"], a: "Sitozolde ATP-sitrat liyaz onu yeniden asetil-KoA'ya ayırır." }
+  - { s: "Palmitoil grubunun oluşması için döngüye toplam ___ malonil-KoA girer.", c: ["7|yedi"], a: "2 + (7 × 2) = 16 karbon." }
+  - { s: "NADPH'nin birinci ve en önemli kaynağı ___ yoludur.", c: ["pentoz fosfat|pentoz-fosfat|heksoz monofosfat"], a: "İkinci kaynak malik enzimdir." }
+  - { s: "Kondenzasyonda asetil grubu ___ kalıntısının, malonil grubu ___ kolunun -SH grubunda bulunur.", c: ["sistein", "fosfopantetein|fosfopentatein"], a: "Sistein ketoaçil sentazda, fosfopantetein ACP'dedir." }
+  - { s: "Stearatın desatürasyonuyla ___ oluşur.", c: ["oleat|oleik asit"], a: "18:1(Δ⁹). Palmitattan ise palmitoleat oluşur." }
+  - { s: "Eikozanoidlerin ön maddesi olan 20 karbonlu, dört çift bağlı yağ asidi ___ adını alır.", c: ["araşidonat|araşidonik asit|eikozatetraenoat"], a: "Linoleattan yapılır." }
+  - { s: "Malatı piruvata çevirirken NADPH üreten enzim ___ olarak bilinir.", c: ["malik enzim"], a: "Tepkime oksidatif dekarboksilasyondur." }
+test:
+  - { s: "De novo yağ asidi sentezi için gerekli olmayan hangisidir?", o: ["HCO₃⁻", "Biotin", "FAD", "NADPH", "Mn²⁺"], c: 2, a: "FAD β-oksidasyonda elektron alıcısıdır." }
+  - { s: "Bir uzama turundaki doğru sıra hangisidir?", o: ["İndirgenme, kondenzasyon, dehidrasyon, indirgenme", "Kondenzasyon, dehidrasyon, indirgenme, indirgenme", "Dehidrasyon, indirgenme, kondenzasyon, indirgenme", "Kondenzasyon, indirgenme, dehidrasyon, indirgenme", "Kondenzasyon, indirgenme, indirgenme, dehidrasyon"], c: 3, a: "Keto → hidroksi → çift bağ → doymuş." }
+  - { s: "Bir molekül palmitat için harcanan NADPH ve ATP sırasıyla kaçtır?", o: ["7 ve 14", "8 ve 7", "14 ve 8", "14 ve 7", "16 ve 7"], c: 3, a: "Yedi turda ikişer NADPH, yedi malonil-KoA için birer ATP." }
+  - { s: "Asetil-KoA karboksilazı uyaran madde hangisidir?", o: ["Sitrat", "Palmitoil-KoA", "Glukagon", "AMP-bağımlı kinaz", "Epinefrin"], c: 0, a: "Diğerleri enzimi inhibe eder." }
+  - { s: "Palmitoil-KoA hangisini inhibe etmez?", o: ["Sitrat sentaz", "Trikarboksilat taşıyıcısı", "Asetil-KoA karboksilaz", "Glikoz-6-fosfat dehidrojenaz", "Malik enzim"], c: 4, a: "Palmitoil-KoA ilk dört hedefi inhibe eder; malik enzim bunlar arasında sayılmaz." }
+  - { s: "Sitrat liyaz çalışmazsa sentez neden durur?", o: ["NADPH hiç oluşmaz", "Sitozolde asetil-KoA serbestleşemez", "Tioesteraz etkinleşir", "Palmitat uzamaz", "Biotin bağlanamaz"], c: 1, a: "Sitrat sitozole çıksa bile asetil-KoA'ya ayrılamaz." }
+  - { s: "Yağ asidi sentaz kompleksinin palmitatı serbest bırakan etkinliği hangisidir?", o: ["Enoil redüktaz", "Ketoaçil sentaz", "Hidrataz", "Transaçilaz", "Tioesteraz"], c: 4, a: "Hidrolizle ACP'den ayırır." }
+  - { s: "Mikrozom ve mitokondrideki uzama arasındaki fark hangisidir?", o: ["Mikrozomda malonil-KoA, mitokondride asetil-KoA kullanılır", "Mikrozomda asetil-KoA, mitokondride malonil-KoA kullanılır", "Mitokondride NADPH ve ACP birlikte gerekir", "Mikrozomda zincir kısalır", "İkisinde de yalnız tiyolaz çalışır"], c: 0, a: "Mitokondride ACP gerekmez, kondenzasyonu tiyolaz yapar." }
+  - { s: "İnsülin/glukagon oranı düşen bir hayvanda beklenen nedir?", o: ["Sitrat liyaz etkinliği artar", "Malonil-KoA artar", "Asetil-KoA karboksilaz baskılanır", "Palmitat yapımı hızlanır", "Yağ asidi sentaz iki katına çıkar"], c: 2, a: "Glukagon enzimi fosforlayarak inaktif hâle getirir." }
+  - { s: "Linoleatın araşidonata çevrilmesinde doğru sıra hangisidir?", o: ["Uzama → Δ6 → Δ5", "Δ6-desatürasyon → uzama → Δ5-desatürasyon", "Δ5 → uzama → Δ6", "Δ9 → Δ12 → uzama", "Uzama → Δ5 → Δ6"], c: 1, a: "18:2 → 18:3 → 20:3 → 20:4." }
+  - { s: "Lökotrienler hangi enzim kolundan oluşur?", o: ["Siklooksijenaz", "Δ9-desatüraz", "Tioesteraz", "5-lipooksijenaz", "Malik enzim"], c: 3, a: "Siklooksijenaz kolu prostaglandin, prostasiklin ve tromboksan verir." }
+  - { s: "Yağ asidi sentaz için hangisi yanlıştır?", o: ["Homodimerdir", "ACP içerir", "Zinciri palmitata kadar uzatır", "Doymamış yağ asitlerini doğrudan yapar", "Tioesteraz etkinliği taşır"], c: 3, a: "Desatürasyon karaciğerde ayrı mikrozomal enzimlerle olur." }
+uzun:
+  - s: "Yağ asidi sentazda butiril-ACP oluşana kadar geçen basamakları enzim, ürün ve harcanan maddelerle yazın."
+    c: |
+      | Basamak | Enzim | Olay | Ürün |
+      |---|---|---|---|
+      | Başlama | Transaçilaz | Asetil sisteine, malonil fosfopanteteine bağlanır | Enzime bağlı gruplar |
+      | Kondenzasyon | 3-ketoaçil-ACP sentaz | CO₂ ayrılır | Asetoasetil-ACP |
+      | 1. indirgenme | 3-ketoaçil-ACP redüktaz | NADPH harcanır | D-3-hidroksibutiril-ACP |
+      | Dehidrasyon | 3-hidroksiaçil-ACP dehidrataz | H₂O ayrılır | trans-2-butenoil-ACP |
+      | 2. indirgenme | Enoil-ACP redüktaz | NADPH harcanır | Butiril-ACP |
+
+      Sonra butiril sisteine geçer, fosfopanteteine yeni malonil bağlanır.
+    olcut: ["Basamakların sırası", "Enzim adları", "2 NADPH ve CO₂ çıkışı", "Butirilin yer değiştirmesi"]
+  - s: "Asetil-KoA'nın sitozole taşınmasını ve bu mekiğin NADPH üretimiyle ilişkisini açıklayın."
+    c: |
+      Asetil-KoA zarı geçemez. Mitokondride oksaloasetatla sitrat olur (sitrat sentaz), sitrat sitozole çıkar. ATP-sitrat liyaz onu asetil-KoA ve oksaloasetata ayırır. Oksaloasetat NADH ile malata indirgenir; malik enzim malatı piruvat + CO₂'ye çevirirken **NADPH** üretir. Piruvat mitokondriye döner ve piruvat karboksilazla (ATP + CO₂) oksaloasetat olur. Mekik böylece hem asetil-KoA hem NADPH sağlar; ana NADPH kaynağı yine de pentoz fosfat yoludur.
+    olcut: ["Sitrat oluşumu ve çıkışı", "Sitrat liyaz", "Malik enzim ve NADPH", "Piruvatın dönüşü"]
+  - s: "Yağ asidi sentezinin son ürünü olan palmitoil-KoA'nın sentezi hangi noktalardan durdurduğunu ve hormonların etkisini anlatın."
+    c: |
+      **Palmitoil-KoA:** asetil-KoA karboksilazı, sitrat sentazı, trikarboksilat taşıyıcısını ve glikoz-6-fosfat dehidrojenazı inhibe eder. Böylece malonil-KoA, sitrat, sitratın sitozole çıkışı ve NADPH azalır.
+
+      **Hormonlar:** insülin sitrat liyazı ve piruvat dehidrojenaz kompleksini uyarır. Glukagon ve epinefrin asetil-KoA karboksilazı fosforlayarak baskılar. İnsülin/glukagon oranı yükselince sentez artar.
+    olcut: ["Dört hedef", "Her hedefin sonucu", "İnsülin ve glukagon etkisi"]
+  - s: "Linoleat neden esansiyeldir? Araşidonata dönüşümünü ve bu dönüşümün önemini yazın."
+    c: |
+      Memeliler oleata Δ¹² çift bağını ekleyemez; bu basamak bitkilere özgüdür. Linoleat başka yağ asitlerinin ön maddesi olduğundan diyetle alınması gerekir.
+
+      Linoleat 18:2 → (Δ6-desatüraz) → γ-linolenat 18:3 → (uzama) → eikozatrienoat 20:3 → (Δ5-desatüraz) → araşidonat 20:4.
+
+      Araşidonat eikozanoidlerin ön maddesidir: siklooksijenaz kolundan prostaglandin, prostasiklin ve tromboksan; 5-lipooksijenaz kolundan lökotrien oluşur.
+    olcut: ["Esansiyel olma nedeni", "Üç dönüşüm basamağı", "Eikozanoidlerle bağlantı"]

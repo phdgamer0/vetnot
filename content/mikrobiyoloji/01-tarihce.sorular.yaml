@@ -1,0 +1,74 @@
+dy:
+  - { s: "Miasma teorisine göre hastalıkların nedeni, canlı varlıkların temasla bulaşmasıdır.", c: false, a: "Bu, jerm teorisidir. Miasma teorisi kötü havayı, yani topraktan ve bataklıktan havaya karışan zehirli maddeleri suçlar." }
+  - { s: "Redi, canlının canlıdan geldiğine ilişkin deneysel kanıt sunan ilk kişidir.", c: true, a: "Açık, tıpalı ve bezle örtülü kavanozlardaki etlerle bunu gösterdi." }
+  - { s: "Pasteur'ün deneyinde şişenin boynu sağlam kaldığı hâlde sıvıda mikroorganizmalar üremiştir.", c: false, a: "Boyun sağlamken sıvı steril kalır; üreme ancak boyun kırıldıktan sonra olur." }
+  - { s: "Bakterileri ilk kez gören ve hareketlerini çizen kişi Leeuwenhoek'tur.", c: true, a: "1676'da gördü, bilimsel bir dergide yayımladı." }
+  - { s: "Besiyerini katılaştırmak için agarı kullanan kişi Richard Petri'dir.", c: false, a: "Agarı Walter Hesse kullandı. Petri, üremeye geniş alan sağlayan agar plağını kullandı." }
+  - { s: "Tyndall'a göre mikroorganizmaların sporlu formu termostabildir.", c: true, a: "Vejetatif form termolabil, sporlu form termostabildir." }
+  - { s: "Edward Jenner sığır çiçeği geçiren bir kişinin insan çiçeğine karşı bağışık olduğunu göstermiştir.", c: true, a: "Bu gözlem 1796'daki ilk aşının temelidir." }
+  - { s: "1886'da Pasteur'ün yanına gönderilen heyetin başkanı Hüseyin Remzi Bey'dir.", c: false, a: "Heyetin başkanı Dr. Aleksander Zoeros Paşa'dır." }
+  - { s: "Bakteriyoloji dersi veteriner mekteplerinde tıp mekteplerinden daha önce okutulmaya başlanmıştır.", c: false, a: "Tıp mekteplerinde 1891'de, veteriner mekteplerinde 1893'ten sonra başladı." }
+bosluk:
+  - { s: "Mikrobiyoloji sözcüğündeki \"mikros\" ___, \"bios\" ___ demektir.", c: ["küçük", "yaşam|hayat|canlı"], a: "Logos ise bilim anlamına gelir." }
+  - { s: "Canlıların çürüyen organik maddeden kendiliğinden oluştuğu görüşüne ___ denir.", c: ["spontan jenerasyon|spontan generasyon|birdenbire var olma|birdenbire varolma"], a: "Bu görüşü Pasteur çürüttü." }
+  - { s: "Lister ameliyatlarda ___ emdirilmiş sargılar kullanarak enfeksiyonu önlemiştir.", c: ["asit fenik|fenol|fenik asit"], a: "Asit fenik dezenfektan bir maddedir." }
+  - { s: "Koch, veremin teşhisinde yararlanılan ___ adlı biyolojik maddeyi hazırlamıştır.", c: ["tüberkülin"], a: "1882'de etkeni izole eden de Koch'tur." }
+  - { s: "Pasteur, ___ °C'de 30 dakika ısıtmanın hastalık yapan mikroorganizmaları öldürdüğünü göstermiştir.", c: ["62,8|62.8"], a: "Pastörizasyonun temeli budur." }
+  - { s: "Ehrlich'in konağa zarar vermeden patojeni yok eden ilaç düşüncesine ___ denir.", c: ["sihirli mermi|seçici toksisite"], a: "Ehrlich modern kemoterapinin babası sayılır." }
+  - { s: "Agar, kırmızı ___ elde edilir.", c: ["deniz yosunundan|deniz yosunu|yosundan"], a: "Besiyerini katılaştırmak için kullanılır." }
+  - { s: "İstanbul'daki laboratuvarın müdürlüğüne getirilen Fransız bilim insanı ___'dür.", c: ["Nicolle|Maurice Nicolle|M. Nicolle"], a: "Laboratuvar sonradan Bakteriyolojihane-i Osmani adını aldı." }
+  - { s: "Behring ve Kitasato, ___ toksinine karşı antikor elde ederek pasif immünizasyonu geliştirmiştir.", c: ["difteri"], a: "Toksini tavşana enjekte ettiler." }
+test:
+  - { s: "Aşağıdakilerden hangisi Hipokrat'ın katkılarından biridir?", o: ["Miasma teorisini çürütmek", "Hastalıkları akut, kronik, epidemik, endemik diye ayırmak", "İlk hastaneyi kurmak", "Bulaşmada jermlerin rolünü öne sürmek", "Basit büyüteçlerle alyuvarları ve bakterileri incelemek"], c: 1, a: "Hipokrat ayrıca hastalıkları vücudun yaşamsal sıvılarındaki bozukluğa bağladı." }
+  - { s: "Joblot'un saman suyuyla yaptığı deneyde açık kapta üreme olup kapalı kapta olmaması neyi gösterir?", o: ["Saman suyunun besleyici olmadığını", "Kaynatmanın mikropları öldürmediğini", "Mikropların kendiliğinden oluştuğunu", "Havada mikropların bulunduğunu", "Üreme için ışık gerektiğini"], c: 3, a: "İki kaptaki sıvı aynıdır; tek fark havayla temastır." }
+  - { s: "Bulaşıcı hastalıkların gözle görülmeyen kurtçuklardan ileri geldiğini ve temizliğin önemini vurgulayan bilgin kimdir?", o: ["Galen", "Kepler", "İbni Sina", "Fracastorius", "Plenciz"], c: 2, a: "İbni Sina (980-1038) ayrıca plörizi, verem, deri ve zührevi hastalıkları tanımladı." }
+  - { s: "Koch postulatlarının doğru sırası hangisidir?", o: ["İzolasyon, her hastada saptama, yeniden izolasyon, hastalık oluşturma", "Hastalık oluşturma, izolasyon, her hastada saptama, yeniden izolasyon", "Her hastada saptama, hastalık oluşturma, izolasyon, yeniden izolasyon", "İzolasyon, hastalık oluşturma, her hastada saptama, yeniden izolasyon", "Her hastada saptama, saf izolasyon, hastalık oluşturma, yeniden izolasyon"], c: 4, a: "Etken önce hastada bulunur, saf elde edilir, denekte aynı hastalığı yapar ve denekten yeniden izole edilir." }
+  - { s: "Aşağıdakilerden hangisi Robert Koch'un çalışmalarından biri değildir?", o: ["Tindalizasyonu bulmak", "Katı besiyerini geliştirmek", "Tüberkülini hazırlamak", "Kolera etkenini tanımlamak", "Şarbon etkenini göstermek"], c: 0, a: "Tindalizasyon Tyndall'ın yöntemidir." }
+  - { s: "Şarap ve biranın maya hücrelerince fermente edildiğini saptayan kimdir?", o: ["Lister", "Redi", "Pasteur", "Jenner", "Behring"], c: 2, a: "Pasteur fermentasyonu açıkladı ve pastörizasyonun temelini attı." }
+  - { s: "Penisilin hangi mikroorganizmadan elde edilmiştir?", o: ["Bacillus anthracis", "Penicillium notatum", "Vibrio cholerae", "Mycobacterium tuberculosis", "Pseudomonas aeruginosa"], c: 1, a: "Fleming penisilini bir küf mantarından elde etti; antimikrobiyal kemoterapi bununla başlar." }
+  - { s: "Bir mikroorganizmayı yalnızca ışık mikroskobuyla aradın ve göremedin; elektron mikroskobunda yaklaşık 80 nm'lik parçacıklar gördün. Bu en çok hangisini düşündürür?", o: ["Basil", "Protozoon", "Maya", "Virüs", "Kok"], c: 3, a: "20-300 nm aralığı virüslere uyar; bakteriler 0,5-5 µm'dir ve ışık mikroskobuyla görülür." }
+  - { s: "Chantemesse'in Türkiye'ye çağrılmasının nedeni nedir?", o: ["Kuduz aşısını tanıtmak", "Sığır vebası serumunu hazırlayıp hayvanlara uygulamak", "İstanbul'daki kolera olgularını araştırmak ve önlem almak", "Veteriner mektebini yönetmek", "Çiçek aşısını uygulamak"], c: 2, a: "1893'te kolera görülünce çağrıldı; laboratuvar kurulmasını ve Nicolle'ü o önerdi." }
+  - { s: "Barbon ve şarbon aşılarını, kuru serumu ve periton kanülünü yapan veteriner bakteriyoloji öncüsü kimdir?", o: ["Hüseyin Remzi", "Hüseyin Hüsnü", "Zoeros Paşa", "Maurice Nicolle", "Ahmet Refik Güran"], c: 4, a: "Bu çalışmaları Bakteriyolojihane-i Baytari'de yaptı." }
+  - { s: "Gram boyasının bulunması en çok hangi alanda ilerleme sağlamıştır?", o: ["Bakterilerin sınıflandırılmasında", "Aşı üretiminde", "Saf kültür elde etmede", "Sıvıların sterilizasyonunda", "Virüslerin mikroskopla görülmesinde"], c: 0, a: "Gram 1884'te bu boyayı buldu; bakteriler duvar yapısına göre ayrılabildi." }
+  - { s: "Tıbbi mikrobiyolojinin mantarları inceleyen alt dalı hangisidir?", o: ["Parazitoloji", "Viroloji", "İmmünoloji", "Mikoloji", "Bakteriyoloji"], c: 3, a: "Mikoloji mantar bilimidir." }
+uzun:
+  - s: "Spontan jenerasyon görüşünü tanımlayın. Redi, Joblot ve Pasteur deneylerini kurgu ve sonuçlarıyla açıklayıp bu görüşü nasıl çürüttüklerini tartışın."
+    c: |
+      **Tanım:** Spontan jenerasyon, canlıların sudan, çamurdan ve çürüyen organik maddeden kendiliğinden oluştuğunu savunur (buğday ve peynirden fare, kokuşan etten sinek).
+
+      **Redi:** Eti açık, tıpalı ve bezle örtülü üç kavanoza koydu. Kurtçuk yalnızca sineğin ulaşabildiği açık kavanozda görüldü.
+
+      **Joblot:** Samanı kaynattı, sıvıyı ikiye böldü. Kapalı kapta üreme olmadı, açık kapta oldu. Havada mikrop bulunduğunu gösterdi.
+
+      **Pasteur:** Uzun boyunlu şişelerde sıvı kültür ortamını ısıtarak sterilize etti, yavaşça soğuttu. Sıvı steril kaldı; boyun kırılınca üreme oldu.
+
+      **Sonuç:** Üç deneyde de ortam aynıdır, yalnızca dışarıdan giriş olanağı değişir. Giriş yoksa üreme yoktur; canlı, canlıdan gelir.
+    olcut: ["Spontan jenerasyon tanımı ve bir örnek", "Üç deneyin kurgusu", "Üç deneyin sonucu", "Ortak mantığın (dışarıdan bulaşma) kurulması"]
+  - s: "Koch postulatlarını sırasıyla yazın ve her birinin neden gerekli olduğunu birer cümleyle açıklayın."
+    c: |
+      1. **Etken her hastada saptanmalıdır.** Hastalığı özgül bir etken oluşturuyorsa hastaların hepsinde bulunması beklenir.
+      2. **Etken diğer organizmalardan ayırt edilip saf olarak izole edilebilmelidir.** Karışık kültürle hangi mikroorganizmanın sorumlu olduğu söylenemez.
+      3. **Saf kültür, sağlıklı denek hayvanında aynı hastalığı oluşturmalıdır.** Neden-sonuç ilişkisi böyle kanıtlanır.
+      4. **Etken denek hayvanından yeniden saf kültür hâlinde izole edilmelidir.** Hastalığı yapanın verilen mikroorganizma olduğu doğrulanır.
+    olcut: ["Dört koşulun eksiksiz yazılması", "Doğru sıra", "Her koşul için gerekçe"]
+  - s: "Türkiye'de mikrobiyolojinin kuruluşunu 1885'ten başlayarak olay, kişi ve kurumlarıyla anlatın."
+    c: |
+      - **1885:** Pasteur, Paris Tıp Akademisinde kuduzdan korunma bildirisini sundu.
+      - **1886:** Osmanlı Hükûmeti Zoeros Paşa başkanlığında veteriner hekim Hüseyin Hüsnü ve zooloji muallimi Dr. Hüseyin Remzi'yi Pasteur'ün yanına gönderdi.
+      - **1891:** Bakteriyoloji dersi tıp mekteplerinde, **1893'ten sonra** veteriner mekteplerinde okutulmaya başladı.
+      - **1893:** İstanbul'da kolera çıkınca Chantemesse getirildi; laboratuvar kurulmasını ve Nicolle'ü önerdi. Nicolle Gülhane'de çalışmaya başladı, laboratuvar Bakteriyolojihane-i Osmani adını aldı.
+      - **Nicolle** 8 yılda sığır vebası, keçi ciğer ağrısı, şark çıbanı ve başka konularda çalıştı.
+      - **Ahmet Refik Güran** iki bakteriyolojihanede aşı, serum ve alet geliştirdi.
+      - Diğer kurumlar: Baytar Mektebi Âlisi, askerî ve sivil baytar mektepleri, Pendik Bakteriyolojihanesi.
+    olcut: ["1886 heyeti ve üyeleri", "Chantemesse ve Nicolle'ün rolü", "Bakteriyolojihane-i Osmani", "Veteriner kurumlarından en az ikisi"]
+  - s: "Pasteur, Jenner, Ehrlich ve Behring ile Kitasato'nun hastalıklardan korunma ve tedaviye katkılarını karşılaştırın."
+    c: |
+      | Kişi | Katkı | Temel fikir |
+      |---|---|---|
+      | Jenner | 1796 çiçek aşısı | Sığır çiçeği geçiren kişi insan çiçeğine bağışıktır |
+      | Pasteur | Tavuk kolerası, şarbon, kuduz aşıları | Aşı ilkesini başka hastalıklara taşımak |
+      | Behring ve Kitasato | Pasif immünizasyon | Toksine karşı başka konakta oluşturulan antikorları kullanmak |
+      | Ehrlich | Bağışıklık teorisi, sihirli mermi | Bağışıklıktan antikorlar sorumludur; ilaç patojeni yok ederken konağa zarar vermemelidir |
+
+      Jenner ve Pasteur kişinin kendi bağışıklığını aşıyla uyarır, Behring ve Kitasato hazır antikor kullanır, Ehrlich ise kimyasal tedavinin (kemoterapi) düşünsel temelini atar.
+    olcut: ["Her kişinin katkısı", "Aşı ile pasif immünizasyon ayrımı", "Seçici toksisite kavramı"]

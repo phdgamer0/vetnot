@@ -1,0 +1,69 @@
+dy:
+  - { s: "Alveol havasında PO₂ atmosfer havasındakinden düşük, PCO₂ ise yüksektir.", c: true, a: "PO₂ 159'dan 104'e iner, PCO₂ 0,3'ten 40 mmHg'ya çıkar." }
+  - { s: "Oksijenin büyük bölümü plazmada çözünmüş hâlde taşınır.", c: false, a: "%98'i hemoglobine bağlı, %2'si çözünmüştür." }
+  - { s: "pH'nın düşmesi oksijen-hemoglobin eğrisini sağa kaydırır.", c: true, a: "Bohr etkisidir. Hemoglobin oksijeni daha kolay bırakır." }
+  - { s: "Karbonik anhidraz plazmada bol bulunduğu için CO₂ asıl plazmada bikarbonata çevrilir.", c: false, a: "Enzim plazmada yoktur, dönüşümün çoğu eritrositte olur." }
+  - { s: "Venöz kanda hemoglobin tümüyle oksijensizdir.", c: false, a: "PO₂ 40 mmHg iken doygunluk hâlâ %75'tir." }
+  - { s: "Pnömotaksik merkez inspirasyonu baskılar.", c: true, a: "İnspirasyon hacmini ve solunum sıklığını düzenler." }
+  - { s: "Kuşlarda gaz değişimi hava keselerinde gerçekleşir.", c: false, a: "Hava keselerinin damarlaşması çok zayıftır. Gaz değişimi parabronşlardadır." }
+  - { s: "Suyun sıcaklığı arttıkça içinde çözünen oksijen miktarı azalır.", c: true, a: "10 °C'de 7,7 mL/L olan değer 40 °C'de 4,7 mL/L'ye iner." }
+  - { s: "Akut anokside hücre işlevlerinin kaybolması geri dönüşümsüz evreye girer.", c: false, a: "İşlev kaybı hâlâ geri dönüşümlüdür. Hücre hasarı ve ölümü geri dönüşümsüzdür." }
+bosluk:
+  - { s: "pH düşmesi ve CO₂ artışıyla eğrinin sağa kaymasına ___ etkisi denir.", c: ["Bohr"], a: "Isı ve 2,3-BPG artışı da eğriyi aynı yöne kaydırır." }
+  - { s: "CO₂'nin yaklaşık yüzde ___ kadarı bikarbonat olarak taşınır.", c: ["90|doksan"], a: "Kalan %5 çözünmüş, %5 karbaminohemoglobindir." }
+  - { s: "Dokuda HCO₃⁻ eritrositten çıkarken yerine ___ iyonu girer.", c: ["Cl⁻|Cl|Cl-|klor|klorür"], a: "Akciğerde bu değişim tersine döner." }
+  - { s: "1 g hemoglobin en çok ___ mL oksijen taşır.", c: ["1,34|1.34"], a: "Tersinden bakılırsa 1 mL O₂ için 0,75 g Hb gerekir." }
+  - { s: "Siyanozun görülmesi için 100 mL kılcal kanda ___ gramdan fazla redükte hemoglobin bulunmalıdır.", c: ["5|beş"], a: "Normalde ortalama yaklaşık 2,5 gramdır." }
+  - { s: "DRG'nin uyarıları diyaframa ___ sinirle ulaşır.", c: ["frenik|n. phrenicus|phrenicus"], a: "DRG'ye bilgi ise vagus ve glossofaringeal sinirlerle gelir." }
+  - { s: "Akciğer gerilim refleksinin diğer adı ___ refleksidir.", c: ["Hering-Breuer|Hering Breuer"], a: "Akciğer gerilince inspirasyon baskılanır." }
+  - { s: "Kuşlarda gaz değişiminin yapıldığı tersiyer bronşlara ___ denir.", c: ["parabronş|parabronşlar"], a: "Kuş akciğerinde alveol yoktur." }
+  - { s: "Kuşlarda toplam ___ hava kesesi vardır.", c: ["9|dokuz"], a: "2 servikal, 1 klaviküler, 2 kraniyal torasik, 2 kaudal torasik, 2 abdominal." }
+test:
+  - { s: "PO₂ 100 mmHg'dan 80 mmHg'ya düştüğünde doygunluğun çok az değişmesinin nedeni nedir?", o: ["Plazmadaki oksijenin artması", "Eğrinin yüksek PO₂ bölgesinde yatay olması", "Karbonik anhidrazın durması", "Hemoglobin miktarının artması", "Venöz kanın arter kanına karışması"], c: 1, a: "S biçimli eğrinin üst bölümü düzdür, bu yüzden akciğerde yükleme güvendedir." }
+  - { s: "Aşağıdakilerden hangisi hemoglobinin oksijeni dokuya daha kolay bırakmasını sağlar?", o: ["Isının düşmesi", "pH'nın 7,6'ya çıkması", "PCO₂'nin 20 mmHg'ya inmesi", "2,3-BPG'nin artması", "2,3-BPG'nin azalması"], c: 3, a: "2,3-BPG artışı eğriyi sağa kaydırır. Diğerleri sola kaydırır." }
+  - { s: "150 g/L hemoglobin içeren kanın hemoglobine bağlı taşıyabileceği oksijen yaklaşık kaçtır?", o: ["3,7 mL/L", "26 mL/L", "112 mL/L", "200 mL/L", "300 mL/L"], c: 3, a: "150 × 1,34 yaklaşık 200 mL/L eder." }
+  - { s: "Dokuda eritrositte oluşan H⁺ iyonlarına ne olur?", o: ["Hemoglobin tarafından tamponlanır", "Alveole verilir", "Klorla birlikte plazmaya çıkar", "Karbonik anhidrazı durdurur", "Oksijenle birleşip su olur"], c: 0, a: "Oksijenini bırakan hemoglobin H⁺ bağlar." }
+  - { s: "Sağlıklı bir hayvanda kılcal kandaki ortalama redükte hemoglobin (0,75 + 4,5) / 2 g/100 mL ise hangi yorum doğrudur?", o: ["Siyanoz eşiği aşılmıştır", "Eşiğin yaklaşık yarısındadır, siyanoz görülmez", "Kan tümüyle oksijensizdir", "Hemoglobin eksikliği vardır", "Venöz kan arter kanından daha doymuştur"], c: 1, a: "Sonuç yaklaşık 2,5 g'dır, siyanoz için 5 g'dan fazlası gerekir." }
+  - { s: "Pnömotaksik merkezin yeri hangisidir?", o: ["Dorsal medulla", "Ventral medulla", "Kaudal pons", "Ponsun rostral bölümü", "Glomus karotikum"], c: 3, a: "Kaudal ponsta apnöstik merkez, medullada DRG ve VRG bulunur." }
+  - { s: "Apnöstik merkez üzerindeki baskı tümüyle kalkarsa ne beklenir?", o: ["Yalnızca ekspirasyon olması", "Solunumun hiç başlamaması", "CO₂ üretiminin durması", "Akciğerin sönmesi", "İnspirasyonun uzayıp sürmesi"], c: 4, a: "Apnöstik merkez inspirasyonu sürekli uyarır. Onu pnömotaksik merkez ve gerilme reseptörleri frenler." }
+  - { s: "Dinlenen bir hayvanda solunumu en güçlü uyaran değişim hangisidir?", o: ["PaCO₂'nin 40'tan 60 mmHg'ya çıkması", "PaO₂'nin 90'dan 70 mmHg'ya inmesi", "pH'nın 7,40'tan 7,35'e inmesi", "Hemoglobinin artması", "2,3-BPG'nin azalması"], c: 0, a: "CO₂ yanıtı çok diktir. PaO₂ yaklaşık 50'nin altına inmedikçe solunum belirgin artmaz." }
+  - { s: "PaCO₂ 80 mmHg'ya yaklaştığında dakika solunum hacminin azalması nasıl adlandırılır?", o: ["Bohr etkisi", "Hering-Breuer refleksi", "CO₂ narkozu", "Hipoksik vazokonstriksiyon", "Deflasyon refleksi"], c: 2, a: "Aşırı CO₂ solunum merkezini baskılamaya başlar." }
+  - { s: "Kuşta birinci ekspirasyonda hava nereye geçer?", o: ["Trakeadan dışarı", "Ön hava keselerine", "Arka hava keselerine", "Akciğere", "Kemiklere"], c: 3, a: "Hava 1. inspirasyonda arka keselere, 1. ekspirasyonda akciğere geçer." }
+  - { s: "Solungaçta kanın PO₂'sinin suyun çıkıştaki PO₂'sinden yüksek olabilmesi hangi düzenle sağlanır?", o: ["Hava keseleri", "Ters akım", "Klor değişimi", "Hipoksik vazokonstriksiyon", "Tidal akım"], c: 1, a: "Su ile kan ters yönde akar: suyun çıkışı 80,3, kanın çıkışı 99,8 mmHg'dır." }
+  - { s: "Dalıcı memelilerin uyumlarından biri aşağıdakilerden hangisi değildir?", o: ["Daha fazla miyoglobin", "Daha fazla hemoglobin", "Dalmadan önce derin inspirasyonla akciğeri doldurma", "İkincil organlarda O₂ tüketimini azaltma", "Bazı türlerde anaerobik metabolizma"], c: 2, a: "Dalıcı memeliler inspirasyonu keser, ekspirasyonla akciğerlerini boşaltır." }
+uzun:
+  - s: "Karbondioksitin dokudan akciğere taşınmasını, eritrositte gerçekleşen olaylarla açıkla."
+    c: |
+      **Dokuda:** CO₂ eritrosite girer. %5'i çözünmüş kalır, %5'i karbaminohemoglobin olur, %90'ı karbonik anhidraz etkisiyle HCO₃⁻ ve H⁺'ye çevrilir. H⁺'yi hemoglobin tamponlar. HCO₃⁻ plazmaya çıkar, Cl⁻ içeri girer. Plazmada enzim olmadığı için orada dönüşüm yavaştır.
+
+      **Akciğerde:** O₂ hemoglobine bağlanınca H⁺ serbest kalır. HCO₃⁻ eritrosite girer, Cl⁻ çıkar. H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O. CO₂ alveole geçer, karbaminohemoglobin de CO₂'sini bırakır.
+    olcut: ["Üç taşınma biçimi ve payları doğru", "Karbonik anhidraz ve klor değişimi yazılmış", "Akciğerdeki ters yön açıklanmış"]
+  - s: "Oksijen-hemoglobin eğrisinin S biçiminde olmasının fizyolojik yararını ve eğriyi kaydıran etkenleri anlat."
+    c: |
+      Yüksek PO₂'de eğri yataydır. PO₂ 100'den 80'e inse bile doygunluk az değişir, akciğerde yükleme korunur. Düşük PO₂'de eğri diktir, dokuda küçük bir düşüş bol oksijen bıraktırır. Arterde 100 mmHg'da %98, venöz kanda 40 mmHg'da %75 doygunluk vardır.
+
+      Sağa kayma: pH düşmesi, CO₂ artışı (Bohr), ısı artışı, 2,3-BPG artışı. Bu durumda hemoglobin oksijeni kolay bırakır. Çalışan dokuda bu koşullar bir arada bulunur. Tersi durumlar eğriyi sola kaydırır.
+    olcut: ["Yatay ve dik bölgelerin yararı", "%98 ve %75 değerleri", "Dört kaydırıcı etken", "Çalışan dokuyla bağ"]
+  - s: "Siyanozun ortaya çıkma koşulunu hesapla ve göster. Hemoglobini çok azalmış bir hayvanda siyanozun neden güç görüleceğini tartış."
+    c: |
+      100 mL kan tam doygunken 20 mL O₂ taşır. Arter kanı 19 mL taşır, 1 mL açık vardır: 0,75 g redükte Hb. Venöz kan 14 mL taşır, 6 mL açık vardır: 6 × 0,75 = 4,5 g. Kılcal ortalaması (0,75 + 4,5) / 2 yaklaşık 2,5 g'dır. Siyanoz için 5 g'dan fazlası gerekir.
+
+      Hemoglobini çok azalmış hayvanda toplam hemoglobin az olduğundan bunun büyük bölümü oksijensiz kalsa bile 5 g'lık eşiğe ulaşmak zordur. Yani hipoksi olduğu hâlde siyanoz görülmeyebilir.
+    olcut: ["0,75 ve 4,5 g hesapları doğru", "5 g eşiği verilmiş", "Toplam hemoglobinle ilişki kurulmuş"]
+  - s: "Solunumun ritmini oluşturan merkezleri ve aralarındaki geri bildirimi açıkla."
+    c: |
+      - **DRG** (dorsal medulla): inspirasyon. Frenik sinirle diyaframı çalıştırır.
+      - **VRG** (ventral medulla): esas olarak ekspirasyon.
+      - **Apnöstik merkez** (kaudal pons): inspirasyonu sürekli uyarır.
+      - **Pnömotaksik merkez** (rostral pons): inspirasyonu durdurur.
+
+      CO₂ apnöstik merkezi, o da DRG'yi uyarır. DRG hem kasları hem pnömotaksik merkezi çalıştırır. Pnömotaksik merkez ve akciğer gerilme reseptörleri apnöstik merkezi baskılar, inspirasyon biter. Çevresel bilgi DRG'ye vagus ve glossofaringeal sinirlerle gelir.
+    olcut: ["Dört merkez yeri ve göreviyle doğru", "Baskılayan iki yol yazılmış", "CO₂'nin rolü belirtilmiş"]
+  - s: "Kuş ve balık solunumunu memeliyle karşılaştır. Hava veya suyun akış yönü bu canlılara ne kazandırır?"
+    c: |
+      **Memeli:** Hava alveole girer ve aynı yoldan çıkar.
+
+      **Kuş:** Alveol yoktur, gaz değişimi parabronştadır. Hava arka keselere, akciğere, ön keselere ve dışarıya iki döngüde geçer. Akış tek yönlüdür, akciğer hem inspirasyonda hem ekspirasyonda taze hava alır.
+
+      **Balık:** Suda oksijen azdır (10 °C'de 7,7 mL/L, havada 210 mL/L). Ağız ve operkulum pompası suyu solungaçtan geçirir. Su ile kan ters yönde akar, kan 99,8 mmHg PO₂'ye ulaşır. Suyun çıkışı 80,3 mmHg'dır. Ventilasyon/perfüzyon oranı 10'dur, insanda 0,8'dir.
+    olcut: ["Kuşta iki döngü ve tek yönlü akış doğru", "Balıkta ters akım ve değerler yazılmış", "Kazanç yorumlanmış"]

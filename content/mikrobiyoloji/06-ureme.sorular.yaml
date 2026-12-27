@@ -1,0 +1,65 @@
+dy:
+  - { s: "Bakteri bölünürken replike olan DNA iki kardeş hücreye rasgele dağılır.", c: false, a: "DNA eşit paylaşılır; rasgele ayrılan sitoplazmadır." }
+  - { s: "Latent dönemde bakterilerin metabolizması durmuştur.", c: false, a: "Üreme gözlenmez ama metabolizma artmıştır; enzimler ve gerekli maddeler sentezlenir." }
+  - { s: "Bakteriler logaritmik dönemde fiziksel ve kimyasal etkenlere çok duyarlıdır.", c: true, a: "Bu dönemde fizyolojik olarak da çok aktiftirler." }
+  - { s: "Durma döneminde hiçbir bakteri bölünmez.", c: false, a: "Bir kısmı bölünmeyi sürdürür; toplam sayı bir süre değişmez." }
+  - { s: "Aynı bakterinin jenerasyon süresi besiyerine göre değişebilir.", c: true, a: "Streptococcus lactis sütte 26, laktozlu buyyonda 48 dakikada ikiye katlanır." }
+  - { s: "Kemostat kapalı bir kültür sistemidir.", c: false, a: "Açık sistemdir; besin sürekli eklenir, atık sürekli uzaklaştırılır." }
+  - { s: "Petri kutusu etüvde ters çevrilerek tutulur.", c: true, a: "Koloninin altındaki bakterilerin basınçtan etkilenmemesi için." }
+  - { s: "Elektronik sayıcılar canlı ve ölü hücreleri birbirinden ayırır.", c: false, a: "Ayıramaz; prokaryotlar için de uygun değildir." }
+  - { s: "Plak yönteminde hücreler küme hâlindeyse sayım yanlış çıkabilir.", c: true, a: "Bir küme tek koloni oluşturur." }
+bosluk:
+  - { s: "Fts proteinlerinin oluşturduğu hücre bölünme aygıtına ___ denir.", c: ["divizom"], a: "Yeni membran ve peptidoglikanı sentezlediği düşünülür." }
+  - { s: "Bakteri sayısının 1, 2, 4, 8 biçimindeki artışı ___ ifadesiyle gösterilir.", c: ["2n|2^n|2ⁿ|2 üzeri n"], a: "n, bölünme sayısıdır." }
+  - { s: "Üreme eğrisinin dört dönemi sırasıyla ___, logaritmik, ___ ve ölme dönemidir.", c: ["latent", "durma"], a: "Eğri canlı hücre sayısının logaritmasını gösterir." }
+  - { s: "Durma dönemi uzadığında ortaya çıkan biçim bozukluklarına ___ formları denir.", c: ["involüsyon|involusyon"], a: "Aynı dönemde R formları da artar." }
+  - { s: "10³ bakteriden 10⁹ bakteriye ulaşan bir kültürde jenerasyon sayısı ___'dir (log 2 = 0,3).", c: ["20"], a: "(9 - 3) / 0,3 = 20." }
+  - { s: "Bakterileri sürekli log fazında tutan devamlı kültür düzeneğine ___ denir.", c: ["kemostat"], a: "Besin eklenir, atık uzaklaştırılır." }
+  - { s: "Senkron kültür için bakteriler ___ °C'de 15-20 dakika tutulup birden ___ °C'ye alınır.", c: ["15", "37"], a: "Böylece hücreler aynı anda bölünür." }
+  - { s: "Canlı sayımında sonuç \"koloni oluşturan birim\" olarak verilir; kısaltması ___'dur.", c: ["cfu|kob"], a: "İngilizce colony forming unit." }
+  - { s: "Metabolik aktivite ölçümünde kullanılan ___ mavisi indirgendiğinde renksizleşir.", c: ["metilen"], a: "İndirgenme hızı bakterilerin etkinliğini gösterir." }
+test:
+  - { s: "Bölünme olaylarının doğru sırası hangisidir?", o: ["Septum oluşumu, kromozomların uzaklaşması, replikasyon, ayrılma", "Replikasyon, kromozomların uzaklaşması, Fts halkası ve septum, ayrılma", "Fts halkası, septum, replikasyon, ayrılma", "Kromozomların uzaklaşması, replikasyon, septum, Fts halkası", "Replikasyon, septum, kromozomların uzaklaşması, Fts halkası"], c: 1, a: "Önce genetik materyal kopyalanıp ayrılır, sonra ortada halka kurulur ve septum tamamlanır." }
+  - { s: "Bir kültürde antibakteriyel etkenin en çok işe yarayacağı dönem hangisidir?", o: ["Latent", "Logaritmik", "Durma", "Ölme", "Hepsinde aynı"], c: 1, a: "Bakteriler logaritmik dönemde fiziksel ve kimyasal etkenlere çok duyarlıdır." }
+  - { s: "Üremeyi durma dönemine sokan nedenlerden biri değildir:", o: ["Besinin azalması", "Toksik madde birikimi", "Ozmotik basıncın değişmesi", "Yüzey geriliminin değişmesi", "Taze besiyeri eklenmesi"], c: 4, a: "Taze besiyeri kemostatta log fazını sürdürür." }
+  - { s: "Bir kültür 10² bakteriden 10⁵ bakteriye 300 dakikada ulaşıyor. log 2 = 0,3 alınırsa jenerasyon süresi kaç dakikadır?", o: ["10", "20", "30", "60", "100"], c: 2, a: "N = (5 - 2) / 0,3 = 10; G = 300 / 10 = 30 dakika." }
+  - { s: "Jenerasyon süresi 25 dakika olan bir bakteriden 100 hücreyle başlanırsa 100 dakika sonra kaç hücre olur? (Üreme logaritmik)", o: ["400", "800", "1.000", "1.600", "3.200"], c: 3, a: "100 / 25 = 4 jenerasyon; 100 × 2⁴ = 1.600." }
+  - { s: "Tabloya göre jenerasyon süresi en uzun olan hangisidir?", o: ["Escherichia coli", "Mycobacterium tuberculosis", "Staphylococcus aureus", "Lactobacillus acidophilus", "Treponema pallidum"], c: 4, a: "T. pallidum tavşan testisinde 1.980 dakikada ikiye katlanır; M. tuberculosis 792-932 dakikadır." }
+  - { s: "Gözle görülür kolonisi 15-20 günde oluşan bakteri hangisidir?", o: ["Mycobacterium tuberculosis", "Brucella abortus", "Salmonella Enteritidis", "Escherichia coli", "Staphylococcus aureus"], c: 0, a: "B. abortus 4-5 gün, S. Enteritidis 48 saat, son ikisi 24 saattir." }
+  - { s: "Etüve su dolu bir kap konmasının nedeni nedir?", o: ["Sıcaklığı düşürmek", "Etüvdeki oksijen oranını azaltmak", "Besiyerinin su kaybını azaltmak", "pH'ı ayarlamak", "Koloniyi basınçtan korumak"], c: 2, a: "İnkübasyon ısısı su kaybına yol açar. Basınçtan korunma ise petrinin ters çevrilmesiyle sağlanır." }
+  - { s: "Yüzme havuzu suyunda az sayıdaki canlı bakteriyi saymak için en uygun yöntem hangisidir?", o: ["Kuru ağırlık", "Elektronik sayıcı", "Türbidometri", "Membran filtrasyon", "Klorofil ölçümü"], c: 3, a: "Büyük hacim süzülerek bakteriler filtrede yoğunlaştırılır ve koloni sayılır." }
+  - { s: "Spektrofotometrede kültür yoğunlaştıkça dedektöre ulaşan ışık nasıl değişir?", o: ["Azalır", "Artar", "Değişmez", "Önce artar sonra sabitlenir", "Yalnız ölü hücrelerde artar"], c: 0, a: "Bulanıklık artar, ışık saçılır, dedektöre az ışık ulaşır." }
+  - { s: "Belirli bir hücre bileşenini ölçerek bakteri sayısını tahmin etmenin ön koşulu nedir?", o: ["Bakterinin hareketli olması", "Bileşenin yalnızca ölü hücrelerde bulunması", "Kültürün katı olması", "Bileşen miktarının her hücrede sabit olması", "Bakterinin pigment üretmesi"], c: 3, a: "Miktar hücreden hücreye değişirse toplam değer sayıyı yansıtmaz." }
+  - { s: "Doğru eşleştirme hangisidir?", o: ["S tipi: pürüzlü", "R tipi: sümüksü", "M tipi: düzgün", "R tipi: pürüzlü", "S tipi: mukoid"], c: 3, a: "S (smooth) düzgün, R (rough) pürüzlü, M mukoid kolonidir." }
+uzun:
+  - s: "Bakteri üreme eğrisini çizerek ya da anlatarak dört dönemi açıklayın; her dönemde hücrelerin durumunu belirtin."
+    c: |
+      1. **Latent:** Sayı artmaz. Metabolizma artmıştır, enzim ve gerekli maddeler yapılır. Bakteri ortama uyum sağlar; süre koşullara bağlıdır.
+      2. **Logaritmik:** Bakteriler türlerine özgü jenerasyon süresinde bölünür, eğri dik yükselir. Hücreler çok aktif ve etkenlere çok duyarlıdır.
+      3. **Durma:** Besin azalır, artık ve toksik madde birikir, ozmotik basınç ve yüzey gerilimi değişir. Sayı bir süre sabit kalır. Uzarsa involüsyon formları, R formları, boyanma ve pigment değişiklikleri görülür.
+      4. **Ölme:** Canlı sayısı logaritmik olarak azalır; bütün bakteriler ölmeyebilir.
+    olcut: ["Dört dönem ve sırası", "Latent dönemde metabolizmanın artması", "Durma döneminin nedenleri", "Logaritmik ölüm"]
+  - s: "Bir bakteri kültürü 10⁴ hücreden 10¹⁰ hücreye 600 dakikada ulaşıyor. Jenerasyon sayısını ve süresini hesaplayın (log 2 = 0,3), sonucu yorumlayın."
+    c: |
+      **N = (log B - log A) / log 2** = (10 - 4) / 0,3 = **20 jenerasyon**
+
+      **G = T / N** = 600 / 20 = **30 dakika**
+
+      **Yorum:** Popülasyon 30 dakikada bir ikiye katlanır. Değer *S. aureus*'un kalp infüzyon buyyonundaki süresine (27-30 dakika) yakındır. Hesap, kültürün bütün süre boyunca logaritmik dönemde olduğunu varsayar.
+    olcut: ["Formülün doğru yazılması", "N = 20", "G = 30 dakika", "Yorum"]
+  - s: "Canlı hücre sayısını veren yöntemleri açıklayın ve elektronik sayıcı ile karşılaştırın."
+    c: |
+      **Plak yöntemi:** Örnek sulandırılır, katı besiyerine ekilir, koloniler sayılır, sonuç cfu olarak hesaplanır. Basit ve duyarlıdır; gıda, su ve toprakta kullanılır. Kümeler hataya yol açar.
+
+      **Membran filtrasyon:** Bilinen hacim filtreden süzülür, filtre besiyerine konup inkübe edilir, koloniler sayılır. Seyrek örneği yoğunlaştırır.
+
+      **Filtrede fluoresan sayım:** Bazı boyalar canlı ve ölü hücreleri ayırır.
+
+      **Elektronik sayıcı:** Hızlı ve kolaydır ama canlıyı ölüden ayırmaz; büyük mikroorganizma ve kan hücresi için uygundur, prokaryotlara uygun değildir.
+    olcut: ["Plak yöntemi basamakları", "Membran filtrasyonun yararı", "Elektronik sayıcının sınırı"]
+  - s: "Katı besiyerinde üremenin sıvı besiyerine göre neden daha kısıtlı olduğunu ve laboratuvarda alınan önlemleri açıklayın."
+    c: |
+      **Nedenler:** Besin ancak difüzyonla ulaşır. Metabolik artıklar ve toksik maddeler uzaklaştırılamaz. Komşu koloniler beslenme alanını daraltır; yoğun üreme olan yerde koloniler küçük kalır. İnkübasyon ısısı su kaybına yol açar.
+
+      **Önlemler:** Petri kutusu ters çevrilir, böylece koloninin altındaki bakteriler basınçtan etkilenmez. Etüve bir kap su konur, su kaybı azalır.
+    olcut: ["En az üç neden", "Petrinin ters çevrilmesi ve nedeni", "Etüve su konması ve nedeni"]

@@ -1,0 +1,80 @@
+dy:
+  - { s: "Teikoik asit yalnızca gram negatif bakterilerin duvarında bulunur.", c: false, a: "Teikoik asit gram pozitiflere özgüdür, gram negatiflerde bulunmaz." }
+  - { s: "Peptidoglikanın glikan iskeleti bütün bakterilerde aynıdır, çapraz bağlar türden türe değişir.", c: true, a: "İskelet NAMA ve NAGA'dan kurulur; değişen, peptitler arasındaki bağlardır." }
+  - { s: "LPS'nin endotoksin etkisinden O polisakkariti sorumludur.", c: false, a: "Endotoksin etkisi lipid A'ya aittir. O polisakkariti antijenik özelliği verir." }
+  - { s: "Vankomisin, peptidoglikan öncülünün D-alanin-D-alanin ucuna bağlanır.", c: true, a: "Glikopeptit antibiyotiktir; teikoplanin de aynı uca bağlanır." }
+  - { s: "L-formu bakteriler penisiline duyarlıdır.", c: false, a: "Hücre duvarları olmadığı için penisiline dirençlidirler." }
+  - { s: "Periplazmik aralık gram pozitif bakterilerde de belirgindir.", c: false, a: "Yalnızca gram negatiflerde bulunur." }
+  - { s: "Gram boyama sonunda gram negatif bakteriler kırmızı görünür.", c: true, a: "Alkol basamağından sonra uygulanan sulu fuksinle boyanırlar." }
+  - { s: "Mycoplasma uygun koşullara dönünce hücre duvarını yeniden yapar.", c: false, a: "Bu özellik L-formlarına aittir; Mycoplasma hiçbir zaman duvar yapamaz." }
+  - { s: "Beta-laktamlar transpeptidaza geri dönüşsüz bağlanır.", c: true, a: "Moleküler benzerlikle enzimin aktif bölgesine oturur ve sentezin son aşamasını durdururlar." }
+bosluk:
+  - { s: "NAMA ile NAGA arasındaki ___ glikozit bağı ___ enziminin hedefidir.", c: ["beta 1-4|β 1-4|beta-1,4|beta 1,4|β-1,4", "lizozim|muramidaz"], a: "Lizozimin öbür adı muramidazdır." }
+  - { s: "Tetrapeptidin üçüncü sırasında gram pozitiflerde ___, gram negatiflerde ___ bulunur.", c: ["lizin|L-lizin", "DAP|diaminopimelik asit"], a: "Öbür üç amino asit iki grupta da aynıdır." }
+  - { s: "Penisilin bağlayan proteinlerin kısaltması ___'dir.", c: ["PBP"], a: "Transpeptidaz, endopeptidaz ve karboksipeptidaz bu gruptadır." }
+  - { s: "Dış membrandaki ___ şeker, amino asit ve antibiyotiklerin girişine izin verir.", c: ["porinler|porin"], a: "Geçiş pasiftir." }
+  - { s: "LPS'nin türe özgü bölümüne ___ antijeni ya da ___ antijen denir.", c: ["O", "somatik"], a: "Laboratuvar tanısında sık kullanılır." }
+  - { s: "Duvarını yitiren gram pozitif bakteriye ___, gram negatif bakteriye ___ denir.", c: ["protoplast", "sferoplast"], a: "Sferoplastta dış membran kalıntısı bulunur." }
+  - { s: "Gram boyamada renk giderme basamağında %___ alkol kullanılır.", c: ["95"], a: "Ardından sulu fuksinle 1 dakika boyanır." }
+  - { s: "Aside dirençli bakterilerin duvarında ___ asit bulunur.", c: ["mikolik"], a: "Mycobacterium, Nocardia ve Corynebacterium cinslerinde görülür." }
+  - { s: "Gram negatiflerde beta-laktamaz ___ aralıkta yoğunlaşır.", c: ["periplazmik"], a: "Bu yüzden doz artırmak enzimi tüketemez." }
+test:
+  - { s: "Aşağıdakilerden hangisi hücre duvarının görevlerinden biri değildir?", o: ["Bakteriye şekil vermek", "Basınç değişikliğinden korumak", "Gram boyanmayı belirlemek", "Solunum zincirini taşımak", "Düşük ozmotik ortamda korumak"], c: 3, a: "Solunum zinciri sitoplazmik membrandadır." }
+  - { s: "Gram pozitif bakterilerde peptidoglikan, duvar kuru ağırlığının yaklaşık ne kadarıdır?", o: ["%5", "%10", "%20", "%50", "%95"], c: 3, a: "Yaklaşık %50 (%40-80). Gram negatiflerde %5-10'dur." }
+  - { s: "Bir antibiyotik, transpeptidazın D-Ala-D-Ala ile kompleks kurmasını enzime bağlanarak önlüyor. Bu antibiyotik hangisi olabilir?", o: ["Vankomisin", "Penisilin", "Teikoplanin", "Tetrasiklin", "Kolistin"], c: 1, a: "Beta-laktamlar enzimin aktif bölgesine bağlanır. Vankomisin ve teikoplanin D-Ala-D-Ala ucunun kendisine bağlanır." }
+  - { s: "LPS hafif asitle hidroliz edildi ve iki parça elde edildi. Toksik etkiyi gösteren parça hangisidir?", o: ["Lipid A", "Kor polisakkariti", "O polisakkariti", "Teikoik asit", "Lipoprotein"], c: 0, a: "Polisakkarit bölüm antijenik özelliği verir." }
+  - { s: "Dış membranı peptidoglikana bağlayan ikili hangisidir?", o: ["Porin ve LPS", "Teikoik asit ve NAGA", "Lipoprotein ve OmpA", "Flagellin ve pilin", "Lizin ve glisin"], c: 2, a: "Lipoprotein tabakası ve dış membranın en büyük proteini olan OmpA bu bağı kurar." }
+  - { s: "Gram pozitiflerde iki tetrapeptit nasıl bağlanır?", o: ["Doğrudan", "LPS aracılığıyla", "Teikoik asit zinciriyle", "Porinlerle", "İnterpeptit köprüsüyle"], c: 4, a: "L-lizin ile D-alanin arasına köprü girer. Gram negatiflerde bağ doğrudandır." }
+  - { s: "Hangi bakterinin Gram ile iyi boyanmama nedeni yanlış verilmiştir?", o: ["Mycobacterium: fazla lipid", "Treponema pallidum: çok ince", "Mycoplasma: kalın kapsül", "Chlamydia: hücre içi ve çok küçük", "Legionella: fuksini zor alma"], c: 2, a: "Mycoplasma hücre duvarı olmadığı için boyanmaz." }
+  - { s: "Beta-laktamaz üreten bir gram negatif bakteriye çok yüksek doz beta-laktam verildi ama etki görülmedi. En iyi açıklama hangisidir?", o: ["Enzim periplazmada yoğun ve korunmuş durumda", "Bakterinin PBP'si yok", "Peptidoglikan ilacı geçirmeyecek kadar kalın", "İlaç ribozoma bağlandı", "Enzim çevreye dağıldı"], c: 0, a: "Enzim çevreye dağılsaydı (gram pozitifteki gibi) yüksek doz onu tüketebilirdi." }
+  - { s: "L-formları için hangisi doğrudur?", o: ["Gram pozitif gibi boyanır", "Normal hücreden çok daha hızlı ürer", "Filtrelerden geçemez", "Kronik enfeksiyona ve nükse yol açabilir", "Eski hâline dönemez"], c: 3, a: "Özellikle endokarditte önemlidir. Gram negatif gibi boyanır, yavaş ürer, filtreden süzülür, koşullar düzelince geri dönebilir." }
+  - { s: "Sentezlenen her peptidoglikan öncülünün ucundaki D-Ala-D-Ala yapısı kapatılırsa hangi olay doğrudan engellenir?", o: ["Porinden madde geçişi", "LPS'nin hidrolizi", "Komşu tetrapeptitler arasında çapraz bağ kurulması", "Ribozomda protein sentezi", "Teikoik asidin faj için reseptör oluşturması"], c: 2, a: "Vankomisin böyle etki eder: transpeptidazın işleyeceği uç kapanır." }
+  - { s: "Aşağıdakilerden hangisi teikoik asidin görevlerinden biri değildir?", o: ["Epitele tutunma", "Endotoksin etkisi", "Faj reseptörü taşıma", "Yüzey antijeni olma", "Lizozimden koruma"], c: 1, a: "Endotoksin etkisi gram negatiflerdeki lipid A'ya aittir." }
+  - { s: "Gram boyamada reaktiflerin doğru sırası hangisidir?", o: ["Lugol, kristal viyole, fuksin, alkol", "Kristal viyole, alkol, lugol, fuksin", "Fuksin, lugol, alkol, kristal viyole", "Kristal viyole, lugol, fuksin, alkol", "Kristal viyole, lugol, alkol, fuksin"], c: 4, a: "Önce mor boya, sonra lugol, sonra renk giderme, en son fuksin." }
+  - { s: "A proteini ve M proteini sırasıyla hangi bakterilerde bulunur?", o: ["S. pyogenes, S. aureus", "S. aureus, S. pyogenes", "E. coli, Salmonella", "B. anthracis, C. tetani", "S. epidermidis, S. mutans"], c: 1, a: "Çoğu yüzey proteini gibi fagositozu engeller, bağışıklık yanıtı uyandırır." }
+uzun:
+  - s: "Gram pozitif ve gram negatif hücre duvarını bileşim, katman ve antibiyotiklere yanıt açısından karşılaştırın."
+    c: |
+      | Özellik | Gram pozitif | Gram negatif |
+      |---|---|---|
+      | Peptidoglikan | Kalın, kuru ağırlığın %50'si (%40-80) | İnce, %5-10 |
+      | 3. amino asit | L-lizin | DAP |
+      | Çapraz bağ | İnterpeptit köprüsü | Doğrudan |
+      | Teikoik asit | Var | Yok |
+      | Dış membran, LPS, porin | Yok | Var |
+      | Periplazmik aralık | Yok | Var |
+      | Lizozim duyarlılığı | Fazla | Az |
+      | Gram rengi | Mor | Kırmızı |
+      | Beta-laktamaz | Dışarı salınır, yüksek doz tüketebilir | Periplazmada korunur, yüksek doz tüketemez |
+    olcut: ["Peptidoglikan oranları", "Teikoik asit ve LPS ayrımı", "Periplazmik aralık", "Beta-laktamaz yorumu"]
+  - s: "Peptidoglikanın yapısını (iskelet, yan zincir, çapraz bağ) açıklayın ve lizozim, vankomisin, penisilinin hangi noktada etki ettiğini gösterin."
+    c: |
+      **İskelet:** NAMA ve NAGA, beta 1-4 glikozit bağıyla sıralanır.
+
+      **Yan zincir:** NAMA'ya L-alanin, D-glutamik asit, lizin ya da DAP, D-alanin bağlanır. Öncülde ucunda ikinci bir D-alanin vardır.
+
+      **Çapraz bağ:** Transpeptidaz komşu tetrapeptitleri bağlar. Gram pozitifte araya köprü girer, gram negatifte bağ doğrudandır.
+
+      **Etki noktaları:**
+      - Lizozim: beta 1-4 bağını koparır.
+      - Vankomisin: D-Ala-D-Ala ucuna bağlanır.
+      - Penisilin: transpeptidazın (PBP) aktif bölgesine geri dönüşsüz bağlanır, son aşamayı durdurur.
+    olcut: ["NAMA, NAGA ve bağ", "Dört amino asidin sırası", "Transpeptidasyon", "Üç etkenin doğru hedefi"]
+  - s: "Lipopolisakkaritin yapısını çizerek ya da anlatarak açıklayın; her bölümün önemini belirtin."
+    c: |
+      LPS dış membranın en dış yüzeyindedir ve üç bölümü vardır:
+
+      1. **Lipid A:** Uzun zincirli yağ asitleri ve glukozamin disakkariti. Endotoksin etkisinin tamamından sorumludur.
+      2. **Kor polisakkariti:** Lipid A'ya bağlıdır, bütün gram negatiflerde ortaktır.
+      3. **O polisakkariti:** Tekrarlayan şeker dizileridir, türe özgüdür. O (somatik) antijeni olarak tanıda kullanılır.
+
+      Hafif asitle hidrolizde lipid A (toksik) ve polisakkarit (antijenik) olarak ayrılır.
+    olcut: ["Üç bölüm", "Lipid A ile endotoksin ilişkisi", "O antijeninin tanıdaki yeri"]
+  - s: "Beta-laktamaz üreten bir gram pozitif ve bir gram negatif bakterinin yüksek doz beta-laktama yanıtını, enzimin yeri üzerinden tartışın."
+    c: |
+      **Gram pozitif:** Enzim hücre dışına salınır, çevreye dağılır. Yüksek dozda verilen ilaç enzimi tüketir, artan ilaç PBP'ye bağlanır, duvar sentezi durur. Tedavi etkili olabilir.
+
+      **Gram negatif:** Enzim periplazmik aralıkta yoğun ve korunmuş hâldedir; PBP'ler de aynı bölgededir. İlaç enzimi tüketemez, PBP'ye bağlanamaz. Duvar sentezi sürer.
+
+      **Sonuç:** Doz artırmanın yararı, enzimin nerede bulunduğuna bağlıdır.
+    olcut: ["Enzimin yerinin doğru verilmesi", "Tüketme kavramı", "PBP'ye ulaşma", "Sonucun yorumlanması"]

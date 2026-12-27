@@ -1,0 +1,131 @@
+dy:
+  - { s: "Mikroskobun toplam büyütmesi objektif ile oküler büyütmesinin toplamıdır.", c: false, a: "Toplam büyütme ikisinin çarpımıdır: objektif × oküler." }
+  - { s: "Diyafram, ışığın şiddetini azaltmak için kullanılır.", c: false, a: "Diyafram ışık demetinin çapını, yani en iyi kontrast ve rezolüsyonu verecek ayarı sağlar." }
+  - { s: "İmmersiyon yağının kırıcılık katsayısı camınkiyle aynıdır.", c: true, a: "Bu sayede ışık lam çıkışında kırılmadan düz yoluna devam eder." }
+  - { s: "Negatif boyamada preparat ısı ile tespit edilir.", c: false, a: "Negatif boyamada fikzasyon yapılmaz; lam kurutulup incelenir." }
+  - { s: "Kültürlerden hazırlanan preparatlarda fiziksel tespit, yani ısı işlemi uygulanmalıdır.", c: true, a: "Kan ve dokuda ise hücre yapısı bozulmasın diye kimyasal tespit yapılır." }
+  - { s: "Basit boyamada birden fazla boya birlikte kullanılır.", c: false, a: "Basit boyama tek boya ile yapılır; birden fazla boya kullanılan yöntem bileşik boyamadır." }
+  - { s: "Negatif boyama kapsül ve spiroketleri görmek için yararlıdır.", c: true, a: "Saha boyandığı için bu yapılar renksiz ya da parlak olarak seçilir." }
+  - { s: "Objektifler mikroskobun revolver kısmında bulunur.", c: true, a: "Revolver çevrilerek istenen büyütmedeki objektif iş konumuna getirilir." }
+  - { s: "Basit boyamada kullanılan boyalar negatif yüklü asidik boyalardır.", c: false, a: "Basit boyamada pozitif yüklü bazik boyalar kullanılır; asidik boyalar negatif boyamada kullanılır." }
+  - { s: "Metilen mavisi ile basit boyamada bekleme süresi karbol fuksinden uzundur.", c: true, a: "Metilen mavisi 5-8 dakika, karbol fuksin 5-10 saniye uygulanır." }
+
+bosluk:
+  - { s: "Mikrobiyolojik tanı laboratuvarlarında en çok ___ mikroskopları kullanılır.", c: ["ışık"], a: "Rutin bakteriyolojik incelemenin temel aleti ışık mikroskobudur." }
+  - { s: "100X objektife ___ objektifi de denir.", c: ["immersiyon"], a: "Bu objektifle çalışırken lam ile objektif arasına immersiyon yağı konur." }
+  - { s: "Işığı obje üzerinde toplayan parçaya ___ denir.", c: ["kondansatör|kondenser"], a: "Kondansatör aydınlatma kısmının parçasıdır." }
+  - { s: "Fiziksel tespitte preparat alevden ___ defa geçirilir.", c: ["3|üç"], a: "Isı ile tespit hızlı bir işlemdir." }
+  - { s: "Kimyasal tespitte metil alkol ile ___ dakika, etil alkol ile ___ dakika beklenir.", c: ["3-4|3|4", "10|on"], a: "Süre sonunda preparat hafif akan suda yıkanır." }
+  - { s: "Negatif boyamada lam üzerine bir damla ___ veya nigrosin konur.", c: ["çini mürekkebi|çini mürekkep"], a: "Her ikisi de negatif yüklü asidik boyadır." }
+  - { s: "İnceleme bitince objektifteki immersiyon yağı ___ veya ksilen ile temizlenir.", c: ["eter"], a: "Yağın objektif üzerinde bırakılması görüntüyü bozar." }
+  - { s: "Basit boyama mikroorganizmaların ___ ve ___ hakkında bilgi verir.", c: ["morfolojisi|morfoloji|şekli", "büyüklüğü|büyüklük|boyutu"], a: "Daha ayrıntılı gruplama için bileşik boyama gerekir." }
+  - { s: "Katı besiyerinden alınan koloni, preparat için steril ___ içinde süspanse edilir.", c: ["fizyolojik tuzlu su|FTS|serum fizyolojik"], a: "Böylece lam üzerinde homojen ince bir yayma yapılabilir." }
+
+test:
+  - s: "10X oküler ve 40X objektif kullanan bir öğrencinin elde ettiği toplam büyütme kaçtır?"
+    o: ["50", "140", "400", "1000", "4000"]
+    c: 2
+    a: "Toplam büyütme = 10 × 40 = 400."
+  - s: "Aşağıdakilerden hangisi aydınlatma kısmının parçası değildir?"
+    o: ["Işık kaynağı", "Ayna", "Kondansatör", "Diyafram", "Revolver"]
+    c: 4
+    a: "Revolver objektifleri taşır ve optik kısmın parçasıdır."
+  - s: "İmmersiyon yağının görevi aşağıdakilerden hangisidir?"
+    o: ["Preparatı tespit etmek", "Boyayı hücre içine sokmak", "Işığın lam çıkışında kırılmasını önlemek", "Işık şiddetini azaltmak", "Preparatı kurutmak"]
+    c: 2
+    a: "Kırıcılık katsayısı camınkiyle aynı olduğundan ışık düz olarak yoluna devam eder."
+  - s: "Kan frotisinden boyama yapılacaktır. Doğru tespit yöntemi hangisidir?"
+    o: ["Alevden üç kez geçirme", "Kaynar su banyosu", "Metanol gibi kimyasal maddeyle tespit", "Tespit yapılmaz", "Kurutma kâğıdıyla bastırma"]
+    c: 2
+    a: "Kan ve dokuda hücre yapısı bozulmasın diye kimyasal tespit kullanılır."
+  - s: "Negatif boyama ile ilgili aşağıdakilerden hangisi yanlıştır?"
+    o: ["Asidik, negatif yüklü boyalar kullanılır", "Fikzasyon yapılmaz", "Bakteriler renksiz veya parlak görülür", "Kapsül ve spiroketleri göstermede yararlıdır", "Bakteri hücresi koyu mor boyanır"]
+    c: 4
+    a: "Negatif boyamada bakteri boyanmaz, saha boyanır."
+  - s: "Basit boyamada aşağıdaki boyalardan hangisi kullanılmaz?"
+    o: ["Karbol fuksin", "Kristal viyole", "Safranin", "Metilen mavisi", "Nigrosin"]
+    c: 4
+    a: "Nigrosin negatif boyamada kullanılan asidik bir boyadır; diğerleri bazik boyalardır."
+  - s: "İmmersiyon objektifiyle inceleme sırasında aşağıdakilerden hangisi doğrudur?"
+    o: ["Kondansatör aşağıda, diyafram kapalı olmalıdır", "Kondansatör yukarıda, diyafram tam açık olmalıdır", "Işık kaynağı kapatılmalıdır", "Yağ okülerin üzerine damlatılır", "Netlik yalnız makrovida ile yapılır"]
+    c: 1
+    a: "Kondansatör kaldırılır, diyafram tam açılır; alan makrovidayla bulunur, netlik mikrovidayla yapılır."
+  - s: "Bir öğrenci katı besiyerindeki koloniden preparat hazırlayacaktır. Doğru sıralama hangisidir?"
+    o: ["Boyama, yayma, kurutma, tespit", "Koloniyi fizyolojik tuzlu suda süspanse etme, yayma, kurutma, tespit, boyama", "Tespit, yayma, kurutma, boyama", "Yayma, boyama, tespit, kurutma", "Kurutma, yayma, boyama, tespit"]
+    c: 1
+    a: "Koloni önce süspanse edilir; yayma, kurutma ve tespitten sonra boyama yapılır."
+  - s: "Mikroskopta objeyi tüpe yaklaştırıp uzaklaştıran parçalar hangileridir?"
+    o: ["Oküler ve objektif", "Ayna ve kondansatör", "Makrometre ve mikrometre düğmeleri", "Tabla ve klips", "Revolver ve diyafram"]
+    c: 2
+    a: "Bu düğmeler kol üzerinde bulunur ve netleme sağlar."
+  - s: "Aşağıdaki eşleştirmelerden hangisi doğrudur?"
+    o: ["4X objektif, immersiyon objektifi", "10X objektif, high power", "40X objektif, scanning power", "100X objektif, immersiyon objektifi", "25X objektif, low power"]
+    c: 3
+    a: "4X scanning power, 10X low power, 40X high power, 100X ise immersiyon objektifidir."
+  - s: "Basit boyama hangi bilgiyi vermez?"
+    o: ["Bakterinin şekli", "Bakterinin büyüklüğü", "Kokların kümelenme biçimi", "Hücre duvarı farkına göre Gram ayrımı", "Hücrelerin bir arada mı dağınık mı durduğu"]
+    c: 3
+    a: "Gram ayrımı bileşik, yani diferansiyel boyama gerektirir."
+  - s: "Kristal viyole ile basit boyama yapan bir öğrenci boyayı lamın üzerinde ne kadar bekletmelidir?"
+    o: ["5-10 saniye", "20-30 saniye", "2-3 dakika", "5-8 dakika", "10-15 dakika"]
+    c: 1
+    a: "Kristal viyole ve safranin 20-30 saniye, karbol fuksin 5-10 saniye, metilen mavisi 5-8 dakika uygulanır."
+  - s: "Preparat hazırlarken yayma için materyal nereden alınır?"
+    o: ["Yalnız kan örneğinden", "Sıvı kültür süspansiyonundan ya da katı besiyerinden alınan koloni süspansiyonundan", "Yalnız doku kesitinden", "Doğrudan besiyeri agarından", "Yalnız idrar tortusundan"]
+    c: 1
+    a: "Her iki kaynaktan da bir öze dolusu alınarak lam üzerine yayma yapılır."
+
+uzun:
+  - s: "Işık mikroskobunun üç ana bölümünü parçalarıyla birlikte yazın ve her parçanın görevini açıklayın."
+    c: |
+      **Optik kısım:** Objeleri büyüten kısımdır.
+
+      - *Oküler:* gözle bakılan mercek; 5X, 7X, 10X, 15X, 20X, 25X gibi büyütmeleri vardır.
+      - *Objektif:* revolver üzerinde bulunur; 4X (scanning power), 10X (low power), 40X (high power) ve 100X (immersiyon) olmak üzere 4-5 mercekten oluşur.
+      - Toplam büyütme = objektif büyütmesi × oküler büyütmesi. 100X objektifte lam ile objektif arasına, kırıcılık katsayısı camınkiyle aynı olan immersiyon (sedir) yağı konur; bu sıvı ışığın lam çıkışında kırılmasını önleyerek düz ilerlemesini sağlar.
+
+      **Aydınlatma kısmı:**
+
+      - *Işık kaynağı:* objeyi aydınlatır.
+      - *Ayna:* ışık kaynağından gelen ışınları kondansatöre, dolayısıyla obje üzerine yansıtır.
+      - *Kondansatör:* ışığı obje üzerinde toplar.
+      - *Diyafram:* ışık demetinin çapını denetler. Amacı ışık şiddetini azaltmak değil, en iyi kontrast ve rezolüsyonu verecek çapı ayarlamaktır.
+
+      **Mekanik kısım:** Oküler ve objektifleri taşıyan tüp, mikroskobu tutmaya yarayan kol, preparatın konduğu tabla ve zemine oturmayı sağlayan ayak (taban). Kol üzerindeki makrometre ve mikrometre düğmeleri objeyi tüpe yaklaştırır ya da uzaklaştırır.
+    olcut: ["Üç bölümü doğru adlandırması", "Her bölümün parçalarını eksiksiz sayması", "Toplam büyütme formülünü vermesi", "İmmersiyon yağı ve diyaframın görevini doğru açıklaması"]
+  - s: "Katı besiyerindeki bir koloniden basit boyalı preparat hazırlama sürecini baştan sona anlatın; tespit seçiminizi gerekçelendirin."
+    c: |
+      Önce lam üzerinde süspansiyon hazırlanır. Katı besiyerinden alınan koloni steril fizyolojik tuzlu suda süspanse edilir ve bir öze dolusu alınarak lam üzerine ince bir tabaka hâlinde yayılır. Sıvı kültür kullanılacaksa doğrudan bir öze dolusu kültürden yayma yapılır.
+
+      Yayma havada kurutulur. Ardından tespit edilir. Kültürden hazırlanan preparatlarda fiziksel tespit, yani ısı ile tespit uygulanır: preparat alevden üç defa geçirilir. Kimyasal tespit ise kan ve doku preparatlarında, hücrelerin yapısı bozulmasın diye tercih edilir; bu nedenle koloniden hazırlanan preparatta ısı ile tespit yeterlidir.
+
+      Tespitten sonra preparatın üzerine pozitif yüklü bazik boyalardan biri konur: karbol fuksin 5-10 saniye, kristal viyole 20-30 saniye, safranin 20-30 saniye, metilen mavisi 5-8 dakika. Süre sonunda su ile yıkanır, kurutma kâğıdıyla ya da havada kurutulur.
+
+      İnceleme 100X immersiyon objektifiyle yapılır; preparata immersiyon (sedir) yağı damlatılır, kondansatör yukarı kaldırılır, diyafram açılır. Makrovida ile alan bulunur, mikrovida ile netlik sağlanır. İnceleme bitince objektifteki yağ eter veya ksilenle temizlenir.
+
+      Bu boyama mikroorganizmanın morfolojisi ve büyüklüğü hakkında bilgi verir.
+    olcut: ["Süspansiyon hazırlama, kurutma, tespit, boyama, yıkama, kurutma sırasını doğru vermesi", "Isı ile tespiti seçip gerekçelendirmesi", "En az iki boyayı süresiyle birlikte yazması", "İmmersiyonla inceleme koşullarını belirtmesi"]
+  - s: "Negatif boyama ile basit boyamayı ilke, uygulama basamakları ve mikroskoptaki görüntü bakımından karşılaştırın."
+    c: |
+      **İlke:** Negatif boyama indirekt bir yöntemdir; kullanılan boya negatif yüklü, asidik bir boyadır (çini mürekkebi, nigrosin) ve bakteriye bağlanmaz, sahayı boyar. Basit boyama ise direkt bir yöntemdir; pozitif yüklü bazik boya doğrudan mikroorganizmaya bağlanır.
+
+      **Uygulama:** Negatif boyamada lam üzerine bir damla asidik boya konur, üzerine bir damla bakteri kültürü eklenir, ince yayma froti hazırlanır. Fikzasyon yapılmaz, lam kurutulur ve incelenir. Basit boyamada süspansiyon hazırlanır, havada kurutulur, tespit edilir, tek bir bazik boya süresi kadar bekletilir, su ile yıkanır, kurutulur ve 100X objektifte immersiyon yağıyla incelenir.
+
+      **Görüntü:** Negatif boyamada bakteriler boyanmaz; koyu zemin üzerinde renksiz veya parlak görülür. Basit boyamada bakteriler kullanılan boyanın rengini alır.
+
+      **Kullanım alanı:** Negatif boyama özellikle kapsül ve spiroketleri göstermede yararlıdır. Basit boyama mikroorganizmaların morfolojisi ve büyüklüğü hakkında bilgi verir.
+    olcut: ["Asidik ve bazik boya ayrımını yapması", "Fikzasyon farkını belirtmesi", "İki yöntemde görüntünün nasıl olduğunu doğru anlatması", "Kullanım alanlarını vermesi"]
+  - s: "Bir öğrenci 100X objektifte incelediği preparatta hiçbir şey göremiyor. Mikroskop kullanımının basamaklarını sırasıyla yazarak öğrencinin kontrol etmesi gereken noktaları açıklayın."
+    c: |
+      Doğru basamaklar şunlardır:
+
+      1. Preparat, tablanın üzerindeki sıkıştırma klipsleri arasına yerleştirilir.
+      2. Preparatın üzerine çok küçük bir damla sedir yağı konur; 100X objektifte yağ olmadan net görüntü alınamaz.
+      3. Kondansatör yukarı kaldırılır ve diyafram tam açılır. Kondansatör aşağıdaysa ya da diyafram kapalıysa saha karanlık kalır, kontrast ve rezolüsyon bozulur.
+      4. Revolver çevrilerek 100X immersiyon objektifi iş konumuna getirilir; okülerden bakılarak makrovida ile mikroskop alanı bulunur.
+      5. Mikrovida ile netlik ayarı yapılır.
+      6. Mikroskop sahası üzerindeki vidalarla tabla sağa sola, yukarı aşağı hareket ettirilerek preparatın çeşitli yerleri incelenir.
+      7. İnceleme bitince objektifteki immersiyon yağı eter veya ksilenle temizlenir; kurumuş yağ sonraki incelemede görüntüyü bozar.
+
+      Öğrencinin kontrol edeceği noktalar: yağ damlatılmış mı, kondansatör yukarıda ve diyafram açık mı, doğru objektif konumda mı, netleme mikrovidayla yapılmış mı, objektif temiz mi, preparat düzgün yayılıp tespit edilmiş mi.
+    olcut: ["Yedi basamağı doğru sırayla vermesi", "İmmersiyon yağının gerekliliğini vurgulaması", "Kondansatör ve diyafram ayarını açıklaması", "Makrovida ile mikrovidanın farklı işlevini belirtmesi"]

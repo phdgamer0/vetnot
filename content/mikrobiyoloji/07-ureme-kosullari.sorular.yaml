@@ -1,0 +1,73 @@
+dy:
+  - { s: "Obligat anaeroblarda katalaz ve süperoksit dismutaz bulunmaz.", c: true, a: "Bu yüzden oksijenli ortamda ölürler." }
+  - { s: "Mikroaerofil bakteriler oksijen derişimi arttıkça daha iyi ürer.", c: false, a: "%2-10 oksijende iyi ürer, daha yükseğinde ölürler." }
+  - { s: "Fakültatif anaerob bir bakteri hem fermentasyon hem aerobik solunum yapabilir.", c: true, a: "Bu yüzden tüpün her yerinde, üstte daha yoğun ürer." }
+  - { s: "Sıcakkanlı hayvanlarla birlikte yaşayan bakterilerin çoğu mezofildir.", c: true, a: "Mezofillerin optimumu 30-40 °C'dir." }
+  - { s: "Halofil bakteriler yüksek tuza yalnızca dayanır, tuzsuz ortamda daha iyi ürer.", c: false, a: "Halofiller üremek için yüksek tuza gereksinim duyar. Dayananlar ozmotolerantlardır." }
+  - { s: "Ortamda eriyen madde arttıkça su aktivitesi düşer.", c: true, a: "Ozmotik etkiyle bakterinin kullanabileceği su azalır." }
+  - { s: "Bakterilerin çoğu kemoorganoheterotroftur.", c: true, a: "Tüm protozoonlar, mantarlar ve hayvanlar da bu gruptadır." }
+  - { s: "UV ışını DNA'da adenin dimerleri oluşturur.", c: false, a: "Oluşan yapı timin dimeridir." }
+  - { s: "Saprofitler besinini canlı konaktan alır.", c: false, a: "Saprofitler ölü organik madde üzerinde yaşar; canlı konaktan beslenenler parazittir." }
+bosluk:
+  - { s: "Optimum üreme ısısı 50-85 °C olan mikroorganizmalara ___ denir.", c: ["termofil|termofiller"], a: "Alt sınırları 45 °C'dir." }
+  - { s: "Mikroaerofiller %___ ile %___ arasındaki oksijende iyi ürer.", c: ["2", "10"], a: "Enerjilerini aerobik solunumdan alırlar." }
+  - { s: "Optimum pH'ı 8,5-11,5 olan mikroorganizmalara ___ denir.", c: ["alkalofil|alkalofiller"], a: "pH 0-5,5 arasında iyi üreyenler ise asidofildir." }
+  - { s: "Enerjisini ışıktan alanlara ___, karbonunu yalnızca karbondioksitten alanlara ___ denir.", c: ["fototrof|fototroflar", "ototrof|ototroflar"], a: "İkisi birden olursa fotoototroftur." }
+  - { s: "İz elementler enzim tepkimelerinde genellikle ___ olarak görev yapar.", c: ["kofaktör"], a: "Çinko, bakır, molibden, manganez ve kobalt bunlardandır." }
+  - { s: "Hücrenin kendi yapamadığı, üreme için gerekli organik bileşiklere ___ denir.", c: ["üreme faktörü|üreme faktörleri|büyüme faktörü"], a: "Amino asitler, pürinler, pirimidinler ve vitaminler bu gruptadır." }
+  - { s: "Timin dimerlerinin ışık varlığında ayrılarak onarılmasına ___ denir.", c: ["fotoreaktivasyon"], a: "Işık gerektirmeyen yol karanlık reaktivasyonudur." }
+  - { s: "Yüksek basınca gereksinim duyan organizmalara ___ denir.", c: ["barofilik|barofil"], a: "Okyanus, deniz ve göl diplerinde bulunurlar." }
+  - { s: "Yüksek tuz derişiminde (%10'un üzerinde) üreyebilen organizmalara ___ denir.", c: ["ozmotolerant|ozmotolerantlar"], a: "Tuza gereksinim duyanlar ise halofildir." }
+test:
+  - { s: "Yalnızca tüpün dibinde üreyen, SOD ve katalazı olmayan bakteri hangi gruptadır?", o: ["Obligat aerob", "Aerotolerant", "Mikroaerofil", "Obligat anaerob", "Fakültatif anaerob"], c: 3, a: "Koruyucu enzimleri olmadığından oksijenin bulunduğu üst bölümde yaşayamaz." }
+  - { s: "SOD pozitif, katalaz negatif ve tüpün her yerinde eşit üreyen bakteri hangisidir?", o: ["Obligat aerob", "Aerotolerant", "Fakültatif anaerob", "Obligat anaerob", "Mikroaerofil"], c: 1, a: "Fakültatif anaerobda katalaz vardır ve üreme üstte daha yoğundur." }
+  - { s: "0 °C'de üreyebilen ama en iyi 15-30 °C'de üreyen mikroorganizma hangi gruptadır?", o: ["Psikrofil", "Termofil", "Hipertermofil", "Mezofil", "Psikrotrof"], c: 4, a: "Psikrofilin optimumu 10-15 °C, üst sınırı 20 °C'nin altıdır." }
+  - { s: "Işığı enerji, organik bileşikleri karbon kaynağı olarak kullanan grup hangisidir?", o: ["Fotoheterotrof", "Fotoototrof", "Kemolitotrof", "Kemoorganoheterotrof", "Saprofit"], c: 0, a: "Yeşil ve mor sülfür dışı bakteriler bu gruptadır." }
+  - { s: "Enerjisini amonyaktan, karbonunu karbondioksitten alan bakteri hangisidir?", o: ["Fotoototrof", "Fotoheterotrof", "Kemolitotrof", "Kemoorganoheterotrof", "Parazit"], c: 2, a: "Kemolitotroflar inorganik bileşiklerden enerji elde eder." }
+  - { s: "Aşağıdakilerden hangisi fotoototrof değildir?", o: ["Siyanobakteriler", "Algler", "Yeşil bitkiler", "Mor sülfür bakterileri", "Mantarlar"], c: 4, a: "Mantarlar kemoorganoheterotroftur." }
+  - { s: "Fosfor eksikliğinde hangi molekül grubunun sentezi doğrudan aksar?", o: ["Fosfolipid, DNA, RNA, ATP", "Kükürtlü amino asitler", "Kükürt gerektiren vitaminler", "Karbondioksit ve su", "Nitrat ve amonyak"], c: 0, a: "Kükürtlü amino asitler ve bazı vitaminler için gereken element kükürttür." }
+  - { s: "E. coli 4,4-9,0; S. pneumoniae 6,5-8,3 pH aralığında ürer. pH 5'teki besiyerine ikisi de ekilirse ne beklenir?", o: ["İkisi de ürer", "Yalnız S. pneumoniae ürer", "Yalnız E. coli ürer", "İkisi de üremez", "Önce S. pneumoniae ürer"], c: 2, a: "pH 5, E. coli'nin aralığında, S. pneumoniae'nin alt sınırının altındadır." }
+  - { s: "Ozmotolerant ile halofil arasındaki fark nedir?", o: ["Biri bakteri, öbürü virüstür", "Ozmotolerant tuza dayanır, halofil tuza gereksinim duyar", "Halofil yalnız tatlı suda ürer", "Ozmotolerant yüksek basınca, halofil yüksek ısıya dayanır", "Aralarında fark yoktur"], c: 1, a: "Ozmotolerantlar %10'un üzerinde tuzda üreyebilir, ama bunu şart koşmaz." }
+  - { s: "UV ışınına maruz kalan bakteriler hemen karanlığa alındı. Hasarı nasıl onarabilirler?", o: ["Onaramazlar", "Fotoreaktivasyonla", "Hidrojen peroksidin katalazla yıkılmasıyla", "Dimerin kesilip değiştirilmesiyle", "Peroksidazla"], c: 3, a: "Bu karanlık reaktivasyonudur. Fotoreaktivasyon ışık ister." }
+  - { s: "Hangisi elektromanyetik iyonizan radyasyondur?", o: ["Ultraviyole", "X ışını", "Kızıl altı ışın", "Alfa ışını", "Beta ışını"], c: 1, a: "UV ve kızıl altı iyonizan olmayan gruptadır; alfa ve beta parçacık (partiküler) radyasyondur." }
+  - { s: "Güç beğenen (fastidious) bir bakterinin besiyerine ne eklenmelidir?", o: ["Daha çok tuz", "Boya", "Asit", "Alkol, fenol gibi dezenfektanlar", "Amino asit, vitamin gibi üreme faktörleri"], c: 4, a: "Bakteri bu organik bileşikleri kendisi sentezleyemez." }
+uzun:
+  - s: "Mikroorganizmaları oksijen gereksinimine göre sınıflandırın; her grubun enerji yolunu, enzimlerini ve tüpteki üreme yerini belirtin."
+    c: |
+      | Grup | Enerji | SOD | Katalaz | Tüpteki yeri |
+      |---|---|---|---|---|
+      | Obligat aerob | Aerobik solunum | + | + | Yüzey |
+      | Fakültatif anaerob | Fermentasyon ve aerobik solunum | + | + | Her yer, üstte yoğun |
+      | Aerotolerant | Oksijeni kullanmadan, ona dayanarak | + | - | Her yerde eşit |
+      | Obligat anaerob | Oksidatif fosforilasyon yapamaz | - | - | Dip |
+      | Mikroaerofil | Aerobik solunum, %2-10 oksijen | + | Düşük ya da yok | Yüzeyin biraz altı |
+
+      Obligat anaeroblar koruyucu enzimleri olmadığı için oksijende ölür; anaerobik jarda üretilir.
+    olcut: ["Beş grup", "Enzim farkları", "Üreme yeri", "Obligat anaerobun ölme nedeni"]
+  - s: "Canlıları enerji ve karbon kaynağına göre dört gruba ayırın ve örnekleyin. Bakterilerin çoğu hangi gruptadır?"
+    c: |
+      - **Fotoototrof:** ışık + karbondioksit. Yeşil ve mor sülfür bakterileri, siyanobakteriler, algler, yeşil bitkiler.
+      - **Fotoheterotrof:** ışık + organik bileşik. Yeşil ve mor sülfür dışı bakteriler.
+      - **Kemolitotrof:** inorganik bileşik (hidrojen sülfür, kükürt, amonyak, nitrit, hidrojen, demir) + karbondioksit.
+      - **Kemoorganoheterotrof:** hem enerji hem karbon organik bileşikten. Bakterilerin çoğu, tüm protozoonlar, mantarlar, hayvanlar.
+
+      Bakterilerin çoğu son gruptadır; saprofitler ölü organik maddeyi, parazitler canlı konağı kullanır.
+    olcut: ["Dört grubun iki kaynağı", "Örnekler", "Saprofit ve parazit ayrımı"]
+  - s: "Su aktivitesi kavramını açıklayın; tuzun üremeyi nasıl etkilediğini ozmotolerant ve halofil örnekleriyle tartışın."
+    c: |
+      **Su aktivitesi**, organizmanın kullanabildiği su miktarıdır. Eriyen madde derişimi arttıkça ozmotik etkiyle düşer; su ortamda bulunsa bile bakteri ondan yararlanamaz ve üreme zorlaşır.
+
+      **Ozmotolerantlar** %10'un üzerindeki tuzda üreyebilir; bazıları kararlılık ve etkinlik için uygun protein ve membranlara sahiptir. **Halofiller** ise üremek için yüksek tuza gereksinim duyar.
+
+      Biri koşula dayanır, öbürü koşulu ister.
+    olcut: ["Tanım", "Eriyik derişimi ile ters ilişki", "İki grubun ayrımı"]
+  - s: "Ultraviyole ışının bakteriye etkisini ve hücrenin onarım yollarını açıklayın; iyonizan radyasyonla karşılaştırın."
+    c: |
+      **UV (iyonizan olmayan):** DNA'da timin dimerleri oluşturur, mutasyonlar ölüme yol açar.
+
+      **Onarım:**
+      - Fotoreaktivasyon: ışık varlığında dimer ayrılır.
+      - Karanlık reaktivasyonu: ışık olmadan dimer kesilir ve değiştirilir.
+
+      **İyonizan radyasyon (X, gama):** DNA dahil pek çok molekülün kimyasal yapısını bozar, mutasyon ve ölüme yol açar. Hasar DNA tamir mekanizmalarıyla onarılabilir.
+    olcut: ["Timin dimeri", "İki onarım yolu", "İyonizan radyasyonun daha geniş hedefi"]

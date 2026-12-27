@@ -1,0 +1,69 @@
+dy:
+  - { s: "Transkripsiyon, mRNA'daki şifrenin çözülüp protein yapılmasıdır.", c: false, a: "Bu tanım translasyona aittir. Transkripsiyon DNA'nın RNA'ya kopyalanmasıdır." }
+  - { s: "mRNA, kalıp iplikçiğe antiparalel ve tamamlayıcıdır.", c: true, a: "Bu nedenle dizisi, T yerine U gelmesi dışında kodlayan iplikçikle aynıdır." }
+  - { s: "Sigma faktörü mRNA zincirinin uzaması boyunca enzime bağlı kalır.", c: false, a: "Sigma promotoru tanır ve transkripsiyon başlayınca ayrılır." }
+  - { s: "RNA polimeraz kalıp DNA olmadan mRNA sentezleyemez.", c: true, a: "Enzim DNA'ya bağımlıdır." }
+  - { s: "Bir genomdaki bütün genler aynı DNA zincirinden kopyalanır.", c: false, a: "Bazı genlerde bir zincir, bazılarında öteki zincir kalıp olur." }
+  - { s: "tRNA ve rRNA da transkripsiyon ürünüdür.", c: true, a: "Kendi gen bölgelerinden kopyalanırlar ama proteine çevrilmezler." }
+  - { s: "Protein zinciri COOH ucundan NH₂ ucuna doğru uzar.", c: false, a: "Sentez NH₂ (amino) ucundan COOH (karboksil) ucuna doğru yürür." }
+  - { s: "Başlatıcı tRNA, 70S ribozomda P bölgesinde bulunur.", c: true, a: "Bu sırada A bölgesi boştur ve ikinci tRNA oraya gelir." }
+  - { s: "Stop kodonuna ulaşıldığında A bölgesine özel bir stop tRNA'sı girer.", c: false, a: "A bölgesine tRNA yerine bir protein olan serbest bırakma faktörü (RF) girer." }
+bosluk:
+  - { s: "Transkripsiyonun başlama sinyalini taşıyan DNA bölgesine ___ denir.", c: ["promotor"], a: "Prokaryotlarda yaklaşık 40 nükleotid uzunluğundadır." }
+  - { s: "-10 dizisine ___ kutusu da denir.", c: ["Pribnow"], a: "DNA'nın açılma sinyalini taşır." }
+  - { s: "DNA kalıbındaki 3'-TAC-5' dizisinden 5'-___-3' kodonu kopyalanır.", c: ["AUG"], a: "T karşısına A, A karşısına U, C karşısına G gelir." }
+  - { s: "RNA üzerinde özel bir yere bağlanıp transkripsiyonu sonlandıran proteine ___ faktörü denir.", c: ["rho|ro"], a: "Ribonükleotid trifosfatları difosfata hidrolize eder." }
+  - { s: "Bakteride translasyonu başlatan amino asit ___ metiyonindir.", c: ["formil|N-formil|formillenmiş"], a: "NH₂ grubu formillenmiştir ve f-Met diye kısaltılır." }
+  - { s: "Peptid bağını kuran enzime peptidil ___ denir.", c: ["transferaz"], a: "P bölgesindeki amino asidi A bölgesindekine bağlar." }
+  - { s: "Ribozomda uzayan peptidi taşıyan tRNA ___ bölgesinde, yeni gelen tRNA ___ bölgesinde bulunur.", c: ["P|peptidil", "A|aminoaçil"], a: "P peptidil, A aminoaçil sözcüğünün baş harfidir." }
+  - { s: "Bir amino asidin kendi tRNA'sına bağlanmasını aminoaçil-tRNA ___ enzimi sağlar.", c: ["sentetaz"], a: "Her amino asidin kendine özgü sentetazı vardır." }
+  - { s: "Ribozomun mRNA üzerinde bir kodon kaymasına ___ denir ve bunu ___ faktörü sağlar.", c: ["translokasyon", "EF-G|EFG"], a: "EF-Tu ise aminoaçil-tRNA'yı A bölgesine getirir." }
+test:
+  - { s: "RNA polimerazın promotoru tanımasını sağlayan alt birim hangisidir?", o: ["ρ", "β''", "α", "σ", "β'"], c: 3, a: "Sigma (σ) promotoru tanır. Rho (ρ) polimerazın alt birimi değil, sonlanma faktörüdür." }
+  - { s: "-35 dizisinin görevi nedir?", o: ["Tokanın oluşması", "Ribozomun bağlanması", "RNA polimerazın bölgeyi tanıması", "DNA'nın açılması", "Amino asidin aktive edilmesi"], c: 2, a: "Açılma sinyali -10 dizisindedir." }
+  - { s: "Kodlayan iplikçik 5'-ATGAAG-3' ise mRNA hangisidir?", o: ["3'-AUGAAG-5'", "5'-AUGAAG-3'", "5'-UACUUC-3'", "5'-CUUCAU-3'", "5'-ATGAAG-3'"], c: 1, a: "mRNA kodlayan iplikçikle aynı yönde ve aynı dizidedir, yalnızca T yerine U gelir." }
+  - { s: "RNA sentezinde nükleotidlerin trifosfat biçiminde olması neden gereklidir?", o: ["Ester bağının enerjisini karşılamak için", "Kalıbı tanıyabilmek için", "Sigma faktörünü promotora bağlayabilmek için", "Ribozoma tutunmak için", "Stop kodonunu okumak için"], c: 0, a: "Trifosfatlar hem monofosfat nükleotidi verir hem bağ enerjisini sağlar." }
+  - { s: "Toka oluşumuna yol açan DNA bölgesi hangisidir?", o: ["-35 dizisi", "Shine-Dalgarno dizisi", "AT bölgesi", "Pribnow kutusu", "Eksik simetri bölgesi"], c: 4, a: "İki simetrik dizi mRNA'da birbirine eşleşir. AT bölgesi ise polimerazın ayrılmasını kolaylaştırır." }
+  - { s: "5'-AUG AAG CAC UAC-3' mRNA'sı hangi peptidi verir?", o: ["Met-Lys-Tyr-His", "Tyr-His-Lys-Met", "Met-Glu-His-Tyr", "Met-Lys-His-Tyr", "Met-Lys-His-Stop"], c: 3, a: "AUG Met, AAG Lys, CAC His, UAC Tyr'dir." }
+  - { s: "SD dizisi ribozomun hangi molekülüyle eşleşir?", o: ["S1 proteini", "16S rRNA", "23S rRNA", "tRNA'nın CCA ucu", "5S rRNA"], c: 1, a: "30S alt birimindeki 16S rRNA'nın 3' ucu SD dizisine tamamlayıcıdır." }
+  - { s: "Translasyonun başlamasında ilk oluşan kompleks hangisidir?", o: ["50S + 30S + rho", "50S + mRNA + RF", "70S + EF-G + mRNA", "30S + sigma faktörü + mRNA", "30S + mRNA + f-Met-tRNA"], c: 4, a: "50S alt birimi daha sonra eklenir ve 70S oluşur." }
+  - { s: "EF-Tu ve GTP bulunmazsa hangi olay doğrudan aksar?", o: ["Yeni aminoaçil-tRNA'nın A bölgesine yerleşmesi", "Biten polipeptidin ribozomdan serbest bırakılması", "Tokanın oluşması", "Promotorun tanınması", "Amino asidin ATP ile aktive edilmesi"], c: 0, a: "EF-Tu aminoaçil-tRNA'nın naklinden sorumludur." }
+  - { s: "Dipeptid ilk oluştuğu anda nerede bulunur?", o: ["30S alt biriminde serbest hâlde", "mRNA'nın 5' ucunda", "A bölgesindeki tRNA'nın ucunda", "EF-G üzerinde", "P bölgesindeki tRNA'nın ucunda"], c: 2, a: "P bölgesindeki amino asit A bölgesindekine aktarılır. P bölgesine translokasyonla geçer." }
+  - { s: "1 gen → n × n' protein ifadesi neyi anlatır?", o: ["Translokasyonu", "Amplifikasyonu", "Wobble kuralını", "Dezaminasyonu", "Terminasyonu"], c: 1, a: "Bir genden çok mRNA, her mRNA'dan çok protein yapılır." }
+  - { s: "Hangi mutasyon polipeptidin yarım kalmasına yol açar?", o: ["CUU kodonunun CUG olması", "GCU kodonunun GCA olması", "AAA kodonunun AAG olması", "UAC kodonunun UAA olması", "UCU kodonunun UCC olması"], c: 3, a: "UAC tirozin, UAA ise stop kodonudur. Diğer değişikliklerde amino asit aynı kalır." }
+uzun:
+  - s: "*E. coli* promotorunun yapısını ve transkripsiyonun nasıl başladığını açıklayın."
+    c: |
+      Promotor, kopyalanacak bölgenin hemen önündeki yaklaşık 40 nükleotidlik DNA bölgesidir. İki korunmuş dizi taşır:
+
+      - **-35 dizisi (TTGACA):** -35 ile -30 arasındadır, RNA polimerazın bölgeyi tanımasını sağlar.
+      - **-10 dizisi (Pribnow kutusu):** -12 ile -7 arasındadır, DNA'nın açılma sinyalini taşır.
+
+      Sigma faktörü promotoru tanır, enzim bağlanır ve DNA açılır. Kopyalama +1 numaralı nükleotidden başlar. Transkripsiyon başlayınca sigma ayrılır, zinciri merkez enzim (iki α, β' ve β'') uzatır.
+    olcut: ["İki korunmuş diziyi yeri ve göreviyle yazma", "+1 numaralandırmasını belirtme", "Sigma faktörünün rolünü ve ayrılmasını açıklama"]
+  - s: "Transkripsiyonun iki sonlanma biçimini karşılaştırın."
+    c: |
+      **Dizinin kendisiyle sonlanma:** G-C yönünden zengin eksik simetri bölgesi mRNA'da kıvrılıp toka oluşturur. Hemen ardından gelen AT bölgesinde bağlar zayıftır, RNA polimeraz DNA'dan ayrılır.
+
+      **Rho bağımlı sonlanma:** Rho faktörü RNA üzerinde özel bir yere bağlanır, ribonükleotid trifosfatları difosfata hidrolize eder. Oluşan açıklık polimerazın ilerlemesini engeller. Polimeraz, mRNA ve rho serbest kalır.
+    olcut: ["Tokanın nasıl oluştuğunu açıklama", "AT bölgesinin rolünü yazma", "Rho faktörünün işleyişini açıklama"]
+  - s: "Translasyonda bir uzama turunu, görev alan faktör ve enzimlerle anlatın."
+    c: |
+      1. A bölgesine, sıradaki kodonu tanıyan aminoaçil-tRNA gelir (EF-Tu + GTP). Kodon ile antikodon hidrojen bağıyla eşleşir.
+      2. Peptidil transferaz, P bölgesindeki amino asit (veya peptid) ile tRNA arasındaki bağı koparır ve onu A bölgesindeki amino aside peptid bağıyla bağlar.
+      3. EF-G etkisiyle ribozom mRNA üzerinde bir kodon kayar (translokasyon).
+      4. Boş tRNA ribozomdan çıkar, peptid taşıyan tRNA P bölgesine geçer, A bölgesi boşalır.
+
+      Tur, stop kodonuna ulaşılana kadar yinelenir.
+    olcut: ["P ve A bölgelerini doğru kullanma", "EF-Tu, peptidil transferaz ve EF-G'yi yerinde anma", "Translokasyonu açıklama", "Turun yinelendiğini belirtme"]
+  - s: "Kodlayan iplikçiği 5'-ATG CCG TAT GCT CTT TAA-3' olan gen parçasının mRNA'sını ve peptidini yazın. Beşinci kodondaki değişikliğin (CTT → CTG) ve üçüncü kodondaki değişikliğin (TAT → TAA) sonucunu karşılaştırın."
+    c: |
+      **mRNA:** 5'-AUG CCG UAU GCU CUU UAA-3'
+
+      **Peptid:** Met-Pro-Tyr-Ala-Leu (UAA stop)
+
+      - CTT → CTG: CUU de CUG de lösin kodlar. Üçüncü baz değişmiştir, peptid aynı kalır.
+      - TAT → TAA: UAU tirozin, UAA stop kodonudur. Sentez üçüncü kodonda durur, yalnızca Met-Pro oluşur.
+
+      Aynı büyüklükteki iki mutasyonun sonucu, kodonun tablodaki karşılığına göre çok farklı olabilir.
+    olcut: ["mRNA'yı doğru yazma", "Peptidi doğru çevirme", "Sessiz kalan değişikliği tanıma", "Erken stopun sonucunu açıklama"]

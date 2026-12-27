@@ -1,0 +1,64 @@
+dy:
+  - { s: "Fruktoz bir ketoheksozdur.", c: true, a: "Keton grubu taşır; glikoz ise aldoheksozdur." }
+  - { s: "Laktoz iki glikoz molekülünden oluşur.", c: false, a: "Glikoz + galaktozdan oluşur; iki glikozdan maltoz oluşur." }
+  - { s: "Glikojen bir heteropolisakkarittir.", c: false, a: "Tek tip birimden (glikoz) oluşan homopolisakkarittir." }
+  - { s: "Kolaylaştırılmış difüzyonda ATP harcanır.", c: false, a: "Pasif taşımadır; zar proteini kullanır ama ATP harcamaz." }
+  - { s: "Atta selülaz üreten mikroorganizmalar kör bağırsakta bulunur.", c: true, a: "Atın midesi tek bölmelidir." }
+  - { s: "Selülazı ruminantın şirdeni salgılar.", c: false, a: "Selülazı sindirim kanalındaki bakteriler üretir." }
+  - { s: "ACTH kan şekerini yükseltir.", c: true, a: "Glikokortikoid salgısı üzerinden glikoneojenezi hızlandırır." }
+  - { s: "İnsülin lipolizi ve ketojenezi durdurur.", c: true, a: "Ayrıca glikoneojenez, glikojenoliz ve proteolizi de durdurur." }
+  - { s: "Tip 2 diyabette temel sorun pankreasın hiç insülin üretmemesidir.", c: false, a: "Bu tip 1'dir; tip 2'de reseptör insüline duyarsızdır." }
+  - { s: "Bazal metabolizma, günlük enerjinin %65-70'ini kullanır.", c: true, a: "Kas kitlesi, yaş ve cinsiyetten etkilenir." }
+bosluk:
+  - { s: "İki monosakkarit bir su çıkararak ___ bağla birleşir ve disakkarit oluşur.", c: ["glikozidik|glikozid"], a: "Su eklenmesi (hidroliz) bu bağı koparır." }
+  - { s: "Glikoz ve fruktozdan oluşan disakkarit ___ adını alır.", c: ["sakkaroz|sükroz|çay şekeri"], a: "Çay şekeridir." }
+  - { s: "Kan şekeri en düşük olan tür ___ olup değeri ___ mg/dl'dir.", c: ["sığır|sığırdır", "40-60|40 - 60"], a: "Yetişkin insanda açlık değeri 70-100 mg/dl'dir." }
+  - { s: "HOMA-IR, açlık şekeri ile açlık insülininin çarpımının ___ sayısına bölünmesiyle bulunur.", c: ["405"], a: "2,5'in üzeri insülin direncini gösterir." }
+  - { s: "Hücrenin sıvı maddeyi vezikülle içeri almasına ___ denir.", c: ["pinositoz"], a: "Katı parçacık alınırsa fagositozdur." }
+  - { s: "Kurubaklagillerde gaz yapan oligosakkaritler ___ ve ___ olarak sayılır.", c: ["rafinoz|stakioz", "stakioz|rafinoz"], a: "İyi pişirme miktarlarını azaltır." }
+  - { s: "Yetişkinde glikoz tolerans testinde ___ gram glikoz içirilir.", c: ["75"], a: "Çocukta 1,75 g/kg, en çok 75 g verilir." }
+  - { s: "Glikojenolizi ve glikoneojenezi hızlandıran iki hormon ___ ve adrenalindir.", c: ["glukagon"], a: "İkisi de hiperglisemiktir." }
+test:
+  - { s: "Aşağıdakilerden hangisi asidik mukopolisakkarit değildir?", o: ["Heparin", "Hyalüronik asit", "Keratan sülfat", "İnulin", "Kondroitin sülfat"], c: 3, a: "İnulin homopolisakkarittir." }
+  - { s: "60 kg, 165 cm, 20 yaşında bir kadının BMH'si Mifflin-St Jeor ile kaçtır?", o: ["1370,25 kcal", "1536,25 kcal", "1475 kcal", "1270,25 kcal", "1600 kcal"], c: 0, a: "600 + 1031,25 − 100 − 161 = 1370,25." }
+  - { s: "BMH'si 1500 kcal olan sedanter bireyin günlük gereksinimi kaçtır?", o: ["1500", "1800", "2062,5", "2325", "2850"], c: 1, a: "1500 × 1,2 = 1800." }
+  - { s: "Kolaylaştırılmış difüzyonu basit difüzyondan ayıran özellik hangisidir?", o: ["Yoğunluğa karşı taşıma", "ATP harcanması", "Yalnız yağda çözünenlerin geçmesi", "Hızın doygunluğa ulaşması", "Vezikül oluşması"], c: 3, a: "Taşıyıcı protein sayısı sınırlı olduğundan hız sabitlenir." }
+  - { s: "Hücrede ATP üretimini hızlandıran sinyal hangisidir?", o: ["ATP artışı, ADP düşüşü", "Isı kaybının durması", "ATP düşüşü, ADP artışı", "Glikojen artışı", "AMP'nin yok olması"], c: 2, a: "Ani iş yüklenince ATP harcanır, ADP yükselir ve üretim hızlanır." }
+  - { s: "Hangi hormon kan şekerini düşürür?", o: ["Glukagon", "ACTH", "GH", "TSH", "İnsülin"], c: 4, a: "Diğerleri hiperglisemiktir." }
+  - { s: "Açlık şekeri 108 mg/dl, açlık insülini 15 olan kişide HOMA-IR kaçtır?", o: ["2,5", "4,0", "1,5", "3,0", "5,2"], c: 1, a: "108 × 15 ÷ 405 = 4,0. 2,5'in üzerinde olduğundan insülin direnci vardır." }
+  - { s: "İnsülinin hızlandırdığı olay hangisidir?", o: ["Glikojen sentezi", "Proteoliz", "Glikoneojenez", "Lipoliz", "Ketojenez"], c: 0, a: "Diğer dördünü durdurur." }
+  - { s: "Glikoz yüklemesinden 2 saat sonra 165 mg/dl ölçülen değer nasıl yorumlanır?", o: ["Hipoglisemi", "Normal", "Prediyabet", "Diyabet", "Yorumlanamaz"], c: 2, a: "140-199 mg/dl prediyabet aralığıdır." }
+  - { s: "Şilomikronun enterositten çıkışı hangi taşıma türüne örnektir?", o: ["Pinositoz", "Ozmoz", "Fagositoz", "Basit difüzyon", "Ekzositoz"], c: 4, a: "Vezikül zarla kaynaşır ve içeriğini dışarı verir." }
+  - { s: "Ruminantta besinin uğradığı bölmelerin sırası hangisidir?", o: ["Şirden → işkembe → börkenek → kırkbayır", "İşkembe → börkenek → kırkbayır → şirden", "Börkenek → şirden → işkembe → kırkbayır", "Kırkbayır → işkembe → şirden → börkenek", "İşkembe → şirden → kırkbayır → börkenek"], c: 1, a: "Besin işkembeden ağza dönüp yeniden çiğnenir, sonra öteki bölmelere geçer; şirden enzim salgılar." }
+  - { s: "Uzun süreli büyüme hormonu kullanımının diyabete yol açmasının nedeni nedir?", o: ["İnsülin reseptörünü çoğaltması", "Kan glikozunu sürekli yüksek tutması", "Glikojen sentezini artırması", "Karbonhidrat emilimini durdurması", "Pankreası glukagonsuz bırakması"], c: 1, a: "GH dokuların glikoz kullanımını kısıtlar." }
+uzun:
+  - s: "Karbonhidratları birim sayısına göre sınıflandırın; polisakkaritleri alt gruplarıyla ve örneklerle açıklayın."
+    c: |
+      - **Monosakkarit:** glikoz, fruktoz, galaktoz, mannoz
+      - **Disakkarit:** sakkaroz, maltoz, laktoz, trehaloz
+      - **Oligosakkarit (2-10):** rafinoz, stakioz
+      - **Polisakkarit:**
+        - *Homopolisakkarit* (tek tip birim): nişasta, glikojen, selüloz, inulin, dekstran, dekstrin, agar agar, pektin, kitin
+        - *Heteropolisakkarit* (farklı birimler): azotsuz (hemiselüloz); azotlu mukopolisakkaritler: nötral (kan grubu maddeleri) ve asidik (keratan sülfat, hyalüronik asit, heparin, kondroitin sülfat, murein)
+    olcut: ["Dört ana grup", "Homo ve hetero ayrımı", "Her gruba örnek"]
+  - s: "Basit difüzyon, kolaylaştırılmış difüzyon ve aktif taşımayı karşılaştırın. Doygunluğun nedenini açıklayın."
+    c: |
+      | | Basit | Kolaylaştırılmış | Aktif |
+      |---|---|---|---|
+      | Yön | Çoktan aza | Çoktan aza | Azdan çoğa |
+      | ATP | Harcanmaz | Harcanmaz | Harcanır |
+      | Geçiş | Fosfolipid tabakasından doğrudan | Kanal veya taşıyıcı proteinle | Yoğunluk farkına karşı |
+      | Geçenler | Küçük, yağda çözünen | Glikoz, amino asit, fruktoz, bazı iyonlar | Derişimi düşükten yükseğe taşınanlar |
+
+      Kolaylaştırılmış difüzyonda taşıyıcı sayısı sınırlıdır. Hepsi dolunca yoğunluk farkı artsa da hız sabit kalır.
+    olcut: ["Yön ve ATP", "Protein kullanımı", "Doygunluk açıklaması"]
+  - s: "Kan şekerini yükselten ve düşüren hormonları etki yollarıyla yazın."
+    c: |
+      **Düşüren:** İnsülin; glikozun hücreye girişini kolaylaştırır, glikoliz ve glikojen sentezini hızlandırır, glikoneojenez ve glikojenolizi durdurur.
+
+      **Yükseltenler:** Glukagon ve adrenalin glikojenoliz ve glikoneojenezi hızlandırır. TSH karaciğer glikojenini azaltır. ACTH glikokortikoidleri artırarak glikoneojenezi hızlandırır. GH dokuların glikoz kullanımını kısıtlar.
+    olcut: ["İnsülinin etkileri", "En az dört yükseltici hormon", "Her hormonun yolu"]
+  - s: "Tip 1 diyabet, tip 2 diyabet ve insülin direncini kanal ve reseptör üzerinden açıklayın."
+    c: |
+      İnsülin reseptörüne bağlanınca glikoz kanalı açılır. **Tip 1'de** insülin üretilmez, kanal açılamaz. **Tip 2'de** insülin vardır ama reseptör duyarsızdır; kanal kapalı kalır. İkisinde de glikoz kanda birikir. **İnsülin direncinde** hücre insüline yeterli yanıt vermez, pankreas daha çok insülin üretir; zamanla kilo alımı, metabolik sendrom ve tip 2 diyabet gelişebilir. HOMA-IR 2,5'i geçerse direnç vardır.
+    olcut: ["Reseptör-kanal ilişkisi", "Tip 1 ve tip 2 farkı", "Direncin sonucu", "HOMA-IR"]

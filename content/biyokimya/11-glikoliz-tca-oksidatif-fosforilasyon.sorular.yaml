@@ -1,0 +1,64 @@
+dy:
+  - { s: "Glikolizin tüm basamakları sitozolde gerçekleşir.", c: true, a: "TCA döngüsü ise mitokondridedir." }
+  - { s: "Glikoliz için moleküler oksijen gerekir.", c: false, a: "Glikoliz oksijen kullanmaz; oksijen piruvatın sonraki yolunu belirler." }
+  - { s: "Glikolizin en kritik kontrol noktası fosfofruktokinazdır.", c: true, a: "ATP ve sitrat bu enzimi inhibe eder." }
+  - { s: "Heksokinazı kendi ürünü olan glikoz-6-fosfat inhibe eder.", c: true, a: "Ürün biriktikçe enzim yavaşlar." }
+  - { s: "Alkolik fermentasyonda son ürün laktattır.", c: false, a: "Etanol ve CO₂'dir; laktat iskelet kasında oluşur." }
+  - { s: "TCA döngüsü doğrusal bir tepkime dizisidir.", c: false, a: "Daireseldir; oksaloasetat sonunda yeniden oluşur." }
+  - { s: "1 mol FADH₂'den 2 mol ATP elde edilir.", c: true, a: "1 mol NADH'den ise 3 mol ATP elde edilir." }
+  - { s: "İzositrat liyaz ve malat sentetaz hayvan hücrelerinde bulunur.", c: false, a: "Glioksalat döngüsüne özgüdür, hayvanlarda bulunmaz." }
+  - { s: "Elektron taşıma zinciri mitokondrinin dış zarındadır.", c: false, a: "İç zardadır; dış zar porlarla iyon ve küçük moleküllere geçirgendir." }
+bosluk:
+  - { s: "Dihidroksiaseton fosfatı gliseraldehit-3-fosfata çeviren enzim ___ izomerazdır.", c: ["trioz fosfat|triozfosfat|trioz-fosfat"], a: "Böylece 1 mol glikozdan 2 mol gliseraldehit-3-fosfat elde edilir." }
+  - { s: "Glikolizin net kazancı ___ ATP ve ___ NADH'dir.", c: ["2|iki", "2|iki"], a: "4 ATP üretilir, 2 ATP harcanır." }
+  - { s: "Oksijensiz kasta piruvat ___ maddesine indirgenir.", c: ["laktat|laktata|laktik asit"], a: "Enzim laktat dehidrojenazdır, NADH harcanır." }
+  - { s: "Asetil-KoA'nın oksaloasetatla birleşmesinden ___ oluşur.", c: ["sitrat|sitrik asit"], a: "Enzim sitrat sentazdır." }
+  - { s: "Döngüde FADH₂ üreten enzim ___ dehidrojenazdır.", c: ["süksinat"], a: "Süksinatı fumarata çevirir." }
+  - { s: "Bir mol glikozun tam yıkımından toplam ___ mol ATP elde edilir.", c: ["38"], a: "2 + 6 + 6 + 18 + 4 + 2 = 38." }
+  - { s: "Zarlar arası boşluktaki H⁺ matrikse ___ kompleksinden geri döner.", c: ["ATP sentaz"], a: "Bu geçiş ADP'den ATP yapılmasını sağlar." }
+  - { s: "Glioksalat döngüsünün enzimleri bitkide ___ denen organellerde bulunur.", c: ["glioksizom|glioksozom"], a: "Bu döngüyle lipidler karbonhidrata çevrilir." }
+test:
+  - { s: "Glikolizde ATP harcayan iki enzim hangileridir?", o: ["Piruvat kinaz ve enolaz", "Heksokinaz ve fosfofruktokinaz", "Aldolaz ve fosfogliserat kinaz", "Fosfogliserat mutaz ve heksokinaz", "Trioz fosfat izomeraz ve aldolaz"], c: 1, a: "Aktivasyon evresinde birer ATP harcarlar." }
+  - { s: "Piruvat kinazı inhibe etmeyen hangisidir?", o: ["ATP", "Asetil-KoA", "Alanin", "Fosfoenolpiruvat", "Bunların hepsi inhibe eder"], c: 3, a: "Fosfoenolpiruvat enzimin substratıdır." }
+  - { s: "Glikolizde NADH hangi basamakta oluşur?", o: ["Glikoz-6-fosfat oluşumu", "Fruktoz-1,6-bisfosfatın bölünmesi", "Gliseraldehit-3-fosfatın oksidasyonu", "Fosfoenolpiruvat oluşumu", "Piruvat oluşumu"], c: 2, a: "Gliseraldehit-3-fosfat dehidrojenaz NAD⁺'yi indirger." }
+  - { s: "Oksijensiz ortamda piruvatın laktata çevrilmesinin glikolize katkısı nedir?", o: ["Ek ATP üretmesi", "CO₂ vermesi", "Asetil-KoA sağlaması", "NAD⁺'yi yenilemesi", "Glikozu fosforlaması"], c: 3, a: "NAD⁺ olmadan gliseraldehit-3-fosfat oksitlenemez." }
+  - { s: "TCA döngüsünde CO₂ ayrılan iki basamağın ürünleri hangileridir?", o: ["Sitrat ve izositrat", "α-ketoglutarat ve süksinil-KoA", "Süksinat ve fumarat", "Fumarat ve malat", "Malat ve oksaloasetat"], c: 1, a: "İzositrat dehidrojenaz ve α-ketoglutarat dehidrojenaz kompleksi CO₂ ayırır." }
+  - { s: "Bir asetil-KoA'nın döngüde kazandırdığı ATP kaçtır? (NADH 3, FADH₂ 2, GTP 1)", o: ["10", "24", "15", "9", "12"], c: 4, a: "3 × 3 + 1 × 2 + 1 = 12." }
+  - { s: "Porfirin sentezinin ön maddesi olan ara ürün hangisidir?", o: ["Sitrat", "Fumarat", "Malat", "Süksinil-KoA", "Oksaloasetat"], c: 3, a: "Oksaloasetat aspartat üzerinden pirimidinlere gider." }
+  - { s: "Elektron taşıma zincirinin son elektron alıcısı nedir?", o: ["NAD⁺", "Oksijen", "Sitokrom c", "ADP", "FAD"], c: 1, a: "Oksijen elektron ve H⁺ alarak suya dönüşür." }
+  - { s: "Substrat düzeyinde fosforilasyona örnek hangisidir?", o: ["Süksinil-KoA'dan GTP oluşması", "ATP sentazın çalışması", "Fotosentezde ATP oluşması", "NADH'nin oksitlenmesi", "H⁺ pompalanması"], c: 0, a: "Glikolizdeki fosfogliserat kinaz ve piruvat kinaz basamakları da bu gruptadır." }
+  - { s: "Glioksalat döngüsünde kullanılan ve oluşan maddeler hangi seçenekte doğrudur?", o: ["1 asetil-KoA → 2 CO₂", "1 asetil-KoA → 1 süksinat", "2 asetil-KoA → 1 süksinat", "2 asetil-KoA → 2 laktat", "2 süksinat → 1 asetil-KoA"], c: 2, a: "CO₂ çıkan basamaklar atlanır." }
+  - { s: "Hücrede sitrat ve ATP yüksekken glikolizin yavaşlaması hangi enzimle açıklanır?", o: ["Aldolaz", "Enolaz", "Trioz fosfat izomeraz", "Laktat dehidrojenaz", "Fosfofruktokinaz"], c: 4, a: "İkisi de fosfofruktokinazı inhibe eder." }
+uzun:
+  - s: "Glikolizin üç evresini, harcanan ve kazanılan ATP ile NADH'yi belirterek açıklayın."
+    c: |
+      **Aktivasyon:** Heksokinaz ve fosfofruktokinaz birer ATP harcar; fruktoz-1,6-bisfosfat oluşur.
+
+      **İkiye bölünme:** Aldolaz iki trioz fosfat verir; trioz fosfat izomeraz dihidroksiaseton fosfatı gliseraldehit-3-fosfata çevirir. Sonuç: 2 gliseraldehit-3-fosfat.
+
+      **Oksidasyon:** Gliseraldehit-3-fosfat dehidrojenaz 2 NADH, fosfogliserat kinaz 2 ATP, piruvat kinaz 2 ATP verir. Ürün 2 piruvattır.
+
+      **Net:** 4 − 2 = 2 ATP ve 2 NADH.
+    olcut: ["Üç evre", "2 ATP harcanması", "4 ATP ve 2 NADH kazanılması", "Net sonuç"]
+  - s: "Glikolizi düzenleyen üç enzimi, inhibitörlerini ve bu inhibitörlerin neden anlamlı olduğunu yazın."
+    c: |
+      - **Heksokinaz:** glikoz-6-fosfat. Ürün biriktiyse yeni glikoz fosforlamak gerekmez.
+      - **Fosfofruktokinaz:** ATP ve sitrat. Enerji ve TCA ara ürünü boldur. En kritik noktadır.
+      - **Piruvat kinaz:** ATP, asetil-KoA, alanin. Enerji, asetil-KoA ve piruvattan yapılan alanin yeterlidir.
+
+      Hepsi bolluk işaretidir; hücre gereğinden fazla glikoz yakmaz.
+    olcut: ["Üç enzim", "İnhibitörler", "Mantığın açıklanması"]
+  - s: "Bir mol glikozun CO₂ ve suya yıkılmasında 38 mol ATP'nin nasıl oluştuğunu evre evre gösterin. Oksijen olmazsa ne değişir?"
+    c: |
+      | Evre | Kazanç | ATP |
+      |---|---|---|
+      | Glikoliz | 2 ATP + 2 NADH | 2 + 6 |
+      | Piruvat → asetil-KoA | 2 NADH | 6 |
+      | TCA | 6 NADH + 2 FADH₂ + 2 GTP | 18 + 4 + 2 |
+
+      Toplam 38. Oksijen yoksa solunum zinciri ve TCA yürümez; piruvat laktata çevrilir, glikolizin NADH'si burada harcanır ve yalnız 2 ATP kazanılır.
+    olcut: ["Evre dağılımı", "NADH = 3, FADH₂ = 2", "Toplam 38", "Anaerobik kazanç 2"]
+  - s: "Elektron taşıma zinciri ile ATP sentazın birlikte nasıl çalıştığını anlatın."
+    c: |
+      NADH I. komplekse, FADH₂ II. komplekse elektron verir. Elektronlar III. kompleks ve sitokrom c üzerinden IV. komplekse ulaşır, oksijenle birleşip su oluşur. Akış sırasında H⁺ matriksten zarlar arası boşluğa pompalanır. Biriken H⁺, iç zardaki ATP sentazdan matrikse döner; bu geçiş ADP + Pᵢ'den ATP yapılmasını sağlar. FADH₂ zincire II. kompleksten girdiği için NADH'den az ATP verir.
+    olcut: ["Komplekslerin sırası", "Oksijenin rolü", "H⁺ farkı", "ATP sentaz"]

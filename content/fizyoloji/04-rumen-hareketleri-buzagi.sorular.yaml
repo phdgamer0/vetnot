@@ -1,0 +1,68 @@
+dy:
+  - { s: "Primer rumen hareketleri retikulumda başlayıp rumene yayılır.", c: true, a: "A dalgası da denen bu hareket 1 dakika aralıklarla gelir ve 20 saniye sürer." }
+  - { s: "Erüktasyonu primer hareketler sağlar.", c: false, a: "Geğirme sekonder hareketlerin (B dalgası) sonucudur." }
+  - { s: "Koyunda retikulum, bifazik kasılmanın iki fazı arasında tamamen gevşer.", c: false, a: "Tamamen gevşeme inekte görülür, koyunda retikulum gevşemez." }
+  - { s: "Hipokalsemi rumen motilitesini azaltır.", c: true, a: "Ateş, ağrı, aşırı gerilme ve düşük pH da aynı yönde etki eder." }
+  - { s: "Yenidoğan buzağıda midenin en büyük bölmesi rumendir.", c: false, a: "En büyük bölme %51 ile abomazumdur. Rumenin payı %29'dur." }
+  - { s: "Pankreatik amilaz buzağıda doğduğu anda yetişkin düzeyinde etkindir.", c: false, a: "Doğumda etkinliği azdır, yetişkin düzeyine 5-6 ayda ulaşır." }
+  - { s: "Kaba yem rumenin hacmini, konsantre yemden gelen bütirik asit papillaları geliştirir.", c: true, a: "İki yemin etkisi birbirini tamamlar." }
+  - { s: "Yeterli uyum süresi verilirse sığır konsantre yemden zengin rasyonla beslenebilir.", c: true, a: "Dört haftadan uzun sürede laktat üreten ve tüketen bakteriler birlikte artar." }
+  - { s: "Yenidoğan buzağının rumenine ilk 24 saatte yerleşen bakterilerin çoğu anaerobiktir.", c: false, a: "İlk yerleşenlerin çoğu aerobiktir. Tipik anaeroblar katı yemle birlikte gelir." }
+bosluk:
+  - { s: "Geviş getirmede rumen içeriğinin ağza geri gelmesine ___ denir.", c: ["regürgitasyon|regurgitasyon"], a: "Ardından sıvı yutulur, lokma yeniden tükürüklenir ve çiğnenir." }
+  - { s: "Geviş getirme yem alındıktan ___ ile 90 dakika sonra başlar.", c: ["30|otuz"], a: "Otlama ile nöbetleşerek gün boyu sürer." }
+  - { s: "Rumen hareketlerinin tümüyle durmasına ruminal ___ adı verilir.", c: ["stazis|staz"], a: "Ağır asidoz ve abomazum deplasmanı bu tabloya yol açabilir." }
+  - { s: "Rumen pH'sı 5,2'nin altına inince ___ bakteriler etkisizleşir, laktobasiller hayatta kalır.", c: ["amilolitik"], a: "Laktobasiller pH'yı 4,6'ya kadar düşürür." }
+  - { s: "Akut pulmoner ödemde triptofan rumende ___ maddesine dönüşür.", c: ["3-metilindol|3 metilindol|metilindol"], a: "Bu madde alveol ve bronş hücrelerini öldürür." }
+  - { s: "Ketoziste yağ depoları kullanıldığı için kanda ___ cisimleri görülür.", c: ["keton"], a: "Laktasyon, ikiz gebelik ve açlık başlıca nedenlerdir." }
+  - { s: "Köpüklü timpanide köpük yapan, baklagillerde bol bulunan madde ___ adını taşır.", c: ["saponin"], a: "Taneli yemle beslenmede de köpüklü timpani görülebilir." }
+  - { s: "Süt yağını tükürükte bulunan ___ esteraz sindirmeye başlar.", c: ["pregastrik"], a: "Trigliseritlerin yarısını ilk yarım saatte sindirir." }
+  - { s: "Süt içen buzağıda süt, retikulumdaki oluktan geçerek doğrudan ___ bölmesine ulaşır.", c: ["omazum|omasum"], a: "Böylece rumene uğramaz." }
+test:
+  - { s: "Primer rumen hareketinin doğru sırası hangisidir?", o: ["Ventral kese, dorsal kese, retikulum", "Kaudoventral kese, retikulum, dorsal kese", "Retikulum, dorsal kese, ventral kese", "Dorsal kese, retikulum, ventral kese", "Middorsal kese, kaudodorsal kese, retikulum"], c: 2, a: "Hareket bifazik retikulum kasılmasıyla başlar, dorsal kesede kaudale ilerler, ventral keseyle biter." }
+  - { s: "Aşağıdakilerden hangisi rumen motilitesini baskılamaz?", o: ["Anestezik maddeler", "Ağrı", "Otlama", "Abomazum deplasmanı", "Rumenin aşırı gerilmesi"], c: 2, a: "Otlama sırasında ve sonrasında hareketler %50-100 artar." }
+  - { s: "Geviş getirmenin basamaklarından hangisi remastikasyondan hemen önce gelir?", o: ["Regürgitasyon", "Reinsalivasyon", "Redeglütisyon", "Erüktasyon", "Prehensiyon"], c: 1, a: "Lokma önce yeniden tükürükle karıştırılır, sonra çiğnenir." }
+  - { s: "Rumen pH'sı 6,0'a düşen bir ineğin durumunu en iyi hangisi anlatır?", o: ["Propiyonat bakterileri etkisizleşmiş, amilolitikler çalışmaktadır", "Amilolitikler durmuş, propiyonat bakterileri çalışmaktadır", "Tüm bakteriler etkisizleşmiştir", "Rumen hareketleri tümüyle durmuştur", "pH fermentasyon için uygun aralıktadır"], c: 0, a: "6,2'nin altında propiyonat bakterileri, 5,2'nin altında amilolitikler etkisizleşir." }
+  - { s: "Ruminal asidozda rumenin ozmotik basıncı neden yükselir?", o: ["Tükürük salgısı kesildiği için", "Büyük moleküller küçük moleküllere parçalandığı için", "Laktobasiller öldüğü için", "Gaz dışarı atıldığı için", "Protozoonlar yağ depoladığı için"], c: 1, a: "Küçük molekül sayısı artınca ozmotik basınç yükselir, su dengesi bozulur ve dokular susuz kalır." }
+  - { s: "Meraya bağlı akut pulmoner ödemi tetikleyen durum hangisidir?", o: ["İyi meradan kötü meraya geçiş", "Kötü meradan iyi meraya geçiş", "Uzun süre yalnız saman verilmesi", "Sütten kesme", "Yemden yağ çıkarılması"], c: 1, a: "Flora değişir ve triptofandan 3-metilindol oluşur." }
+  - { s: "Ketozise zemin hazırlayan durumlar hangi seçenekte birlikte verilmiştir?", o: ["Laktasyon, ikiz gebelik, açlık", "Hipokalsemi, ateş, stres", "Geviş getirme, otlama, dinlenme", "Baklagil, saponin, tane yem", "Silaj, saman, su"], c: 0, a: "Üçü de enerji ihtiyacını artırır ve yağ depolarını harekete geçirir." }
+  - { s: "Yenidoğan buzağıda pepsinle protein sindirimi neden zayıftır?", o: ["Süt pıhtılaşmadığı için", "Laktaz pepsini parçaladığı için", "Pepsinojen ve HCl salgısı yetersiz olduğu için", "Protein rumende tüketildiği için", "Safra salgılanmadığı için"], c: 2, a: "Doğumda pariyetal hücre çok azdır. Yetişkin sayısına 31 günde ulaşılır." }
+  - { s: "Aşağıdaki buzağı enzimlerinden hangisi doğumda etkindir ve sütten kesmeyle azalır?", o: ["Pankreatik amilaz", "Pankreatik lipaz", "Pankreatik proteaz", "Pepsin", "İntestinal laktaz"], c: 4, a: "Laktaz süt şekerini parçalar, süt kesilince etkinliği düşer." }
+  - { s: "Yalnızca süt ve samanla beslenen buzağının rumeninde beklenen durum hangisidir?", o: ["Papillalar sık ve uzundur", "Hacim artar ama papillalar cılız kalır", "Rumen küçülür, papillalar uzar", "Rumen steril kalır", "Abomazum en büyük bölme olarak kalır"], c: 1, a: "Kaba yem hacmi artırır. Papillaları büyüten bütirik asit konsantre yemden gelir." }
+  - { s: "Papillaların birbirine yapışmasını ve keratinleşmeyi önleyen etken hangisidir?", o: ["Sütün oluktan geçmesi", "Laktaz etkinliği", "Yemin fiziksel etkisi", "HCl salgısı", "Aerobik bakteriler"], c: 2, a: "Böylece emme yüzeyi açık kalır." }
+  - { s: "Yetişkin ve yenidoğan karşılaştırıldığında payı en az değişen mide bölmesi hangisidir?", o: ["Rumen", "Retikulum", "Omazum", "Abomazum", "Rumen ve omazum eşit biçimde"], c: 1, a: "Retikulum %6'dan %7'ye çıkar. Rumen, omazum ve abomazumdaki değişim çok daha büyüktür." }
+uzun:
+  - s: "Kaba yemden konsantre yeme ani geçişin ruminal asidoza nasıl yol açtığını, pH basamaklarını belirterek açıkla. Nasıl önlenir?"
+    c: |
+      Nişasta hızla fermente olur ve laktik asit artar.
+
+      - **pH < 6,2:** Propiyonat bakterileri etkisizleşir, laktik asit tüketilemez.
+      - **pH < 5,8:** Motilite azalır, şişkinlik gelişir.
+      - **pH < 5,2:** Amilolitikler de etkisizleşir, laktobasiller hayatta kalır.
+      - **pH 4,6'ya kadar** iner, ruminal stazis gelişir.
+
+      Hareket durunca fermentasyon yavaşlayıp pH düzelebilir. Ağır olguda rumende ozmotik basınç artar; dehidrasyon, ishal, metabolik asidoz, rumenitis, karaciğer apsesi ve toksemi oluşur.
+
+      **Önlem:** Dört haftadan uzun uyum süresi. Bu sürede laktat tüketen bakteriler de çoğalır.
+    olcut: ["En az üç pH eşiği doğru", "Laktobasil rolü yazılmış", "Sistemik sonuçlar sayılmış", "Uyum süresi belirtilmiş"]
+  - s: "Primer ve sekonder rumen hareketlerini başlangıç yeri, izlediği yol ve görev bakımından karşılaştır."
+    c: |
+      **Primer (A dalgası):** 1 dakika aralıklarla gelir, 20 saniye sürer. Bifazik retikulum kasılmasıyla başlar, dorsal kesede kaudale ilerler, ventral keseyle biter. İçeriği karıştırır. İnekte iki retikulum kasılması arasında tam gevşeme olur, koyunda olmaz.
+
+      **Sekonder (B dalgası):** Yalnızca rumende görülür. Kaudoventral keseden başlar, kaudodorsal kese kraniyale doğru kasılır, middorsal ve ventral kese izler. Erüktasyonu sağlar.
+    olcut: ["Başlangıç yerleri doğru", "Sıra ve yön doğru", "Görev farkı açık", "İnek ve koyun farkı yazılmış"]
+  - s: "Bir buzağının ön midesinin işlev kazanması için besleme planı hazırla ve her maddeyi gerekçelendir."
+    c: |
+      - **Mikroorganizma:** Diğer ruminantlarla temas sağlanır, flora ve fauna böyle yerleşir.
+      - **Su:** Fermentasyon sulu ortam ister, buzağıya su verilir.
+      - **Konsantre yem:** Bütirik asit papillaları ve epiteli büyütür, emilimi artırır.
+      - **Kaba yem:** Rumen hacmini artırır. Yemin fiziksel etkisi papillaların yapışmasını ve keratin birikimini önler.
+
+      Yalnız sütle beslenen buzağıda papilla gelişmez. Süt, saman ve tane yem birlikte verildiğinde 12 haftada papillalar sık ve uzun olur.
+    olcut: ["Dört koşul (flora, su, doku, substrat) kapsanmış", "Bütirik asit ve kaba yem etkileri ayrılmış", "Plan gerekçelendirilmiş"]
+  - s: "Yenidoğan buzağının sindirimi neden monogastriklere benzetilir? Enzim etkinliği üzerinden tartış."
+    c: |
+      Rumen steril, küçük ve papillasızdır. Süt, retikulumdaki oluktan doğrudan omazuma geçer. Sindirim abomazum ve bağırsaktaki kendi enzimlerine dayanır. En büyük bölme de abomazumdur (%51).
+
+      Enzimler süt diyetine uygundur: laktaz doğumda etkindir, tükürükteki pregastrik esteraz süt yağını sindirir. Pepsin, pankreatik proteaz ve amilaz ise zayıftır. Pariyetal hücreler 31 günde, proteazlar yaklaşık 2 ayda, amilaz 5-6 ayda yetişkin düzeyine ulaşır.
+    olcut: ["Rumenin işlevsiz olduğu açıklanmış", "Oluk ve abomazum payı yazılmış", "En az üç enzimin gelişimi doğru"]

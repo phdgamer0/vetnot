@@ -1,0 +1,63 @@
+dy:
+  - { s: "Plazma kolesterolünün büyük kısmı serbest hâldedir.", c: false, a: "2/3'ü esterleşmiş, 1/3'ü serbesttir." }
+  - { s: "Karaciğer, ürettiği keton cisimlerini kendi enerji gereksinimi için kullanmaz.", c: true, a: "Keton cisimlerini periferik dokular yakar." }
+  - { s: "Lipidler apoproteine kovalent bağlarla bağlanır.", c: false, a: "Lipoproteindeki bağlar kovalent değildir." }
+  - { s: "Lipoproteinin çekirdeğinde fosfolipid ve serbest kolesterol bulunur.", c: false, a: "Çekirdekte trigliserid ve kolesterol esteri vardır; fosfolipid ve serbest kolesterol dış tabakadadır." }
+  - { s: "En büyük lipoprotein şilomikron, en küçüğü HDL'dir.", c: true, a: "Sıra: şilomikron > VLDL > LDL > HDL." }
+  - { s: "LDL, VLDL'nin trigliseridini kaybetmesiyle oluşur.", c: true, a: "Arada IDL basamağı vardır." }
+  - { s: "Oksitlenmiş LDL makrofaja LDL reseptörüyle alınır.", c: false, a: "Makrofajlar oksitlenmiş LDL'yi reseptör aracısız yutar." }
+  - { s: "HDL düzeyi arttıkça koroner kalp hastalığı riski azalır.", c: true, a: "HDL antiaterojeniktir; ilişki ters orantılıdır." }
+  - { s: "Hücrede kolesterol artınca LDL reseptörü sentezi de artar.", c: false, a: "Reseptör sentezi azalır; hücre LDL alımını kısar." }
+bosluk:
+  - { s: "Açlıkta plazma ortalama ___ mg/dl total lipid içerir.", c: ["500-600|500 - 600|500–600"], a: "Sınırlar 350-800 mg/dl arasında değişebilir." }
+  - { s: "LDL'nin temel apoproteini ___ olur.", c: ["apoB-100|apo B-100|B-100|B100|apoB100"], a: "Hücre yüzeyindeki LDL reseptörü bu proteini tanır." }
+  - { s: "VLDL ile LDL arasındaki geçiş lipoproteini ___ kısaltmasıyla bilinir.", c: ["IDL"], a: "Trigliserid ve kolesterolü yaklaşık eşit miktarda taşır." }
+  - { s: "Oksitlenmiş LDL'yi yutan makrofaj ___ hücresine dönüşür.", c: ["köpük"], a: "Köpük hücreler yağlı çizgileri oluşturur." }
+  - { s: "Şilomikron kalıntısını karaciğer hücresi ___ reseptörüyle tanır.", c: ["apoE|apo E|ApoE|E"], a: "Kalıntı endositozla alınıp yıkılır." }
+  - { s: "Total lipidin yaklaşık ___ kadarı trigliserid, ___ kadarı total kolesteroldür.", c: ["1/4|dörtte biri|dörtte bir", "1/3|üçte biri|üçte bir"], a: "Kolesterolün 2/3'ü esterleşmiştir." }
+  - { s: "Elektroforezde HDL ___ lipoprotein, LDL ___ lipoprotein olarak adlandırılır.", c: ["α|alfa", "β|beta"], a: "VLDL ise pre-β lipoproteindir." }
+  - { s: "Hücre içi kolesterol fazlasını ester olarak depolayan enzimin kısaltması ___ olarak bilinir.", c: ["ACAT"], a: "Hücre içi kolesterol bu enzimi uyarır." }
+test:
+  - { s: "Trigliserid oranı en yüksek lipoprotein hangisidir?", o: ["HDL", "LDL", "IDL", "Şilomikron", "VLDL"], c: 3, a: "Şilomikron lipidinin %87'si trigliseriddir; VLDL'de bu oran %57'dir." }
+  - { s: "Lipoproteinlerin plazmada çözünmesini sağlayan nedir?", o: ["Dıştaki hidrofilik tabaka", "Çekirdekteki kolesterol esteri", "Albümine bağlanmaları", "Trigliserid oranı", "Kovalent bağlar"], c: 0, a: "Fosfolipid, serbest kolesterol ve apoproteinlerden oluşan dış tabaka suyla uyumludur." }
+  - { s: "Karaciğerde VLDL yapımı durursa ilk beklenen sonuç nedir?", o: ["Şilomikron artışı", "Karaciğerde trigliserid birikmesi", "Kolesterol esterinin azalması", "HDL'nin LDL'ye dönüşmesi", "Safra asidi artışı"], c: 1, a: "Endojen trigliserid karaciğerden çıkamaz, yağlanma gelişir." }
+  - { s: "Hangi eşleştirme yanlıştır?", o: ["Şilomikron: apoB-48", "VLDL: apoB-100", "LDL: apoB-100", "HDL: apoA", "LDL: apoB-48"], c: 4, a: "ApoB-48 bağırsakta yapılan şilomikrona aittir." }
+  - { s: "Hücre içine alınan LDL'den gelen kolesterol hangi enzimin etkinliğini azaltır?", o: ["ACAT", "Lipoprotein lipaz", "HMG-KoA redüktaz", "Hepatik lipaz", "Asit lipaz"], c: 2, a: "Yeni kolesterol sentezi bu yolla kısılır; ACAT ise uyarılır." }
+  - { s: "ApoC-II eksik olan bir hayvanda hangisi beklenir?", o: ["LDL'nin hızla artması", "Şilomikron ve VLDL trigliseridinin kanda kalması", "HDL'nin hiç yapılamaması", "Şilomikronun bağırsaktan çıkamaması", "Köpük hücrelerin kaybolması"], c: 1, a: "ApoC-II, LPL'nin etkinleştiricisidir; o olmadan trigliserid parçalanamaz." }
+  - { s: "Elektroforezde başlangıç noktasında kalan lipoprotein hangisidir?", o: ["VLDL", "HDL", "Şilomikron", "LDL", "IDL"], c: 2, a: "Protein oranı çok düşük, tanecik çok büyüktür." }
+  - { s: "Plak gelişiminde köpük hücrelerin toplandığı en erken görünüm hangisidir?", o: ["Yağlı çizgi", "Fibröz plak", "Kireçlenme", "Kanama", "Fibröz kapak"], c: 0, a: "Yağlı çizgiler gençlerde de görülür; fibröz plak daha sonra gelişir." }
+  - { s: "LDL-kolesterolü 145 mg/dl ölçülen birey hangi risk grubundadır?", o: ["Risk yok", "Düşük", "Orta", "Yüksek", "Bu değer riski göstermez"], c: 2, a: "130-160 mg/dl orta, 160 mg/dl üzeri yüksek risktir." }
+  - { s: "IDL için hangisi doğrudur?", o: ["Bağırsakta sentezlenir", "Yalnız proteinden oluşur", "En küçük lipoproteindir", "Trigliserid ve kolesterolü yaklaşık eşittir", "Temel apoproteini B-48'dir"], c: 3, a: "VLDL trigliserid kaybettikçe IDL oluşur; karaciğer onu apoE reseptörüyle alabilir." }
+  - { s: "İnsülin tok durumda yağ hücresinde trigliserid depolanmasını nasıl destekler?", o: ["LPL'yi baskılayarak", "Glikoz girişini ve LPL etkinliğini artırarak", "HDL sentezini durdurarak", "Hormona duyarlı lipazı uyararak", "Safra tuzu salgılatarak"], c: 1, a: "Glikoz gliserol-3-fosfatı, LPL yağ asidini sağlar." }
+uzun:
+  - s: "Lipoproteinleri oluştukları yer, temel içerik, apoprotein ve görevleri açısından karşılaştırın."
+    c: |
+      | | Şilomikron | VLDL | LDL | HDL |
+      |---|---|---|---|---|
+      | Köken | Bağırsak | Karaciğer | Plazma (VLDL'den) | Karaciğer, bağırsak |
+      | Baskın içerik | Trigliserid (%87) | Trigliserid (%57) | Kolesterol ve esterleri | Protein, fosfolipid |
+      | Apoprotein | B-48, C, E, A | B-100, C, E | B-100 | A, C, E |
+      | Görev | Besin yağını dokulara taşır | Karaciğer yağını yağ dokusuna taşır | Kolesterolü dokulara taşır | Kolesterolü karaciğere taşır |
+
+      Büyüklük: şilomikron > VLDL > LDL > HDL.
+    olcut: ["Dört kökeni doğru yazmak", "ApoB-48 ve B-100 ayrımı", "Taşıma yönünü belirtmek"]
+  - s: "Karaciğer dışı bir hücrenin LDL alımını ve artan kolesterole verdiği yanıtı açıklayın."
+    c: |
+      LDL reseptörü apoB-100'ü tanır. LDL kaplı bölgeden endositozla alınır, vezikül lizozomla birleşir. Asit lipaz ve diğer hidrolitik enzimler LDL'yi amino asit, kolesterol ve yağ asidine ayırır.
+
+      Kolesterol artınca:
+      1. Zar yapısı gibi gereksinimlerde kullanılır.
+      2. HMG-KoA redüktaz etkinliği azalır.
+      3. ACAT uyarılır, kolesterol ester olarak depolanır.
+      4. LDL reseptörü sentezi azalır.
+    olcut: ["ApoB-100 ve reseptör", "Lizozomda yıkım", "HMG-KoA redüktaz, ACAT ve reseptör yanıtları"]
+  - s: "Yüksek LDL'den aterosklerotik plağa giden süreci anlatın. HDL'nin bu süreçteki yerini belirtin."
+    c: |
+      Fazla LDL, süperoksit ve H₂O₂ gibi etkenlerle oksitlenir. Makrofajlar oksitlenmiş LDL'yi reseptörsüz yutup köpük hücre olur; yağlı çizgiler belirir. Endotel hasarıyla trombositler kümelenir, düz kas hücreleri çoğalıp göç eder. Fibröz kapaklı plak oluşur, içeride hücreler ölür. İleri dönemde lipid ve ölü doku artar, kireçlenme ve kanama eklenir.
+
+      HDL kolesterolü çevreden karaciğere taşıdığı için antiaterojeniktir; düzeyi riskle ters orantılıdır.
+    olcut: ["LDL oksidasyonu", "Köpük hücre", "Plak evreleri", "HDL'nin koruyucu rolü"]
+  - s: "Fazla karbonhidrat alan bir hayvanda karaciğerden yağ dokusuna uzanan trigliserid yolunu açıklayın."
+    c: |
+      Fazla karbonhidrat karaciğerde *de novo* lipogenezle yağ asidine çevrilir. Yağ asitleri gliserol-3-fosfatla birleşip trigliserid olur. Trigliserid, apoprotein ve diğer lipidlerle VLDL hâlinde kana verilir. Kapillerde apoC-II'nin etkinleştirdiği LPL trigliseridi parçalar; yağ asitleri yağ hücresine girer, açil-KoA olur ve gliserol-3-fosfatla yeniden esterleşir. VLDL önce IDL'ye, sonra LDL'ye dönüşür.
+    olcut: ["De novo lipogenez", "VLDL yapımı", "LPL ve apoC-II", "IDL ve LDL dönüşümü"]

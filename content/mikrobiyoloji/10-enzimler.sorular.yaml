@@ -1,0 +1,67 @@
+dy:
+  - { s: "Anabolizma, enerji kaynağının asitlere ve karbondioksite kadar yıkılmasıdır.", c: false, a: "Bu tanım katabolizmaya aittir. Anabolizma biyosentezdir ve enerji harcar." }
+  - { s: "Bir enzim, substratı üzerinde yalnızca tek basamaklı bir reaksiyonu katalizler.", c: true, a: "Çok basamaklı yollar, art arda çalışan ayrı enzimlerle yürür." }
+  - { s: "Koenzimler ısıya dayanıksız protein yapılardır.", c: false, a: "Koenzim protein değildir ve termostabildir. Isıya dayanıksız protein kısım apoenzimdir." }
+  - { s: "Nonkompetitif inhibitör enzimin aktif bölgesi dışında bir yere bağlanır.", c: true, a: "Allosterik inhibitörler buna örnektir." }
+  - { s: "Substrat yoğunluğu arttıkça reaksiyon hızı sınırsız biçimde artar.", c: false, a: "Aktif bölgeler dolunca (satürasyon) hız en yüksek değerinde sabit kalır." }
+  - { s: "Üreaz enziminin kofaktörü nikeldir.", c: true, a: "Üreaz üreyi NH₃'e dönüştürür ve nikel içerir." }
+  - { s: "Genetik regülasyon, sentezlenmiş enzimin aktivitesinin denetlenmesidir.", c: false, a: "Genetik regülasyon enzimin sentezini denetler. Aktivitenin denetlenmesi metabolik regülasyondur." }
+  - { s: "*E. coli*, glikoz ve laktoz içeren besiyerinde önce glikozu kullanır.", c: true, a: "Buna katabolik represyon denir. Laktoz enziminin sentezi glikoz bitene kadar baskılanır." }
+  - { s: "DNA ligaz, substratlardan grup çıkaran liyazlar sınıfındadır.", c: false, a: "DNA ligaz iki substratı birleştiren ligazlar sınıfındadır." }
+bosluk:
+  - { s: "Apoenzim ile koenzim birleşince oluşan aktif enzime ___ denir.", c: ["holoenzim"], a: "İki parça tek başına inaktiftir." }
+  - { s: "Enzimin substratı bağladığı yere ___ bölge adı verilir.", c: ["aktif|katalitik|aktif (katalitik)"], a: "Substrat bu bölgeye oturur ve enzim-substrat kompleksi oluşur." }
+  - { s: "*Clostridium welchii*'nin theta toksinini bağırsakta ___ aktive eder.", c: ["tripsin"], a: "Tripsin burada aktivatör görevi yapar." }
+  - { s: "Katalaz enziminin kofaktörü ___, oksidazın kofaktörü ___ elementidir.", c: ["demir|Fe", "bakır|Cu"], a: "Katalaz H₂O₂'yi parçalar, oksidaz elektronu O₂'ye taşır." }
+  - { s: "Enzim adları, substrat ya da reaksiyon adının sonuna ___ eki getirilerek türetilir.", c: ["az|-az"], a: "Lipid → lipaz, oksidasyon → oksidaz gibi." }
+  - { s: "Represör, ___ ile birleşerek oluşturduğu kompleksle DNA'daki ___ bölgesine bağlanır.", c: ["korepresör|korepresörle", "operatör"], a: "Böylece mRNA sentezi baskılanır ve enzim üretilmez." }
+  - { s: "Hücrede inaktif sentezlenen enzime preenzim veya ___ denir.", c: ["zimojen|zymogen"], a: "Kofaktör ya da aktivatör bunları etkinleştirir." }
+  - { s: "Hücre içinde çalışan enzimlere ___, hücre dışında çalışanlara ___ denir.", c: ["endoenzim|endoenzimler", "ekzoenzim|ekzoenzimler"], a: "Endo iç, ekzo dış anlamına gelir." }
+  - { s: "Aktif bölgelerin tümünün dolduğu duruma ___ denir.", c: ["satürasyon|saturasyon|doygunluk"], a: "Bu noktada reaksiyon en yüksek hıza ulaşır." }
+test:
+  - { s: "Aşağıdakilerden hangisi fokal metabolitlerden biri değildir?", o: ["Okzaloasetat", "Alfa-ketoglutarat", "Etanol", "Fosfoenolpiruvat", "Glikoz 6-fosfat"], c: 2, a: "Etanol bir fermantasyon ürünüdür, biyosentez kavşağı değildir." }
+  - { s: "Peptid zincirinin kendi üzerine katlanma biçimi enzimin hangi yapı düzeyidir?", o: ["Sekonder", "Tersiyer", "Primer", "Holoenzim", "Aktif bölge"], c: 1, a: "Primer yapı diziliş, sekonder yapı helikal durum, tersiyer yapı katlanmadır." }
+  - { s: "Bir madde substrata yapısal olarak benziyor ve enzimin aktif bölgesini kapatıyor. Bu madde nedir?", o: ["İndüktör", "Korepresör", "Allosterik inhibitör", "Kompetitif inhibitör", "Kofaktör"], c: 3, a: "Yapısal benzerlik ve aktif bölgeye bağlanma kompetitif inhibisyonun iki işaretidir." }
+  - { s: "Nitratı nitrite indirgeyen enzimin kofaktörü hangisidir?", o: ["Molibden", "Nikel", "Demir", "Bakır", "Magnezyum"], c: 0, a: "Nitrat redüktaz molibden (Mo) içerir." }
+  - { s: "Rasemaz ve epimeraz hangi enzim sınıfına girer?", o: ["Transferazlar", "Ligazlar", "Liyazlar", "Hidrolazlar", "İzomerazlar"], c: 4, a: "İzomerazlar optik konfigürasyonda değişiklik yapar." }
+  - { s: "Sıcaklık eğrisinin tepe noktasından sonra enzim aktivitesinin düşmesinin nedeni nedir?", o: ["Enzimin denatüre olması", "Aktif bölgelerin dolması", "Koenzimin parçalanması", "Substratın tükenmesi", "Represörün etkinleşmesi"], c: 0, a: "Isı, protein yapıyı bozar. Koenzim ise ısıya dayanıklıdır." }
+  - { s: "lac operonunun yapısal genlerinden biri olmayan hangisidir?", o: ["Permeaz geni", "lacZ", "Transasetilaz geni", "Beta-galaktozidaz geni", "Baskılayıcı gen"], c: 4, a: "Baskılayıcı gen (I) yapısal genlerin dışındadır, düzenleyici işlev görür." }
+  - { s: "Bakteride permeaz ve ATPaz nerede bulunur?", o: ["Kapsülde", "Lipopolisakkarit membranda", "Periplazmik aralıkta", "Sitoplazmik membranda", "Sitoplazmada"], c: 3, a: "Proton translokasyonu, ATPaz, permeaz ve hücre duvarı sentez enzimleri sitoplazmik membrandadır." }
+  - { s: "Ortamda bol amino asit bulunması, o amino asidi üreten enzimin sentezini durduruyor. Bu olayın adı nedir?", o: ["Satürasyon", "Katabolik represyon", "Son ürün inhibisyonu", "Kompetitif inhibisyon", "İndüksiyon"], c: 2, a: "Yolun son ürünü birikince üretim hattı durur (feedback represyonu)." }
+  - { s: "Aşağıdaki koenzim ve görev eşleştirmelerinden hangisi doğrudur?", o: ["ATP: su ekler", "NADP: elektron taşır", "NAD⁺: enerjiyi depolar", "NAD⁺: fosfat taşır", "ATP: elektron taşır"], c: 1, a: "NAD⁺ ve NADP elektron, ATP fosfat ve enerji taşır." }
+  - { s: "Hidrojen iyonlarının enzim aktivitesini etkilemesinin temel nedeni nedir?", o: ["Koenzimi parçalayıp etkisiz bırakmaları", "Ürünü tüketmeleri", "Protein yapısını değiştirmeleri", "Operatöre bağlanmaları", "Substratı parçalamaları"], c: 2, a: "pH değişince protein yapısı değişir, enzim optimum pH'dan uzaklaşır." }
+  - { s: "Aşağıdaki enzim dizilerinden hangisi tümüyle hidrolazlardan oluşur?", o: ["Lipaz, proteaz, fosfataz", "Transaminaz, lipaz, rasemaz", "Epimeraz, DNA ligaz, lipaz", "Transmetilaz, transasetilaz, proteaz", "Oksidaz, redüktaz, peptidaz"], c: 0, a: "Proteaz, peptidaz, lipaz, glikozidaz ve fosfataz hidrolaz karakterindedir." }
+uzun:
+  - s: "Bir enzimin substratı ürüne dönüştürmesini basamak basamak anlatın ve az miktarda enzimin neden çok sayıda reaksiyon yürütebildiğini açıklayın."
+    c: |
+      1. Substrat, enzimin aktif (katalitik) bölgesine bağlanır.
+      2. Enzim-substrat kompleksi [ES] oluşur. Bu birleşme geçicidir.
+      3. Substrat ürüne dönüşür (EÜ).
+      4. Ürün enzimden ayrılır (E + Ü).
+      5. Enzim eski biçimine döner.
+
+      Enzim reaksiyon sonunda tükenmediği için yeniden substrat bağlayabilir. Bu nedenle çok küçük bir miktar, kısa sürede çok sayıda reaksiyonu katalizler.
+    olcut: ["Aktif bölge ve ES kompleksini belirtme", "Basamak sırasını doğru verme", "Enzimin eski biçimine döndüğünü ve yeniden kullanıldığını açıklama"]
+  - s: "Kompetitif ve nonkompetitif inhibisyonu bağlanma yeri, etki biçimi ve örnek yönünden karşılaştırın."
+    c: |
+      | | Kompetitif | Nonkompetitif |
+      |---|---|---|
+      | Bağlanma yeri | Aktif bölge | Aktif bölge dışında bir yer |
+      | Etki biçimi | Substrata benzer, yerini kapar | Aktif bölgenin biçimini bozar |
+      | Örnek | Yapısal benzerlik gösteren maddeler | Allosterik inhibitörler |
+
+      Her iki durumda da sonuç aynıdır: substrat aktif bölgeye oturamaz ve reaksiyon yavaşlar ya da durur.
+    olcut: ["Bağlanma yerlerini ayırma", "Yapısal benzerliği belirtme", "Allosterik inhibitör örneğini verme"]
+  - s: "İçinde hem glikoz hem laktoz bulunan bir besiyerine *E. coli* ekildi. Bakterinin şekerleri hangi sırayla kullanacağını ve nedenini, lac operonunun parçalarına değinerek açıklayın."
+    c: |
+      Bakteri iki şekeri aynı anda yıkmaz, **önce glikozu** kullanır. Glikoz varken laktozu ayrıştıracak enzimin sentezi baskılanır. Bu olaya **katabolik represyon** denir. Glikoz bitince ikinci substrat olan laktoz kullanılmaya başlar.
+
+      Laktoz için gereken enzimler lac operonunda kodlanır: *lacZ* (beta-galaktozidaz), *lacY* (permeaz) ve *lacA* (transasetilaz). Bu yapısal genlerin önünde promotor ve operatörden oluşan düzenleyici bölge, daha önünde baskılayıcı gen (*I*) yer alır. Bu enzimler indüklenebilen enzimlerdir; ortamda indüktör bulunduğunda sentezlenirler.
+    olcut: ["Glikozun önce tüketildiğini belirtme", "Katabolik represyon terimini kullanma", "Yapısal genleri ve düzenleyici bölgeyi sayma", "İndüklenebilir enzim kavramına değinme"]
+  - s: "Enzim aktivitesini etkileyen dört etkeni, beklenen eğri ya da sonuçla birlikte açıklayın."
+    c: |
+      - **Sıcaklık:** Artışla birlikte aktivite yükselir, ısı enzimi denatüre edince hızla düşer.
+      - **pH:** Enzim optimum pH'da en iyi çalışır. Hidrojen iyonları protein yapısını değiştirdiği için eğri çan biçimindedir.
+      - **Substrat yoğunluğu:** Aktif bölgeler dolana kadar hız artar, satürasyonda en yüksek değere ulaşıp sabit kalır.
+      - **İnhibitörler:** Kompetitif olanlar aktif bölgeye, nonkompetitif olanlar başka bir yere bağlanarak aktiviteyi düşürür.
+    olcut: ["Dört etkeni eksiksiz sayma", "Denatürasyonu açıklama", "Satürasyon kavramını kullanma", "İki inhibitör tipini ayırma"]

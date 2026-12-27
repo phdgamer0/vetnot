@@ -1,0 +1,62 @@
+dy:
+  - { s: "Yağ dokusu, lipolizle oluşan gliserolü yeniden trigliserid yapımında kullanır.", c: false, a: "Gliserol kinaz etkinliği yağ dokuda düşüktür; gliserolü karaciğer kullanır." }
+  - { s: "Gliserolün gliserol-3-fosfata dönüşmesi ATP gerektirir.", c: true, a: "Tepkimeyi gliserol kinaz katalizler." }
+  - { s: "Yağ asidinin etkinleşmesinde ATP, ADP ve Pᵢ'ye ayrılır.", c: false, a: "ATP, AMP ve PPᵢ'ye hidrolize edilir." }
+  - { s: "İnsülin lipolizi baskılar.", c: true, a: "Glukagon, adrenalin, ACTH, GH gibi hormonlar ise uyarır." }
+  - { s: "Fosforlanmış perilipin, yağ damlasını lipazdan daha iyi korur.", c: false, a: "Fosforlanınca yapısı değişir ve damla yüzeyi lipaza açılır." }
+  - { s: "Ruminantın bağırsağında daha çok doymuş serbest yağ asidi bulunur.", c: true, a: "Yağlar hidrolizden sonra hidrojenle doyurulur." }
+  - { s: "Propiyonik asit karaciğerde glikoza çevrilir.", c: true, a: "Ruminantın glikoz gereksinimini karşılar." }
+  - { s: "Abomasum, rumen gibi ağırlıklı olarak mikrobiyal fermentasyonla çalışır.", c: false, a: "Abomasum tek midelilerdeki gibi enzimik yapıdadır." }
+  - { s: "Fare ve ratta depo lipidlerin yarı ömrü günlerle ölçülür.", c: true, a: "Farede 5, ratta 8 gündür; depo yağ sürekli yenilenir." }
+bosluk:
+  - { s: "Glikolizdeki ___, gliserol-3-fosfat dehidrojenazla gliserol-3-fosfata çevrilir.", c: ["dihidroksiaseton fosfat|DHAP|dihidroksiasetonfosfat"], a: "Tepkime NADH kullanır." }
+  - { s: "Fosfatidattan fosfatı ayıran enzim ___ adını alır.", c: ["fosfatidat fosfataz|fosfatidik asit fosfataz"], a: "Ürün 1,2-diaçilgliseroldür." }
+  - { s: "Yağ dokudaki trigliseridin hidrolizine ___ denir.", c: ["lipoliz"], a: "Hormona duyarlı lipaz ve diğer lipazlar katalizler." }
+  - { s: "Yağ damlasının yüzeyini kaplayan koruyucu protein ___ olarak bilinir.", c: ["perilipin"], a: "PKA ile fosforlanınca lipaz damlaya ulaşır." }
+  - { s: "Adenilil siklaz ATP'den ___ üretir, bu da ___ enzimini etkinleştirir.", c: ["cAMP", "protein kinaz A|PKA|protein kinaz"], a: "PKA hem lipazı hem perilipini fosforlar." }
+  - { s: "Glikoz ve amino asitlerden trigliserid oluşmasına ___ denir.", c: ["liponeojenez"], a: "Karbonhidrat ve protein fazlasında görülür." }
+  - { s: "Bütirik asidin rumen duvarındaki başlıca ürünü ___ asittir.", c: ["β-hidroksibütirik|beta-hidroksibütirik|beta hidroksibütirik|β-hidroksibutirik"], a: "Bütirik asit emilirken büyük ölçüde rumen duvarında metabolize olur." }
+  - { s: "Rumende gliserolden daha çok ___ asit oluşur.", c: ["propiyonik"], a: "Galaktozdan ise üç uçucu yağ asidi de oluşur." }
+test:
+  - { s: "Trigliserid sentezinde 2 molekül açil-KoA eklendikten sonra oluşan ara ürün hangisidir?", o: ["Digliserid", "Lizofosfatidat", "Fosfatidat", "2-monoaçilgliserol", "Gliserol"], c: 2, a: "Fosfatidat 1,2-diaçilgliserol-3-fosfattır; fosfat ayrılınca digliserid oluşur." }
+  - { s: "Trigliserid ve fosfatidiletanolamin sentezinin ortak ön maddeleri hangileridir?", o: ["Gliserol-3-fosfat ve yağ açil-KoA", "Gliserol ve kolesterol", "Asetoasetat ve KoA", "Fosfokolin ve sfingozin", "Mevalonat ve ATP"], c: 0, a: "İkisi birkaç enzim basamağını paylaşır." }
+  - { s: "Aşağıdaki hormonlardan hangisi lipolizi uyarmaz?", o: ["Prolaktin", "ACTH", "Glukagon", "İnsülin", "Büyüme hormonu"], c: 3, a: "İnsülin hormona duyarlı lipazı baskılayan yöndedir." }
+  - { s: "Lipoliz sırasında PKA'nın iki hedefi hangi çifttir?", o: ["LPL ve apoC-II", "Hormona duyarlı lipaz ve perilipin", "Gliserol kinaz ve albümin", "Açil-KoA sentetaz ve DHAP", "Adenilil siklaz ve glukagon"], c: 1, a: "Lipaz etkinleşir, perilipin damlayı açar." }
+  - { s: "Glukagon reseptörü çalışmayan bir yağ hücresinde ilk olarak hangisi aksar?", o: ["Yağ asidinin kasta oksidasyonu", "Albümin sentezi", "cAMP artışı", "Trigliserid sentezi", "Gliserolün karaciğerde kullanımı"], c: 2, a: "Reseptörden sonraki basamak adenilil siklazın cAMP üretmesidir." }
+  - { s: "Süt yağı sentezinin temel yapı taşı olan uçucu yağ asidi hangisidir?", o: ["Propiyonik asit", "Formik asit", "Valerik asit", "Asetik asit", "Stearik asit"], c: 3, a: "Asetik asit ayrıca enerji için kullanılır." }
+  - { s: "Valerik asidin hem glikojenik hem lipojenik sayılmasının nedeni nedir?", o: ["Rumen duvarında yakılması", "Oksidasyonunda asetik ve propiyonik asit vermesi", "Metana dönüşmesi", "Yalnız amino asitten gelmesi", "Dallı zincirli olması"], c: 1, a: "Propiyonik asit glikoza, asetik asit yağa gider." }
+  - { s: "Karaciğerdeki yağ asidi için hangi yol doğru değildir?", o: ["Açil-KoA'ya çevrilme", "β-oksidasyon", "Trigliserid yapımı", "VLDL ile kana verilme", "Gliserol kinazla fosforlanma"], c: 4, a: "Gliserol kinaz gliserolü fosforlar, yağ asidini değil." }
+  - { s: "Ruminantların depo yağını diğer hayvanlardan ayıran özellik hangisidir?", o: ["Hiç doymuş yağ asidi içermemesi", "Yüksek oranda stearik asit ve dallı yağ asidi taşıması", "Yalnız kısa zincirli yağ asidi taşıması", "Trigliserid içermemesi", "Linoleik asitten oluşması"], c: 1, a: "Depo yağında stearik asit, dallı yağ asitleri ve kompleks doymamış yağ asitleri yüksek orandadır." }
+  - { s: "Yağ dokusunda gliserol kinazın düşük olmasının sonucu hangisidir?", o: ["Yağ asitleri etkinleşemez", "Lipoliz durur", "Trigliserid sentezi için glikoz kaynaklı DHAP gerekir", "Perilipin fosforlanamaz", "cAMP oluşmaz"], c: 2, a: "Gliserol-3-fosfat yalnız glikolizden sağlanabilir." }
+  - { s: "Metan oluşumuna doğrudan giden uçucu yağ asidi hangisidir?", o: ["Formik asit", "Asetik asit", "Bütirik asit", "Propiyonik asit", "Valerik asit"], c: 0, a: "Formik asit H₂ ve CO₂'ye ayrılır, bunlardan CH₄ yapılır." }
+uzun:
+  - s: "Trigliserid sentezini gliserol-3-fosfattan başlayarak enzim ve yardımcı maddelerle yazın. Gliserol-3-fosfatın kaynaklarını belirtin."
+    c: |
+      **Kaynaklar:** (1) DHAP + NADH, gliserol-3-fosfat dehidrojenaz. (2) Gliserol + ATP, gliserol kinaz (karaciğerde).
+
+      **Yol:**
+      1. Gliserol-3-fosfat + açil-KoA → lizofosfatidat (açil transferaz)
+      2. Lizofosfatidat + açil-KoA → fosfatidat (açil transferaz)
+      3. Fosfatidat + H₂O → 1,2-diaçilgliserol + Pᵢ (fosfatidat fosfataz)
+      4. Diaçilgliserol + açil-KoA → trigliserid (digliserid açil transferaz)
+
+      Açil-KoA'yı açil-KoA sentetaz üretir; ATP, AMP ve PPᵢ'ye ayrılır.
+    olcut: ["İki gliserol-3-fosfat kaynağı", "Dört basamağın sırası", "Enzim adları", "Açil-KoA oluşumu"]
+  - s: "Açlıkta kan glikozunun düşmesinden kas hücresinde ATP oluşmasına kadar olan olayları sıralayın."
+    c: |
+      Glikoz düşer → glukagon salgılanır → yağ hücresindeki reseptöre bağlanır → adenilil siklaz ATP'den cAMP yapar → PKA etkinleşir → PKA lipazı ve perilipini fosforlar → perilipin damlayı açar, lipaz trigliseridi hidrolize eder → yağ asitleri kanda albümine bağlanır → taşıyıcıyla kas hücresine girer → β-oksidasyon, sitrik asit döngüsü ve solunum zinciriyle CO₂ ve ATP oluşur.
+    olcut: ["Hormon ve cAMP", "PKA'nın iki hedefi", "Albüminle taşınma", "Kasta oksidasyon"]
+  - s: "Asetik, propiyonik ve bütirik asidin ruminanttaki yolunu karşılaştırın."
+    c: |
+      | | Asetik (2C) | Propiyonik (3C) | Bütirik (4C) |
+      |---|---|---|---|
+      | Yer | Dokular | Karaciğer | Rumen duvarı |
+      | Ara ürün | Asetat | Glikoz | β-hidroksibütirik asit |
+      | Son kullanım | ATP, yağ asidi, trigliserid; süt yağı | Glikojen, laktoz, beyin ve fötus için ATP | ATP, yağ asidi, trigliserid; epitel sağlığı |
+
+      Glikoz gereksinimini karşılayan yalnız propiyonik asittir.
+    olcut: ["Kullanım yerlerini doğru yazmak", "Propiyonattan glikoz", "Süt yağı ve rumen duvarı bağlantısı"]
+  - s: "İnsülin eksikliğinde yağ dokusunda ve karaciğerde ne değişir? Lipoliz bilginizle yorumlayın."
+    c: |
+      İnsülin lipolizi baskılar ve glikozun trigliseride dönüşmesini uyarır. Eksikliğinde iki etki de kaybolur: hormona duyarlı lipaz üzerindeki fren kalkar, yağ asidi ve gliserol salınımı artar; liponeojenez yavaşlar. Karaciğere gelen yağ asitleri açil-KoA olup β-oksidasyona girer, artan asetil-KoA keton cisimlerine kayar. Gliserol karaciğerde glikoz yapımına katılır.
+    olcut: ["Lipoliz freninin kalkması", "Sentezin azalması", "Karaciğerde asetil-KoA ve keton artışı"]

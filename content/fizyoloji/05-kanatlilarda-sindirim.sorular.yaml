@@ -1,0 +1,61 @@
+dy:
+  - { s: "Kanatlıların çoğunda yumuşak damak bulunmaz.", c: true, a: "Güvercin ve kumru gibi kuşlar bu genellemenin dışında kalır." }
+  - { s: "Güvercin su içerken başını kaldırmak zorundadır.", c: false, a: "Yumuşak damağı ve güçlü negatif basıncı sayesinde başı aşağıdayken bile içebilir." }
+  - { s: "Tane yem yiyen kanatlılarda tükürük bezi, sulu besinle beslenenlerdekinden azdır.", c: false, a: "Tane yem yiyenlerde bezler daha çoktur, çünkü kuru yemin ıslatılması gerekir." }
+  - { s: "Kursak sütü, memeli sütünden farklı olarak kalsiyum içermez.", c: true, a: "Buna karşılık yağ ve proteinden zengindir." }
+  - { s: "Proventrikulustaki bileşik bezler yalnızca mukus salgılar.", c: false, a: "Mukusu basit bezler salgılar. Bileşik bezler HCl ve pepsinojen verir." }
+  - { s: "Taşlıkta kum ve çakıl bulunması kasılmaların gücünü artırır.", c: true, a: "Bu cisimler öğütmeye yardım eder." }
+  - { s: "Tavuğun duodenumunda Brünner bezleri bulunur.", c: false, a: "Tavukta Brünner bezleri yoktur." }
+  - { s: "Kanatlılarda ince ve kalın bağırsağın birleştiği yerde bir çift kör bağırsak vardır.", c: true, a: "Kalın bağırsağın kendisi ise oldukça kısadır." }
+bosluk:
+  - { s: "Güvercinde kursak sütünün oluşumunu ___ hormonu yönetir.", c: ["prolaktin"], a: "Bu hormon kursak epitelindeki yağ yüklü hücrelerin çoğalmasını sağlar." }
+  - { s: "Memelide bulunmayan, kanatlıda bezli mide ile duodenum arasında yer alan kaslı bölmeye ___ denir.", c: ["taşlık|ventrikulus|ventrikülüs"], a: "Başlıca görevi mekaniktir." }
+  - { s: "Kümes hayvanlarının tükürüğünde ___ ve lipaz enzimleri bulunur.", c: ["amilaz"], a: "Yine de besin ağızda sindirilmeden yutulur." }
+  - { s: "Yumurta sarısı kesesinin ince bağırsaktaki izine ___ divertikulumu adı verilir.", c: ["Meckel"], a: "İnce bağırsağın ortalarında görülebilir." }
+  - { s: "Kanatlıda mide salgısının pH'sı 0,5 ile ___ arasında değişir.", c: ["2,5|2.5"], a: "En yüksek asitlik et yiyenlerdedir." }
+  - { s: "Kanatlıda karaciğer ___ loptan oluşur.", c: ["iki|2"], a: "Çoğu kanatlıda oldukça büyüktür." }
+  - { s: "Sindirim kanalının kanatlıdaki son bölümü ___ adını taşır.", c: ["kloaka|cloaca"], a: "Kalın bağırsak buraya açılır." }
+  - { s: "Güvercin yavruları yumurtadan çıktıktan sonra ilk ___ hafta kursak sütüyle beslenir.", c: ["iki|2"], a: "Süt gaga boşluğuna getirilerek verilir." }
+test:
+  - { s: "Tavuğun su içerken başını kaldırmasının temel nedeni nedir?", o: ["Taşlığın küçük olması", "Yumuşak damağın bulunmaması", "Kursağın hava ile dolması", "Tükürüğün çok olması", "Dilin bulunmaması"], c: 1, a: "Yumuşak damak olmadığı için sıvının yutulmasında yerçekiminden yararlanılır." }
+  - { s: "Kursağın başlıca görevi aşağıdakilerden hangisidir?", o: ["Safra depolamak", "HCl salgılamak", "Besini kum ve çakılla öğütmek", "Besini depolamak, ıslatmak ve yumuşatmak", "Suyu kana geri emmek"], c: 3, a: "HCl proventrikulustan gelir, öğütme taşlıkta yapılır." }
+  - { s: "Kursaktaki nişasta sindirimi tavukta başlıca neye bağlanır?", o: ["Safra tuzlarına", "Pepsinojene", "Bakterilere", "Koyiline", "Prolaktine"], c: 2, a: "Bakterilerin etkisiyle önemli ölçüde nişasta sindirilebildiği bildirilmiştir." }
+  - { s: "Kursak sütü için hangisi yanlıştır?", o: ["Yağdan zengindir", "Proteinden zengindir", "Yavruların ilk iki haftasında kullanılır", "Epitel hücrelerinin dökülmesiyle oluşur", "Kalsiyum bakımından memeli sütünden zengindir"], c: 4, a: "Kursak sütünde kalsiyum bulunmaz." }
+  - { s: "Tek mideli memelinin bezli midesine karşılık gelen kanatlı organı hangisidir?", o: ["Kursak", "Proventrikulus", "Ventrikulus", "Kloaka", "Kör bağırsak"], c: 1, a: "Proventrikulus HCl, pepsinojen ve mukus salgılar." }
+  - { s: "Mide salgısında en yüksek asitlik hangi kanatlılarda görülür?", o: ["Ot yiyenlerde", "Tane yiyenlerde", "Et yiyenlerde", "Kursaklı türlerde", "Yavrularda"], c: 2, a: "pH aralığı 0,5-2,5'tir, en asidik değerler et yiyenlerdedir." }
+  - { s: "Bağırsak uzunluğu hangi beslenme tipinde belirgin olarak artar?", o: ["Et yiyenler", "Balık yiyenler", "Böcek yiyenler", "Ot yiyenler", "Sulu besin alanlar"], c: 3, a: "Uzunluk türler arasında, hatta tür içinde bile değişir. Ot yiyenlerde oldukça uzundur." }
+  - { s: "Kursağı bulunmayan kuşlarda depo görevini hangi bölme üstlenir?", o: ["Taşlık", "Duodenum", "Kloaka", "Proventrikulus", "Kör bağırsaklar"], c: 3, a: "Balık yiyen bazı türlerde de proventrikulus genişleyerek depo görevi görür." }
+  - { s: "Aşağıdaki sıralamalardan hangisi besinin izlediği yolu doğru verir?", o: ["Kursak, taşlık, proventrikulus, duodenum", "Proventrikulus, kursak, taşlık, duodenum", "Kursak, proventrikulus, taşlık, duodenum", "Taşlık, kursak, proventrikulus, duodenum", "Kursak, duodenum, proventrikulus, taşlık"], c: 2, a: "Önce depo (kursak), sonra salgı (proventrikulus), sonra öğütme (taşlık) gelir." }
+  - { s: "Kanatlı bağırsağını memelininkinden ayıran özellik hangisidir?", o: ["Duodenumun olmaması", "Jejunum ile ileum sınırının belirsiz olması", "Mukozanın tümüyle farklı olması", "Kalın bağırsağın çok uzun olması", "Kör bağırsağın bulunmaması"], c: 1, a: "Duodenum vardır ve mukoza memelininkine benzer. Kalın bağırsak kısadır, kör bağırsak çifttir." }
+uzun:
+  - s: "Tavuk ile güvercinin su içme biçimini anatomik nedenleriyle karşılaştır."
+    c: |
+      **Tavuk (kaz ve ördek de böyledir):** Yumuşak damağı yoktur. Suyu gagasına alır, başını kaldırıp boynunu uzatır. Yemek borusundaki negatif basınç ve yerçekimi birlikte suyu aşağı taşır.
+
+      **Güvercin (kumru da böyledir):** Yumuşak damağı vardır, bu yüzden yemek borusunda çok daha güçlü negatif basınç oluşur. Başını kaldırmadan, hatta başı aşağıdayken içebilir.
+    olcut: ["Yumuşak damak farkı belirtilmiş", "Negatif basıncın rolü açıklanmış", "Yerçekimi ve baş hareketi yazılmış"]
+  - s: "Proventrikulus ile taşlığın iş bölümünü anlat. Diş olmayışı bu iş bölümünü nasıl anlamlı kılar?"
+    c: |
+      **Proventrikulus** bezli midedir. Basit bezleri mukus, bileşik bezleri HCl ve pepsinojen salgılar. pH 0,5-2,5'tir. Kursaksız kuşlarda depo görevi de yapar.
+
+      **Taşlık** kaslı midedir ve memelide karşılığı yoktur. Güçlü duvarı ritmik kasılır, içindeki kum ve çakıl kasılma gücünü artırır. Görevi mekaniktir.
+
+      Kanatlı besini ağızda parçalayamaz, çünkü dişi yoktur. Öğütme işi taşlığa kalır. Besin önce asit ve pepsinojenle karışır, sonra taşlıkta ezilir.
+    olcut: ["Bez tipleri ve salgıları doğru", "Taşlığın kasılması ve kum, çakıl etkisi yazılmış", "Diş yokluğuyla bağ kurulmuş"]
+  - s: "Kursağın sindirimdeki görevlerini ve kursak sütünün oluşumunu açıkla."
+    c: |
+      Kursak tane yiyen kanatlılarda iyi gelişmiştir. Besini depolar, ıslatır, yumuşatır. Mukus salgılar, salgıda amilaz bulunabilir. Tavukta bakteriler nişastayı önemli ölçüde sindirebilir. Aynı kıvamdaki besinler geldiğinde neredeyse hareketsizdir, besinler sırayla proventrikulusa geçer.
+
+      Güvercinde prolaktin etkisiyle çok katlı epitelin yağ yüklü hücreleri çoğalır ve dökülür. Oluşan kursak sütü yağ ve proteinden zengindir, kalsiyum içermez. Gaga boşluğuna getirilir ve yavru ilk iki hafta bununla beslenir.
+    olcut: ["Üç temel görev yazılmış", "Bakteri ve amilaz etkisi belirtilmiş", "Prolaktin ve epitel hücreleri doğru", "Bileşim ve süre verilmiş"]
+  - s: "Kanatlı ince ve kalın bağırsağının memeliden ayrılan yönlerini sırala."
+    c: |
+      - Duodenum vardır ama jejunum ile ileum sınırı belirgin değildir.
+      - Ortalarda yumurta sarısı kesesinin izi olan Meckel divertikulumu görülebilir.
+      - Tavukta Brünner bezleri bulunmaz.
+      - İnce ve kalın bağırsağın birleştiği yerde bir çift kör bağırsak vardır.
+      - Kalın bağırsak çok kısadır, kolon ile rektum kesin sınırla ayrılmaz.
+      - Kanal kloakaya açılır.
+
+      Mukoza ise memelininkine benzer.
+    olcut: ["En az dört fark yazılmış", "Meckel divertikulumunun kökeni doğru", "Benzerlik olarak mukoza ya da duodenum belirtilmiş"]

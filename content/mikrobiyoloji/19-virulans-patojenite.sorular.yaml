@@ -1,0 +1,80 @@
+dy:
+  - { s: "Virülans, bir mikroorganizmanın hastalık oluşturma gücünün ölçüsüdür.", c: true, a: "Patojenite ise hastalık oluşturabilme yeteneğidir." }
+  - { s: "Enfeksiyon oluşmuş her canlıda klinik belirtiler görülür.", c: false, a: "Belirti görülürse enfeksiyöz hastalıktan söz edilir. Latent ve subklinik enfeksiyonlarda belirti yoktur veya çok zayıftır." }
+  - { s: "Tüberküloz kronik enfeksiyona örnektir.", c: true, a: "Hem kuluçka hem hastalık süresi çok uzundur." }
+  - { s: "Koagülaz fibrini parçalayarak pıhtıyı çözer.", c: false, a: "Koagülaz fibrinojeni fibrine çevirir ve pıhtı oluşturur. Pıhtıyı çözen kinazlardır." }
+  - { s: "Endotoksin, Gram negatif bakterilerin dış membranındaki lipopolisakkarittir.", c: true, a: "Hücre parçalandığında ortama geçer." }
+  - { s: "Bütün ekzotoksinler 60-80 °C'de etkisini yitirir.", c: false, a: "*S. aureus* ve *E. coli* enterotoksinleri 100 °C'ye dayanır." }
+  - { s: "Kapsülünü kaybeden etkenin hastalık yapma yeteneği de kaybolur.", c: true, a: "Kapsül fagositozu önler ve komplementin aktivitesini azaltır." }
+  - { s: "Endotoksinler toksoid hâline dönüştürülebilir.", c: false, a: "Endotoksinler toksoide dönüştürülemez." }
+  - { s: "Biyofilm matriksi antimikrobiyal maddelere karşı bariyer oluşturur.", c: true, a: "Savunma hücrelerine karşı da korur, bu yüzden tedavi zorlaşır." }
+bosluk:
+  - { s: "Etkenin girişinden belirtilerin çıkmasına kadar geçen süreye ___ periyodu denir.", c: ["inkübasyon|kuluçka|inkubasyon"], a: "Virülans, miktar, giriş yolu ve konakçı duyarlılığı süreyi etkiler." }
+  - { s: "%100 enfeksiyon oluşturabilen en az mikroorganizma miktarına minimal ___ doz denir.", c: ["infektif|enfektif"], a: "MİD diye kısaltılır. MLD ise ölüm için tanımlanır." }
+  - { s: "Bakterinin konak hücresine bağlanmasını sağlayan moleküllere ___ denir.", c: ["adhezin|adhesin|adhezinler"], a: "Fimbrial ve afimbrial tipleri vardır." }
+  - { s: "Bağ dokudaki hiyalüronik asidi parçalayan enzim ___ adını taşır.", c: ["hiyalüronidaz|hyaluronidaz|hyalüronidaz"], a: "Yayılma faktörü de denir." }
+  - { s: "Vücudun ekzotoksine karşı ürettiği nötralize edici antikora ___ denir.", c: ["antitoksin|antitoksik antikor"], a: "Ekzotoksinler immünojeniktir." }
+  - { s: "Virülansın zayıflatılmasına ___ denir.", c: ["atenüasyon|attenüasyon"], a: "Pasaj, yüksek ısı ve uygun olmayan besiyeri kullanılan yöntemlerdendir." }
+  - { s: "Bakterilerin çoğunluğu algılamasını sağlayan sinyal molekülleri açil ___ laktonlardır.", c: ["homoserin"], a: "AHL diye kısaltılır." }
+  - { s: "Sinir dokusunu etkileyen ekzotoksinlere ___, bağırsağı etkileyenlere ___ denir.", c: ["nörotoksin|nörotoksinler", "enterotoksin|enterotoksinler"], a: "*C. tetani* nörotoksin, *V. cholerae* enterotoksin üretir." }
+  - { s: "Sığır tüberküloz mikrobunun 13 yıl pasajlanmasıyla ___ aşısı elde edilmiştir.", c: ["BCG"], a: "Safralı patatesli besiyeri kullanılmıştır." }
+test:
+  - { s: "*Moraxella bovis*'in neden olduğu IBK hangi enfeksiyon tipine örnektir?", o: ["Fokal", "Sekonder", "Lokal", "Latent", "Genel"], c: 2, a: "Enfeksiyon belirli bir doku veya organla sınırlıdır." }
+  - { s: "Çiçek lezyonlarına stafilokok girmesiyle irinleşme olması hangi tiptir?", o: ["Fokal enfeksiyon", "Gizli enfeksiyon", "Perakut enfeksiyon", "Sekonder enfeksiyon", "Miks enfeksiyon"], c: 3, a: "İkinci etken, başlamış hastalığa sonradan katılmıştır." }
+  - { s: "Perakut seyir en çok hangi durumda görülür?", o: ["Subklinik enfeksiyon", "Septisemi", "Gizli enfeksiyon", "Lokal deri enfeksiyonu", "Fokal odak"], c: 1, a: "Etken kana geçer, kanda ürer ve bütün vücuda yayılır." }
+  - { s: "Bakteri, fibrin ağı içine saklanarak savunmadan korunuyor. Hangi enzimi kullanır?", o: ["Koagülaz", "Hiyalüronidaz", "Streptokinaz", "Lesitinaz", "Kollajenaz"], c: 0, a: "Koagülaz fibrinojeni fibrine çevirerek pıhtı oluşturur." }
+  - { s: "Streptokinazın bakteriye sağladığı yarar nedir?", o: ["Hücre membranındaki lesitini eritmek", "Eritrositleri kümeleştirmek", "Biyofilm oluşturmak", "Bağırsak epitelini dökmek", "Kendisini hapseden fibrinden kurtulmak"], c: 4, a: "Plazminojeni plazmine çevirir, plazmin fibrini parçalar." }
+  - { s: "Aşağıdakilerden hangisi endotoksinin özelliğidir?", o: ["Antitoksin oluşumunu güçlü uyarır", "Bakteriden sürekli salgılanır", "Isıya duyarlıdır", "Protein yapısındadır", "Özgül olmayan belirtiler verir"], c: 4, a: "Ateş, septik şok ve ishal gibi belirtiler hangi bakteriden gelirse gelsin benzerdir." }
+  - { s: "Bir bakterinin toksin genini taşıyan plazmid uzaklaştırılırsa ne beklenir?", o: ["Endotoksin üretir", "Atoksijenik hâle gelir", "Kapsül kazanır", "Isıya dayanıklılığı artar", "Virülansı artar"], c: 1, a: "Toksin geni plazmidde ya da fajda taşınıyorsa bunların kaybı toksin üretimini bitirir." }
+  - { s: "Normal florada bulunan *Candida* türlerinin bağışıklık baskılanınca hastalık yapması hangi tiptir?", o: ["Gizli enfeksiyon", "Lokal enfeksiyon", "Miks enfeksiyon", "Fırsatçı enfeksiyon", "Akut enfeksiyon"], c: 3, a: "Etken normalde zararsızdır, direnç kırılınca hastalık yapar." }
+  - { s: "*Streptococcus pyogenes*'in duvarında bulunan ve tutunmada da görev alan molekül hangisidir?", o: ["Porin", "Listeriolizin", "M proteini", "Lesitinaz", "Lipid A"], c: 2, a: "M proteini adherens faktörü olarak da etkilidir." }
+  - { s: "Koyun pnömonisinde *Mycoplasma* türleri ile *Mannheimia haemolytica*'nın birlikte rol alması neye örnektir?", o: ["Miks (ortak) enfeksiyon", "Sekonder enfeksiyon", "Latent enfeksiyon", "Fokal enfeksiyon", "Subklinik enfeksiyon"], c: 0, a: "Hastalığın oluşması için etkenler birlikte çalışır." }
+  - { s: "Nöraminidazın bağırsaktaki etkisi nedir?", o: ["Plazmini etkinleştirip fibrini parçalar", "Fibrin oluşturur", "Komplementi azaltır", "Kollajeni sentezler", "Epitel hücrelerini bağlayan asidi parçalar"], c: 4, a: "Bağlayıcı nöraminik asit parçalanınca hücre kaybı olur." }
+  - { s: "*Bacillus anthracis*'in 42 °C'de üretilmesinin amacı nedir?", o: ["Spor sayısını artırmak", "Toksin elde etmek", "Patojenitesini azaltmak", "Biyofilm oluşturmak", "Kapsülünü kalınlaştırmak"], c: 2, a: "Alışık olmadığı yüksek ısı atenüasyon yöntemidir." }
+  - { s: "S formundaki bir bakterinin R formuna geçmesi genellikle ne sonuç verir?", o: ["Endotoksin protein olur", "Bakteri faja dönüşür", "Kuluçka süresi kısalır", "Virülans azalır", "Virülans artar"], c: 3, a: "Duyarlı hayvanda pasaj yapılırsa yeniden S formuna dönebilir." }
+uzun:
+  - s: "Ekzotoksin ile endotoksini en az altı ölçütte karşılaştırın."
+    c: |
+      | Ölçüt | Ekzotoksin | Endotoksin |
+      |---|---|---|
+      | Yapı | Protein | Lipopolisakkarit |
+      | Hücreyle ilişki | Dışarı salgılanır | Yapısal, lizisle açığa çıkar |
+      | Bakteri | Gram pozitif ve negatif | Gram negatif |
+      | Isı | Genellikle termolabil | Termostabil |
+      | Antijenite, toksoid | Güçlü, toksoid yapılabilir | Zayıf, toksoid yapılamaz |
+      | Etki | Özgün | Makrofaj uyarısı, özgül olmayan |
+      | Güç | Çok az miktarı etkili | Yüksek doz gerekir |
+      | Enzimatik aktivite | Sıklıkla | Yok |
+    olcut: ["En az altı doğru ölçüt", "Isı direncinde istisnayı (S. aureus, E. coli enterotoksini) bilme", "Toksoid farkını belirtme"]
+  - s: "Bakterinin dokuda yayılmasını sağlayan enzimleri hedef ve sonuçlarıyla anlatın. Kinaz ile koagülazın farkını vurgulayın."
+    c: |
+      - **Hiyalüronidaz:** bağ dokudaki hiyalüronik asidi parçalar, yol açar.
+      - **Kollajenaz:** kastaki kollajeni parçalar.
+      - **Nöraminidaz:** bağırsak epitelini bağlayan nöraminik asidi parçalar, hücre kaybı olur.
+      - **Lesitinaz:** plazma membranındaki lesitini ayrıştırır, hücre yıkılır.
+      - **Kinaz:** plazminojeni plazmine çevirir, fibrin parçalanır, bakteri fibrinden kurtulur.
+      - **Koagülaz:** fibrinojeni fibrine çevirir, bakteri pıhtı içinde saklanır.
+
+      Kinaz pıhtıyı eritir, koagülaz oluşturur. İkisi de bakteriyi korur.
+    olcut: ["En az dört enzimi hedefiyle yazma", "Kinaz ve koagülazın zıt etkisini açıklama", "Her ikisinin yararını belirtme"]
+  - s: "Biyofilmin nasıl oluştuğunu, bakterilerin nasıl haberleştiğini ve tedaviyi neden zorlaştırdığını açıklayın."
+    c: |
+      Bakteriler doku, implant veya kateter gibi yüzeylere ve birbirine tutunur, ekzopolisakkarit matriks (slime faktör) içinde çoğalıp olgunlaşır. Haberleşme açil homoserin laktonlarla (AHL) olur. AHL çoğunluğu algılamayı (quorum sensing) sağlar, uyarılan hücrelerde virülans genleri çalışır.
+
+      Matriks antimikrobiyallere ve savunma hücrelerine karşı bariyerdir. Bu yüzden enfeksiyon kalıcı ve tedavisi zordur. *S. aureus* ve *S. epidermidis* venöz kateter ve kontakt lenslerde biyofilm yapar.
+    olcut: ["Tutunma ve matriksi belirtme", "AHL ve quorum sensing'i açıklama", "Bariyer etkisini yazma", "Örnek verme"]
+  - s: "Enfeksiyonları seyrine göre sınıflandırın. Seyri hangi etkenlerin belirlediğini açıklayın."
+    c: |
+      - **Perakut:** kuluçka kısa, belirti çok az veya yok. Örnek: Newcastle hastalığı.
+      - **Akut:** kuluçka kısa (1 hafta), kısa süreli belirti var. Örnek: tavuk tifosu, antraks.
+      - **Subakut:** akut ile kronik arası.
+      - **Kronik:** kuluçka ve hastalık süresi çok uzun. Örnek: tüberküloz.
+
+      Etken çok virülent ve yeterli miktardaysa, konakçı da duyarlıysa seyir hızlıdır. Etken zayıf virülanslı ve az sayıda, vücut direnci orta derecedeyse kuluçka uzar ve seyir kronikleşir.
+    olcut: ["Dört tipi tanımlama", "Örnekleri doğru eşleme", "Virülans, miktar ve direnç ilişkisini kurma"]
+  - s: "Virülansın artırılması ve azaltılması için kullanılan yolları örnekleriyle yazın."
+    c: |
+      **Artış:** mutasyon, faj veya transpozonla olur. Etken daha dirençli bir türe uygulanarak o konakçı için virülan suş elde edilebilir. Beta fajı *C. diphtheriae*'yi toksijenik yapar.
+
+      **Azalma (atenüasyon):** alışılmadık yüksek ısı (*B. anthracis*, 42 °C), uygun olmayan veya kimyasal içeren besiyeri, uzun süreli pasaj (13 yılda BCG), S formundan R formuna geçiş, doku kültüründe sürekli pasaj (virüsler), biyoteknolojik mutasyonla aşı suşu elde edilmesi.
+    olcut: ["Artışın iki yolunu yazma", "En az dört atenüasyon yöntemi sayma", "Örnekleri doğru eşleme"]

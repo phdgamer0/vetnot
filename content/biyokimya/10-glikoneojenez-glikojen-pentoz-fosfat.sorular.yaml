@@ -1,0 +1,66 @@
+dy:
+  - { s: "Kas glikojeni kana doğrudan glikoz sağlar.", c: false, a: "Kasta glikoz-6-fosfataz yoktur; son ürün piruvat veya laktattır." }
+  - { s: "Glikoneojenez, glikolizin aynı enzimlerle tersine işlemesidir.", c: false, a: "Üç geri dönüşsüz basamakta farklı enzimler kullanılır." }
+  - { s: "Glikoneojenezin %90'ı karaciğerde gerçekleşir.", c: true, a: "Kalan %10 böbrek korteksindedir." }
+  - { s: "Cori döngüsünde kastan karaciğere laktat taşınır.", c: true, a: "Karaciğer laktattan glikoz yapıp kasa geri gönderir." }
+  - { s: "Glikoz-alanin döngüsü yalnız karbon taşır.", c: false, a: "Hem karbon hem azot taşır; azot karaciğerde üreye çevrilir." }
+  - { s: "Pentoz fosfat yolunda NADPH oksidatif evrede üretilir.", c: true, a: "Oksidatif olmayan evrede riboz-5-fosfat, gliseraldehit-3-fosfat ve heksozlar oluşur." }
+  - { s: "Glutatyon iki amino asitten oluşan bir dipeptittir.", c: false, a: "Glutamik asit, sistein ve glisinden oluşan tripeptittir." }
+  - { s: "Glikojen sentaz hazır bir zincir olmadan senteze başlayabilir.", c: false, a: "En az 7-8 birimlik başlangıç zinciri gerekir; bunu glikogenin sağlar." }
+  - { s: "Glikojen oranı karaciğerde kastan yüksektir ama toplam glikojen kasta fazladır.", c: true, a: "Karaciğer %8, kas %1 içerir; kas kitlesi çok daha büyüktür." }
+  - { s: "Glikojen fosforilaz α-1,4 bağını su ile koparır.", c: false, a: "İnorganik fosfatla koparır (fosforoliz)." }
+bosluk:
+  - { s: "Glikojen yıkımında fosforilazın dallanma noktasına 4 glikoz kala bıraktığı yapıya ___ denir.", c: ["limit dekstrin"], a: "Dal çözücü enzim yıkımı sürdürür." }
+  - { s: "Piruvatı oksaloasetata çeviren enzim ___ olarak bilinir.", c: ["piruvat karboksilaz"], a: "Ardından PEP karboksikinaz fosfoenolpiruvat yapar." }
+  - { s: "Kasta piruvattan alanin oluşturan enzimin kısaltması ___ olarak yazılır.", c: ["ALT"], a: "Azotu amino asitlerden alır." }
+  - { s: "G6PD eksikliğinde oksidan yük altında ___ anemi gelişir.", c: ["hemolitik"], a: "NADPH azalır, glutatyon indirgenmiş kalamaz." }
+  - { s: "Galaktozemide yokluğu görülen enzim galaktoz-1-fosfat ___ enzimidir.", c: ["üridil transferaz|üridiltransferaz|uridil transferaz"], a: "Galaktoz-1-fosfat birikir ve ATP tükenir." }
+  - { s: "Glikojendeki düz zincir bağı ___, dallanma bağı ___ türündedir.", c: ["α-1,4|alfa-1,4|1,4", "α-1,6|alfa-1,6|1,6"], a: "Dallanma çözünürlüğü ve depolama hızını artırır." }
+  - { s: "Nükleotid sentezi için pentoz fosfat yolundan ___ sağlanır.", c: ["riboz-5-fosfat|riboz 5 fosfat"], a: "Oksidatif olmayan evrenin ürünüdür." }
+  - { s: "Glukuronik asidi maddelere bağlayarak suda çözünür yapan enzim ___ olarak adlandırılır.", c: ["glukuronil transferaz|glukuroniltransferaz"], a: "Bilirubin, ilaç ve steroidlerin atılması için gereklidir." }
+test:
+  - { s: "Glikoneojeneze ön madde olamayan hangisidir?", o: ["Laktat", "Gliserol", "Propiyonat", "Serin", "Palmitat"], c: 4, a: "Glikojenik amino asitler, laktat, propiyonat ve gliserol ön maddedir; palmitat asetil-KoA verir." }
+  - { s: "Fruktoz-1,6-bisfosfatı fruktoz-6-fosfata çeviren glikoneojenez enzimi hangisidir?", o: ["Fosfofruktokinaz-1", "Fruktoz-1,6-bisfosfataz", "Aldolaz", "PEP karboksikinaz", "Glikoz-6-fosfataz"], c: 1, a: "Fosfofruktokinaz-1 ters yönde, glikolizde çalışır." }
+  - { s: "Beynin glikozu kan yoluyla almak zorunda olmasının nedeni hangisidir?", o: ["Heksokinaz bulunmaması", "Glikoz-6-fosfataz bulunmaması", "Mitokondri bulunmaması", "Laktat geçirmemesi", "İnsülin üretmesi"], c: 1, a: "Serbest glikoz oluşturamaz." }
+  - { s: "Cori döngüsünde ATP hesabı nasıldır?", o: ["Kas 2 kazanır, karaciğer 6 harcar", "Kas 6 kazanır, karaciğer 2 harcar", "İkisi de 2 kazanır", "Karaciğer 4 kazanır", "Kas 6 harcar, karaciğer 2 kazanır"], c: 0, a: "Glikoneojenez pahalıdır; bedelini karaciğer öder." }
+  - { s: "Glikoz-alanin döngüsünün kazancının Cori döngüsünden düşük olma nedeni nedir?", o: ["Alaninin yağda çözünmesi", "Glikolizin durması", "Üre döngüsünün ATP kullanması", "Laktatın kaybolması", "ALT'nin NADPH harcaması"], c: 2, a: "Azotun üreye çevrilmesi ek ATP ister." }
+  - { s: "G6PD eksikliğinde hemolizi doğuran zincir hangisidir?", o: ["NADPH azalır → GSSG indirgenemez → hemoglobin denatüre olur", "NADPH artar → GSH azalır → hemoglobin artar", "ATP artar → glutatyon yıkılır", "Riboz-5-fosfat artar → zar erir", "GSH artar → H₂O₂ birikir"], c: 0, a: "Glutatyon redüktaz NADPH olmadan çalışamaz." }
+  - { s: "Glikojenezde glikozun etkin taşıyıcı biçimi hangisidir?", o: ["Glikoz-6-fosfat", "GDP-mannoz", "UDP-glukuronat", "UDP-glikoz", "Glikoz-1,6-bisfosfat"], c: 3, a: "Glikojen sentaz glikozu UDP-glikozdan alır." }
+  - { s: "Glikojenolizde serbest glikoz hangi etkinlikle açığa çıkar?", o: ["Glikojen fosforilaz", "Transferaz", "α-1,6-glukozidaz", "Fosfoglukomutaz", "UDP-glikoz pirofosforilaz"], c: 2, a: "Dalda tek kalan glikoz hidrolizle ayrılır; fosforilaz ise glikoz-1-fosfat verir." }
+  - { s: "Glutatyon peroksidazın işi hangisidir?", o: ["GSSG'yi NADPH ile indirgemek", "GSH kullanarak H₂O₂'yi suya indirgemek", "Glutamat ile sisteini birleştirmek", "Hemoglobini oksitlemek", "Glikoz-6-fosfatı oksitlemek"], c: 1, a: "GSSG'yi indirgeyen enzim glutatyon redüktazdır." }
+  - { s: "Bilirubin konjuge edilemezse ne olur?", o: ["Galaktozemi", "Hipoglisemi", "Katarakt", "Sarılık", "Ketozis"], c: 3, a: "Suda çözünür hâle gelemeyen bilirubin dokularda çöker." }
+  - { s: "Pentoz fosfat yolunun etkin olduğu dokular için ortak gerekçe hangisidir?", o: ["Laktat üretmeleri", "NADPH gereksinimleri", "Üre yapmaları", "Glikojen depolayamamaları", "Keton cismi sentezlemeleri"], c: 1, a: "Meme bezi, karaciğer, yağ dokusu ve böbrek üstü bezi biyosentez yapar; eritrosit antioksidan savunma için kullanır." }
+  - { s: "8 saatten uzun açlıkta glikoneojenezi başlatan durum hangisidir?", o: ["Karaciğer glikojeninin tükenmeye başlaması", "Kan glikozunun 140 mg/100 ml'yi aşması", "Kas kitlesinin artması", "NADPH birikmesi", "Bilirubin artışı"], c: 0, a: "Kan glikozu düşer ve alternatif kaynak gerekir." }
+uzun:
+  - s: "Glikoneojenezin glikolizden ayrıldığı üç basamağı enzimleriyle açıklayın. Kasın neden kana glikoz veremediğini belirtin."
+    c: |
+      | Basamak | Glikoliz | Glikoneojenez |
+      |---|---|---|
+      | PEP / piruvat | Piruvat kinaz | Piruvat karboksilaz (ATP) + PEP karboksikinaz (GTP) |
+      | F-6-P / F-1,6-BP | Fosfofruktokinaz-1 | Fruktoz-1,6-bisfosfataz |
+      | Glikoz / G-6-P | Heksokinaz | Glikoz-6-fosfataz |
+
+      Kasta glikoz-6-fosfataz yoktur. Glikojenden ya da glikoneojenezden gelen glikoz-6-fosfat serbest glikoza çevrilemez; glikolizle piruvat ve laktata gider.
+    olcut: ["Üç basamak", "Altı-yedi enzim adı", "Glikoz-6-fosfataz yokluğu"]
+  - s: "Cori ve glikoz-alanin döngülerini çizmeden, adım adım anlatın ve karşılaştırın."
+    c: |
+      **Cori:** Kasta glikoz → piruvat → laktat (2 ATP kazanılır). Laktat kanla karaciğere gider, piruvat üzerinden glikoza çevrilir (6 ATP harcanır), glikoz kasa döner.
+
+      **Glikoz-alanin:** Kasta piruvat, amino asit azotunu alıp alanin olur (ALT). Alanin karaciğerde piruvat ve azota ayrılır; piruvat glikoza, azot üreye gider.
+
+      **Fark:** İkincisi azot da taşır, üre sentezi için ek ATP harcanır, kazancı daha düşüktür; açlık ve egzersizde protein yıkımı artınca önem kazanır.
+    olcut: ["Taşınan molekül", "ATP hesabı", "Azot ve üre", "Hangi durumda önemli olduğu"]
+  - s: "Pentoz fosfat yolunun iki evresini, ürünlerini ve eritrosit için önemini açıklayın."
+    c: |
+      **Oksidatif evre:** Glikoz-6-fosfat, G6PD ile oksitlenir ve NADPH verir; 6-fosfoglukonattan ribuloz-5-fosfata geçerken ikinci NADPH ve CO₂ oluşur.
+
+      **Oksidatif olmayan evre:** Riboz-5-fosfat (nükleotid), gliseraldehit-3-fosfat ve heksozlar oluşur; transketolaz ve transaldolaz glikoz-6-fosfata dönüşü sağlar.
+
+      **Eritrosit:** NADPH, glutatyon redüktazın GSSG'yi GSH'ye çevirmesi için gerekir. GSH peroksitleri zararsızlaştırır. G6PD eksikse oksidan yük altında hemoglobin denatüre olur, hemoliz gelişir.
+    olcut: ["İki evre", "NADPH ve riboz-5-fosfat", "Glutatyon döngüsü", "G6PD eksikliği"]
+  - s: "Glikojenin yapımını ve yıkımını enzimleriyle karşılaştırın."
+    c: |
+      **Glikojenez:** Glikoz → G-6-P (glukokinaz/heksokinaz, ATP) → G-1-P (fosfoglukomutaz) → UDP-glikoz (UDP-glikoz pirofosforilaz, UTP) → α-1,4 uzama (glikojen sentaz) → α-1,6 dallanma (dallandırıcı enzim). Zincir yoksa glikogenin başlatır.
+
+      **Glikojenoliz:** Glikojen fosforilaz α-1,4 bağını Pᵢ ile koparır → G-1-P; dallanmaya 4 birim kala limit dekstrin kalır. Dal çözücü enzim 3 glikozu taşır, sonuncusunu serbest glikoz olarak koparır. G-1-P → G-6-P. Karaciğerde glikoz-6-fosfataz glikozu kana verir.
+    olcut: ["Yapım basamakları", "Yıkım basamakları", "UDP-glikoz", "Limit dekstrin ve dal çözme"]

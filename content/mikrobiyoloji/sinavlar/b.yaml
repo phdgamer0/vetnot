@@ -1,0 +1,78 @@
+- no: 1
+  sorular:
+    - { t: test, s: "Elektron kaybına ne ad verilir?", o: ["Oksidasyon", "Hidroliz", "Fosforilasyon", "Transaminasyon", "Redüksiyon"], c: 0, a: "Redüksiyon elektron kazanımıdır. İkisi birlikte redoks reaksiyonunu oluşturur." }
+    - { t: test, s: "DNA'dan mRNA sentezlenmesine ne denir?", o: ["Translasyon", "Replikasyon", "Transkripsiyon", "Transdüksiyon", "Transformasyon"], c: 2, a: "Translasyon mRNA'dan protein yapılmasıdır." }
+    - { t: test, s: "Genetik materyalin faj aracılığıyla aktarılmasına ne denir?", o: ["Atenüasyon", "Transdüksiyon", "Transformasyon", "Konjugasyon", "Transpozisyon"], c: 1, a: "Transformasyonda serbest DNA, konjugasyonda seks pilusu kullanılır." }
+    - { t: dy, s: "Plazmid, kromozomdan bağımsız çoğalabilen halkasal bir DNA'dır.", c: true, a: "Bu özelliğe otonom replikasyon denir." }
+    - { t: dy, s: "Patojenite, hastalığın şiddetinin ölçüsüdür.", c: false, a: "Şiddetin ölçüsü virülanstır. Patojenite hastalık yapabilme yeteneğidir." }
+    - { t: bosluk, s: "Enzimin etki ettiği maddeye ___ denir.", c: ["substrat"], a: "Substrat aktif bölgeye bağlanır ve ürüne dönüşür." }
+    - { t: bosluk, s: "RNA'da timinin yerini ___ bazı alır.", c: ["urasil|U"], a: "Urasil adeninle eşleşir." }
+- no: 2
+  sorular:
+    - { t: test, s: "Proton translokasyonu ve ATPaz bakteride nerede bulunur?", o: ["Kapsülde", "Ribozomda", "Sitoplazmada", "Periplazmik aralıkta", "Sitoplazmik membranda"], c: 4, a: "Elektron taşıma zinciri de bu membrandadır." }
+    - { t: test, s: "*Saccharomyces*'in yaptığı fermantasyonun ana ürünü nedir?", o: ["Butandiol", "Propionik asit", "Laktik asit", "Etanol", "Bütirik asit"], c: 3, a: "Alkol fermantasyonunda pirüvik asit asetaldehit üzerinden etanole dönüşür." }
+    - { t: test, s: "Replikasyonda primer sentezleyen enzim hangisidir?", o: ["Helikaz", "Endonükleaz", "Primaz", "Ligaz", "Giraz"], c: 2, a: "Primer RNA yapısındadır ve 3'-OH ucu sağlar." }
+    - { t: test, s: "Antikodon hangi molekülde bulunur?", o: ["DNA", "mRNA", "r-protein", "rRNA", "tRNA"], c: 4, a: "Antikodon mRNA'daki kodonu tanır." }
+    - { t: test, s: "Aşağıdakilerden hangisi nörotoksin üretir?", o: ["*Mycoplasma* türleri", "*Staphylococcus epidermidis*", "*Streptococcus pyogenes*", "*Clostridium botulinum*", "*Vibrio cholerae*"], c: 3, a: "*C. botulinum* ve *C. tetani* nörotoksin üretir. *V. cholerae* enterotoksin üretir." }
+    - { t: dy, s: "Ototrof bakteriler karbonu CO₂'den alır.", c: true, a: "Heterotroflar ise organik karbon kullanır." }
+    - { t: dy, s: "Litik enfeksiyonda faj DNA'sı kromozomla birleşip sessiz kalır.", c: false, a: "Bu lizojenik enfeksiyondur. Litik enfeksiyonda faj çoğalır ve hücreyi parçalar." }
+    - { t: bosluk, s: "Kromozoma katılmış F faktörü taşıyan hücreye ___ hücresi denir.", c: ["Hfr"], a: "Bu hücrelerde kromozom genlerinin aktarımı yüksektir." }
+    - { t: bosluk, s: "Peptidoglikan ve LPS birimlerini membranda taşıyan lipide ___ denir.", c: ["baktoprenol"], a: "Birimi bıraktıktan sonra fosfat kaybedip yeniden kullanılır." }
+- no: 3
+  sorular:
+    - { t: test, s: "Bir enzimi durduran maddenin substrata yapıca benzediği ve aktif bölgeye oturduğu görülüyor. Hangi yargı doğrudur?", o: ["Koenzim eksiktir", "Kompetitif inhibisyon vardır", "Enzimin sentezi baskılanmıştır", "Enzim denatüre olmuştur", "İnhibitör allosterik bölgededir"], c: 1, a: "Yapısal benzerlik ve aktif bölgeye bağlanma kompetitif inhibisyonu tanımlar." }
+    - { t: test, s: "Glikoliz ile Krebs döngüsünü ayıran doğru ifade hangisidir?", o: ["Krebs döngüsünde FADH₂ oluşur, glikolizde oluşmaz", "Glikolizde okzaloasetat yenilenir", "Krebs döngüsü glikozla başlar", "Glikolizde CO₂ çıkar, Krebs döngüsünde çıkmaz", "Glikolizde ATP harcanmaz"], c: 0, a: "FADH₂ süksinik asidin fumarik aside dönüşümünde oluşur. Glikolizde CO₂ çıkmaz, başta 2 ATP harcanır." }
+    - { t: test, s: "-10 dizisi silinmiş bir promotorda ilk hangi olay bozulur?", o: ["DNA'nın transkripsiyon için açılması", "Tokanın oluşması", "Amino asidin aktivasyonu", "Rho faktörünün bağlanması", "Ribozomda peptid bağının kurulması"], c: 0, a: "-10 dizisi açılma, -35 dizisi tanıma sinyalini taşır." }
+    - { t: test, s: "Linkomisin direncini açıklayan düzenek hangisidir?", o: ["İlaca duyarsız folat enzimi yapılması", "İlacın asetillenmesi", "Ribozomdaki 23S rRNA'nın metillenmesi", "İlacın beta-laktam halkasının açılması", "İlacın hücreye girişinin durması"], c: 2, a: "Hedef bölge değiştiği için ilaç bağlanamaz." }
+    - { t: test, s: "Tip D ve Tip E fajları ayıran temel fark hangisidir?", o: ["Kontraktil kılıf", "Kuyruk uzunluğu", "Fibril sayısı", "Zarf varlığı", "Nükleik asidin türü"], c: 4, a: "İkisi de kuyruksuzdur. Tip D tek iplikçikli DNA, Tip E tek iplikçikli RNA taşır." }
+    - { t: dy, s: "Özel transdüksiyonla aktarılacak gen, profajın kromozomda yerleştiği yere bağlıdır.", c: true, a: "Faj ayrılırken yalnızca bitişiğindeki geni birlikte alabilir." }
+    - { t: dy, s: "Kesintili sentezlenen iplikçikte her Okazaki fragmenti için ayrı primer gerekir.", c: true, a: "Her parça yeni bir başlangıçtır ve serbest 3'-OH ucu ister." }
+    - { t: bosluk, s: "Pentapeptide eklenecek D-alanin-D-alanin yapımını engelleyen antibiyotik ___ adını taşır.", c: ["sikloserin"], a: "Vankomisin birimin zincire bağlanmasını, basitrasin baktoprenolün yenilenmesini engeller." }
+    - { t: bosluk, s: "IS elementi hedefe girerken iki yanında oluşan aynı yönlü dizilere ___ tekrar denir.", c: ["direkt|DR|direct"], a: "Hedef dizinin duplikasyonuyla oluşurlar." }
+- no: 4
+  sorular:
+    - { t: test, s: "Oksijensiz ortamda üreyen bir bakteri incelenmiştir. I. NADH elektronları sülfata aktarılıyor. II. Elektron taşıma zinciri kullanılıyor. III. Son ürün olarak yalnız laktik asit çıkıyor. Bakterinin anaerobik solunum yaptığını hangileri destekler?", o: ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Sülfat inorganik alıcıdır ve elektronlar zincirle taşınır. Yalnız laktik asit oluşması homolaktik fermantasyonu düşündürür." }
+    - { t: test, s: "Glikoz ve laktoz bulunan ortamda *E. coli*'nin beta-galaktozidaz sentezi ne zaman başlar?", o: ["Laktoz tükendiğinde", "Ortam asitleştiğinde", "Permeaz geni silindiğinde", "Glikoz tükendiğinde", "Ekim anında, iki şekerle birlikte"], c: 3, a: "Katabolik represyon nedeniyle laktoz enzimi glikoz varken sentezlenmez." }
+    - { t: test, s: "Kodlayan iplikçiğin bir bölümü 5'-ATG AAA CAT TAT TGA-3' biçimindedir. Oluşan peptid hangisidir?", o: ["Met-Lys-His-Tyr-Trp", "Met-Lys-His-Tyr", "Met-Asn-His-Tyr", "Tyr-Phe-Val-Ile-Thr", "Met-Lys-Gln-Tyr"], c: 1, a: "mRNA AUG AAA CAU UAU UGA'dır. UGA stop kodonudur, amino asit eklenmez." }
+    - { t: test, s: "Hfr a⁺ × F⁻ a⁻ çaprazından sonra bir alıcı a⁺ olmuş, ama seks pilusu yapamıyor. En uygun açıklama hangisidir?", o: ["Plazmid elimine edilmiştir", "Kromozom parçası rekombinasyonla katılmış, F faktörü yerleşmemiştir", "Alıcı transformasyon geçirmiştir", "Verici F⁺ değil F⁻'dir", "Alıcı, F' plazmidini almış ve kendi kromozomundaki geni yitirmiştir"], c: 1, a: "Hfr çaprazında alıcı kromozom geni kazanır ama F⁻ kalır." }
+    - { t: test, s: "Lizojenik bir *E. coli* kültürüne mitomisin C ekleniyor. Olayların sırası hangisidir?", o: ["Represör sentezi, montaj, eksizyon", "Lizis, eksizyon, represör yıkımı", "Represör yıkımı, eksizyon, faj çoğalması, lizis", "Faj çoğalması, profaj oluşumu, represör yıkımı", "Eksizyon, represör sentezi, profaj oluşumu"], c: 2, a: "Baskı kalkınca faj DNA'sı kromozomdan ayrılır, çoğalır ve hücreyi parçalar." }
+    - { t: test, s: "Bir Gram negatif bakterinin sülfonamide direnci plazmidle kazanılmıştır. I. Yeni enzim ilaca daha az duyarlıdır. II. İlaç PABA ile yarışır. III. Enzim ilacın yapısını parçalar. Hangileri doğrudur?", o: ["Yalnız I", "Yalnız III", "I ve II", "I ve III", "I, II ve III"], c: 2, a: "Sülfonamid PABA'nın yerine bağlanan kompetitif inhibitördür. Plazmid 1000 kat daha az duyarlı enzim kodlar, ilaç parçalanmaz." }
+    - { t: test, s: "Isıyla (100 °C) işlem görmüş kültür süzüntüsü hâlâ bağırsak belirtisi oluşturuyor ve toksin protein yapısında. En olası kaynak hangisidir?", o: ["*Clostridium botulinum* nörotoksini", "Listeriolizin", "*Clostridium tetani* nörotoksini", "*Staphylococcus aureus* enterotoksini", "Gram negatif lipid A"], c: 3, a: "*S. aureus* ve *E. coli* enterotoksinleri 100 °C'ye dayanan protein toksinlerdir. Lipid A protein değildir." }
+    - { t: dy, s: "Ligazı çalışmayan bir hücrede dönen çember replikasyonuyla oluşan plazmidin çentiği açık kalır.", c: true, a: "Çemberleşen DNA'daki çentiği ligaz kapatır." }
+    - { t: dy, s: "Konjugasyonla plazmid veren F⁺ hücre kendi plazmidini kaybeder.", c: false, a: "Vericide kalan iplikçik üzerinde replikasyon sürer, plazmid korunur." }
+    - { t: bosluk, s: "Ribozom UAU kodonunu okuduktan sonra UAG'ye gelirse A bölgesine tRNA yerine ___ faktörü girer.", c: ["RF|serbest bırakma|salıverme|bitirme"], a: "UAG stop kodonudur. RF polipeptid ile tRNA arasındaki bağı koparır." }
+    - t: uzun
+      s: "Bir çiftlikteki sağlıklı hayvanın bağırsağındaki komensal *E. coli* çoklu dirençlidir. Kısa süre sonra aynı ortamdaki bir *Salmonella* suşunun da aynı ilaçlara dirençli olduğu saptanıyor. Direncin nasıl geçmiş olabileceğini, aktarımın ve direncin düzeneklerini açıklayın."
+      c: |
+        En olası taşıyıcı bir **R plazmididir**. R plazmidi iki bölümden oluşur:
+
+        - **RTF:** konjugasyonu ve aktarılmayı yönetir, pilus oluşumunu sağlar.
+        - **R determinant:** direnç genlerini taşır. Çoğul direncin kaynağı buradaki transpozonlar ve IS elementleridir.
+
+        Aktarım basamakları: *E. coli* pilusla *Salmonella*'ya tutunur → köprü kurulur → plazmidin bir iplikçiği oriT'den kopup geçer → alıcıda tamamlayıcısı sentezlenir ve halkalaşır. Verici plazmidini korur. İkisi de enterobakteri olduğundan plazmid ikisinde de bulunabilir.
+
+        Direnç düzenekleri: hedefin değiştirilmesi (23S rRNA metilasyonu), ilacın değiştirilmesi (beta-laktamaz; asetilasyon, fosforilasyon, adenilasyon), girişin önlenmesi (Tn10, tetrasiklin), enzim substitüsyonu (sülfonamid). Tek plazmid birkaç geni birden taşıdığı için bir aktarımla çoklu direnç kazanılır.
+      olcut: ["R plazmidini ve iki bölümünü belirtme", "Konjugasyon basamaklarını sıralama", "Transpozonların rolünü açıklama", "En az üç direnç düzeneğini örnekleme"]
+- no: 5
+  sorular:
+    - { t: test, s: "Bir mutantta sitoplazmada UDP-NAM-pentapeptid birikiyor, ama membranda NAM taşıyan baktoprenol bulunmuyor. Hangi basamak bozuktur?", o: ["Pentapeptidin baktoprenol fosfata aktarılması", "NAG'ın üridin difosfat türevinin yapılması", "Transpeptidasyon", "Birimin membrandan geçirilmesi", "Birimin zincire bağlanması"], c: 0, a: "Pentapeptid yapılmış ama taşıyıcıya geçememiştir. Bu, sentezin üçüncü basamağıdır." }
+    - { t: test, s: "I. Kalıp 3' → 5' yönündedir. II. Yeni iplikçik çatalla aynı yönde uzar. III. Her 1000-2000 nükleotidde bir yeni primer gerekir. Kesintisiz sentezlenen iplikçik için hangileri doğrudur?", o: ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Üçüncü ifade Okazaki fragmentleriyle kesintili sentezi anlatır." }
+    - { t: test, s: "Bir bakteride EF-G işlevsizdir. İlk f-Met-tRNA ve ikinci aminoaçil-tRNA yerleşmiştir. Ne beklenir?", o: ["Stop kodonu okunur", "mRNA 30S'ye bağlanamaz", "Ribozom iki kodon birden ilerler", "Hiç peptid bağı kurulmaz", "Dipeptid oluşur, ribozom ilerleyemez"], c: 4, a: "Peptid bağını peptidil transferaz kurar. Translokasyon için EF-G gerekir." }
+    - { t: test, s: "gal⁻ bir *E. coli*, lambda fajıyla enfeksiyondan sonra gal⁺ olmuştur. Vericideki faj için hangisi en olasıdır?", o: ["Virülent bir fajdır ve rastgele gen paketlemiştir", "Kromozoma hiç katılmamıştır", "RNA taşıyan bir fajdır", "Seks pilusunun ucuna tutunmuştur", "gal ile bio arasına yerleşmiş, ayrılırken gal'i almıştır"], c: 4, a: "Bu özel transdüksiyondur. Lambda profajı gal ve bio genleri arasındadır." }
+    - { t: test, s: "Bir transpozon direnç genini plazmide taşımış, eski yerinde de kalmıştır. I. Transpozisyon replikatiftir. II. Plazmidde hedef dizinin iki kopyası oluşmuştur. III. Transpozon bundan sonra kromozomdan ve plazmidden bağımsız çoğalır. Hangileri doğrudur?", o: ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 1, a: "Hedefte direkt tekrarlar oluşur. Transpozonların kendi başına çoğalma yeteneği yoktur." }
+    - { t: test, s: "Bir etken hayvanda yalnızca mukozaya yerleşiyor, kana geçmiyor, ama ağır belirtiler yapıyor. En uygun açıklama hangisidir?", o: ["Etken invazyon yapmadan toksin üretmektedir", "Etken apatojendir", "Etken kana geçip septisemi oluşturmuştur", "Enfeksiyon gizlidir", "Etkenin infektivitesi yoktur"], c: 0, a: "Mukozal patojenlerin çoğu vücudu istila etmeden, yerleştiği yerde toksin üreterek belirti oluşturur." }
+    - { t: test, s: "Fırsatçı bir etkenin kateterde kurduğu topluluk antibiyotiğe yanıt vermiyor. I. Ekzopolisakkarit matriks bariyer oluşturur. II. AHL ile uyarılan hücrelerde virülans genleri çalışır. III. Matriks savunma hücrelerini içeri çeker ve öldürür. Biyofilm için hangileri doğrudur?", o: ["Yalnız I", "Yalnız II", "I ve II", "I ve III", "I, II ve III"], c: 2, a: "Matriks savunma hücrelerine karşı da bariyerdir, onları içeri çekmez." }
+    - { t: dy, s: "Shine-Dalgarno dizisi 16S rRNA'nın 3' ucuyla tamamlayıcı olmasaydı transkripsiyon başlamazdı.", c: false, a: "SD dizisi transkripsiyon için değil, mRNA'nın ribozoma bağlanması yani translasyon için gereklidir." }
+    - { t: dy, s: "Ölü bir virülent suşun DNA'sını alan avirülent bakteri, homolog rekombinasyonla kalıcı olarak virülent hâle gelebilir.", c: true, a: "*S. pneumoniae* II-R suşunun II-S'ye dönüşmesi bunun örneğidir." }
+    - { t: bosluk, s: "Kemoototrof bir bakteri enerjiyi ___ bileşiklerden, karbonu ___ molekülünden sağlar.", c: ["inorganik|anorganik", "CO2|CO₂|karbondioksit"], a: "H₂S veya NH₃ oksitlenir, enerji ATP olarak depolanır." }
+    - t: uzun
+      s: "*Corynebacterium diphtheriae*'nin toksin üretmeyen bir suşu, laboratuvarda faj içeren bir süzüntüyle karşılaştıktan sonra toksin üretmeye başlıyor. Bu değişimi fajın hücreye girişinden protein toksinin yapılmasına kadar açıklayın. Fajın sonradan kaybedilmesinin ve UV ışınının sonuçlarını tartışın."
+      c: |
+        **Edinme:** Süzüntüdeki beta fajı bakteri yüzeyindeki reseptöre tutunur ve DNA'sını hücreye verir. Faj temperate olduğu için DNA'sı genomla birleşip **profaj** olur; bakteri lizojeniktir. Represör proteinler fajın çoğalmasını baskılar.
+
+        **Toksinin yapılması:** Toksijeniteyi kazandıran bilgi fajdadır. İlgili gen RNA polimerazla mRNA'ya kopyalanır, ribozomda proteine çevrilir. Ekzotoksin protein yapısındadır ve dışarı salgılanır. Bir bakterinin profaj sayesinde yeni özellik kazanmasına **lizojenik konversiyon** denir. Virülans böylece artmıştır.
+
+        **Profaj kaybedilirse:** Bakteri atoksijenik hâle döner, fajlara karşı yeniden duyarlı olur ve tekrar lizojenik olabilir. Profaj varken ise aynı faja karşı süperenfeksiyon immünitesi vardır.
+
+        **UV ışını:** Represörler yıkılır (recA), profaj kromozomdan ayrılır, faj litik yola geçer, çoğalır ve hücre parçalanır.
+      olcut: ["Lizojenik konversiyonu adlandırma ve tanımlama", "Transkripsiyon ve translasyonu bağlama", "Profaj kaybının sonucunu açıklama", "UV ile litik yola geçişi açıklama", "Süperenfeksiyon immünitesine değinme"]

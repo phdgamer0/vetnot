@@ -1,0 +1,68 @@
+dy:
+  - { s: "DNA'nın iki iplikçiği birbirine paralel uzanır.", c: false, a: "İplikçikler antiparaleldir: biri 5' → 3', öteki 3' → 5' yönündedir." }
+  - { s: "Bir DNA molekülünde adenin miktarı timin miktarına eşittir.", c: true, a: "A yalnızca T ile, G yalnızca C ile eşleşir. Bu yüzden A/T = 1 ve G/C = 1'dir." }
+  - { s: "Urasil bir pürin bazıdır.", c: false, a: "Urasil, sitozin ve timin pirimidindir. Pürinler adenin ve guanindir." }
+  - { s: "Metiyonini yalnızca bir kodon kodlar.", c: true, a: "Metiyonin (AUG) ve triptofan tek kodonla, lösin altı kodonla kodlanır." }
+  - { s: "Hücredeki RNA'nın en büyük bölümünü mRNA oluşturur.", c: false, a: "En büyük bölüm rRNA'dır (yaklaşık %82). mRNA yalnızca %2 kadardır." }
+  - { s: "Amino asit, tRNA'nın CCA ile biten 3' ucuna bağlanır.", c: true, a: "Bütün tRNA'ların 3' ucu CCA ile biter." }
+  - { s: "30S alt biriminde 23S rRNA bulunur.", c: false, a: "30S'de 16S rRNA bulunur. 23S ve 5S rRNA 50S alt birimindedir." }
+  - { s: "Sitozinin dezaminasyonu DNA'da urasil oluşturur ve bu bir mutasyondur.", c: true, a: "Tamir enzimleri urasili tanır ve yeniden sitozine çevirir." }
+  - { s: "Hücre, 61 kodon için 61 farklı tRNA üretmek zorundadır.", c: false, a: "Bazı tRNA'lar birden çok kodonu tanıdığından 32 tRNA yeterli olabilir." }
+bosluk:
+  - { s: "Nükleotid; fosforik asit, şeker ve ___ olmak üzere üç parçadan oluşur.", c: ["baz|azotlu baz"], a: "Baz şekerin 1' karbonuna, fosfat 5' karbonuna bağlıdır." }
+  - { s: "5'-TTGCATG-3' dizisinin karşısındaki iplikçik 3'-___-5' dizisidir.", c: ["AACGTAC"], a: "T karşısına A, G karşısına C gelir." }
+  - { s: "DNA sarmalının bir dönüşü ___ nm uzunluğundadır ve ___ baz içerir.", c: ["3,4|3.4", "10|on"], a: "İki baz arası mesafe 0,34 nm'dir." }
+  - { s: "Dört çeşit bazla ___ farklı kodon kurulabilir; bunların ___ tanesi amino asit kodlar.", c: ["64", "61"], a: "Kalan 3 kodon stop kodonudur." }
+  - { s: "Bakteri ribozomu ___S büyüklüğündedir; alt birimleri 50S ve ___S'dir.", c: ["70", "30"], a: "S, Svedberg birimidir ve çökme hızını gösterir." }
+  - { s: "16S rRNA'nın 3' ucu mRNA'daki ___ dizisine bağlanır.", c: ["Shine-Dalgarno|Shine Dalgarno|SD"], a: "Bu dizi AUG kodonundan hemen önce yer alır ve başlangıcın tanınmasını sağlar." }
+  - { s: "mRNA'daki kodonu tanıyan üçlü tRNA bölgesine ___ denir.", c: ["antikodon|anti-kodon"], a: "Kodonla antiparalel ve tamamlayıcı biçimde eşleşir." }
+  - { s: "UV ışığı yan yana duran iki bazı birbirine bağlayarak ___ dimeri oluşturur.", c: ["timin"], a: "Bu, DNA'da hasar yaratan olaylardan biridir." }
+  - { s: "RNA'nın şekeri ___, DNA'nın şekeri ___ adını taşır.", c: ["riboz", "deoksiriboz"], a: "Deoksiriboz daha az reaktif OH içerdiğinden DNA daha kararlıdır." }
+test:
+  - { s: "Aşağıdakilerden hangisi stop kodonudur?", o: ["UUU", "GCG", "AUG", "UGA", "UCU"], c: 3, a: "Stop kodonları UAA, UAG ve UGA'dır." }
+  - { s: "DNA'nın RNA'dan daha kararlı olmasını en iyi açıklayan özellik hangisidir?", o: ["Yapısında fosfat ve pürin bazı bulunması", "Guanin içermesi", "Pürin içermesi", "Nükleotidlerden oluşması", "Deoksiribozun tek OH grubu taşıması"], c: 4, a: "Ribozda iki reaktif OH grubu vardır. Diğer özellikler iki molekülde de ortaktır." }
+  - { s: "Bir DNA iplikçiği hasar gördüğünde bilginin kaybolmamasının nedeni nedir?", o: ["mRNA'nın DNA'ya dönüşmesi", "Bilginin tamamlayıcı iplikçikte saklı olması", "Timinin hasar görmemesi", "Ribozomun DNA'yı onarması", "rRNA'nın DNA sentezi için kalıp görevi görmesi"], c: 1, a: "Karşı iplikçik eksik dizinin bilgisini taşır." }
+  - { s: "Farklı türlerin DNA'ları arasındaki en temel fark hangisidir?", o: ["Baz eşleşme kuralı", "Baz aralığı", "Baz dizisi", "Şeker tipi", "Fosfat miktarı"], c: 2, a: "Baz dizisi her DNA'ya özgüdür ve farklı genetik bilgi taşır." }
+  - { s: "Tamir enzimleri DNA'daki hatalı urasili hangi ipucuna göre tanır?", o: ["DNA'nın normalde timin taşımasına", "Ribozun varlığına", "Dizinin önündeki Shine-Dalgarno bölgesine", "Svedberg değerine", "Urasilin pürin olmasına"], c: 0, a: "Timin DNA'yı RNA'dan ayırt ettirir. T taşıyan nükleik asitteki U hatalı kabul edilip C'ye çevrilir." }
+  - { s: "50S alt biriminin rRNA'ları hangileridir?", o: ["16S ve 23S", "16S ve 5S", "Yalnızca 16S", "Yalnızca 23S", "5S ve 23S"], c: 4, a: "16S rRNA 30S alt birimindedir." }
+  - { s: "mRNA'daki 5'-AUG-3' kodonunu tanıyan antikodon hangisidir?", o: ["5'-UAC-3'", "3'-UAC-5'", "3'-TAC-5'", "3'-GUA-5'", "3'-AUG-5'"], c: 1, a: "Eşleşme antiparalel ve tamamlayıcıdır. RNA'da T bulunmaz." }
+  - { s: "UCU, UCC, UCA ve UCG kodonlarının hepsinin serini kodlaması neyi gösterir?", o: ["Kodun iki bazlı olduğunu", "Antikodonun dört bazlı olduğunu", "Üçüncü bazın çoğu kez değişken olduğunu", "Stop kodonlarının değiştiğini", "Serinin başlangıç amino asidi olduğunu"], c: 2, a: "Aynı amino asidin kodonları çoğunlukla yalnızca üçüncü bazda ayrılır. Wobble bu esnekliğe dayanır." }
+  - { s: "Depürinasyonda ne olur?", o: ["Bir pürin bazı şekerden kopar", "İki timin birbirine bağlanır", "Sitozin urasile dönüşür", "Riboz deoksiriboza dönüşür", "Fosfodiester bağı kurulur"], c: 0, a: "Örneğin guanin koptuğunda geride bazsız şeker kalır." }
+  - { s: "Bir DNA örneğinde (A+T)/(G+C) oranı neyi yansıtır?", o: ["Hücrenin o andaki ribozom sayısını", "Stop kodonu sayısını", "Hücrenin yaşını", "Cins, tür veya alttüre özgü bileşimi", "Zincirin yönünü"], c: 3, a: "A/T ve G/C her DNA'da 1'dir, ama bu iki çiftin birbirine oranı canlıya göre değişir." }
+  - { s: "tRNA'nın yonca yaprağı biçimini alması neye bağlıdır?", o: ["r-proteinlere sarılmasına", "Çift iplikçikli sentezlenmesine", "Kendisini kodlayan DNA zinciriyle sarmal kurmasına", "Kendi içindeki tamamlayıcı bölgelerin eşleşmesine", "Timin içermesine"], c: 3, a: "Tek zincirin tamamlayıcı bölgeleri hidrojen bağıyla birleşir, eşleşmeyen yerler halka kalır." }
+  - { s: "Aşağıdakilerden hangisi wobble kuralının yararlarından biri değildir?", o: ["Üçüncü baz mutasyonlarının daha kolay onarılması", "tRNA'nın kolay ayrılması", "Protein sentezinin hızlanması", "Daha az tRNA üretilmesi", "Kodon sayısının 64'ün üstüne çıkması"], c: 4, a: "Kodon sayısı 64'tür ve wobble bunu değiştirmez." }
+uzun:
+  - s: "DNA ile RNA'yı şeker, baz, zincir sayısı ve kopya sayısı yönünden karşılaştırın. Bu farkların ortak amacını açıklayın."
+    c: |
+      | | DNA | RNA |
+      |---|---|---|
+      | Şeker | Deoksiriboz (1 OH, kararlı) | Riboz (2 reaktif OH) |
+      | Özel baz | Timin | Urasil |
+      | Zincir | Çift | Genellikle tek |
+      | Kopya | Genomik DNA tek örnek | Çok sayıda |
+
+      Ortak amaç, genetik bilgiyi taşıyan tek örneğin korunmasıdır. Deoksiriboz kararlılık sağlar, timin onarım sisteminin hatalı urasili tanımasına izin verir, ikinci zincir de zedelenen zincirin bilgisini saklar.
+    olcut: ["Dört ölçütte doğru karşılaştırma", "Timin ile onarım ilişkisini kurma", "Çift zincirin koruyucu rolünü açıklama", "Genomik DNA'nın tek örnek olduğunu belirtme"]
+  - s: "Genetik kodun temel kurallarını örnek kodonlarla açıklayın."
+    c: |
+      - Üç baz bir kodondur ve bir amino asidi belirtir (GCG = alanin).
+      - Dört bazla 4³ = 64 kodon kurulur. 61'i 20 amino asidi kodlar.
+      - UAA, UAG ve UGA stop kodonudur.
+      - AUG metiyonini kodlar ve başlangıç kodonudur.
+      - Kod tekrarlıdır: lösinin 6 kodonu vardır; metiyonin ve triptofanın ise yalnızca birer kodonu vardır.
+      - Kod bütün canlılarda ortaktır.
+    olcut: ["Kodon sayısını hesaplama", "Başlangıç ve stop kodonlarını yazma", "Tekrarlılığı örnekleme", "Evrenselliği belirtme"]
+  - s: "rRNA, tRNA ve mRNA'nın yapı ve görevlerini karşılaştırın."
+    c: |
+      - **rRNA:** RNA'nın yaklaşık %82'sidir. r-proteinlerle ribozomu kurar. Ribozoma biçim verir, tRNA ve mRNA'nın bağlanmasına yardım eder. 16S rRNA, Shine-Dalgarno dizisine bağlanarak AUG'nin tanınmasını sağlar.
+      - **tRNA:** Yonca yaprağı biçimindedir. 3' ucundaki CCA'ya amino asit bağlanır, antikodonu kodonu tanır. Amino asitleri sitoplazmadan ribozoma taşır.
+      - **mRNA:** RNA'nın yaklaşık %2'sidir. DNA'daki genin bilgisini kodonlar hâlinde ribozoma taşır.
+    olcut: ["Üç tipin görevini doğru yazma", "Ribozom ve 16S rRNA ilişkisini belirtme", "CCA ucu ve antikodonu belirtme"]
+  - s: "Wobble kuralını açıklayın ve hücreye sağladığı üç yararı yazın."
+    c: |
+      Kodonun ilk iki bazı, antikodonun son iki bazıyla tam tamamlayıcı eşleşir. Kodonun üçüncü bazı ile antikodonun birinci bazı arasındaki eşleşme ise gevşektir. Bu yüzden bir tRNA birden çok kodonu tanıyabilir.
+
+      1. **Ekonomi:** 61 yerine 32 tRNA ve ilgili enzim yeter.
+      2. **Hız:** Gevşek bağ tRNA'nın kolay ayrılmasını sağlar.
+      3. **Güvenlik:** Üçüncü bazdaki mutasyon çoğu kez daha kolay tanınıp onarılır, işlevi farklı protein yapımı önlenir.
+    olcut: ["Hangi bazların gevşek eşleştiğini doğru yazma", "61 ve 32 sayılarını kullanma", "Üç yararı açıklama"]

@@ -1,0 +1,5 @@
+- { no: 1, ad: Isınma, seviye: 1, sure: 20, aciklama: "Temel tanımlar, hücre yapıları ve laboratuvarın ilk kuralları." }
+- { no: 2, ad: Temel, seviye: 2, sure: 25, aciklama: "Yapı, üreme, sterilizasyon ve boyama yöntemlerinin ana bilgileri." }
+- { no: 3, ad: Orta düzey, seviye: 3, sure: 35, aciklama: "Karşılaştırma ve mekanizma soruları." }
+- { no: 4, ad: Zor, seviye: 4, sure: 45, aciklama: "Genetik, metabolizma ve laboratuvar yorumunu birleştiren sorular." }
+- { no: 5, ad: Final provası, seviye: 5, sure: 60, aciklama: "Bütün dersi kapsayan, çok adımlı ve öncüllü sorular." }

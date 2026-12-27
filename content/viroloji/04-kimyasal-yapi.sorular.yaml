@@ -1,0 +1,76 @@
+dy:
+  - { s: "Olgun bir virionda nükleik asit miktarı ağırlıkça %20-50 arasında değişir.", c: true, a: "Geri kalanı esas olarak protein, zarflılarda ayrıca lipittir." }
+  - { s: "Parvoviridae dışındaki DNA virüs aileleri çift iplikçikli genom taşır.", c: true, a: "Tek iplikçikli DNA içeren aileler Parvoviridae ve Circoviridae'dir." }
+  - { s: "RNA virüslerinin genomu hem lineer hem sirküler formda yaygın olarak bulunur.", c: false, a: "RNA virüsleri lineer formdadır; sirküler ssRNA örneği olarak yalnız hepatitis delta virus verilir." }
+  - { s: "Pozitif polariteli RNA genomu doğrudan ribozomlara ulaşıp protein sentezini başlatabilir.", c: true, a: "Genom kendisi mRNA gibi davranır." }
+  - { s: "Negatif polariteli RNA virüslerinin virionunda RNA bağımlı RNA polimeraz bulunur.", c: true, a: "Genom okunamadığı için önce mRNA sentezlenmesi gerekir." }
+  - { s: "Zarflı virüslerde ağırlığın %30-35'i lipitten oluşur ve bu lipit hücresel kaynaklıdır.", c: true, a: "Lipidin %50-60'ı fosfolipit, kalanı kolesteroldür." }
+  - { s: "Nöraminidaz virüsün hücreye tutunmasını sağlayan proteindir.", c: false, a: "Nöraminidaz virionun hücreden ayrılmasına katkı yapar." }
+  - { s: "Çekirdekte çoğalan DNA virüsleri mRNA sentezi için hücresel RNA polimerazı kullanabilir.", c: true, a: "Sitoplazmada çoğalanlar kendi viral DNA bağımlı RNA polimerazını taşımak zorundadır." }
+  - { s: "Reoviridae ailesinin genomu iki segmentten oluşur.", c: false, a: "Reoviridae 10-12 segment taşır; iki segmentli olanlar Birnaviridae ve Arenaviridae'dir." }
+  - { s: "Yapısal olmayan proteinlerin büyük kısmı replikasyon sürecinde sentezlenir ve çoğalma basamaklarını düzenler.", c: true, a: "Yapısal proteinlerin temel görevi ise kapsidi oluşturmaktır." }
+bosluk:
+  - { s: "Zarflı olsun ya da olmasın virüslerin temel komponentleri ___ ve ___ olarak tanımlanmıştır.", c: ["nükleik asit|nukleik asit", "protein"], a: "Zarflılarda ayrıca lipit ve karbonhidrat bulunur." }
+  - { s: "Tek iplikçikli sirküler DNA genomuna sahip aile ___ ailesidir.", c: ["Circoviridae|circoviridae"], a: "Parvoviridae ssDNA lineerdir." }
+  - { s: "Orthomyxoviridae ailesinin genomu ___ segmentten oluşur.", c: ["6-8|altı-sekiz|6 ile 8"], a: "Reoviridae 10-12, Bunyaviridae 3, Birnaviridae ve Arenaviridae 2 segmentlidir." }
+  - { s: "Eritrositleri aglütine eden viral proteine ___ denir.", c: ["hemaglutinin|hemagglutinin|HA"], a: "HA kısaltmasıyla gösterilir." }
+  - { s: "Enfekte hücre ile enfekte olmamış hücrenin membranlarının kaynaşmasına yardım eden protein ___ proteinidir.", c: ["füzyon|fuzyon|F"], a: "Sinsityum oluşumunun temelidir." }
+  - { s: "Retrovirüslerin virionunda bulunan RNA bağımlı DNA polimeraz enzimi ___ olarak bilinir.", c: ["revers transkriptaz|reverz transkriptaz|revers transkriptaz enzimi"], a: "RNA genomu DNA'ya çevirir." }
+  - { s: "Zarflı virüslerde lipidin ___ oranındaki bölümü fosfolipittir, kalanı kolesteroldür.", c: ["%50-60|50-60|yüzde 50-60"], a: "Toplam lipit oranı ağırlıkça %30-35'tir." }
+  - { s: "Virüs simetrisini destekleyip morfolojik stabiliteye yardım eden iki protein ___ ve ___ proteinleridir.", c: ["tegument|T", "matriks|matrix|M"], a: "İkisinin de görevi aynı şekilde tanımlanır." }
+  - { s: "Sitoplazmada çoğalan DNA virüsleri için ___ bağımlı RNA polimeraz enzimi gereklidir.", c: ["DNA|viral DNA"], a: "Poxvirus bu gruba örnektir." }
+  - { s: "Çift iplikçikli RNA içeren iki aile ___ ve ___ aileleridir.", c: ["Reoviridae|reoviridae", "Birnaviridae|birnaviridae"], a: "İkisi de segmentli genom taşır." }
+test:
+  - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["ssDNA lineer: Parvoviridae", "dsDNA sirküler: Papillomaviridae", "ssRNA sirküler: Hepatitis delta virus", "dsRNA lineer: Reoviridae", "dsDNA sirküler: Poxviridae"], c: 4, a: "Poxviridae dsDNA lineerdir." }
+  - { s: "Bir virüsün genomu tek iplikçikli RNA ve negatif polariteli ise virionunda hangi enzimi taşıması beklenir?", o: ["Revers transkriptaz", "RNA bağımlı RNA polimeraz", "DNA bağımlı DNA polimeraz", "Nöraminidaz", "Hiçbir enzim gerekmez"], c: 1, a: "Genom mRNA gibi okunamadığı için önce mRNA sentezlenmelidir." }
+  - { s: "Aşağıdakilerden hangisi çift iplikçikli DNA içeren aileler arasında sayılmaz?", o: ["Herpesviridae", "Asfarviridae", "Iridoviridae", "Circoviridae", "Hepadnaviridae"], c: 3, a: "Circoviridae tek iplikçikli DNA taşır ve sirkülerdir." }
+  - { s: "Segment sayısı en yüksek olan aile hangisidir?", o: ["Birnaviridae", "Bunyaviridae", "Reoviridae", "Arenaviridae", "Orthomyxoviridae"], c: 2, a: "Reoviridae 10-12 segment taşır." }
+  - { s: "Yapısal proteinlerle ilgili aşağıdakilerden hangisi doğrudur?", o: ["Yalnız replikasyon sürecinde sentezlenir", "Temel görevi kapsidi oluşturmaktır", "Virionun yapısında yer almaz", "Çoğalma basamaklarını düzenler", "Yalnız zarflı virüslerde bulunur"], c: 1, a: "Çoğalma basamaklarını düzenlemek yapısal olmayan proteinlerin işidir." }
+  - { s: "Hücre kültüründe sinsityum oluşumundan doğrudan sorumlu tutulan viral protein hangisidir?", o: ["Hemaglutinin", "Nöraminidaz", "Matriks", "Füzyon", "Tegument"], c: 3, a: "Füzyon proteini enfekte ve enfekte olmayan hücre membranlarının kaynaşmasına yardım eder." }
+  - { s: "Poxvirus sitoplazmada çoğalır. Bu bilgi aşağıdakilerden hangisini gerektirir?", o: ["Virionda revers transkriptaz bulunmasını", "Viral DNA bağımlı RNA polimeraz taşınmasını", "Genomun segmentli olmasını", "Zarfın bulunmamasını", "Genomun sirküler olmasını"], c: 1, a: "Hücresel RNA polimeraz çekirdektedir, sitoplazmadaki virüs ona ulaşamaz." }
+  - { s: "Helikal simetrili RNA virüs aileleri arasında aşağıdakilerden hangisi sayılmaz?", o: ["Coronaviridae", "Paramyxoviridae", "Rhabdoviridae", "Picornaviridae", "Arenaviridae"], c: 3, a: "Sayılan aileler Coronaviridae, Paramyxoviridae, Rhabdoviridae, Orthomyxoviridae, Bunyaviridae ve Arenaviridae'dir." }
+  - { s: "Zarflı bir virüsün toplam ağırlığının yaklaşık üçte biri lipitten oluşuyorsa bu lipidin kaynağı nedir?", o: ["Viral genomda şifrelenen lipit sentezi", "Konak hücrenin lipitleri", "Kapsid proteinlerinin yıkımı", "Besiyerindeki dana serumu", "Nükleik asidin fosfat grupları"], c: 1, a: "Viral zar hücresel lipitlerden köken alır." }
+  - { s: "Bir RNA virüsünün genomu iki segmentten oluşuyor ve çift iplikçikli. Bu virüs hangi aileye ait olabilir?", o: ["Orthomyxoviridae", "Bunyaviridae", "Birnaviridae", "Rhabdoviridae", "Togaviridae"], c: 2, a: "Birnaviridae iki segmentli ve çift iplikçikli RNA taşır." }
+  - { s: "Aşağıdakilerden hangisi virion yapısında bulunan enzimler arasında sayılmaz?", o: ["Nöraminidaz", "RNA polimeraz", "DNA polimeraz", "Revers transkriptaz", "Lizozim"], c: 4, a: "Virüs yapılarında çok fazla enzim bulunmaz; sayılanlar nöraminidaz, polimerazlar ve revers transkriptazdır." }
+  - { s: "Segmentli genom yapısının ileride göreceğimiz hangi genetik olay için ön koşul olduğu belirtilir?", o: ["Nokta mutasyon", "Reassortment", "Transdüksiyon", "Komplementasyon", "Poliploidi"], c: 1, a: "Segment değiş tokuşu ancak parçalı genomlarda olur." }
+uzun:
+  - s: "Viral genomu nükleik asit tipi, iplikçik sayısı ve forma göre sınıflandırıp her gruba örnek aile verin."
+    c: |
+      Virüsler nükleik asitlerden yalnız birini taşır ve bu genom dört biçimde bulunur:
+
+      - **dsDNA:** *Poxviridae*, *Adenoviridae*, *Herpesviridae*, *Papillomaviridae*, *Polyomaviridae*, *Asfarviridae*, *Iridoviridae*, *Hepadnaviridae*
+      - **ssDNA:** *Parvoviridae*, *Circoviridae*
+      - **dsRNA:** *Reoviridae*, *Birnaviridae*
+      - **ssRNA:** *Picornaviridae*, *Rhabdoviridae*, *Caliciviridae*
+
+      Form bakımından: ssDNA lineer *Parvoviridae*, ssDNA sirküler *Circoviridae*, dsDNA lineer *Poxviridae*, dsDNA sirküler *Papillomaviridae*, ssRNA lineer *Caliciviridae*, ssRNA sirküler hepatitis delta virus, dsRNA lineer *Birnaviridae* ve *Reoviridae*.
+
+      DNA virüslerinde genom tek moleküldür ve *Parvoviridae* dışındakiler çift iplikçiklidir. RNA virüsleri lineerdir, segmentli olabilir ve tek iplikçikliler polariteye göre ikiye ayrılır.
+    olcut: ["Dört genom tipini örneklerle verme", "Lineer ve sirküler örnekleri doğru eşleştirme", "Parvoviridae istisnasını belirtme"]
+  - s: "Polarite kavramını açıklayın ve polaritenin virionun taşıdığı enzimle ilişkisini kurun."
+    c: |
+      Protein sentezinde ribozomda okunan şifreyi mRNA taşır.
+
+      - **Pozitif polariteli** RNA genomları kendileri mRNA gibi davranır; doğrudan ribozomlara ulaşır ve protein sentezini başlatır. Bu virüsler virionlarında polimeraz taşımaz, hücreninkini kullanırlar.
+      - **Negatif polariteli** virüslerde genom okunamaz; protein sentezini başlatmak için önce mRNA sentezlenmelidir. Bu nedenle virion içinde **RNA bağımlı RNA polimeraz** bulunur.
+
+      Retrovirüslerde ise genom RNA olduğu hâlde DNA'ya çevrilmesi gerekir; virionda **RNA bağımlı DNA polimeraz (revers transkriptaz)** bulunur.
+
+      Genel kural: hücrede bulunmayan bir enzimatik işi yapacak virüs, o enzimi virionunda taşır.
+    olcut: ["Pozitif ve negatif polariteyi mRNA üzerinden tanımlama", "Negatif polaritede virion enzimini belirtme", "Retrovirüs örneğini ekleme", "Genel kuralı ifade etme"]
+  - s: "Özel görev üstlenen viral proteinleri sayıp görevlerini ve pratikteki karşılıklarını yazın."
+    c: |
+      - **Hemaglutinin (HA):** Eritrositleri aglütine eder. Embriyolu tavuk yumurtasında virüs üremesinin HA testiyle saptanmasının temelidir.
+      - **Füzyon (F):** Enfekte hücre ile enfekte olmamış hücrelerin membranlarının kaynaşmasına yardım eder. Hücre kültüründe sinsityum oluşumunun nedenidir.
+      - **Nöraminidaz (NA):** Virionun hücreden ayrılmasına katkı yapar.
+      - **Tegument (T):** Virüs simetrisini destekler, morfolojik stabiliteye yardım eder.
+      - **Matriks (M):** Aynı şekilde simetriyi destekler ve morfolojik stabiliteye yardım eder.
+    olcut: ["Beş proteini kısaltmalarıyla verme", "Görevleri doğru eşleştirme", "HA ve F için pratik karşılığı belirtme"]
+  - s: "Bir virüsün çoğalma yeri ile virionunda taşıdığı enzim arasındaki ilişkiyi DNA virüsleri üzerinden açıklayın."
+    c: |
+      DNA genomu taşıyan virüslerin büyük çoğunluğu **nükleusta** çoğalır. Çekirdekte hücresel RNA polimeraz bulunduğu için bu virüsler mRNA sentezini hücrenin enzimiyle yapar, virionlarında ayrıca bir enzim taşımalarına gerek kalmaz.
+
+      Hücre **sitoplazmasında** çoğalan DNA virüsleri (örneğin *Poxvirus*) hücresel RNA polimeraza ulaşamaz. Bu nedenle **viral DNA bağımlı RNA polimeraz** enzimi gereklidir ve virion bu enzimi kendisi taşır.
+
+      Aynı mantık RNA virüsleri için de geçerlidir: hücrede RNA'dan RNA ya da RNA'dan DNA yapan enzim bulunmadığından, negatif polariteli RNA virüsleri RNA bağımlı RNA polimerazı, retrovirüsler revers transkriptazı virionda taşır.
+    olcut: ["Çekirdek ve sitoplazma ayrımını kurma", "Poxvirus örneğini verme", "Genel kuralı RNA virüslerine genişletme"]

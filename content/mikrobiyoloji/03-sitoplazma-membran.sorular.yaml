@@ -1,0 +1,61 @@
+dy:
+  - { s: "Bakteri DNA'sında intron bulunmaz.", c: true, a: "Bu özellik bakteri genomunu ökaryot genomundan ayırır." }
+  - { s: "Bütün bakterilerin DNA'sı çemberseldir.", c: false, a: "Borrelia burgdorferi'de DNA doğrusaldır." }
+  - { s: "Transpozonlar kendi kendine çoğalabilen dairesel DNA'lardır.", c: false, a: "Bu tanım plazmide aittir. Transpozon çoğalmaz, başka DNA dizilerine girebilir." }
+  - { s: "Aktif büyüyen bir bakteride ribozomların çoğu polizom hâlindedir.", c: true, a: "Oran %80-90'dır." }
+  - { s: "Mezozomlar bakterinin virülansını belirler.", c: false, a: "Mezozomların virülansla ilgisi yoktur; bölünme, plazmid eşlenmesi, spor oluşumu ve salgıda görev alırlar." }
+  - { s: "Bakteride solunum işlevini gören sitokromlar sitoplazmik membrandadır.", c: true, a: "Bu nedenle membran mitokondrinin işini görür." }
+  - { s: "Grup translokasyonunda taşınan molekül hücreye hiç değişmeden girer.", c: false, a: "Molekül geçerken kimyasal olarak değişir; glukoz fosforillenir. Değişmeden geçiş aktif taşımaya özgüdür." }
+  - { s: "Gliserol, kolaylaştırılmış difüzyonla hücre içinde derişim farkına karşı biriktirilemez.", c: true, a: "Bu sistemde enerji harcanmaz, bu yüzden birikim olmaz." }
+  - { s: "Gram negatif bakteriler penisilinazı periplazmik aralığa salar.", c: true, a: "Gram pozitifler ise çevreye salar." }
+bosluk:
+  - { s: "Corynebacterium cinsinde görülen polifosfat granüllerine ___ cisimcikleri denir ve ___ yöntemiyle boyanır.", c: ["Babes-Ernst|Babes Ernst", "Neisser"], a: "Volutin tanesi ve metakromatik cisim adları da kullanılır." }
+  - { s: "Bakteri ribozomu ___S'tir ve 30S ile ___S alt birimlerinden oluşur.", c: ["70", "50"], a: "Ökaryot ribozomu ise 80S'tir." }
+  - { s: "Nükleoid sitoplazmik membrana ___ denilen bölgelerden bağlanır.", c: ["mezozom|mezozomlar|mezozomlardan"], a: "Tutunma yeri septal mezozomdur." }
+  - { s: "Hücre RNA'sının yaklaşık %___'i ribozomlarda bulunur.", c: ["80"], a: "RNA'nın büyük bölümü ribozomun yapısına katılır." }
+  - { s: "Polimiksinler sitoplazma zarındaki ___ tahrip ederek etkili olur.", c: ["fosfatidiletanolamini|fosfatidiletanolamin|fosfotidil etanolamini|fosfotidil etanolamin|fosfatidil etanolamin"], a: "Polimiksine örnek kolistindir." }
+  - { s: "Aktif taşımada görev alan taşıyıcı proteinlere ___ denir.", c: ["permeaz|permeazlar"], a: "Tek bir moleküle ya da bir molekül sınıfına özgü olabilirler." }
+  - { s: "İki maddenin zardan zıt yönlerde taşınmasına ___, aynı yönde taşınmasına ___ denir.", c: ["antiport", "simport|symport"], a: "Tek maddenin taşınması ise uniporttur." }
+  - { s: "Lipid yapısındaki granüllerin içeriği poli-beta-___ adlı maddedir.", c: ["hidroksibütirat|hidroksi bütirat"], a: "Polisakkarit granüllerinde ise nişasta ya da glikojen bulunur." }
+  - { s: "Enerjisini proton itici gücünden alan aktif taşımaya ___ aktif taşıma denir.", c: ["sekonder|ikincil"], a: "Enerji doğrudan ATP'den geliyorsa primerdir." }
+test:
+  - { s: "Aşağıdakilerden hangisi bakteri sitoplazmasında bulunabilir?", o: ["Golgi aygıtı", "Lizozom", "Endoplazmik retikulum", "Polifosfat granülü", "Çekirdekçik"], c: 3, a: "Öbürleri ökaryot hücre yapılarıdır." }
+  - { s: "Nükleoid için hangisi yanlıştır?", o: ["Kıvrımlar hâlinde sıkışmıştır", "Çekirdek zarıyla çevrilidir", "Sitoplazmanın ortasındadır", "Genellikle çemberseldir", "Membrana mezozomdan bağlanır"], c: 1, a: "Çekirdek zarı ve çekirdekçik yoktur; bu yüzden nükleoid adını alır." }
+  - { s: "Aminoglikozidler, tetrasiklin ve eritromisin hangi yapıyı hedef alır?", o: ["Ribozom", "Nükleoid", "Peptidoglikan", "Sitokromlar", "Teikoik asit"], c: 0, a: "Bakteri ribozomu ökaryot ribozomundan farklı olduğu için seçici etki sağlanır." }
+  - { s: "Mitokondrisi olmayan bakteride solunum zinciri nerede bulunur?", o: ["Ribozomda", "Nükleoidde", "Sitoplazmik membranda", "Kapsülde", "Polifosfat granüllerinde"], c: 2, a: "Sitokromlar membrandadır." }
+  - { s: "Zardan geçerken fosforillenen glukoz hangi sistemle taşınmıştır?", o: ["Basit difüzyon", "Kolaylaştırılmış difüzyon", "Primer aktif taşıma", "Antiport", "Grup translokasyonu"], c: 4, a: "E. coli'deki fosfotransferaz sistemidir; molekül geçerken kimyasal olarak değişir." }
+  - { s: "Bir bakteri ATP üretimi durdurulduğunda X maddesini hâlâ, özgül bir zar proteini yardımıyla ama yalnızca yoğun ortamdan seyrek ortama geçirebiliyor. X'in taşınma yolu hangisidir?", o: ["Primer aktif taşıma", "Kolaylaştırılmış difüzyon", "Grup translokasyonu", "Fosfotransferaz sistemi", "Protein aracısız difüzyon"], c: 1, a: "Protein var, enerji yok, derişim farkı yönünde geçiş var: kolaylaştırılmış difüzyon." }
+  - { s: "Bakterilerde en az rastlanan taşıma sistemi hangisidir?", o: ["Pasif difüzyon", "Aktif taşıma", "Kolaylaştırılmış difüzyon", "Grup translokasyonu", "Sekonder aktif taşıma"], c: 2, a: "İyi bilinen tek örneği E. coli'nin gliserol uniport sistemidir." }
+  - { s: "Fenollerin sitoplazmik membrana etkisi nasıldır?", o: ["Yüzey gerilimini düşürür", "Zar lipidini eritir", "Sterolü bağlar", "Zardaki enzimleri bozar", "Fosfatidiletanolamini yıkar"], c: 3, a: "Yüzey gerilimini deterjanlar düşürür, lipidi alkol ve kloroform gibi çözücüler eritir, fosfatidiletanolamini polimiksinler yıkar." }
+  - { s: "Septal mezozomun görevi hangisidir?", o: ["Plazmid eşlenmesi", "Sekresyon", "Spor oluşumu", "Fagositozun önlenmesi ve tutunma", "DNA'nın tutunması ve bölünme"], c: 4, a: "Plazmid eşlenmesi, spor ve sekresyon lateral mezozomun işidir." }
+  - { s: "Plazmidler ile ilgili hangisi doğrudur?", o: ["Toksin ve antibiyotik direnci genleri taşıyabilir", "Çoğalmak için kromozoma girmek zorundadır", "Doğrusal RNA'dır", "Yalnız ökaryot hücrelerin çekirdeğinde bulunur", "Protein sentezi yapar"], c: 0, a: "Dairesel, kendi kendine çoğalabilen DNA'lardır." }
+  - { s: "Hangi eşleştirme doğrudur?", o: ["Simport: sodyum-proton antiporteri", "Uniport: iki maddenin zıt yönde geçişi", "Antiport: tek iyonun geçişi", "Simport: maddenin H⁺ ile aynı yönde geçişi", "Uniport: glukozun fosforillenmesi"], c: 3, a: "Fosfat ve sülfat taşınması simporta örnektir." }
+  - { s: "Hücre içindeki derişimi dışarıdakinin kat kat üstüne çıkaran ve maddeyi değiştirmeyen sistem hangisidir?", o: ["Aktif taşıma", "Grup translokasyonu", "Pasif difüzyon", "Kolaylaştırılmış difüzyon", "Ozmoz"], c: 0, a: "Taşıyıcı proteinler ATP ya da PMF enerjisiyle pompa gibi çalışır." }
+uzun:
+  - s: "Bakterilerdeki dört taşıma sistemini taşıyıcı protein, enerji, derişim farkı ve maddenin kimyasal değişimi açısından karşılaştırın; her birine örnek verin."
+    c: |
+      | Sistem | Protein | Enerji | Derişim farkına karşı | Kimyasal değişim | Örnek |
+      |---|---|---|---|---|---|
+      | Pasif difüzyon | Yok | Yok | Hayır | Yok | Çok küçük moleküller, elektrolitler |
+      | Kolaylaştırılmış difüzyon | Var | Yok | Hayır | Yok | *E. coli*'de gliserol |
+      | Grup translokasyonu | Var | Var | Madde değişerek alınır | **Var** | *E. coli*'de glukoz (fosforillenir) |
+      | Aktif taşıma | Var (permeaz) | Var (ATP ya da PMF) | **Evet** | Yok | Amino asitler, şekerler |
+    olcut: ["Dört sistemin doğru adı", "Enerji ve protein bilgisi", "Grup translokasyonunda kimyasal değişim", "Örnekler"]
+  - s: "Sitoplazmik membranın görevlerini açıklayın. 'Bakteride mitokondri yoktur ama işlevi vardır' cümlesini yorumlayın."
+    c: |
+      **Görevler:** seçici geçirgenlik ve taşıma (permeazlar), ozmotik basıncın düzenlenmesi, hücre duvarı sentezi için gerekli enzimlerin taşınması, hidrolitik enzimler (beta-laktamaz, IgA proteaz), solunum (sitokromlar), duyu ve kemotaksi (kemoreseptörler).
+
+      **Yorum:** Mitokondrinin işi solunumdur. Bakteride bu işi yapan sitokromlar sitoplazmik membranda yer alır. Organel yoktur, ama işlev membran tarafından yerine getirilir.
+    olcut: ["En az beş görev", "Sitokrom bilgisi", "Organel ile işlev ayrımı"]
+  - s: "Nükleoid, plazmid ve transpozonu yapı ve çoğalma özellikleriyle karşılaştırın."
+    c: |
+      - **Nükleoid:** Bakterinin temel genetik materyali. Tek, kapalı, genelde çembersel DNA (*Borrelia burgdorferi*'de doğrusal). Zar ve çekirdekçik yok, intron yok. Mezozoma bağlanır.
+      - **Plazmid:** Kromozom dışı, dairesel, **kendi kendine çoğalabilen** DNA. Toksin ve antibiyotik direnci genleri taşıyabilir.
+      - **Transpozon:** Küçük, **kendi başına çoğalmayan** ama başka DNA dizilerine girebilen DNA dizisi.
+    olcut: ["Nükleoidin yapısı", "Plazmidin kendi kendine çoğalması", "Transpozonun yer değiştirmesi"]
+  - s: "Bakteri ribozomunun yapısını ve görevini anlatın; antibiyotikler için neden seçici bir hedef olduğunu açıklayın."
+    c: |
+      Bakteri ribozomu 70S'tir, 30S ve 50S alt birimlerinden kurulur; RNA ve proteinden oluşur. Hücre RNA'sının yaklaşık %80'i buradadır. Görevi protein sentezidir. mRNA ile birleşince polizom oluşur; aktif büyüme sırasında ribozomların %80-90'ı polizom hâlindedir.
+
+      Ökaryot ribozomu 80S'tir ve yapısı farklıdır. Bu farktan yararlanan aminoglikozid, tetrasiklin, eritromisin ve kloramfenikol bakteri ribozomunu seçici olarak etkiler, konak hücresinin protein sentezi korunur.
+    olcut: ["70S, 30S ve 50S", "Protein sentezi ve polizom", "80S ile fark", "En az iki antibiyotik örneği"]

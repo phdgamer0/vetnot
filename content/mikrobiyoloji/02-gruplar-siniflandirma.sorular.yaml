@@ -1,0 +1,75 @@
+dy:
+  - { s: "Bakterilerin ribozomu 70S, mantarlarınki 80S'tir.", c: true, a: "Mantarlar ökaryottur, bakteriler prokaryot." }
+  - { s: "Virüsler hem DNA hem RNA içerir.", c: false, a: "Virüslerde DNA ya da RNA'dan yalnızca biri bulunur." }
+  - { s: "Mycoplasma cinsinin zarında sterol bulunabilir.", c: true, a: "Prokaryot zarında sterol yoktur kuralının istisnasıdır." }
+  - { s: "Streptokoklar üzüm salkımı biçiminde kümelenir.", c: false, a: "Bu stafilokokların dizilişidir; streptokoklar zincir oluşturur." }
+  - { s: "Antijenik sınıflandırma cinsler arasındaki akrabalığı belirlemede en yararlı yöntemdir.", c: false, a: "Cins ve türler arasında antijenik değişim çok fazla olduğu için yalnızca tür içinde yararlıdır." }
+  - { s: "İki bakterinin baz dizileri birbirine ne kadar yakınsa DNA hibridizasyon oranı o kadar yüksektir.", c: true, a: "Benzer diziler soğurken birbirini daha kolay bulup eşleşir." }
+  - { s: "Arkebakterilerin hücre duvarında klasik peptidoglikan bulunur.", c: false, a: "Arkebakterilerde peptidoglikan yoktur; onları öbakterilerden ayıran özelliklerden biri budur." }
+  - { s: "Bilimsel adda cins adı tür adından önce yazılır.", c: true, a: "Escherichia (cins) coli (tür) gibi." }
+  - { s: "Kokobasiller çok kısa basillerdir.", c: true, a: "Çok kısa oldukları için kok ile basil arasında görünürler." }
+bosluk:
+  - { s: "Mikroorganizmaların büyüklüğü milimetrenin binde biri olan ___ ile ölçülür.", c: ["mikrometre|µm|mikron"], a: "1 µm = 1.000 nm." }
+  - { s: "En büyük basil ___'tir.", c: ["Bacillus anthracis|B. anthracis"], a: "Boyu 3-8 µm'dir." }
+  - { s: "Virgüle benzeyen, kıvrık ve sert gövdeli bakterilere ___ denir.", c: ["vibrio|vibriolar"], a: "Flagella ile hareket ederler." }
+  - { s: "Organizmalara uluslararası kurallara göre ad verilmesine ___ denir.", c: ["isimlendirme|nomenklatür|nomenkülatür|adlandırma"], a: "Taksonominin üç işinden biridir." }
+  - { s: "%G+C oranı hesaplanırken G ve C toplamı ___ toplamına bölünür.", c: ["tüm bazların|bütün bazların|A+T+G+C|dört bazın"], a: "Sonuç 100 ile çarpılır." }
+  - { s: "DNA'nın ısıtılınca iki ipliğe ayrılmasına ___, soğuyunca yeniden birleşmesine ___ denir.", c: ["denatürasyon|denaturasyon", "renatürasyon|renaturasyon"], a: "Hibridizasyon testi bu iki olaya dayanır." }
+  - { s: "Tür adı olarak \"aureus\" ___, \"pyogenes\" ___ anlamına gelir.", c: ["altın sarısı|altın rengi|altın", "irin oluşturan|irin yapan"], a: "Tür adı çoğu zaman bir özelliği anlatır." }
+  - { s: "Filogenetik ağaçta yaşamın üç alanı Bacteria, ___ ve Eukarya'dır.", c: ["Archaea|Arkea|Arke|Arkebakteriler|Archaebacteria"], a: "Ayrım rRNA dizilerine dayanır." }
+  - { s: "Nümerikal taksonomide ölçü olarak ___ indeksi kullanılır.", c: ["benzerlik"], a: "Pozitifler / (pozitifler + değişkenler) × 100." }
+test:
+  - { s: "Aşağıdakilerden hangisi prokaryot hücrede bulunur?", o: ["Çekirdek zarı", "Mitokondri", "Çekirdekçik", "70S ribozom", "Histonlara bağlı DNA"], c: 3, a: "Diğerleri ökaryot hücre özellikleridir." }
+  - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["Mantar: kitinli duvar", "Protozoon: esnek membran", "Bakteri: peptidoglikanlı duvar", "Virüs: protein kapsid", "Protozoon: 70S ribozom"], c: 4, a: "Protozoonlar ökaryottur, ribozomları 80S'tir." }
+  - { s: "Büyükten küçüğe doğru sıralama hangisinde doğrudur?", o: ["E. coli, Rickettsia, poxvirüs, çocuk felci virüsü", "Rickettsia, E. coli, çocuk felci virüsü, poxvirüs", "Poxvirüs, E. coli, Rickettsia, çocuk felci virüsü", "E. coli, poxvirüs, Rickettsia, çocuk felci virüsü", "Rickettsia, poxvirüs, E. coli, çocuk felci virüsü"], c: 0, a: "Sırasıyla yaklaşık 4.000, 475, 320 ve 25-27 nm'dir." }
+  - { s: "Taksonomik basamakların genişten dara doğru sırası hangisidir?", o: ["Şube, âlem, sınıf, familya, takım, cins, tür", "Âlem, sınıf, şube, takım, familya, cins, tür", "Âlem, şube, sınıf, takım, familya, cins, tür", "Âlem, şube, takım, sınıf, cins, familya, tür", "Sınıf, şube, âlem, takım, familya, tür, cins"], c: 2, a: "En sık kullanılanlar familya, cins ve türdür." }
+  - { s: "Gram pozitif kok bir izolatta katalaz pozitif, koagülaz negatif bulundu. En uygun aday hangisidir?", o: ["Streptococcus pyogenes", "Staphylococcus aureus", "Staphylococcus epidermidis", "Streptococcus pneumoniae", "Neisseria gonorrhoeae"], c: 2, a: "Katalaz pozitifliği stafilokoku, koagülaz negatifliği S. epidermidis'i gösterir; S. aureus koagülaz pozitiftir." }
+  - { s: "Üreaz testi pozitif olan ikili hangisidir?", o: ["Proteus ve Helicobacter", "Staphylococcus ve Streptococcus", "Neisseria ve Brucella", "Escherichia ve Salmonella", "Bacillus ve Clostridium"], c: 0, a: "Öbür seçeneklerdeki cinslerin ayırt edici testleri katalaz, koagülaz ya da oksidazdır." }
+  - { s: "\"Serotip\" terimi ne için kullanılır?", o: ["Farklı cinsleri birbirinden ayırmak", "Bir türün suşlarını alt gruplara ayırmak", "Ökaryot canlıları prokaryotlardan ayırmak", "Bakterinin şeklini belirtmek", "G+C oranını bildirmek"], c: 1, a: "\"Sero\" antikor kullanıldığını gösterir; LPS, flagella ve kapsül antijenlerine bakılır." }
+  - { s: "Pasteurella multocida'nın ve S. pneumoniae'nin antijenik tiplere ayrılmasında temel alınan yapı hangisidir?", o: ["Flagella", "Ribozom", "Kapsül", "Teikoik asit", "Sitoplazmik membran"], c: 2, a: "İkisi de kapsül polisakkaritlerine göre tiplendirilir." }
+  - { s: "100 bazlık bir DNA parçasında 28 G ve 28 C varsa %G+C kaçtır?", o: ["%28", "%44", "%50", "%56", "%72"], c: 3, a: "(28 + 28) / 100 × 100 = %56." }
+  - { s: "İki suş karşılaştırıldığında 40 özelliğin 30'u pozitif (ortak), 10'u değişken bulundu. Benzerlik indeksi kaçtır?", o: ["%25", "%30", "%33", "%40", "%75"], c: 4, a: "30 / (30 + 10) × 100 = %75." }
+  - { s: "Arkebakteriler hangi özellikleriyle ökaryotlara benzer?", o: ["Çekirdek zarı taşımaları", "Protein sentezi sistemleri", "80S ribozomları", "Zarlarındaki sterol", "Doğrusal kromozomları"], c: 1, a: "Protein sentezi ve nükleik asit replikasyonu sistemleri ökaryotlarınkine benzer; hücre tipi yine de prokaryotiktir." }
+  - { s: "Zar lipidleri eter bağlı, uzun ve dallı hidrokarbonlardan oluşan bir prokaryot bulundu. Hangi gruba aittir?", o: ["Gram negatif bakteriler", "Siyanobakteriler", "Archaea", "Mycoplasma", "Mantarlar"], c: 2, a: "Bakteri ve ökaryotlarda zar lipidleri ester bağlıdır." }
+  - { s: "Bir organizmanın sınıflandırma şemasından yararlanarak kimliğinin belirlenmesine ne denir?", o: ["Taksonomi", "Nomenklatür", "Filogeni", "Serotip", "İdentifikasyon"], c: 4, a: "Hastalık etkeninin izole edilip kimliğinin belirlenmesi identifikasyondur." }
+uzun:
+  - s: "Prokaryot ve ökaryot hücreyi en az yedi özellik üzerinden karşılaştırın. Mycoplasma'nın bu tablodaki özel yerini belirtin."
+    c: |
+      | Özellik | Prokaryot | Ökaryot |
+      |---|---|---|
+      | Çekirdek zarı, çekirdekçik | Yok | Var |
+      | DNA | Dairesel, histonsuz | Doğrusal, histonlu |
+      | Kromozom sayısı | Bir | Birden çok |
+      | Zarlı organeller | Yok | Var |
+      | Ribozom | 70S | 80S |
+      | Zarda sterol | Yok | Var |
+      | Bölünme | Mitoz ve mayoz yok | Var |
+      | Hücre duvarı | Peptidoglikan | Polisakkarit |
+      | Hücre boyu | 0,1-10 µm | 10-100 µm |
+
+      **Mycoplasma:** Prokaryot olduğu hâlde zarında sterol bulunabilir ve hücre duvarı yoktur.
+    olcut: ["En az yedi doğru özellik", "Ribozom ve sterol satırlarının bulunması", "Mycoplasma istisnası"]
+  - s: "Bakterilerin sınıflandırılmasında kullanılan altı yöntemi sayın; her birinin neye dayandığını bir örnekle açıklayın."
+    c: |
+      1. **Doğal (filojenik):** Morfoloji, boyanma, fizyoloji, biyokimya ve ekolojideki genel benzerlik. Örnek: katalaz testiyle stafilokok ve streptokok ayrımı.
+      2. **Nümerikal:** Çok sayıda fenotipik özelliğe (+) ve (-) puan verilir, benzerlik indeksi hesaplanır.
+      3. **Genetik:** G+C oranı, DNA hibridizasyonu, 16S rRNA dizi analizi.
+      4. **Antijenik:** O, H, K antijenleri. Örnek: *S. pneumoniae*'nin 75'ten fazla kapsül tipi.
+      5. **Faj tiplendirmesi:** Suşların özgül fajlara duyarlılığı. Örnek: *S. aureus*, *Salmonella*, *Brucella*.
+      6. **Yağ asidi profili:** Yağ asidi bileşimi.
+    olcut: ["Altı yöntemin adı", "Her yöntemin dayandığı temel", "Uygun örnekler"]
+  - s: "DNA hibridizasyon testinin ilkesini adım adım anlatın ve sonucun nasıl yorumlandığını açıklayın."
+    c: |
+      1. DNA süspansiyonu yavaş yavaş ısıtılır; bazlar arasındaki hidrojen bağları çözülür, iplikler ayrılır (**denatürasyon**).
+      2. Çözelti yavaş yavaş soğutulur; bağlar karşılıklı yeniden kurulur (**renatürasyon**).
+      3. İki farklı bakterinin DNA'sı birlikte işlendiğinde iplikler birbirleriyle de eşleşebilir.
+      4. Baz dizileri ne kadar yakınsa eşleşme oranı o kadar yüksektir.
+
+      **Yorum:** Yüksek hibridizasyon oranı yakın akrabalığı, düşük oran uzaklığı gösterir. Yöntem DNA × RNA arasında da uygulanabilir.
+    olcut: ["Denatürasyon", "Renatürasyon", "Oran ile yakınlık arasındaki ilişki"]
+  - s: "Bacteria, Archaea ve Eukarya alanlarını karşılaştırın. Arkebakterilerin neden ayrı bir alan sayıldığını tartışın."
+    c: |
+      Bacteria ve Archaea prokaryottur, Eukarya ökaryottur. Bacteria'da peptidoglikan vardır, zar lipidleri ester bağlıdır, ribozom 70S'tir. Archaea'da peptidoglikan yoktur, zar lipidleri eter bağlı dallı hidrokarbonlardır, ribozom 70S olmakla birlikte yapısı 80S'e benzer. Eukarya'da birden çok doğrusal kromozom, 80S ribozom ve sterollü zar bulunur.
+
+      **Neden ayrı?** Archaea hücre tipiyle bakterilere, protein sentezi ve nükleik asit replikasyonu ile ökaryotlara benzer; duvarı, zar lipidleri ve kendine özgü rRNA dizileri ise ikisinden de farklıdır. rRNA dizilerine dayalı ağaçta ayrı bir kol oluşturur. Çoğu yüksek tuz, yüksek sıcaklık ve oksijensiz ortamlarda yaşar.
+    olcut: ["Üç alanın temel farkları", "Peptidoglikan ve eter lipid bilgisi", "Ökaryotla benzerlikler", "rRNA dayanağı"]

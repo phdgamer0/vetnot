@@ -1,0 +1,67 @@
+dy:
+  - { s: "Vitamin terimini ilk kez Casimir Funk kullanmıştır.", c: true, a: "1912'de; sözcük vita (yaşam) ve amin köklerinden gelir." }
+  - { s: "Suda eriyen vitaminlerin bitkilerde provitaminleri bulunur.", c: false, a: "Provitamin yağda eriyenlere özgüdür; suda eriyenlerin provitamini yoktur." }
+  - { s: "Rodlar renkli görmeyi sağlar.", c: false, a: "Rodlar loş ışıkta siyah-beyaz, koniler parlak ışıkta renkli görmeyi sağlar." }
+  - { s: "Gece körlüğünde retinada rodopsin düzeyi azalmıştır.", c: true, a: "Rodopsinin yeniden sentezi aksar." }
+  - { s: "D vitamininin 25. karbondan hidroksillenmesi böbrekte olur.", c: false, a: "25-hidroksilasyon karaciğerde, 1-hidroksilasyon böbrektedir." }
+  - { s: "Kalsitonin böbrekten kalsiyum atılımını artırır.", c: true, a: "Kemikten kalsiyum mobilizasyonunu da azaltır; kan kalsiyumu düşer." }
+  - { s: "E vitamini zar lipidlerinin peroksidasyonunu engeller.", c: true, a: "Güçlü bir doğal antioksidandır." }
+  - { s: "K₃ vitamini (menadiyon) bağırsak bakterilerinin ürünüdür.", c: false, a: "K₃ sentetiktir; bakteriyel kaynaklı olan K₂'dir (menakinon)." }
+  - { s: "Yenidoğanın bağırsağında K vitamini sentezi yoktur.", c: true, a: "Bağırsak sterildir; anne sütü gereksinimin yaklaşık 1/5'ini sağlar." }
+bosluk:
+  - { s: "A vitamininin bitkilerdeki başlıca provitamini ___ olarak bilinir.", c: ["β-karoten|beta karoten|beta-karoten|karoten"], a: "Bağırsakta dioksijenazla retinale çevrilir." }
+  - { s: "Görme pigmenti rodopsin, 11-cis-retinal ile ___ proteininden oluşur.", c: ["opsin"], a: "Işık rodopsini trans-retinal ve opsine ayırır." }
+  - { s: "D vitamininin etkin biçimi ___ dihidroksikolekalsiferoldür.", c: ["1,25|1-25"], a: "Diğer adı kalsitrioldür." }
+  - { s: "D vitamini düzeyi en iyi ___ ölçümüyle belirlenir.", c: ["25-hidroksikolekalsiferol|25-hidroksi-kolekalsiferol|25 hidroksikolekalsiferol|25-hidroksi D vitamini"], a: "Karaciğerde oluşan biçimdir." }
+  - { s: "E vitamininin en aktif şekli ___ adını alır.", c: ["tokoferol"], a: "Bitkilerde sentezlenir, çimlenen hububatta boldur." }
+  - { s: "K vitamini, pıhtılaşma faktörlerindeki ___ asit birimlerinin karboksilasyonunda koenzimdir.", c: ["glutamik|glutamat"], a: "Faktör II, VII, IX ve X bu yolla etkinleşir." }
+  - { s: "D vitamini eksikliği çocukta ___, yaşlıda ___ olarak görülür.", c: ["raşitizm", "osteomalasi"], a: "Ca-P dengesi bozulur, kemik ve diş yumuşar." }
+  - { s: "2-4 haftalık piliçlerde E vitamini eksikliğine bağlı hastalık ___ olarak da bilinir.", c: ["deli civciv hastalığı|civciv ensefalomalazisi|ensefalomalazi"], a: "Eş güdüm bozukluğu ve opistotonus görülür." }
+test:
+  - { s: "Hangisi yağda eriyen vitaminlerin özelliği değildir?", o: ["Lipidlerle birlikte depolanma", "Yalnız C, H ve O içerme", "Provitaminlerinin bitkide bulunması", "Emilimlerinin yağ emilimine bağlı olması", "Bütün hayvansal dokularda bulunma"], c: 4, a: "Bütün dokularda bulunma suda eriyenlerin özelliğidir; yağda eriyenler bazı dokularda çok azdır." }
+  - { s: "Işığın rodopsin üzerindeki etkisi hangisidir?", o: ["Trans-retinali retinole çevirmesi", "Trans-retinal ve opsine ayrılmasını sağlaması", "Opsini parçalaması", "11-cis-retinal sentezlemesi", "Retinoik asit oluşturması"], c: 1, a: "Karanlıkta rodopsin yeniden kurulur." }
+  - { s: "Epitel hücrelerinin farklılaşmasını sağlayan A vitamini biçimi hangisidir?", o: ["Retinoik asit", "Retinal", "Beta karoten", "Kriptoksantin", "11-cis-retinal"], c: 0, a: "Retinal görme pigmentinin öncülüdür, retinol hormon etkisi gösterir." }
+  - { s: "Hipokalseminin kalsitriolü artırma yolu hangisidir?", o: ["Karaciğer 25-hidroksilazını doğrudan uyararak", "Kalsitonini artırarak", "PTH salgısını uyararak", "Fosfat emilimini durdurarak", "Deride UV emilimini artırarak"], c: 2, a: "Etki dolaylıdır: PTH böbrekte 1,25-dihidroksi biçiminin sentezini artırır." }
+  - { s: "Kalsitriol bağırsakta kalsiyum emilimini nasıl artırır?", o: ["Kalsiyumu misele katarak", "Kalsiyum bağlayıcı protein sentezini uyararak", "Safra tuzu salgılatarak", "Kalsitonini etkinleştirerek", "Şilomikron oluşturarak"], c: 1, a: "Reseptörüyle DNA'ya etki eder, gen ifadesini uyarır." }
+  - { s: "Şiddetli karaciğer hastalığında D vitamini eksikliğinin nedeni hangisidir?", o: ["1-hidroksilasyonun durması", "Güneş ışığının emilememesi", "25-hidroksilasyonun yetersizliği", "Kalsitoninin artması", "Ergosterolün birikmesi"], c: 2, a: "25-hidroksilaz karaciğerdedir." }
+  - { s: "Beyaz kas hastalığı hangi vitaminin eksikliğinde görülür?", o: ["A", "D", "K", "C", "E"], c: 4, a: "E vitamini kas bütünlüğü için gereklidir." }
+  - { s: "K vitaminine bağımlı pıhtılaşma faktörleri hangileridir?", o: ["I, V, VIII, XIII", "II, VII, IX, X", "III, IV, V, VI", "II, V, VIII, XI", "VII, VIII, XI, XII"], c: 1, a: "Protrombin (II), prokonvertin (VII), IX ve Stuart faktörü (X)." }
+  - { s: "Antikoagülanların kanama eğilimi yaratmasının nedeni nedir?", o: ["Eritrosit zarını bozmaları", "Safra tuzunu bağlamaları", "K vitamini döngüsünü inhibe etmeleri", "Bağırsak bakterilerini öldürmeleri", "Protrombini doğrudan parçalamaları"], c: 2, a: "İndirgenmiş K vitamini yenilenemez, faktörler oluşamaz." }
+  - { s: "Uzun süre antibiyotik verilen bir hayvanda hangi vitaminin eksikliği beklenir?", o: ["A", "D", "E", "K", "C"], c: 3, a: "Bağırsak bakterilerinin endojen K vitamini sentezi düşer." }
+  - { s: "Hipervitaminoz A'nın kemikteki etkisi hangisidir?", o: ["Epifiz yarığının erken kapanması", "Raşitizm", "Epifiz kıkırdağının hızla büyümesi", "Osteomalasi", "Kemikte kalsiyum birikmesi"], c: 0, a: "Epifiz kıkırdağının büyümesi yavaşlar." }
+  - { s: "Safra yolu tıkalı bir hastada kanama eğilimi görülmesi nasıl açıklanır?", o: ["Kalsitonin artar", "Karotenler okside olur", "E vitamini birikir", "D₂ vitamini D₃'e çevrilemez", "K vitamini emilemez, protrombin azalır"], c: 4, a: "K vitamininin emilimi safra tuzlarına ve yağ emilimine bağlıdır." }
+uzun:
+  - s: "A vitamininin görmedeki rolünü rodopsin döngüsü üzerinden anlatın ve gece körlüğünün nedenini açıklayın."
+    c: |
+      trans-retinol trans-retinale çevrilir. Karanlıkta trans-retinal 11-cis-retinale dönüşür ve opsine bağlanıp rodopsini oluşturur. Işık rodopsini trans-retinal ve opsine ayırır. Loş ışığa yanıt veren rodlar bu pigmenti kullanır.
+
+      A vitamini eksikse 11-cis-retinal yeterince yapılamaz, rodopsinin yeniden sentezi aksar ve düzeyi düşer. Göz karanlığa uyum sağlayamaz: gece körlüğü (niktalopi).
+    olcut: ["Retinol-retinal dönüşümü", "Karanlık ve ışığın etkisi", "Opsin", "Eksikliğin sonucu"]
+  - s: "D vitamininin deride oluşmasından kalsiyum dengesini düzenlemesine kadar geçen basamakları yazın."
+    c: |
+      1. Deride 7-dehidrokolesterol güneş ışığıyla kolekalsiferole (D₃) çevrilir.
+      2. Karaciğerde 25-hidroksilaz → 25-hidroksikolekalsiferol.
+      3. Böbrekte 1-hidroksilaz → 1,25-dihidroksikolekalsiferol (kalsitriol). PTH ve hipofosfatemi artırır.
+      4. Kalsitriol reseptörüyle çekirdekte DNA'ya etki eder, kalsiyum bağlayıcı protein yapılır.
+      5. Duodenumda kalsiyum, ileumda fosfat emilimi artar; PTH ile birlikte kemikten kalsiyum ve fosfat serbestleşir. Kalsitriol PTH'yi baskılayarak dengeyi kurar.
+    olcut: ["Deri, karaciğer, böbrek sırası", "Enzimler", "PTH'nin rolü", "Hedef etkiler"]
+  - s: "K vitamini eksikliğinin nadir olma nedenini ve ortaya çıktığı durumları mekanizmasıyla açıklayın."
+    c: |
+      Bağırsak bakterileri K vitamini sentezler, besinle de alınır; eksiklik bu yüzden nadirdir.
+
+      - **Yağ malabsorpsiyonu ve safra bozukluğu:** vitamin yağla ve safra tuzuyla emilir, emilim düşer.
+      - **Uzun süreli antibiyotik:** bakteriler hasar görür, endojen sentez azalır.
+      - **Yenidoğan:** bağırsak sterildir, anne sütü ancak 1/5'ini karşılar.
+
+      Sonuç: II, VII, IX ve X karboksillenemez, protrombin azalır, pıhtılaşma süresi uzar.
+    olcut: ["Bakteriyel sentez", "En az üç durum", "Karboksilasyon ve faktörler", "Kanama eğilimi"]
+  - s: "E vitamininin antioksidan etkisini açıklayın ve hayvanlardaki eksiklik bulgularını sistemlere göre yazın."
+    c: |
+      E vitamini hücre zarında lipid peroksidasyonunu engeller; doymamış yağ asitlerini, karotenleri ve vitaminleri oksitlenmeden korur, eritrositin hemolize direncini artırır.
+
+      - **Kas:** zayıflık, musküler distrofi, beyaz kas hastalığı
+      - **Kan:** hemolitik anemi, eritrosit ömrünün kısalması
+      - **Üreme:** uterusta ve embriyonun damar sisteminde dejenerasyon
+      - **Sinir:** 2-4 haftalık piliçlerde ensefalomalazi (eş güdüm bozukluğu, opistotonus, ölüm)
+      - **Genel:** büyüme geriliği, ödem, antikor üretiminde aksama
+    olcut: ["Lipid peroksidasyonu", "Kas ve kan bulguları", "Üreme bulguları", "Deli civciv hastalığı"]

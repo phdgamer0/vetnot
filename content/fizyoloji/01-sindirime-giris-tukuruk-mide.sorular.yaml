@@ -1,0 +1,64 @@
+dy:
+  - { s: "Ruminantta ön midelerde salgı bezleri bulunduğu için tükürük yalnızca lokmayı ıslatmaya yarar.", c: false, a: "Ön midelerde salgı bezi yoktur. Fermentasyon için gereken sulu ortamı tükürük sağlar, ayrıca oluşan asidi tamponlar." }
+  - { s: "Karnivorların sindirim kanalı herbivorlarınkine göre kısadır.", c: true, a: "Karnivorlar besini başlıca kendi enzimleriyle sindirir, kanalları da görece kısadır." }
+  - { s: "Tek tırnaklılar ölen mikroorganizmaların proteinini ince bağırsakta sindirip kullanır.", c: false, a: "Bunu yapabilen ruminantlardır. Tek tırnaklılar bu proteini sindiremez, dışkıyla atar." }
+  - { s: "Somatostatin gastrin salgısını baskılarken HCl salgısını artırır.", c: false, a: "Somatostatin ikisini de baskılar." }
+  - { s: "Pariyetal hücrede H⁺ iyonu bez lümenine aktif taşımayla verilir.", c: true, a: "Karbonik asitten ayrılan H⁺ lümene enerji harcanarak pompalanır." }
+  - { s: "Müsin salgısı asidik yapıdadır.", c: false, a: "Müsin alkalidir, pH değeri 6,8 ile 9,2 arasındadır." }
+  - { s: "Sığır otu koparırken başlıca duyarlı ve hareketli dudaklarını kullanır.", c: false, a: "Bu atın özelliğidir. Sığır ve koyunda dudaklar sınırlı hareket eder, asıl organ dildir." }
+  - { s: "Dil altı tükürük bezinin salgısı müköz ve koyu kıvamlıdır.", c: true, a: "Parotis seröz, submandibular karışık, dil altı bez ise müköz ve visköz salgı yapar." }
+  - { s: "Kazeinden zengin sütler rennin ve pepsinle hiçbir artık bırakmadan sindirilir.", c: false, a: "Bu, albüminden zengin sütler için geçerlidir. İnek, keçi ve manda sütü psödonüklein denen artığı bırakır." }
+bosluk:
+  - { s: "Besinin ağza alınmasına ___, yutulmasına ___ denir.", c: ["prehensiyon", "deglütisyon|deglutisyon"], a: "Çiğnemenin karşılığı ise mastikasyondur." }
+  - { s: "Protein yapısında olmayan azotu gösteren kısaltma ___ harfleriyle yazılır.", c: ["NPN"], a: "Non-protein nitrogen ifadesinin kısaltmasıdır." }
+  - { s: "Düz kas hücresinin yaklaşık −50 mV'luk potansiyel farkı yavaş dalgalar ve ___ potansiyeller biçiminde değişir.", c: ["dikensi|spike"], a: "İngilizce karşılığı spike'tır." }
+  - { s: "Tükürükteki ___ ve PO₄ ön midelerdeki asidi tamponlar.", c: ["HCO₃|HCO3|HCO₃⁻|HCO3-|bikarbonat"], a: "Bikarbonat ve fosfat ruminant tükürüğünün tamponlarıdır." }
+  - { s: "Gastrin ___ hücrelerinden, somatostatin ___ hücrelerinden salgılanır.", c: ["G", "D"], a: "İkisi de mide asidini düzenleyen peptitlerdir." }
+  - { s: "Fundus bölgesindeki enterokromafin benzeri hücreler ___ salgılar.", c: ["histamin"], a: "Histamin, asetilkolinle birlikte asit salgısının uyaranları arasında anılır." }
+  - { s: "Pariyetal hücrede CO₂ ile suyun birleşmesini ___ enzimi hızlandırır.", c: ["karbonik anhidraz|karbonik anhidraz enzimi"], a: "Oluşan karbonik asit H⁺ ve HCO₃⁻ iyonlarına ayrılır." }
+  - { s: "Parakazein ___ iyonuyla birleşince suda erimeyen süt pıhtısı oluşur.", c: ["kalsiyum|Ca|Ca²⁺|Ca2+"], a: "Pıhtının kimyasal adı kalsiyum parakazeinattır." }
+  - { s: "Sığırda günlük tükürük miktarı ___ ile 180 litre arasındadır.", c: ["130"], a: "Koyunda 3-10, atta 10-12 litre/gündür." }
+test:
+  - { s: "Aşağıdakilerden hangisi sindirim kanalının sentez görevine örnektir?", o: ["Toksinlerin safrayla atılması", "Vitamin yapılması", "Amino asidin kana geçmesi", "Besinin çiğnenmesi", "Ca ve P'nin rektumla atılması"], c: 1, a: "Kanalda protein, yağ asidi, nişasta ve vitamin sentezlenir. Diğerleri ekskresyon, emilim ya da sindirimdir." }
+  - { s: "Ruminantta kan glikozunun düşük olmasını en iyi hangisi açıklar?", o: ["Nişasta rumende uçucu yağ asitlerine çevrilir", "Nişasta ince bağırsakta sindirilemeden atılır", "Ruminant hiç nişasta tüketmez", "Glikoz böbrekten sürekli kaybedilir", "Glikoz tükürükle ön mideye geri döner"], c: 0, a: "Çözünebilir karbonhidrat rumende mikroorganizmalarca UYA'ya dönüştürüldüğü için bağırsağa çok az glikoz ulaşır." }
+  - { s: "Suyu dilini kepçe gibi kullanarak içen hayvan hangisidir?", o: ["At", "Sığır", "Koyun", "Kedi", "Domuz"], c: 3, a: "Kedi ve köpek suyu diliyle taşır. Diğerleri emerek içer." }
+  - { s: "Miyenterik sinir pleksusu yemek borusunun hangi bölümünde bulunur?", o: ["Yalnızca çizgili kaslı bölümünde", "Düz kaslı bölümlerinde", "Sadece yutakla birleştiği yerde", "Mukoza bezlerinin içinde", "Dış bağ dokusunda"], c: 1, a: "Slayta göre düz kastan oluşan kısımlarda miyenterik pleksus vardır." }
+  - { s: "İnsanda tükürüğün en büyük bölümünü hangi bez salgılar?", o: ["Parotis", "Dil altı bezi", "Yanaktaki küçük bezler", "Submandibular bez", "Kardiya bezleri"], c: 3, a: "Submandibular bezin payı %70, parotisinki %20'dir." }
+  - { s: "Günlük tükürük miktarının azdan çoğa doğru sırası hangisidir?", o: ["Sığır, at, koyun, köpek", "At, köpek, koyun, sığır", "Köpek, koyun, at, sığır", "Koyun, köpek, sığır, at", "Köpek, sığır, koyun, at"], c: 2, a: "Köpekte en az, koyunda 3-10, atta 10-12, sığırda 130-180 L/gündür." }
+  - { s: "Mide pH'sı 1,5'e düştüğünde beklenen ilk düzenleyici yanıt hangisidir?", o: ["G hücrelerinden gastrin salınması", "D hücrelerinden somatostatin salınması", "Enterokromafin benzeri hücrelerden histamin salınması", "Kollum hücrelerinden HCl salınması", "Principal hücrelerden rennin salınması"], c: 1, a: "pH'nın 2'nin altına inmesi somatostatini uyarır, o da gastrin ve HCl'yi baskılar." }
+  - { s: "Principal hücrelerin süt emen yavruda ayrıca salgıladığı madde hangisidir?", o: ["Gastrin", "Histamin", "Müsin", "HCl", "Rennin"], c: 4, a: "Rennin, prorennin olarak bu hücrelerden salınır." }
+  - { s: "HCl yapımı sırasında pariyetal hücreden doku sıvısına geçen ve alkali dalgayı oluşturan iyon hangisidir?", o: ["Cl⁻", "H⁺", "HCO₃⁻", "Na⁺", "PO₄"], c: 2, a: "HCO₃⁻ doku sıvısına çıkarken Cl⁻ hücreye girer." }
+  - { s: "Sütün midede pıhtılaşmasının temel yararı nedir?", o: ["Pepsinin etki edebilmesi için süre kazandırması", "Kalsiyumun dışkıyla atılması", "Mide pH'sının yükselmesi", "Laktozun parçalanması", "Müsin salgısının azalması"], c: 0, a: "Pıhtı mideden yavaş geçer, pepsin proteinlere daha uzun süre etki eder." }
+  - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["Kardiya bezi: mukus", "Pariyetal hücre: HCl", "Kollum hücresi: müsin", "D hücresi: gastrin", "Principal hücre: pepsinojen"], c: 3, a: "D hücresi somatostatin salgılar, gastrini G hücresi salgılar." }
+  - { s: "Müsinin en önemli koruyucu görevi hangisine karşıdır?", o: ["Tükürük amilazına", "Pankreas lipazına", "Safra tuzlarına", "HCl ile pepsinin ortak sindirici etkisine", "Rumen mikroorganizmalarına"], c: 3, a: "Müsin mide yüzeyini tümüyle örterek asit ve pepsinin mukozayı sindirmesini önler." }
+uzun:
+  - s: "Ruminant ile tek tırnaklı herbivorların besinden yararlanma biçimini karbonhidrat, protein ve kan glikozu açısından karşılaştırın."
+    c: |
+      **Karbonhidrat:** Ruminantta nişasta rumende mikroorganizmalarca parçalanır, ürün uçucu yağ asitleridir. Tek tırnaklıda nişasta ince bağırsakta sindirilir, ürün glikozdur.
+
+      **Kan glikozu:** Bu nedenle ruminantta düşük, tek tırnaklıda görece yüksektir.
+
+      **Protein:** Ruminant, ölen mikroorganizmaların proteinini ince bağırsakta sindirip kullanır ve NPN'yi verimli biçimde mikrop proteinine çevirir. Tek tırnaklı mikroorganizma proteinini sindiremez, dışkıyla atar.
+    olcut: ["Nişastanın sindirim yeri ve ürünü iki grup için doğru verilmiş", "Kan glikozu farkı nedeniyle açıklanmış", "Mikroorganizma proteini ve NPN kullanımı belirtilmiş"]
+  - s: "Ruminant tükürüğünün fermentasyondaki rolünü açıklayın ve türler arasındaki miktar farkını yorumlayın."
+    c: |
+      Rumen mikroorganizmaları sulu ortam ister, ama ön midelerde salgı bezi yoktur. Bu sıvıyı tükürük sağlar. Mikrobiyal sindirimde oluşan bol asit de tükürükteki HCO₃⁻ ve PO₄ ile tamponlanır.
+
+      Miktar çiğnemeye bağlıdır: köpekte en az düzeydedir ve yalnızca ıslatır, koyunda 3-10, atta 10-12, sığırda 130-180 L/gündür. Uzun süre çiğneyen ve fermentasyon yapan türde salgı artar.
+    olcut: ["Sulu ortam görevi ve ön midede bez olmadığı yazılmış", "Tamponlar adıyla verilmiş", "Miktarlar ve çiğneme ilişkisi doğru"]
+  - s: "Pariyetal hücrede HCl yapımını basamak basamak anlatın, salgının nasıl artırılıp azaltıldığını ekleyin."
+    c: |
+      1. CO₂ ve su, karbonik anhidraz etkisiyle H₂CO₃ olur.
+      2. H₂CO₃, H⁺ ve HCO₃⁻ iyonlarına ayrılır.
+      3. H⁺ lümene aktif taşımayla verilir.
+      4. HCO₃⁻ doku sıvısına çıkar, karşılığında Cl⁻ hücreye girer. Kana geçen bikarbonat alkali dalgayı yapar.
+      5. Cl⁻ lümene geçer ve H⁺ ile HCl oluşur.
+
+      **Artıranlar:** G hücrelerinden gastrin, ayrıca asetilkolin ve histamin. **Azaltan:** pH 2'nin altına inince D hücrelerinden salınan somatostatin.
+    olcut: ["Karbonik anhidraz tepkimesi doğru", "H⁺, HCO₃⁻ ve Cl⁻ hareketlerinin yönü doğru", "Gastrin ve somatostatin denetimi açıklanmış"]
+  - s: "Rennin etkisiyle sütün midede geçirdiği değişimi anlatın. Farklı türlerin sütleri neden aynı ölçüde sindirilmez?"
+    c: |
+      Rennin, principal hücrelerden prorennin olarak salgılanır. Kazeine etki ederek suda eriyen parakazeini ve süt albüminozlarını oluşturur. Parakazein kalsiyumla birleşip suda erimeyen kalsiyum parakazeinatı, yani süt pıhtısını yapar. Pıhtı mideden yavaş geçer ve pepsine süre kazandırır. Pepsin parakazeini albümin ve paranükleine ayırır. Bunlar da pepton ve paranüklein asidine çevrilip suda erir hâle gelir.
+
+      Albüminden zengin sütler (insan, tek tırnaklı, karnivor) tamamen sindirilebilir. Kazeinden zengin sütler (inek, keçi, manda) suda erimeyen psödonüklein artığı bırakır.
+    olcut: ["Kazein, parakazein, kalsiyum parakazeinat sırası doğru", "Pıhtılaşmanın amacı yazılmış", "Albümin ve kazein zenginliği türlerle ilişkilendirilmiş"]

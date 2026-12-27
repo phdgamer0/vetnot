@@ -1,0 +1,71 @@
+dy:
+  - { s: "Bütün dezenfektanlar antiseptik olarak da kullanılabilir.", c: false, a: "Tersi doğrudur: bütün antiseptikler dezenfektan özelliği taşır, ama her dezenfektan antiseptik değildir." }
+  - { s: "Pastörize sütte hastalık yapmayan bazı mikroplar canlı kalabilir.", c: true, a: "Bu yüzden buzdolabında saklanır ve 48 saatte tüketilir." }
+  - { s: "Ultraviyole ışını kısa süre uygulandığında sterilizasyon sağlar.", c: false, a: "Kısa uygulama dezenfeksiyon, uzun uygulama sterilizasyon sağlar." }
+  - { s: "Bakteriyostatik madde bakterinin üremesini durdurur.", c: true, a: "Öldüren maddeye bakterisid denir." }
+  - { s: "Alkoller bakteri sporlarına çok etkilidir.", c: false, a: "Alkoller sporlara etkisizdir." }
+  - { s: "Cerrahi el yıkama, hijyenik el yıkamadan sonra antiseptik maddeyle yapılır.", c: true, a: "Amaç mikroorganizmaları öldürmek ya da üremelerini durdurmaktır." }
+  - { s: "Kan ve dışkı gibi organik maddeler dezenfektanın etkisini artırır.", c: false, a: "Mikropla teması engeller ve kimyasalın yapısını bozarak etkiyi azaltır." }
+  - { s: "Fiberoptik endoskop yarı kritik malzemedir.", c: true, a: "Dışa açık mukozaya temas eder." }
+  - { s: "Düşük düzey dezenfeksiyon Mycobacterium tuberculosis'e etkisizdir.", c: true, a: "Yüksek ve orta düzey etkilidir." }
+bosluk:
+  - { s: "Pastörizasyonda süt 60-65 °C'de ___ dakika ya da 72-75 °C'de ___ saniye tutulur.", c: ["30|otuz", "15-20|15-20 saniye"], a: "İkisinde de sonunda aniden soğutulur." }
+  - { s: "Sütün pastörizasyonunda özellikle tüberküloz ve ___ bakterilerinin öldürülmesi hedeflenir.", c: ["bruselloz|brusella|Brucella"], a: "Hastalık yapmayan bazı mikroplar ise canlı kalabilir." }
+  - { s: "Bakteri sporlarını öldüren maddeye ___, mantarları öldürene ___ denir.", c: ["sporosid|sporisid", "fungusid|fungisid"], a: "\"-sid\" eki öldürmeyi anlatır." }
+  - { s: "Asitler ve alkaliler hücre ___ denatüre ederek etki eder.", c: ["proteinlerini|proteinleri|protein"], a: "Fenoller ve organik çözücüler ise zarı bozar." }
+  - { s: "Cerrahi aletler ___ malzeme grubuna girer.", c: ["kritik"], a: "Normalde steril dokulara temas eder." }
+  - { s: "Formaldehit, gluteraldehit ve etilen oksit ___ maddeler grubundandır.", c: ["alkilen|alkilleyici"], a: "Organik bileşiklerin bir alt grubudur; enzim etkinliğini bozarlar." }
+  - { s: "Hastane çalışanlarının ellerini sabunla ___ dakika yıkaması önerilir.", c: ["2-3|2 3"], a: "Tırnaklar da kısa olmalıdır." }
+  - { s: "Göz antisepsisinde kullanılan iki madde borik asit ve ___'tır.", c: ["gümüş nitrat"], a: "Sülfürik asit ise su borularının dezenfeksiyonunda kullanılır." }
+  - { s: "Deterjanların katyonik, anyonik ve ___ olmak üzere üç tipi vardır.", c: ["noniyonik|non-iyonik|iyonik olmayan"], a: "Deterjanlar organik bileşiklerdendir." }
+test:
+  - { s: "Mukozaya dokunan ama normalde steril dokuya girmeyen bir malzeme için ne söylenebilir?", o: ["Kritiktir, yalnız otoklavlanır", "Kritik değildir, sabunlu suyla silmek yeterlidir", "Yarı kritiktir, güçlü dezenfeksiyon yeterli olabilir", "Dezenfeksiyon gerektirmez", "Yalnız UV ile temizlenir"], c: 2, a: "Steril olması yeğlenir, ama güçlü dezenfektan da yeterli olabilir." }
+  - { s: "Yalnızca yüksek düzey dezenfeksiyonun etkili olduğu hedef hangisidir?", o: ["Vejetatif bakteri", "Zarflı virüs", "Mantar", "Bakteri sporu", "M. tuberculosis"], c: 3, a: "M. tuberculosis'e orta düzey de etkilidir." }
+  - { s: "Dezenfektanlar içinde beş hedefin (gram pozitif, gram negatif, spor, virüs, mantar) hepsine etkili ve en geniş etkili grup hangisidir?", o: ["Alkoller", "Aldehitler", "Amonyum bileşikleri", "Diguanidler", "Diguanid ve deterjan"], c: 1, a: "Aldehitler spora etkili, öbürlerine çok etkilidir. Seçeneklerdeki öteki gruplar spora etkisizdir." }
+  - { s: "Fenol, deterjan ve organik çözücülerin ortak etki yolu hangisidir?", o: ["Hücre zarının işlevini bozmak", "DNA'yı kesmek", "Ribozomu durdurmak", "Sporu açmak", "Protein sentezini artırmak"], c: 0, a: "Deterjanlar ayrıca enzim etkinliğini de bozar." }
+  - { s: "Ağır metaller, oksidan ve alkilen maddeler öncelikle neyi bozar?", o: ["Kapsülü", "Zar geçirgenliğini", "Enzim etkinliğini", "Flagella hareketini", "Teikoik asidi"], c: 2, a: "Bu gruplar enzim etkinliğini bozarak etki eder." }
+  - { s: "%70 alkolde %8 formalin hangi sürede yüksek düzey dezenfeksiyon sağlar?", o: ["10 dakika", "30 dakika", "6 saat", "10 saat", "18 saat"], c: 4, a: "10-30 dakikalık uygulama orta düzey sağlar." }
+  - { s: "Kirli bir cerrahi aletin dezenfeksiyonunda ilk işlem ne olmalıdır?", o: ["Doğrudan gluteraldehit çözeltisine daldırma", "Alkolle silme", "Organik kirin sabunlu suyla uzaklaştırılması", "UV altında bekletme", "Kurutma"], c: 2, a: "Organik madde kalırsa dezenfektanın etkisi azalır ya da yok olur." }
+  - { s: "Aşağıdakilerden hangisi iyi bir dezenfektanda aranmaz?", o: ["Suda kolay erime", "Değişik ısı derecelerinde etki", "Ucuz olma", "Korozyon yapmama", "Dış maddelerle kolay birleşme"], c: 4, a: "Dış maddelerle birleşmemesi istenir; birleşirse etkisi azalır." }
+  - { s: "Hangi madde ve kullanım yeri eşleşmesi doğrudur?", o: ["Borik asit: septik çukur ve kadavra dezenfeksiyonu", "Kireç sütü: göz antisepsisi", "Sodyum hipoklorit: çamaşır ve su dezenfeksiyonu", "Sülfürik asit: deri antisepsisi", "Formalin: yara antisepsisi"], c: 2, a: "Borik asit göz, kireç sütü kadavra ve septik çukur, sülfürik asit su borusu, formalin eşya ve oda içindir." }
+  - { s: "Dezenfektan sıcak suda çözülürse ne olur?", o: ["Etkisi yok olur", "Belirli bir ısıya kadar etkisi artar", "Isıyla sınırsız artar", "Yalnızca virüslere etkisi artar", "Hiç değişmez"], c: 1, a: "Belirli bir ısının üzerinde artış durur." }
+  - { s: "Tansiyon aleti için en uygun işlem hangisidir?", o: ["Otoklav", "10 saat %2 gluteraldehit çözeltisinde bekletme", "Etilen oksit", "Sıcak sabunlu su ya da düşük düzey dezenfektan", "Pastör fırını"], c: 3, a: "Yalnızca sağlam deriye temas eder, kritik olmayan malzemedir." }
+  - { s: "Anorganik dezenfektan hangisidir?", o: ["Fenol", "Gluteraldehit", "Hidrojen peroksit", "Etilen oksit", "Katyonik deterjan"], c: 2, a: "Hidrojen peroksit oksidan maddelerdendir; öbürleri organik bileşiktir." }
+uzun:
+  - s: "Hastanede kullanılan malzemeleri kritik, yarı kritik ve kritik olmayan diye sınıflandırın; her grup için örnek ve uygun işlemi yazın."
+    c: |
+      | Grup | Temas ettiği yer | Örnek | İşlem |
+      |---|---|---|---|
+      | Kritik | Normalde steril doku, boşluk, sıvı | Cerrahi aletler, anjiyografi kateterleri | Sterilizasyon |
+      | Yarı kritik | Dışa açık mukoza | Endoskop, anestezi tüpü, sistoskop, üriner kateter | Steril olması yeğlenir; gluteraldehit, hidrojen peroksit, etil alkol, klor gibi güçlü dezenfektanlar |
+      | Kritik olmayan | Yalnız sağlam deri ya da temas yok | EKG elektrodu, tansiyon aleti, yatak, döşeme | Sıcak sabunlu su, düşük düzey dezenfektan |
+
+      Ortak ilk adım kaba kirin sabunlu suyla uzaklaştırılmasıdır.
+    olcut: ["Temas yerine göre ayrım", "Örnekler", "İşlem düzeyi"]
+  - s: "Dezenfektanların mikroorganizmalar üzerindeki dört etki yolunu madde örnekleriyle açıklayın; statik ve sid eklerinin anlamını belirtin."
+    c: |
+      1. **Hücre zarının işlevini bozma:** fenol ve bileşikleri, deterjanlar, organik çözücüler
+      2. **Proteini denatüre etme:** asitler ve alkaliler
+      3. **Enzim etkinliğini bozma:** ağır metaller, tuzlar, oksidanlar, alkilen maddeler, deterjanlar
+      4. **Nükleik asit yapısını bozma**
+
+      Bazı maddeler birden çok yolla etki eder (deterjanlar gibi).
+
+      **-statik:** üremeyi durdurur (bakteriyostatik, fungistatik). **-sid:** öldürür (bakterisid, virüsid, fungusid, sporosid).
+    olcut: ["Dört yol", "En az üç yolda doğru örnek", "Eklerin anlamı"]
+  - s: "Dezenfeksiyon ve antisepsiyi etkileyen etkenleri sayın; organik maddenin etkisini mekanizmasıyla açıklayın."
+    c: |
+      Etkenler: dezenfektanın yoğunluğu, etki süresi, pH, ısı, ortamdaki organik madde, mikroorganizmaya bağlı etkenler (üreme dönemi, spor, sayı).
+
+      **Organik madde:** Kan, mukus, serum ve dışkı mikroorganizmanın çevresini sarar, dezenfektanla temasını engeller. Ayrıca kimyasalın yapısını bozar. Sonuçta etki azalır ya da tamamen yok olur. Bu yüzden dezenfeksiyondan önce malzeme sabunlu suyla temizlenir.
+    olcut: ["Altı etken", "İki mekanizma", "Uygulamadaki sonucu"]
+  - s: "Yüksek, orta ve düşük düzey dezenfeksiyonu etkili oldukları mikroorganizmalar, örnek madde ve süre açısından karşılaştırın."
+    c: |
+      | Düzey | Örnek madde ve süre | Spor | M. tuberculosis | Vejetatif bakteri |
+      |---|---|---|---|---|
+      | Yüksek | %2 gluteraldehit 10 saat; %6-10 hidrojen peroksit 6 saat | + | + | + |
+      | Orta | %3 fenol, %70-90 etil alkol, 1.000 ppm klor; 10-30 dakika | - | + | + |
+      | Düşük | %70-90 izopropil alkol, %0,1-0,2 kuaterner amonyum; 10 dakika | - | - | + |
+
+      Aynı madde süreye göre farklı düzeyde olabilir: %70 alkolde %8 formalin 18 saatte yüksek, 10-30 dakikada orta düzeydir.
+    olcut: ["Üç düzeyin ayrımı", "Spor ve M. tuberculosis bilgisi", "Süre ve derişim örnekleri"]

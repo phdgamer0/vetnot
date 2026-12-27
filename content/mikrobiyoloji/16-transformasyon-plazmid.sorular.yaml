@@ -1,0 +1,65 @@
+dy:
+  - { s: "Transformasyonda DNA, vericiden alıcıya seks pilusuyla geçer.", c: false, a: "Seks pilusu konjugasyonda kullanılır. Transformasyonda alıcı, ortamdaki serbest DNA'yı alır." }
+  - { s: "Isıyla öldürülmüş II-S suşu tek başına fareyi öldürmez.", c: true, a: "Ölü bakteri enfeksiyon yapamaz. Fare ancak canlı II-R ile birlikte verildiğinde ölür." }
+  - { s: "Kapsüllü bakteriler DNA'yı kapsülsüzlerden daha kolay alır.", c: false, a: "Kapsül, DNA'nın yüzeye tutunmasını ve içeri girişini zorlaştırır." }
+  - { s: "Plazmidler kromozomdan bağımsız çoğalabilir.", c: true, a: "Kendi replikasyon orijinleri vardır." }
+  - { s: "Aynı bakteride uyum içinde bulunabilen plazmidlere nonkompatibl plazmid denir.", c: false, a: "Bunlar kompatibl plazmidlerdir. Nonkompatibl olanlar birbirinin replikasyonunu engeller." }
+  - { s: "Rezistans genlerini genellikle transpozonlar taşır.", c: true, a: "Çoğul direncin kaynağı R faktöründeki Tn ve IS elementleridir." }
+  - { s: "Bakteriyosinler geniş spektrumlu, protein yapısında olmayan maddelerdir.", c: false, a: "Bakteriyosinler dar spektrumlu proteinlerdir ve proteazlarla etkisizleşir." }
+  - { s: "23S rRNA'nın metillenmesi eritromisin direnci sağlar.", c: true, a: "Hedef bölge değiştiği için ilaç ribozoma bağlanamaz." }
+  - { s: "Sükroz gradientinde süpersarmal plazmid tüpün en üstünde toplanır.", c: false, a: "Süpersarmal form altta, halkasal form ortada, lineer form üsttedir." }
+bosluk:
+  - { s: "DNA parçasını içeri alabilecek durumdaki hücreye ___ hücre denir.", c: ["kompetent"], a: "Geçirgenlik ve yüzey reseptörleri gerekir." }
+  - { s: "Dışarıdan giren DNA parçasına ___, alıcının kendi DNA'sına ___ denir.", c: ["ekzogenot", "endogenot"], a: "İkisi arasında 1-2 krosing over ile rekombinasyon olur." }
+  - { s: "Replikasyon orijini taşıyan ve bağımsız çoğalabilen DNA'ya ___ denir.", c: ["replikon"], a: "Plazmidler birer replikondur." }
+  - { s: "Bir bakterinin plazmidini kaybetmesine ___ denir.", c: ["eliminasyon|plazmid eliminasyonu"], a: "Kendiliğinden, kimyasallarla veya ışınlarla olabilir." }
+  - { s: "Penisilinin beta-laktam halkasını hidrolize eden enzime ___ denir.", c: ["beta-laktamaz|beta laktamaz|penisilinaz|β-laktamaz"], a: "*S. aureus*'ta büyük bir plazmid bu enzimi kodlar." }
+  - { s: "Plazmidlerin birbiriyle birleşip büyük plazmid oluşturmasına ___ denir.", c: ["kointegrasyon"], a: "Birleşmeden durduklarında bağımsız replikonlar hâlindedirler." }
+  - { s: "Sülfonamidler ___ adlı maddeyle yarışarak dihidropteroat sentetazı engeller.", c: ["PABA|p-aminobenzoik asit|para-aminobenzoik asit|p aminobenzoik asit"], a: "Bu nedenle kompetitif inhibitördürler." }
+  - { s: "*Bacillus anthracis*'te kapsül yapımını ___ plazmidi, letal toksini ___ plazmidi sağlar.", c: ["pXO2|pOX2", "pXO1|pOX1"], a: "Virülans faktörlerinin bir bölümü plazmid kaynaklıdır." }
+  - { s: "Plazmid izolasyonunda sferoplast ___ adlı maddeyle parçalanır.", c: ["SDS"], a: "Ardından RNase ve proteinaz K ile muamele edilir." }
+test:
+  - { s: "Farelere canlı II-R ile ısıyla öldürülmüş II-S birlikte verilince ölen fareden ne üretilir?", o: ["Yalnızca kapsülsüz bakteri", "Bakteriyofaj", "Yalnızca ölü bakteri", "Hiçbir koloni", "Canlı, kapsüllü bakteri"], c: 4, a: "II-R, II-S'nin DNA'sını alıp kapsüllü ve virülent hâle dönüşmüştür." }
+  - { s: "Aktarılan genin alıcı kromozomuyla birleşmesini en çok ne kolaylaştırır?", o: ["Ortamın asidik olması", "DNA dizilerinin homolog olması", "Alıcının kapsüllü olması", "Alıcının sporlu olması", "Vericinin Gram pozitif olması"], c: 1, a: "Rekombinasyon homolog bölgeler arasında gerçekleşir." }
+  - { s: "Transformasyonda hibrit DNA'nın uçlarını hangi enzim birleştirir?", o: ["Endonükleaz", "Primaz", "RNase", "Ligaz", "Transpozaz"], c: 3, a: "Endonükleaz başta verici DNA'sını keser, ligaz sonunda uçları birleştirir." }
+  - { s: "Küçük plazmidlerin gen teknolojisinde yeğlenmesinin nedeni nedir?", o: ["Çok sayıda kopyalarının bulunması", "Replikasyon orijini taşımamaları", "Yalnızca Gram pozitiflerde bulunmaları", "Seks pilusu taşımaları", "Kromozomla birleşik durmaları"], c: 0, a: "Kopya fazlalığı gen ekspresyonu için avantaj sağlar." }
+  - { s: "İki plazmid aynı replikasyon düzeneğini kullanıyorsa ne olur?", o: ["İkisi de ayrı ayrı daha hızlı çoğalır", "Kromozoma birlikte katılırlar", "Biri ötekinin replikasyonunu engeller", "Bakteri kapsül yapar", "Transpozona dönüşürler"], c: 2, a: "Bu kompetitif inhibisyondur ve plazmidler nonkompatibl sayılır." }
+  - { s: "Aşağıdakilerden hangisi plazmidi elimine eden kimyasallardan biridir?", o: ["Proteinaz K", "PABA", "Agaroz", "Sükroz", "Akridin oranj"], c: 4, a: "Akridin oranj, akriflavin, etidyum bromür ve mitomisin C bu amaçla kullanılır." }
+  - { s: "R plazmidinin transfer faktörü (RTF) neyi yönetir?", o: ["Kapsül yapımını", "Konjugasyonu ve aktarılmayı", "Ribozomun metillenmesini", "Bakteriyosin yapımını", "Beta-laktam halkasının yıkımını"], c: 1, a: "Direnç genleri ise R determinant bölümündedir." }
+  - { s: "Aminoglikozid direncinde ilacın etkisini yitirmesinin nedeni nedir?", o: ["İlacın beta-laktam halkasının hidrolizle açılması", "PABA'nın artması", "İlacın değiştirilip ribozoma bağlanamaması", "Kapsülün kalınlaşması", "Hücre duvarının kaybolması"], c: 2, a: "Asetilasyon, fosforilasyon ve nükleotidilasyon ilacı değiştirir." }
+  - { s: "Sülfonamid direncinde plazmidin rolü hangisidir?", o: ["İlaca çok daha az duyarlı bir enzimi kodlar", "PABA'yı yıkar", "İlacı hücre dışına atar", "23S rRNA'yı metiller", "İlacı hidrolize edip parçalayan bir enzimi kodlar"], c: 0, a: "Bu enzim sülfonamide 1000 kat daha az duyarlıdır. Yol enzim substitüsyonudur." }
+  - { s: "Klonlamada bakterilerin antibiyotikli besiyerine ekilmesinin amacı nedir?", o: ["Rekombinant DNA'yı saflaştırmak", "Mutasyon oluşturmak", "Yapışkan uç oluşturmak", "Plazmidi almış bakterileri seçmek", "Plazmidi elimine etmek"], c: 3, a: "Plazmid direnç geni taşır. Plazmidi almayan bakteri üreyemez." }
+  - { s: "Aşağıdakilerden hangisi doğal plazmidlerin gen aktarımında yeğlenmeme nedeni değildir?", o: ["Özgül belirteç eklenememesi", "Çift iplikçikli olmaları", "Kararlılıklarına güvenilmemesi", "Ekspresyonlarının denetlenememesi", "Belirteçlerinin yetersiz olması"], c: 1, a: "Yapay plazmidler de çift iplikçiklidir. Bu bir kusur değildir." }
+  - { s: "Penisilinaz kodlayan büyük plazmid hangi bakteride örnek verilir?", o: ["*Yersinia enterocolitica*", "*Bacillus anthracis*", "*Brucella*", "*Clostridium tetani*", "*Staphylococcus aureus*"], c: 4, a: "Enzim beta-laktamazdır ve penisilin G direncine yol açar." }
+uzun:
+  - s: "*Streptococcus pneumoniae* ile yapılan in vivo transformasyon deneyini dört grubuyla anlatın ve sonucu yorumlayın."
+    c: |
+      | Verilen | Fare | Üreme |
+      |---|---|---|
+      | Canlı II-S (kapsüllü) | Ölür | Kapsüllü koloni |
+      | Canlı II-R (kapsülsüz) | Sağlıklı | Birkaç kapsülsüz koloni |
+      | Ölü II-S | Sağlıklı | Yok |
+      | Canlı II-R + ölü II-S | Ölür | Canlı, kapsüllü II-S |
+
+      II-R tek başına avirülent, ölü II-S ise enfeksiyon yapamaz durumdadır. Son grupta farenin ölmesi, canlı II-R'nin ölü II-S'nin genetik materyalini alıp kapsül yapma yeteneği kazandığını gösterir. Bu olay transformasyondur.
+    olcut: ["Dört grubu eksiksiz yazma", "Kapsül ile virülans ilişkisini kurma", "Genetik materyalin alındığını açıklama"]
+  - s: "Plazmidlerin antibiyotik direncini sağladığı dört yolu birer örnekle açıklayın."
+    c: |
+      1. **Hedefin değiştirilmesi:** 23S rRNA metillenir, linkomisin ve eritromisin bağlanamaz.
+      2. **İlacın değiştirilmesi:** Beta-laktamaz beta-laktam halkasını hidrolize eder; kloramfenikol asetil transferaz kloramfenikolü etkisizleştirir. Aminoglikozidler asetilasyon, fosforilasyon veya nükleotidilasyonla değiştirilir.
+      3. **Girişin önlenmesi:** Tn10, enterobakterilerde tetrasiklin direnci sağlar.
+      4. **Enzim substitüsyonu:** Plazmid, sülfonamide 1000 kat daha az duyarlı bir enzim kodlar.
+    olcut: ["Dört yolu adlandırma", "Her yola doğru örnek verme", "Sülfonamid örneğinde duyarlılık farkını belirtme"]
+  - s: "Plazmidleri dört ölçüte göre sınıflandırın ve her sınıfın özelliğini yazın."
+    c: |
+      - **Büyüklük:** çok küçük (1-10 Md, büyük plazmid veya genom yardımıyla geçer), küçük (10-50 Md, çok kopyalı), büyük (50 Md üzeri, az kopyalı, kendini ve konak genlerini aktarabilir).
+      - **Uyum:** kompatibl (birlikte bulunur), nonkompatibl (birbirinin replikasyonunu engeller).
+      - **Konjugatiflik:** konjugatif (seks pilusu bilgisini taşır), nonkonjugatif (kendini aktaramaz).
+      - **Taşıdığı diziler:** F faktörü, rezistans, virülans, bakteriyosin ve metabolik plazmidler.
+    olcut: ["Dört ölçütü sayma", "Büyüklük sınırlarını yazma", "Konjugatif ile nonkonjugatifi ayırma", "Uyumsuzluğun nedenini açıklama"]
+  - s: "Plazmid DNA izolasyonu ile klonlamanın basamaklarını ayrı ayrı yazın."
+    c: |
+      **İzolasyon:** bakteri sıvı ortamda üretilir → sferoplast elde edilir → SDS ile parçalanır → RNase ve proteinaz K uygulanır → santrifüj edilir, üst sıvı alınır.
+
+      **Klonlama:** plazmid ve yabancı DNA aynı enzimle (EcoRI) kesilir → uyumlu uçlar birleşir, DNA ligaz bağlar → rekombinant plazmid bakteriye sokulur → bakteri çoğalır, klon oluşur → antibiyotikli besiyerinde yalnızca plazmidi taşıyanlar ürer → kültürden DNA saflaştırılır.
+    olcut: ["İzolasyon sırasını doğru yazma", "Aynı enzimle kesme ve ligazı belirtme", "Antibiyotikle seçimi açıklama"]

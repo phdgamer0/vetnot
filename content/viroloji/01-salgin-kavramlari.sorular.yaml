@@ -1,0 +1,73 @@
+dy:
+  - { s: "Endemik bir hastalık, bulunduğu bölgede ani patlamalarla seyreder.", c: false, a: "Endemi sürekli ve öngörülebilir düzeydedir. Ani patlama epideminin özelliğidir." }
+  - { s: "R₀ hesaplanırken toplumdaki herkesin etkene karşı duyarlı olduğu varsayılır.", c: true, a: "R₀, hiç bağışıklığı olmayan bir popülasyondaki ortalama bulaşma sayısıdır." }
+  - { s: "R₀ değeri 1'e eşit olan bir hastalık zamanla kendiliğinden söner.", c: false, a: "R₀ = 1 iken salgın sabit kalır. Sönmesi için R₀'ın 1'in altında olması gerekir." }
+  - { s: "Toplum bağışıklığı, etkin üreme sayısını (Rₑ) 1'in altına indirebilir.", c: true, a: "Bağışık bireyler bulaşma zincirini keser, Rₑ düşer." }
+  - { s: "Sığır vebasının dünyadan silindiğini WOAH ve FAO aynı yıl içinde duyurdu.", c: true, a: "WOAH 25 Mayıs 2011'de, FAO 28 Haziran 2011'de duyurdu." }
+  - { s: "Çocuk felcinin dünya genelinde eradike edildiği 2002 yılında ilan edildi.", c: false, a: "2002 Türkiye'deki eradikasyonun tamamlandığı yıldır. Küresel çalışmalar sürüyor." }
+  - { s: "Variola virüsü günümüzde doğada bulunmaz, yalnız iki resmî laboratuvarda saklanır.", c: true, a: "Atlanta'daki CDC ve Novosibirsk'teki VECTOR." }
+  - { s: "Ele alınan altı pandeminin yarısından fazlasını influenza virüsleri oluşturdu.", c: true, a: "Altı pandemiden dördü influenza pandemisidir." }
+  - { s: "COVID-19 pandemisinde ölen kişi sayısı İspanyol gribindekinden fazladır.", c: false, a: "COVID-19'da yaklaşık 7 milyon, İspanyol gribinde 50 milyon kişi öldü." }
+bosluk:
+  - { s: "Bir hastalığın belirli bir bölgede sürekli ve beklenen düzeyde bulunmasına ___ denir.", c: ["endemi|endemik"], a: "En: içinde, demos: halk." }
+  - { s: "Pandemi sözcüğündeki pan öneki ___ anlamına gelir.", c: ["bütün|tüm|bütünü"], a: "Pan: bütün, demos: toplum." }
+  - { s: "Kızamığın R₀ değeri ___ ile ___ arasındadır.", c: ["12|on iki", "18|on sekiz"], a: "Suçiçeğiyle aynı aralıktadır." }
+  - { s: "Dünya Hayvan Sağlığı Örgütü'nün güncel kısaltması ___, eski kısaltması ___ şeklindedir.", c: ["WOAH", "OIE"], a: "World Organization for Animal Health." }
+  - { s: "Bir enfeksiyonun tanımlanmış bir coğrafi alanda sıfıra indirilmesine ___ denir.", c: ["eradikasyon|eradikasyonu"], a: "Etken artık yoktur ve önlemlere gerek kalmaz." }
+  - { s: "Son insan çiçeği vakası 1977'de ___ görüldü.", c: ["Somali'de|Somali|Somalide"], a: "Ekim 1977." }
+  - { s: "Ölüm sayısının vaka sayısına oranını gösteren ölçütün kısaltması ___ şeklindedir.", c: ["CFR"], a: "Vaka-ölüm oranı." }
+  - { s: "Gerçek hayattaki bulaşmayı gösteren, bağışıklık ve izolasyonla değişen değere ___ üreme sayısı denir.", c: ["etkin|efektif"], a: "Rₑ ile gösterilir." }
+  - { s: "Türkiye'de son sığır vebası salgını ___ yılında görüldü.", c: ["1991"], a: "Sonraki süreçte hastalık ülkeden eradike edildi." }
+test:
+  - { s: "Aşağıdakilerden hangisi endemik seyreden hastalıklara örnek verilir?", o: ["RSV enfeksiyonu", "Kuduz", "Ebola", "İnfluenza", "Kızamık"], c: 1, a: "Hepatit A virüsü ve kuduz endemi örneğidir; diğerleri epidemi örneğidir." }
+  - { s: "Bir hastalıkta R₀ = 0,7 ise salgının gidişi nasıl olur?", o: ["Pandemiye dönüşür", "Sabit kalır", "Zayıflar ve söner", "Önce sabit kalır, sonra hızla büyür", "Yalnız mevsimsel artış gösterir"], c: 2, a: "R₀ < 1 iken bir hasta birden az kişiye bulaştırır." }
+  - { s: "Aşağıdakilerden hangisinin R₀ aralığı en düşüktür?", o: ["HIV", "COVID-19", "Suçiçeği", "Mevsimsel grip", "Kızamık"], c: 3, a: "Mevsimsel gripte R₀ 1,2-1,6'dır." }
+  - { s: "Bir patojenin pandemi yapması için sıralanan koşullar arasında hangisi yoktur?", o: ["Yeni bir patojen olması", "Hayvan kökenli olması", "İnsandan insana hızlı geçmesi", "Birden fazla kıtada görülmesi", "Vaka-ölüm oranının %10'u aşması"], c: 4, a: "Koşullar arasında öldürücülük yoktur; COVID-19'un CFR'si yaklaşık %1'dir." }
+  - { s: "Kızamığın R₀ değeri çok yüksek olduğu hâlde pandemi oluşturmamasının başlıca nedeni nedir?", o: ["Virüsün çevrede çok çabuk ölmesi", "Toplumda bağışık kişi oranının yüksek olması", "Etkenin yalnızca hayvanlarda dolaşması", "Hastalığın hafif seyretmesi", "Virüsün eradike edilmiş olması"], c: 1, a: "Aşılama ve geçirilmiş enfeksiyon bulaşma zincirini keser. Kızamık esas olarak insanlarda dolaşır." }
+  - { s: "DSÖ'nün çiçek eradikasyonunu ilan ettiği tarih hangisidir?", o: ["8 Mayıs 1980", "Ekim 1977", "21 Haziran 2002", "25 Mayıs 2011", "28 Haziran 2011"], c: 0, a: "Ekim 1977 son vakanın tarihidir." }
+  - { s: "Çiçek virüsü örneklerinin saklandığı iki kurum hangi şehirlerdedir?", o: ["Cenevre ve Paris", "Atlanta ve Cenevre", "Moskova ve Washington", "Atlanta ve Novosibirsk", "Roma ve Novosibirsk"], c: 3, a: "CDC Atlanta'da, VECTOR Novosibirsk'tedir." }
+  - { s: "Dünya nüfusunun en büyük bölümünü enfekte eden pandemi hangisidir?", o: ["COVID-19", "HIV/AIDS", "Hong Kong gribi", "Domuz gribi", "İspanyol gribi"], c: 4, a: "Nüfusun %27,77'si enfekte oldu. COVID-19'da kişi sayısı daha fazladır ama oran %9'dur." }
+  - { s: "5794 vakanın görüldüğü bir salgında 2786 kişi ölmüştür. Bu veriyle doğrudan hesaplanan değer hangisidir?", o: ["R₀", "Rₑ", "CFR", "Prevalans", "Sürü bağışıklığı eşiği"], c: 2, a: "2786 ÷ 5794 yaklaşık %48,1 vaka-ölüm oranını verir." }
+  - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["Asya gribi: 1957-1958", "Hong Kong gribi: 1968-1970", "Domuz gribi: 2009-2010", "COVID-19: 2020-2023", "HIV/AIDS: 1957-1981"], c: 4, a: "HIV/AIDS pandemisi 1981'de başladı ve sürüyor." }
+  - { s: "Rₑ değerini aşağıdakilerden hangisi değiştirmez?", o: ["Temas sıklığı", "İzolasyon", "Etkenin adlandırılma biçimi", "Mevsimsellik", "Toplumun bağışıklık düzeyi"], c: 2, a: "Temas, bağışıklık, izolasyon ve mevsim Rₑ'yi değiştiren etkenlerdir." }
+  - { s: "1918 tarihli influenza afişi hastalığın hangi yolla yayıldığını vurgular?", o: ["Kirli suyla", "Sinek ısırığıyla", "Burun ve boğazdan çıkan damlacıklarla", "Kan nakliyle", "Pişmemiş etle"], c: 2, a: "Afişin başlığı gribin damlacıklarla yayıldığını söyler." }
+uzun:
+  - s: "Endemi, epidemi ve pandemiyi yayılım alanı, seyir ve örnekler üzerinden karşılaştırın."
+    c: |
+      - **Endemi:** Belirli bir bölgede sürekli ve öngörülebilir düzeyde görülür. Kontrol altındadır, ani patlama yapmaz. Hepatit A virüsü ve kuduz örnektir.
+      - **Epidemi:** Yerel ya da bölgesel düzeyde, kısa sürede beklenenin çok üzerinde artış olur. Kontrolden çıkma eğilimi yüksektir. İnfluenza, RSV, Ebola ve kızamık örnektir.
+      - **Pandemi:** Epideminin kıtalara, hatta bütün dünyaya yayılmış hâlidir. İspanyol gribi, HIV/AIDS ve COVID-19 örnektir.
+
+      Terimler *demos* (halk) kökünden gelir; önekler sırasıyla içinde, üzerinde ve bütün anlamına gelir.
+    olcut: ["Üç terimi doğru tanımlama", "Yayılım alanını ve seyri ayırma", "Her birine uygun örnek verme"]
+  - s: "R₀ ile Rₑ arasındaki farkı açıklayın. Kızamık ve suçiçeği neden pandemi oluşturmuyor?"
+    c: |
+      **R₀**, hiç bağışıklığı olmayan bir toplumda bir hastanın ortalama kaç kişiye bulaştıracağını gösterir. İdeal koşullardaki biyolojik bulaşıcılığı tanımlar. **Rₑ** ise gerçek hayattaki değerdir; temas sıklığı, bağışıklık, izolasyon ve mevsimle değişir.
+
+      Kızamık ve suçiçeğinde R₀ 12-18'dir, ama:
+
+      1. Aşılama ve geçirilmiş enfeksiyonlar nedeniyle duyarlı kişi azdır.
+      2. Toplum bağışıklığı zinciri keser, Rₑ 1'in altına inebilir.
+      3. Virüsler esas olarak insanda dolaşır, hayvan rezervuarından sürekli geri dönmez.
+
+      Pandemi için yüksek bulaşıcılık, yeterli duyarlı nüfus ve sürekli yayılım birlikte gerekir.
+    olcut: ["R₀ tanımında duyarlı popülasyon koşulunu belirtme", "Rₑ'yi değiştiren etkenleri sayma", "Toplum bağışıklığını açıklama", "Hayvan rezervuarı noktasına değinme"]
+  - s: "Eradikasyonu tanımlayın; insan çiçeği, sığır vebası ve çocuk felcinin güncel durumunu tarihleriyle yazın."
+    c: |
+      Eradikasyon, enfeksiyonun tanımlanmış bir coğrafi alanda sıfıra indirilmesidir. Etken artık yoktur, önlemlere gerek kalmaz.
+
+      - **İnsan çiçeği:** Son vaka Ekim 1977, Somali. DSÖ 8 Mayıs 1980'de eradikasyonu ilan etti. Virüs yalnız CDC (Atlanta) ve VECTOR'da (Novosibirsk) saklanıyor.
+      - **Sığır vebası:** WOAH 25 Mayıs 2011'de, FAO 28 Haziran 2011'de duyurdu. Türkiye'de son salgın 1991'dedir.
+      - **Çocuk felci:** DSÖ programı 1988'de başlattı, küresel çalışma sürüyor. Türkiye 1989'da başladı, 21 Haziran 2002'de tamamladı ve "Polio'dan Ari Ülke" sertifikası aldı.
+    olcut: ["Tanımın doğru verilmesi", "Çiçek ve sığır vebasının küresel olarak silindiğini belirtme", "Çocuk felcinde küresel ve ulusal durumu ayırma", "Tarihlerin doğruluğu"]
+  - s: "İspanyol gribi ile COVID-19'u enfekte sayısı, nüfusa oran, ölüm ve CFR yönünden karşılaştırın. Mutlak sayı ile oran neden farklı sonuç veriyor?"
+    c: |
+      | | İspanyol gribi | COVID-19 |
+      |---|---|---|
+      | Dünya nüfusu | 1,8 milyar | 7,8 milyar |
+      | Enfekte | 500 milyon (%27,77) | 704 milyon (yaklaşık %9) |
+      | Ölüm | 50 milyon | 7 milyon |
+      | CFR | %10 | yaklaşık %1 |
+
+      COVID-19 daha çok **kişiyi** enfekte etti, ama dünya nüfusu dört kattan fazla artmış olduğu için nüfusa **oranı** daha düşük. İspanyol gribi hem oran hem öldürücülük bakımından daha ağır geçti.
+    olcut: ["Sayıları doğru kullanma", "CFR'yi doğru yorumlama", "Nüfus farkının orana etkisini açıklama"]

@@ -1,0 +1,3 @@
+import { Link } from 'react-router'
+export const Yukleniyor = () => <div className="mx-auto max-w-3xl px-6 pt-16" role="status"><span className="sr-only">Yükleniyor</span><div className="h-9 w-2/3 animate-pulse rounded bg-[var(--surface-2)]" /><div className="mt-5 h-4 w-full animate-pulse rounded bg-[var(--surface-2)]" /><div className="mt-3 h-4 w-5/6 animate-pulse rounded bg-[var(--surface-2)]" /></div>
+export const Bulunamadi = () => <div className="mx-auto max-w-xl px-6 pt-20"><h1 className="text-3xl">Bu sayfa yok</h1><p className="mt-3 text-[var(--ink-2)]">Bağlantı eski ya da eksik olabilir. Derslerden birini seçerek devam et.</p><Link to="/" className="dugme dugme-ana mt-6">Dersleri göster</Link></div>

@@ -1,0 +1,73 @@
+dy:
+  - { s: "Sterilizasyonda sporlar da yok edilir.", c: true, a: "Dezenfeksiyondan ayıran temel özelliktir." }
+  - { s: "Antisepsi, cansız eşyalar üzerindeki mikropların yok edilmesidir.", c: false, a: "Antisepsi vücut yüzeyi ve yaralar içindir." }
+  - { s: "Pastör fırınında 180 °C'de 30 dakika sterilizasyon için yeterlidir.", c: true, a: "170 °C'de 1 saat, 160 °C'de 2-2,5 saat gerekir." }
+  - { s: "Öze sterilize edilirken doğrudan alevin içine daldırılmalıdır.", c: false, a: "Önce uzaktan ısıtılır; yoksa materyal patlayarak çevreye sıçrar." }
+  - { s: "100 °C'de 30 dakika kaynatma bütün sporları öldürür.", c: false, a: "Isıya dayanıklı sporlar kaynar suda canlı kalabilir." }
+  - { s: "Tindalizasyonda gece bekletme sırasında sporlar vejetatif hâle geçer.", c: true, a: "Vejetatif hücreler ertesi günkü ısıtmada ölür." }
+  - { s: "Süzme ile sterilizasyonda bakteriler ısı etkisiyle ölür.", c: false, a: "Öldürülmezler; filtrede tutulur, süzüntüye geçemezler." }
+  - { s: "Etilen oksit kâğıt ve polietilen ambalajı geçebilir.", c: true, a: "Çok iyi nüfuz eder, paketlenmiş malzemeyi steril eder." }
+  - { s: "Ultraviyole ışını paketli gıdaların iç kısmını sterilize etmede kullanılır.", c: false, a: "UV derine ulaşamaz. Paketli gıdada X ve gama ışınları kullanılır." }
+bosluk:
+  - { s: "Steril bir ortama mikroorganizma bulaşmasına ___ denir.", c: ["kontaminasyon"], a: "Uzaklaştırılmasına dekontaminasyon denir." }
+  - { s: "Kuru ısı ile sterilizasyonda kullanılan cihaz ___'dır.", c: ["pastör fırını"], a: "Cam ve metal malzeme için uygundur." }
+  - { s: "Yüksek ısı hücre ___ koagüle ederek mikroorganizmaları öldürür.", c: ["proteinlerini|proteinleri|protein"], a: "Koagülasyon pıhtılaşma demektir." }
+  - { s: "Otoklav ___ °C'de, ___ atmosfer basınç altında 15-45 dakika çalışır.", c: ["120", "1|bir"], a: "Basınçlı buhar kullanır." }
+  - { s: "Otoklavın biyolojik denetiminde Bacillus ___ kullanılır.", c: ["stearothermophilus"], a: "121 °C'de 12 dakikada ölür." }
+  - { s: "Basınçsız buharla sterilizasyon yapan cihaza ___ kazanı denir.", c: ["Koch"], a: "100 °C'de yarım saat uygulanır." }
+  - { s: "Sıvıların sterilizasyonunda timol %___, kloroform %___ oranında eklenir.", c: ["1", "7,5|7.5"], a: "İkisinde de sıvı bir gece bekletilir." }
+  - { s: "Tindalizasyon ___ gün üst üste, 56-100 °C'de uygulanır.", c: ["üç|3"], a: "Benmaride yapılır." }
+  - { s: "Çıplak gözle UV ışığına bakmak gözde ___ oluşturabilir.", c: ["keratit"], a: "Gerekirse UV süzen filtreli gözlük takılır." }
+test:
+  - { s: "Cansız objelerdeki mikrop sayısını halk sağlığı standartlarının belirlediği düzeye indirmeye ne denir?", o: ["Asepsi", "Antisepsi", "Sterilizasyon", "Sanitasyon", "Medikasyon"], c: 3, a: "Sanitasyonda amaç sıfırlamak değil, standart düzeye indirmektir." }
+  - { s: "Pastörizasyon hangi gruba girer?", o: ["Kimyasal sterilizasyon", "Fiziksel dezenfeksiyon", "Işınla sterilizasyon", "Antisepsi", "Süzme"], c: 1, a: "Isıyla yapılır ve patojenleri hedefler." }
+  - { s: "Pastör fırınında steril edilmeye en uygun malzeme hangisidir?", o: ["Sıvı besiyeri", "Süt", "Cam petri kutusu", "Polietilen paketli kateter", "Serum"], c: 2, a: "Yüksek ısıda bozulmayan cam ve metal malzeme için uygundur." }
+  - { s: "Tindalizasyonda ikinci günkü ısıtmanın hedefi nedir?", o: ["Sporsuz bakterilerin tamamı", "Isıya dayanıklı sporların kendisi", "Ortamdaki virüsler ve toksinler", "Gece açılan sporların vejetatif hâlleri", "Isıya dayanıksız virüsler"], c: 3, a: "Birinci günde sporsuz bakteriler, üçüncü günde kalan sporlardan oluşanlar ölür." }
+  - { s: "Otoklav yüklenirken malzemelerin gevşek yerleştirilmesinin nedeni nedir?", o: ["Kazanın ağırlığını azaltmak", "Buharın aralardan geçebilmesi", "Basıncı düşürmek", "Suyla teması artırmak", "Süreyi uzatmak"], c: 1, a: "Buharın ulaşmadığı yerde sterilizasyon sağlanamaz." }
+  - { s: "İndikatör bant kahverengiye döndü, ama biyolojik kontrol tüpünden yapılan ekimde üreme oldu. Yorum hangisidir?", o: ["Sterilizasyon tamdır", "Bant hatalıdır, ekim sonucu dikkate alınmaz", "Bakteri otoklavda oluşmuştur", "Besiyeri steril edilmiştir", "Isıya çıkılmış ama sterilizasyon yetersiz kalmıştır"], c: 4, a: "Bant yalnız ısıyı gösterir. Sporların canlı kalması yetersizliği kanıtlar." }
+  - { s: "UHT işleminde bakteri ve sporları öldüren etki hangisidir?", o: ["Uzun süre uygulanan düşük ısı", "Yüksek ısının aniden düşmesi", "Kimyasal buhar", "Elektrik yükü farkı", "Ultraviyole ışını"], c: 1, a: "135-150 °C'den hızla 22 °C'ye inilir; şok etkisi oluşur." }
+  - { s: "Basınçta ve 100 °C'nin üzerinde bozulan bir malzeme için uygun olan hangisidir?", o: ["Otoklav", "Pastör fırını", "Koch kazanı", "UHT", "Yakma"], c: 2, a: "100 °C'de basınçsız buharla yarım saat uygulanır." }
+  - { s: "Filtrede bakterinin elektrik yükü farkıyla deliklere yapışmasına ne denir?", o: ["Koagülasyon", "Penetrasyon", "Mekanik süzme", "Germinasyon", "Adsorpsiyon"], c: 4, a: "Mekanik süzmede delik çapı bakteriden küçüktür." }
+  - { s: "Beta-propiolaktonun yaygın kullanılmamasının nedeni hangisidir?", o: ["Ambalajdan iyi geçememesi ve kanserojen olması", "Çok pahalı olması", "Yalnız virüslere etki etmesi", "Isıya dayanıklı olduğu için uzaklaştırılamaması", "Sıvılarda çözünmemesi"], c: 0, a: "Bu iki özellik kullanımını sınırlar." }
+  - { s: "Etilen oksit uygulamasının sonunda neden bol steril hava geçirilir?", o: ["Basıncı artırmak için", "Nemi artırmak için", "Gazın zararlı etkisini gidermek için", "Sporları açmak için", "Ambalajın içindeki nemi kurutmak için"], c: 2, a: "Kalan gaz malzemeden uzaklaştırılır." }
+  - { s: "Hangi eşleştirme yanlıştır?", o: ["UV: operasyon odası havası", "Gama: paketli gıda", "Otoklav: besiyeri", "Süzme: ısıya dayanıksız sıvı", "Pastör fırını: süt"], c: 4, a: "Süt pastörizasyon ya da UHT ile işlenir; pastör fırını kuru, ısıya dayanıklı malzeme içindir." }
+uzun:
+  - s: "Sterilizasyon, dezenfeksiyon, antisepsi ve asepsiyi tanımlayın; her birine bir uygulama örneği verin."
+    c: |
+      - **Sterilizasyon:** Sporlar dahil bütün mikroorganizmaların yok edilmesi. Örnek: besiyerinin otoklavlanması.
+      - **Dezenfeksiyon:** Cisim üzerindeki patojenlerin yok edilmesi ya da üremelerinin durdurulması; vejetatif şekiller ölür, virüsler inaktive olur. Örnek: sütün pastörizasyonu (fiziksel dezenfeksiyon).
+      - **Antisepsi:** Vücut yüzeyi ve yaralardaki patojenlerin yok edilmesi. Örnek: el ya da yara antisepsisi.
+      - **Asepsi:** Çalışılan ortamın patojenlerden arındırılmış olması. Örnek: operasyon odasının hazırlanması.
+    olcut: ["Dört tanım", "Spor ayrımı", "Canlı yüzey ve cansız yüzey ayrımı", "Örnekler"]
+  - s: "Tindalizasyonun yapılışını ve neden üç gün sürdüğünü açıklayın. Kaynatmadan üstünlüğü nedir?"
+    c: |
+      **Yapılış:** Malzeme benmaride 56-100 °C'de 30-60 dakika tutulur, bir gece oda ısısında bekletilir. İşlem üç gün yinelenir.
+
+      **Neden üç gün?**
+      - 1. gün sporsuz bakteriler ölür, sporlar kalır.
+      - Gece sporlar açılır, vejetatif olur. 2. gün bunlar ölür.
+      - Açılmamış kalan sporlar ikinci gece açılır, 3. gün ölür.
+
+      **Üstünlük:** Tek seferlik kaynatmada dayanıklı sporlar canlı kalabilir. Tindalizasyon sporun kendisini değil, açılmış hâlini yakalar.
+    olcut: ["Sıcaklık ve süre", "Gece beklemenin işlevi", "Her günün hedefi", "Kaynatmayla karşılaştırma"]
+  - s: "Otoklavın çalışma ilkesini, kullanıldığı malzemeleri ve denetim yöntemlerini açıklayın."
+    c: |
+      **İlke:** İç içe iki çelik kazan vardır. Rezistansın ısıttığı su buharlaşır; buhar iç kazandaki deliklerden geçerek malzemeye ulaşır. 120 °C, 1 atmosfer, 15-45 dakika. Basınç ve ısı göstergesi, termostat, buhar vanası bulunur.
+
+      **Malzemeler:** besiyeri ve sıvılar, ısıya dayanıklı plastik, ameliyat giysileri, cerrahi aletler, atılacak kültür ve kontamine materyal. Malzeme gevşek yerleştirilir.
+
+      **Denetim:**
+      - İndikatör bant: çizgiler koyu kahverengi olur, istenen ısıya çıkıldığını gösterir.
+      - Biyolojik: *B. stearothermophilus* (121 °C'de 12 dakikada ölür) ısının en zor ulaştığı yere konur, sonra ekim yapılır. Üreme olursa sterilizasyon yetersizdir.
+    olcut: ["Sıcaklık, basınç, süre", "İki kazan ve buhar", "En az üç malzeme", "İki denetim yöntemi"]
+  - s: "Isıya dayanıksız malzemelerin sterilizasyonunda kullanılabilecek yöntemleri karşılaştırın ve hangisinin ne zaman seçileceğini belirtin."
+    c: |
+      - **Süzme:** Isıya dayanıksız sıvılar. Mekanik ya da adsorpsiyonla bakteriyi tutar.
+      - **Timol (%1), kloroform (%7,5):** Sıvılara eklenir, bir gece bekletilir, sonra madde uzaklaştırılır.
+      - **Etilen oksit:** Kâğıt ya da polietilen ambalajlı malzeme. İşlem sonunda steril hava geçirilir.
+      - **Beta-propiolakton:** Az nüfuz eder, kanserojendir; zaman zaman kullanılır.
+      - **UV:** Hava ve dış yüzey; derine ulaşmaz.
+      - **X ve gama:** Derine ulaşır; paketli gıdalar.
+
+      Seçimi malzemenin sıvı ya da katı oluşu, paketli olup olmadığı ve etkenin derine ulaşma gereği belirler.
+    olcut: ["En az dört yöntem", "Doğru oran ya da koşullar", "Seçim ölçütlerinin açıklanması"]

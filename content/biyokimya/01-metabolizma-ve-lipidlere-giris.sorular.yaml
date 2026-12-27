@@ -1,0 +1,67 @@
+dy:
+  - { s: "Metabolizma, yalnızca yıkım tepkimelerini anlatan bir terimdir.", c: false, a: "Metabolizma yapım (anabolizma) ve yıkım (katabolizma) tepkimelerinin tümüdür." }
+  - { s: "Enerji açığa çıkaran tepkimelere eksergonik tepkime denir.", c: true, a: "Enerji alan tepkimeler ise endergoniktir." }
+  - { s: "Gıdanın sindirim kanalında parçalanması ara metabolizmanın ilk basamağıdır.", c: false, a: "Ara metabolizma, maddenin emildikten sonra uğradığı değişiklikleri kapsar." }
+  - { s: "Vücut enerji için önce yağları, sonra karbonhidratları kullanır.", c: false, a: "Sıra karbonhidrat > yağ > proteindir. Yağın yıkımı çok oksijen gerektirir." }
+  - { s: "Trigliseridler adipoz hücrelerin sitoplazmasında birikir.", c: true, a: "Damlacıklar birleşip hücre hacminin çoğunu kaplayan bir globül oluşturur." }
+  - { s: "Obez bir hayvanın total vücut suyu oranı, yağsız hayvanınkinden daha yüksektir.", c: false, a: "Yağ dokusu gram başına daha az su içerir; yağ arttıkça su oranı düşer." }
+  - { s: "Bitkilerde enerji nişasta biçiminde depolanır.", c: true, a: "Memelilerde uzun süreli enerji ise adipoz dokuda yağ olarak saklanır." }
+  - { s: "Lipidler, karbonhidratlara göre daha fazla oksitlenmiş hâldedir.", c: false, a: "Karbon ve hidrojen oranı yüksek, oksijen oranı düşük olduğu için daha az oksitlenmiştir; bu yüzden daha çok enerji verir." }
+  - { s: "Yağların besinde bulunması mide boşalmasını geciktirir.", c: true, a: "Bu etki tokluk hissi verir." }
+bosluk:
+  - { s: "Ön maddenin son ürüne dönüşürken üzerinden geçtiği ara maddelere ___ denir.", c: ["metabolit|metabolitler|ara metabolizma maddesi"], a: "Metabolitler, ara metabolizma maddeleridir." }
+  - { s: "Bir gram trigliserid yaklaşık ___ kcal, bir gram karbonhidrat yaklaşık ___ kcal enerji verir.", c: ["9|dokuz", "4|dört"], a: "Lipid yaklaşık iki kat enerji sağlar." }
+  - { s: "Organizmanın basit moleküllerden yapısal ve işlevsel bileşik sentezlemesine ___ denir.", c: ["anabolizma"], a: "Yıkım yönü ise katabolizmadır." }
+  - { s: "Trigliserid molekülünde bir ___ molekülüne ___ yağ asidi bağlıdır.", c: ["gliserol", "3|üç"], a: "Gliserolün üç hidroksil grubu da esterleşir." }
+  - { s: "Depo lipidlerin yaklaşık yüzde ___ kadarı trigliseriddir.", c: ["97|%97"], a: "Fosfolipidler %2, kolesterol %0,1'in altındadır." }
+  - { s: "Ortalama vücut yağ oranı yüzde ___ dolayındadır.", c: ["18|%18"], a: "Yağ oranı %30'u geçerse obeziteden söz edilir." }
+  - { s: "Kış uykusundaki hayvanlarda yağ asitleri, enerjinin yanında ___ kaynağı olarak da önemlidir.", c: ["metabolik su|su"], a: "Yağ asitlerinin yıkımı bol metabolik su üretir." }
+  - { s: "Adipoz hücreler trigliseridi gerektiğinde kana verilecek yakıta, yani ___ çevirir.", c: ["serbest yağ asidine|serbest yağ asitlerine|serbest yağ asidi|serbest yağ asitleri|SYA|yağ asidine|yağ asitlerine"], a: "SYA, dokuların kullandığı yakıt molekülüdür." }
+test:
+  - { s: "Aşağıdakilerden hangisi katabolizmayı doğru tanımlar?", o: ["Moleküllerin emilerek kana geçmesi", "Enerji alan sentez tepkimeleri", "Hücredeki moleküllerin parçalanması", "Vitaminlerin depolanması", "Ön maddelerin zara katılması"], c: 2, a: "Katabolizma yıkım yönüdür; sentez anabolizmaya aittir." }
+  - { s: "Lipidlerin karbonhidrattan daha fazla enerji vermesinin nedeni nedir?", o: ["Oksijen oranlarının yüksek olması", "Karbon ve hidrojen oranlarının yüksek, oksijen oranının düşük olması", "Suda kolay çözünmeleri", "Azot içermeleri", "Depolanma kapasitelerinin sınırlı olması"], c: 1, a: "Az oksitlenmiş oldukları için oksidasyonda daha çok enerji açığa çıkar." }
+  - { s: "Yağların enerji kaynağı olarak ikinci sırada kullanılmasının nedeni hangisidir?", o: ["Yıkımlarının çok oksijen gerektirmesi", "Çok az miktarda depolanmaları", "Gram başına az enerji vermeleri", "Yalnız karaciğerde bulunmaları", "Hücre zarını oluşturmaları"], c: 0, a: "Az oksijen içerdikleri için yıkımları çok oksijen ister ve zordur." }
+  - { s: "Vücudun enerji kaynaklarını kullanma sırası hangisidir?", o: ["Protein > yağ > karbonhidrat", "Yağ > karbonhidrat > protein", "Yağ > protein > karbonhidrat", "Karbonhidrat > protein > yağ", "Karbonhidrat > yağ > protein"], c: 4, a: "Önce karbonhidrat, sonra yağ, en son protein kullanılır." }
+  - { s: "Hayvansal organizmada enerji durumuna göre miktarı değişen lipidler hangileridir?", o: ["Zar fosfolipidleri", "Zar kolesterolü", "Rezerv lipidler", "Sinir dokusu lipidleri", "Esansiyel yağ asitleri"], c: 2, a: "Zar lipidleri sabit kısımdır; depo (rezerv) lipidler değişir." }
+  - { s: "Vücut yağı %52 olan bir hayvanda hücre içi su %21, hücre dışı su %14 ise total vücut suyu yüzde kaçtır?", o: ["%21", "%27", "%35", "%48", "%60"], c: 2, a: "21 + 14 = 35." }
+  - { s: "Yağ oranı %18 olan bireyde yağsız vücut kütlesi yüzde kaçtır?", o: ["%82", "%78", "%60", "%36", "%30"], c: 0, a: "100 - 18 = 82. Yağsız kütle su ve katıların toplamıdır." }
+  - { s: "Doğumda ortalama vücut yağ oranı hangi aralıktadır?", o: ["%25-30", "%20", "%10-15", "%1-2", "%5-8"], c: 3, a: "Yağ oranı doğumda %1-2'dir; gelişmede %10-15'e, genç yetişkinde %20'ye çıkar." }
+  - { s: "Aşağıdakilerden hangisi lipidlerin görevlerinden biri değildir?", o: ["Isı yalıtımı", "Prostaglandinlere ön madde olma", "Mide boşalmasını hızlandırma", "Hücre zarının seçici geçirgenliğine katkı", "Yağda eriyen vitaminlerin alınması"], c: 2, a: "Lipidler mide boşalmasını hızlandırmaz, geciktirir." }
+  - { s: "Yağ asitleri için hangi ifade yanlıştır?", o: ["Apolar moleküllerdir", "Metabolik su üretimleri yüksektir", "Redüksiyon potansiyelleri karbonhidratlardan yüksektir", "Kış uykusunda su kaynağıdırlar", "Karbonhidratlardan daha çok oksijen içerirler"], c: 4, a: "Lipidlerde oksijen oranı düşüktür." }
+  - { s: "Pubertadan sonra dişi ve erkek arasındaki fark için hangisi doğrudur?", o: ["Dişilerde yağ oranı yüksek, su oranı düşüktür", "Dişilerde yağ ve su oranı yüksektir", "Erkeklerde yağ oranı yüksek, su oranı düşüktür", "Erkeklerde yağ ve su oranı düşüktür", "Cinsiyet su oranını etkilemez"], c: 0, a: "Yağ dokusu az su içerdiğinden yağ oranı yüksek olan dişilerde su oranı düşüktür." }
+uzun:
+  - s: "Lipidler neden vücudun uzun vadeli enerji deposu olarak seçilmiştir? Enerji değeri, kimyasal yapı ve depolanma kapasitesini birlikte açıklayın."
+    c: |
+      - **Enerji değeri:** 1 g trigliserid 9 kcal verir; karbonhidrat ve protein 4 kcal verir. Lipid yaklaşık iki kat enerji sağlar.
+      - **Kimyasal yapı:** Karbon ve hidrojen oranı yüksek, oksijen oranı düşüktür. Lipid daha az oksitlenmiş olduğu için oksitlenince daha çok enerji çıkar.
+      - **Depolanma:** Karbonhidrat depolama kapasitesi sınırlıdır; yağ çok büyük miktarda depolanabilir. Bu yüzden fazla enerji lipid olarak saklanır.
+      - **Yer:** Trigliserid adipoz hücrelerin sitoplazmasında damlacıklar hâlinde birikir ve gerektiğinde serbest yağ asidi olarak kana verilir.
+    olcut: ["9 ve 4 kcal değerlerini vermek", "Düşük oksijen, yüksek C ve H oranını enerjiyle ilişkilendirmek", "Depolama kapasitesi farkını belirtmek", "Depo yerini yazmak"]
+  - s: "Yağ en çok enerjiyi verdiği hâlde neden ilk sırada kullanılmaz?"
+    c: |
+      Yağ molekülü az oksijen içerir. Tamamen oksitlenmesi için dışarıdan çok oksijen alması gerekir; bu da yıkımını zorlaştırır. Karbonhidratlar daha kolay kullanılır, bu nedenle vücut önce onları tüketir. Kullanım sırası karbonhidrat, yağ, protein biçimindedir.
+    olcut: ["Oksijen gereksinimini açıklamak", "Kullanım sırasını doğru vermek"]
+  - s: "Vücut yağı ile total vücut suyu arasındaki ilişkiyi, yağ oranı %52 ve %18 olan iki bireyi karşılaştırarak açıklayın."
+    c: |
+      Yağ dokusu gram başına daha az su içerdiğinden iki değer ters yönde değişir.
+
+      | | %52 yağ | %18 yağ |
+      |---|---|---|
+      | Hücre içi su | %21 | %36 |
+      | Hücre dışı su | %14 | %24 |
+      | Total su | %35 | %60 |
+      | Katılar | %13 | %22 |
+
+      Azalma hem hücre içi hem hücre dışı suyu kapsar. Obez hayvanlarda ve pubertadan sonra dişilerde su oranının düşük olması aynı nedene dayanır.
+    olcut: ["Ters ilişkiyi ve nedenini yazmak", "Su bölmelerini sayısal karşılaştırmak", "Obezite veya cinsiyet örneği vermek"]
+  - s: "Lipidlerin enerji dışındaki görevlerinden en az altısını yazın."
+    c: |
+      1. Hücre zarının yapısına katılır, seçici geçirgenlikte rol oynar.
+      2. Sinir hücreleri için gereklidir.
+      3. A, D, E, K vitaminlerinin alınmasını sağlar.
+      4. Deri altında ve organ çevresinde ısı yalıtır.
+      5. Mide boşalmasını geciktirir, tokluk hissi verir.
+      6. Prostaglandinlerin ön maddesidir.
+      7. Kolesterol; sinir sistemi, hormon üretimi ve safra tuzu sentezinde kullanılır.
+      8. Eklemlerin çalışmasına katkı verir.
+    olcut: ["En az altı görev", "Zar ve vitaminlerle ilişkiyi kurmak"]

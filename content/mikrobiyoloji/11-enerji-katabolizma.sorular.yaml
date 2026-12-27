@@ -1,0 +1,66 @@
+dy:
+  - { s: "Redüksiyon, bir molekülün elektron kaybetmesidir.", c: false, a: "Elektron kaybı oksidasyondur. Redüksiyon elektron kazanımıdır." }
+  - { s: "Prokaryotlarda elektron taşıma zinciri sitoplazmik membrandadır.", c: true, a: "Ökaryotlarda ise mitokondri membranındadır." }
+  - { s: "Glikolizde bir glikozdan net 4 ATP kazanılır.", c: false, a: "4 ATP üretilir ama 2 ATP harcanır, net kazanç 2 ATP'dir." }
+  - { s: "Fermantasyonda son elektron alıcısı organik bir moleküldür.", c: true, a: "Elektronlar pirüvik aside veya türevlerine aktarılır." }
+  - { s: "Ferri demir (Fe³⁺), elektron almış indirgenmiş demirdir.", c: false, a: "Elektron alan demir ferro (Fe²⁺) hâline geçer. Ferri, elektron vermiş demirdir." }
+  - { s: "Anaerobik respirasyonda oksidatif fosforilasyondakinden daha az ATP üretilir.", c: true, a: "Elektronlar nitrat, sülfat veya karbonata aktarılır." }
+  - { s: "Homolaktik fermantasyonda laktik asitle birlikte asetik asit ve CO₂ oluşur.", c: false, a: "Bu karışım heterolaktik fermantasyona aittir. Homolaktik yolda yalnızca laktik asit oluşur." }
+  - { s: "Yağ asitleri beta-oksidasyonla asetil CoA'ya dönüşür.", c: true, a: "Asetil CoA da Krebs döngüsüne girer." }
+  - { s: "Embden-Meyerhof yolu, Krebs döngüsünün öteki adıdır.", c: false, a: "Embden-Meyerhof yolu glikolizdir." }
+bosluk:
+  - { s: "Bir moleküle fosfat eklenmesine ___ denir.", c: ["fosforilasyon"], a: "ADP + Pi → ATP bunun örneğidir." }
+  - { s: "Glikolizde ___ ATP harcanır, ___ ATP üretilir.", c: ["2|iki", "4|dört"], a: "Net kazanç 2 ATP'dir." }
+  - { s: "Pirüvik asit Krebs döngüsüne girmeden önce ___ dönüşür.", c: ["asetil CoA|asetil CoA'ya|asetil koenzim A|asetil-CoA"], a: "Asetil CoA, okzaloasetatla birleşip sitrik asidi oluşturur." }
+  - { s: "Sitokromların porfirin halkasının ortasında ___ elementi bulunur.", c: ["demir|Fe"], a: "Demir elektron alıp verdikçe Fe²⁺ ile Fe³⁺ arasında değişir." }
+  - { s: "Alkol fermantasyonunda pirüvik asit önce ___, ardından etanole dönüşür.", c: ["asetaldehit|asetaldehite|asetaldehid|asetaldehide"], a: "Bu yolu *Saccharomyces* kullanır." }
+  - { s: "Elektronlar NADH'den ilk olarak ___ aktarılır.", c: ["flavoprotein|flavoproteine"], a: "Flavoprotein indirgenir (FPH₂) ve elektronu sitokromlara verir." }
+  - { s: "Amino asitten karboksil grubunun çıkarılmasına ___ denir; ürünler amin ve ___ olur.", c: ["dekarboksilasyon", "CO2|CO₂|karbondioksit"], a: "Deaminasyonda ise amin grubu çıkar ve amonyak oluşur." }
+  - { s: "Basit lipidlerdeki ester bağlarını ___ enzimi hidrolize eder.", c: ["lipaz"], a: "Ürünler gliserol ve yağ asitleridir." }
+  - { s: "Işık enerjisinin ATP'ye dönüştürülmesine ___ denir; siklik ve ___ olmak üzere iki tipi vardır.", c: ["fotofosforilasyon", "nonsiklik|non-siklik"], a: "Fotosentetik bakterilerde görülür." }
+test:
+  - { s: "Aerobik solunumda son elektron alıcısı hangisidir?", o: ["Sülfat", "Nitrat", "Oksijen", "Asetaldehit", "Pirüvik asit"], c: 2, a: "NADH + O₂ → NAD⁺ + H₂O." }
+  - { s: "Glikolizin bir glikoz için net ürünü hangisidir?", o: ["2 laktat, 2 CO₂, 4 ATP", "2 pirüvik asit, 4 NADH, 4 ATP", "2 asetil CoA, 2 FADH₂, 2 ATP", "2 pirüvik asit, 2 NADH, 2 ATP", "1 pirüvik asit, 2 NADH, 2 ATP"], c: 3, a: "4 ATP üretilir, 2'si başta harcandığı için net 2 ATP kalır." }
+  - { s: "Krebs döngüsünde FADH₂ hangi basamakta oluşur?", o: ["İzositrik asit → alfa-ketoglutarik asit", "Malik asit → okzaloasetik asit", "Fumarik asit → malik asit", "Sitrik asit → izositrik asit", "Süksinik asit → fumarik asit"], c: 4, a: "Süksinik asit fumarik aside dönüşürken FAD indirgenir." }
+  - { s: "Solunum zincirinde ikinci ATP sentez noktası nerededir?", o: ["NAD ile flavoprotein arasında", "Sitokrom b, c₁ ile sitokrom c arasında", "Asetil CoA ile sitrat arasında", "Sitokrom a, a₃ ile oksijen arasında", "FAD ile süksinat arasında"], c: 1, a: "Birinci nokta NAD → flavoprotein, üçüncü nokta sitokrom a, a₃ → oksijendir." }
+  - { s: "Bir bakteri oksijensiz ortamda NADH'nin elektronlarını nitrata aktarıyor. Bu olay nedir?", o: ["Anaerobik solunum", "Aerobik solunum", "Fermantasyon", "Beta-oksidasyon", "Fotofosforilasyon"], c: 0, a: "Alıcı oksijen dışında inorganik bir molekül olduğu için anaerobik solunumdur." }
+  - { s: "Entner-Doudoroff yolunun ayırt edici ara ürünü hangisidir?", o: ["6-fosfoglukonat", "Fruktoz 1,6-difosfat", "Asetil fosfat", "Sitrik asit", "Pentoz 5-fosfat"], c: 0, a: "Pentoz 5-fosfat ve asetil fosfat heterolaktik yola aittir." }
+  - { s: "Fermantasyonun hücre için en kritik sonucu hangisidir?", o: ["Oksijenin indirgenmesi", "Sitokromların yenilenmesi", "Karbonların tümüyle CO₂ olması", "NAD⁺'nin yenilenmesi", "FADH₂ birikmesi"], c: 3, a: "NADH elektronlarını organik moleküle vererek NAD⁺'ye döner." }
+  - { s: "Aseton ve bütanol hangi fermantasyonun ürünleri arasındadır?", o: ["Homolaktik", "Butilen glikol", "Propionik asit", "Alkol", "Bütirik asit ve bütil alkol"], c: 4, a: "Bu yolda bütirik asit, bütanol, izopropil alkol, aseton ve CO₂ oluşur." }
+  - { s: "Lipidlerin yıkımında gliserol merkezî yola hangi molekül üzerinden katılır?", o: ["Asetil CoA", "Dihidroksiaseton fosfat", "Süksinil CoA", "Okzaloasetat", "6-fosfoglukonat"], c: 1, a: "Gliserol glikolitik yola, yağ asitleri asetil CoA üzerinden Krebs döngüsüne girer." }
+  - { s: "Deaminasyonun ürünleri hangi seçenekte doğru verilmiştir?", o: ["Gliserol ve yağ asidi", "Laktat ve etanol", "Amonyak ve keto asit", "Pirüvat ve CoA", "Amin ve CO₂"], c: 2, a: "Amin ve CO₂ dekarboksilasyonun ürünleridir." }
+  - { s: "Oksidatif fosforilasyon için hangisi doğrudur?", o: ["Yalnızca ışık enerjisiyle ve fotosentetik bakterilerde yürür", "Elektron taşıyıcısı gerektirmez", "Glikozun ikiye bölünmesidir", "ADP'nin fosforilasyonu NADH'nin oksidasyonuyla birleşir", "Pirüvik asidi indirger"], c: 3, a: "Elektron taşıma zincirinde açığa çıkan enerji ATP'ye aktarılır." }
+  - { s: "Streptokokların sütü bozmasına yol açan ürün hangisidir?", o: ["Laktik asit", "Propionik asit", "Asetik asit", "Etanol", "Aseton"], c: 0, a: "Streptokoklar homolaktik fermantasyon yapar." }
+uzun:
+  - s: "Aerobik solunum, anaerobik solunum ve fermantasyonu son elektron alıcısı, örnek tepkime ve ATP verimi yönünden karşılaştırın."
+    c: |
+      | | Aerobik solunum | Anaerobik solunum | Fermantasyon |
+      |---|---|---|---|
+      | Son alıcı | Oksijen | Nitrat, sülfat, karbonat (inorganik) | Pirüvik asit veya türevleri (organik) |
+      | Örnek | NADH + O₂ → NAD⁺ + H₂O | NADH + NO₃⁻ → NAD⁺ + NO₂⁻ | NADH + asetaldehit → NAD⁺ + etanol |
+      | ATP | Oksidatif fosforilasyonla en çok | Daha az | Ürün enerjiden zengin kalır |
+
+      Üçünün ortak yanı NAD⁺'nin yenilenmesidir.
+    olcut: ["Üç yolun son alıcısını doğru yazma", "Örnek tepkimeleri verme", "ATP farkını belirtme", "NAD⁺ yenilenmesini söyleme"]
+  - s: "Glikolizi aşamalarıyla anlatın ve ATP bilançosunu hesaplayın."
+    c: |
+      1. Glikoz aktive edilir: glikoz 6-fosfat, fruktoz 6-fosfat, fruktoz 1,6-difosfat. **2 ATP harcanır.**
+      2. 6 karbonlu molekül 3 karbonlu iki parçaya ayrılır (gliseraldehit 3-fosfat ve dihidroksiaseton fosfat).
+      3. Oksidasyonla NAD⁺ indirgenir, **2 NADH** oluşur.
+      4. Substrat düzeyinde fosforilasyonla **4 ATP** üretilir.
+      5. Son ürün **2 pirüvik asittir.**
+
+      Bilanço: 4 − 2 = **net 2 ATP**, ayrıca 2 NADH. Pirüvik asit hâlâ enerjiden zengindir.
+    olcut: ["Aktivasyon basamağını ve harcanan ATP'yi yazma", "Bölünmeyi belirtme", "NADH oluşumunu belirtme", "Net ATP'yi doğru hesaplama"]
+  - s: "Elektronun NADH'den oksijene kadar izlediği yolu, sitokromlardaki demirin durumunu ve ATP sentez noktalarını belirterek açıklayın."
+    c: |
+      NADH elektronlarını flavoproteine verir (1. ATP noktası). İndirgenen flavoprotein (FPH₂) elektronları sitokromlara aktarır. Sitokrom b, c₁'den sitokrom c'ye geçişte 2. ATP noktası bulunur. Sitokrom a, a₃ elektronları oksijene taşır, burası 3. noktadır ve su oluşur.
+
+      Sitokromlar porfirin halkası ve demir içerir. Elektron alan sitokromda demir ferro (Fe²⁺), elektronu verince ferri (Fe³⁺) hâline geçer. Bakteride bu zincir sitoplazmik membrandadır.
+    olcut: ["Taşıyıcı sırasını doğru verme", "Üç ATP noktasını gösterme", "Fe²⁺ ve Fe³⁺ değişimini açıklama", "Zincirin yerini belirtme"]
+  - s: "Protein ve lipidlerin merkezî metabolizmaya nereden katıldığını örneklerle açıklayın."
+    c: |
+      **Lipidler:** Lipaz ester bağlarını hidrolize eder. Gliserol, dihidroksiaseton fosfat üzerinden glikolitik yola; yağ asitleri beta-oksidasyonla asetil CoA'ya dönüşüp Krebs döngüsüne girer.
+
+      **Proteinler:** Proteolitik enzimler peptid bağına su ekleyip proteini amino asitlere ayırır. Amino asitlerin bir bölümü Krebs döngüsüne girer, diğerleri pirüvik aside dönüşür. Amino asitler dekarboksilasyon (amin + CO₂), deaminasyon (amonyak + keto asit) ve transaminasyon (amin grubunun aktarılması) geçirir.
+    olcut: ["Gliserol ve yağ asidinin giriş noktasını ayırma", "Beta-oksidasyonu belirtme", "Amino asitlerin giriş noktalarını yazma", "Üç amino asit değişimini tanımlama"]
