@@ -33,7 +33,7 @@ test:
   - { s: "Bir hücre hattı virüsün çoğalmasına izin vermiyorsa nasıl adlandırılır?", o: ["Permisiv", "Non-permisiv", "Diploid", "Primer", "Transforme"], c: 1, a: "Yeni keşfedilen virüslerde primer veya diploid kültürler kullanılır." }
   - { s: "Sistemik seyirli enfeksiyonlar organizma düzeyinde nasıl yayılır?", o: ["Yalnız hücreden hücreye", "Dolaşım ve sinir yoluyla", "Yalnız kültür vasatıyla", "Yalnız hücre bölünmesiyle", "Yayılmaz"], c: 1, a: "Lokal enfeksiyonlar hücreden hücreye yayılır." }
 uzun:
-  - s: "Sitopatojen virüslerin üremesine bağlı değişiklikleri hücre bölgesine göre sınıflandırıp örneklendirin."
+  - s: "Sitopatojen virüslerin üremesine bağlı değişiklikleri hücre bölgesine göre sınıflandırıp örneklendir."
     c: |
       **1. Hücre membranı:** Sinsityum ve dev hücre oluşması, hemadsorbsiyon.
 
@@ -41,7 +41,7 @@ uzun:
 
       **3. Hücre sitoplazması:** Sitoskeleton defektleri (CDV'de aktin filamenti, enterovirüs); hücrelerin erimesi; yuvarlaklaşma ve agregasyon; inklüzyon cisimcikleri (kuduzda Negri ve poks, paramyxovirüs intrasitoplazmik; herpes, adeno, parvovirüs intranükleer; morbillivirüs her ikisi); vakuol oluşumu (BVD).
     olcut: ["Üç bölgeye ayırma", "Her bölgede değişiklikleri sayma", "İnklüzyon cisimciği örneklerini doğru eşleştirme"]
-  - s: "Sitopatojen olmayan virüslerin üremesi nasıl saptanır? Örnek virüsleri de yazın."
+  - s: "Sitopatojen olmayan virüslerin üremesi nasıl saptanır? Örnek virüsleri de yaz."
     c: |
       LCM, BVDV ve Border hastalığı virüsü gibi virüsler hücrede gözle görülür hasar yapmaz. Beş yöntem kullanılır:
 
@@ -51,7 +51,7 @@ uzun:
       4. **İnterferens:** ncp BVD virüsü ile NCD (End testi)
       5. **Elektron mikroskopi**
     olcut: ["Beş yöntemi sayma", "Örnek virüsleri verme", "İnterferens örneğini doğru yazma"]
-  - s: "Apoptozisi tanımlayıp basamaklarını ve hücredeki görünümünü yazın; nekrozdan farkını belirtin."
+  - s: "Apoptozisi tanımlayıp basamaklarını ve hücredeki görünümünü yaz; nekrozdan farkını belirt."
     c: |
       Apoptozis, programlı ya da kontrollü hücre ölümüdür. Kalıcı DNA hasarı alan ve enfekte hücrelere uygulanır; sitotoksik T hücreleri de başlatabilir.
 
@@ -61,7 +61,7 @@ uzun:
 
       **Nekrozdan farkı:** Nekrozun en önemli belirtisi mitokondrial yıkımdır ve apoptozisten farklı bir süreçtir.
     olcut: ["Tanım ve başlatıcılar", "Kaspaz ve DNase basamakları", "Hücresel görünüm maddeleri", "Yangı ve mitokondrial yıkım farkı"]
-  - s: "Zarflı virüslerin zarfını nereden aldığını ve olgunlaşma yerini en az sekiz aile üzerinden yazın."
+  - s: "Zarflı virüslerin zarfını nereden aldığını ve olgunlaşma yerini en az sekiz aile üzerinden yaz."
     c: |
       - **Plazma membranı:** *Togaviridae* (S), *Retroviridae* (N), *Filoviridae* (S), *Rhabdoviridae* (S), *Paramyxoviridae* (S), *Orthomyxoviridae* (N), *Arenaviridae* (S), *Iridoviridae* (S), *Asfarviridae* (S)
       - **Endoplazmik retikulum:** *Flaviviridae* (S), *Arteriviridae* (S), *Coronaviridae* (S)

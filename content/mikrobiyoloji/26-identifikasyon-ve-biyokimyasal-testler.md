@@ -71,22 +71,22 @@ Morfolojik değerlendirmede ayrıca **endosporun şekli ve pozisyonu** ile **kap
 
 ```svg
 baslik: Endosporun hücredeki konumu
-aciklama: Çomak biçimli bakteri hücrelerinde endosporun uçta, uca yakın ve ortada bulunduğu üç şematik görünüm.
+aciklama: Çomak biçimli bakteri hücrelerinde endosporun uçta, uca yakın ve ortada bulunduğu üç şematik görünüm; renkler spor boyamadaki gibidir (hücre pembe, spor yeşil).
 kod: |
   <svg viewBox="0 0 520 210">
-    <rect x="40" y="30" width="200" height="40" rx="12" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <ellipse cx="62" cy="50" rx="17" ry="17" fill="var(--c3)" stroke="var(--line)"/>
+    <rect x="40" y="30" width="200" height="40" rx="12" fill="var(--c4-soft)" stroke="var(--line)"/>
+    <ellipse cx="62" cy="50" rx="17" ry="17" fill="var(--c6)" stroke="var(--line)"/>
     <text x="262" y="56" font-size="15" fill="var(--ink)">Uçta (terminal)</text>
-    <rect x="40" y="90" width="200" height="40" rx="12" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <ellipse cx="96" cy="110" rx="17" ry="17" fill="var(--c3)" stroke="var(--line)"/>
+    <rect x="40" y="90" width="200" height="40" rx="12" fill="var(--c4-soft)" stroke="var(--line)"/>
+    <ellipse cx="96" cy="110" rx="17" ry="17" fill="var(--c6)" stroke="var(--line)"/>
     <text x="262" y="116" font-size="15" fill="var(--ink)">Uca yakın</text>
-    <rect x="40" y="150" width="200" height="40" rx="12" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <ellipse cx="140" cy="170" rx="17" ry="17" fill="var(--c3)" stroke="var(--line)"/>
+    <rect x="40" y="150" width="200" height="40" rx="12" fill="var(--c4-soft)" stroke="var(--line)"/>
+    <ellipse cx="140" cy="170" rx="17" ry="17" fill="var(--c6)" stroke="var(--line)"/>
     <text x="262" y="176" font-size="15" fill="var(--ink)">Ortada (santral)</text>
   </svg>
 ```
 
-Gram boyama ile boyanmayan bakteriler burada da karşımıza çıkar: konak hücrede yaşayan mikroorganizmalar (örneğin *Chlamydia*), hücre duvarı olmayanlar (*Ureaplasma* ve *Mycoplasma*), aside dirençli bakteriler ve mikobakteriler ile spiroketler. Bunlar için özel boyama yöntemleri kullanılır: **Ziehl-Neelsen boyama** ve mikobakteriler için **floresan boyama**.
+Gram boyama ile boyanmayan bakteriler burada da karşına çıkar: konak hücrede yaşayan mikroorganizmalar (örneğin *Chlamydia*), hücre duvarı olmayanlar (*Ureaplasma* ve *Mycoplasma*), aside dirençli bakteriler ve mikobakteriler ile spiroketler. Bunlar için özel boyama yöntemleri kullanılır: **Ziehl-Neelsen boyama** ve mikobakteriler için **floresan boyama**.
 
 ![Dokuda Ziehl-Neelsen boyama](mikrobiyoloji/c-ziehl-neelsen-doku.webp)
 
@@ -100,7 +100,6 @@ Katı besiyerinde üretmenin amacı **koloni morfolojisini** görmektir. Kültü
 
 Koloniler görünümlerine göre üç tipte tanımlanır: **S (smooth, düzgün) tipli koloniler**, **R (rough, pürüzlü) tipli koloniler** ve **M (mukoid) tipli koloniler**.
 
-![Mukoid tipli koloniler](mikrobiyoloji/c-mukoid-koloni.webp)
 
 ![Agarda çeşitli koloniler](mikrobiyoloji/c-agar-koloniler.webp)
 
@@ -118,11 +117,11 @@ Koloni tanımlanırken beş ölçüt kullanılır:
 baslik: Koloni şekli, kenarı ve yüksekliği
 aciklama: Üstte yuvarlak, düzensiz ve nokta biçimli koloni şekilleri; ortada düzgün, dalgalı ve loblu kenarlar; altta düz, konveks ve kabarık yükseklik profilleri.
 kod: |
-  <svg viewBox="0 0 520 260">
+  <svg viewBox="0 0 520 296">
     <text x="10" y="20" font-size="15" fill="var(--ink-2)">Şekil</text>
-    <circle cx="90" cy="56" r="26" fill="var(--c1-soft)" stroke="var(--line)"/>
+    <circle cx="90" cy="56" r="26" fill="var(--c3-soft)" stroke="var(--line)"/>
     <text x="90" y="100" text-anchor="middle" font-size="15" fill="var(--ink)">Yuvarlak</text>
-    <path d="M214 32 q30 -8 42 16 q22 6 10 30 q6 26 -26 24 q-24 14 -38 -8 q-28 -4 -18 -30 q-6 -26 30 -32 z" fill="var(--c2-soft)" stroke="var(--line)"/>
+    <path transform="translate(65 4) scale(0.72)" d="M214 32 q30 -8 42 16 q22 6 10 30 q6 26 -26 24 q-24 14 -38 -8 q-28 -4 -18 -30 q-6 -26 30 -32 z" fill="var(--c3-soft)" stroke="var(--line)"/>
     <text x="232" y="100" text-anchor="middle" font-size="15" fill="var(--ink)">Düzensiz</text>
     <circle cx="380" cy="56" r="9" fill="var(--c3-soft)" stroke="var(--line)"/>
     <text x="380" y="100" text-anchor="middle" font-size="15" fill="var(--ink)">Nokta</text>
@@ -134,12 +133,12 @@ kod: |
     <path d="M352 170 q14 -16 28 0 q14 16 28 0" stroke="var(--ink)" stroke-width="3" fill="none"/>
     <text x="380" y="196" text-anchor="middle" font-size="15" fill="var(--ink)">Loblu</text>
     <text x="10" y="228" font-size="15" fill="var(--ink-2)">Yükseklik</text>
-    <path d="M64 246 h52 v-8 h-52 z" fill="var(--c4-soft)" stroke="var(--line)"/>
-    <text x="90" y="236" text-anchor="middle" font-size="15" fill="var(--ink)">Düz</text>
-    <path d="M206 246 q26 -26 52 0 z" fill="var(--c5-soft)" stroke="var(--line)"/>
-    <text x="232" y="236" text-anchor="middle" font-size="15" fill="var(--ink)">Konveks</text>
-    <path d="M352 246 q6 -34 28 -34 q22 0 28 34 z" fill="var(--c6-soft)" stroke="var(--line)"/>
-    <text x="380" y="232" text-anchor="middle" font-size="15" fill="var(--ink)">Kabarık</text>
+    <path d="M64 264 h52 v-8 h-52 z" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <text x="90" y="288" text-anchor="middle" font-size="15" fill="var(--ink)">Düz</text>
+    <path d="M206 264 q26 -28 52 0 z" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <text x="232" y="288" text-anchor="middle" font-size="15" fill="var(--ink)">Konveks</text>
+    <path d="M352 264 q6 -30 28 -30 q22 0 28 30 z" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <text x="380" y="288" text-anchor="middle" font-size="15" fill="var(--ink)">Kabarık</text>
   </svg>
 ```
 
@@ -195,7 +194,7 @@ Bu test, mikroorganizmalar tarafından sentezlenen ve hücre içi olan **oksidaz
 
 Bazı bakteriler **üreaz enzimleri** ile üreyi hidrolize ederek amonyak oluşturma yeteneğine sahiptir. Kültürlerde oluşan amonyak pH'nın yükselmesine neden olur.
 
-![Üreaz testinde negatif ve pozitif tüpler](mikrobiyoloji/c-ureaz-testi.webp)
+![Üreaz testinde negatif (sarı-turuncu) ve pozitif (pembe) tüpler](mikrobiyoloji/c-ureaz-testi.webp)
 
 ### Gram negatif bakterilerin ayrımı: IMVIC
 
@@ -203,7 +202,7 @@ Bazı bakteriler **üreaz enzimleri** ile üreyi hidrolize ederek amonyak oluşt
 
 **İndol testi**, mikroorganizmaların bir amino asit olan **triptofanı** ayrıştırarak indol meydana getirebilme yeteneğini belirlemek için kullanılır; iş gören enzim **triptofanazdır**.
 
-![İndol testinde pozitif ve negatif tüpler](mikrobiyoloji/c-indol-testi.webp)
+![İndol testinde negatif (solda, sarı) ve pozitif (sağda, kırmızı halkalı) tüpler](mikrobiyoloji/c-indol-testi.webp)
 
 **Metil kırmızısı (MR) ve Voges-Proskauer (VP) testleri**, bazı mikroorganizmaların glukozu fermentasyonu sonucunda oluşan son ürünü saptamak için kullanılır. Bazı mikroorganizmalar glukozu fermente ettiğinde nötral bir ürün olan **asetoin** oluşturur; bu VP ile saptanır. Bazıları ise **organik asit** oluşturur; bu da MR ile saptanır.
 
@@ -213,10 +212,10 @@ Bazı bakteriler **üreaz enzimleri** ile üreyi hidrolize ederek amonyak oluşt
 
 | IMVIC testi | Neyi arar | Pozitif sonuç |
 | --- | --- | --- |
-| İndol | Triptofanaz enzimiyle triptofandan indol oluşumu | İndol oluşur |
-| Metil kırmızısı (MR) | Glukoz fermentasyonunda organik asit son ürünü | Organik asit oluşur |
-| Voges-Proskauer (VP) | Glukoz fermentasyonunda nötral son ürün asetoin | Asetoin oluşur |
-| Sitrat | Sitratın tek karbon kaynağı olarak kullanılması | Mavi (Prusya mavisi) renk |
+| İndol | Triptofanaz enzimiyle triptofandan indol oluşumu | İndol oluşur, üstte kırmızı halka görülür |
+| Metil kırmızısı (MR) | Glukoz fermentasyonunda organik asit son ürünü | Organik asit oluşur, kırmızı renk (negatifi sarı) |
+| Voges-Proskauer (VP) | Glukoz fermentasyonunda nötral son ürün asetoin | Asetoin oluşur, kırmızı renk |
+| Sitrat | Sitratın tek karbon kaynağı olarak kullanılması | Mavi (Prusya mavisi) renk (negatifi yeşil) |
 
 ### Karbonhidrat fermentasyon testi ve TSI agar
 
@@ -232,7 +231,6 @@ Karbonhidrat fermentasyon testi, mikroorganizmaların çeşitli spesifik karbonh
 
 **Katalaz testi**, bakterinin hidrojen peroksiti (H₂O₂) su ve oksijene parçalayan **katalaz enzimine** sahip olup olmadığını saptamak için kullanılır. Taze hazırlanmış hidrojen peroksit solüsyonları kültür süspansiyonunun üzerine damlatılır.
 
-![Katalaz testinde pozitif ve negatif reaksiyon](mikrobiyoloji/c-katalaz-testi.webp)
 
 **Koagülaz**, özellikle **patojen stafilokoklar** tarafından üretilen ve fibrinojeni fibrine dönüştürerek plazmayı pıhtılaştıran enzimdir. Koagülaz testi ile bu enzim aranır; testte sulandırılmış plazma kullanılır. Test tüp içerisinde veya lam üzerinde yapılabilir.
 

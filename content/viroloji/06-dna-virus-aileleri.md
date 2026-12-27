@@ -39,7 +39,7 @@ Tabloda tek kompleks simetrili aile *Poxviridae*'dir; diğerlerinin hepsi kübik
 | *Mastadenovirus* | *Mastadenovirus bovidae*, *Mastadenovirus canidae* (infeksiyöz köpek hepatitisi), *Mastadenovirus equi* |
 | *Aviadenovirus* | *Aviadenovirus gallinae*, *Aviadenovirus gallopavoprimum* |
 | *Barthadenovirus* | *Barthadenovirus galloanserae* (Egg drop sendromu 76) |
-| *Icthadenovirus* | - |
+| *Ichtadenovirus* | - |
 | *Testadenovirus* | - |
 | *Siadenovirus* | - |
 
@@ -58,7 +58,7 @@ Takım üç aileye ayrılır:
 | *Alphaherpesvirinae* | *Simplexvirus* | *Herpes simplexvirus* 1 ve 2, BoHV-2 |
 | *Alphaherpesvirinae* | *Varicellovirus* | HHV-3, BoHV-1, BoHV-5, CpHV-1, EHV-1, EHV-4, SuHV-1 |
 | *Alphaherpesvirinae* | *Mardivirus* | GaHV-2 ve GaHV-3 |
-| *Alphaherpesvirinae* | *İltovirus* | GaHV-1 |
+| *Alphaherpesvirinae* | *Iltovirus* | GaHV-1 |
 | *Alphaherpesvirinae* | *Scutavirus* | - |
 | *Betaherpesvirinae* | *Cytomegalovirus* | HHV-5 (human cytomegalovirus) |
 | *Betaherpesvirinae* | *Muromegalovirus* | Fare herpesvirus tip 1 (*Murid herpesvirus 1*) |
@@ -81,7 +81,7 @@ kok:
     - ad: Orthoherpesviridae
       alt:
         - ad: Alphaherpesvirinae
-          not: "Simplexvirus, Varicellovirus, Mardivirus, İltovirus, Scutavirus"
+          not: "Simplexvirus, Varicellovirus, Mardivirus, Iltovirus, Scutavirus"
         - ad: Betaherpesvirinae
           not: "Cytomegalovirus, Muromegalovirus, Proboscivirus, Roseolovirus"
         - ad: Gammaherpesvirinae
@@ -123,7 +123,11 @@ gruplar:
 | Cins | Virüs |
 |---|---|
 | *Orthohepadnavirus* | Hepatitis B virus |
-| *Avihepadnavirus* | Chicken anemia virus |
+| *Avihepadnavirus* | Chicken anemia virus (slaytta böyle, aşağıdaki nota bak) |
+
+:::dikkat Chicken anemia virus bu cinsten değildir
+118. slaytta *Avihepadnavirus* cinsinin altında Chicken anemia virus yazıyor. Bu virüs bir hepadnavirüs değildir; cinsin altında ördek hepatit B virüsü (duck hepatitis B virus) olması beklenir. Hocana sor.
+:::
 
 ### Iridoviridae
 
@@ -171,7 +175,7 @@ ciftler:
   - [Circoviridae, Sirküler ssDNA genomu]
   - [Parvoviridae, Lineer ssDNA genomu]
   - [Asfarviridae, Afrika domuz vebası virusu]
-  - [Hepadnaviridae, 42 nm virion ve 3,2 kb sirküler genom]
+  - [Hepadnaviridae, "42 nm virion ve 3,2 kb sirküler genom"]
 ```
 
 ```sirala
@@ -179,8 +183,8 @@ baslik: dsDNA ailelerini virion büyüklüğüne göre küçükten büyüğe sı
 ogeler: [Hepadnaviridae, Polyomaviridae, Papillomaviridae, Adenoviridae, Herpesvirales, Asfarviridae, Poxviridae]
 ```
 
-:::dikkat Slaytta dikkat çeken iki nokta
-Birincisi, dsDNA tablosunda aile sütununda *Herpesviridae* yerine takım adı olan *Herpesvirales* yazılıdır. İkincisi, *Hepadnaviridae* ailesinin *Avihepadnavirus* cinsi altında Chicken anemia virus verilmiştir. İkisi de burada slaytta yazdığı gibi aktarıldı. *Asfarviridae* bu tabloda zarflıdır, zarfsız aileler listesinde de adı geçer.
+:::dikkat Tabloda dikkat çeken iki nokta
+Birincisi, dsDNA tablosunun aile sütununda bir aile adı yerine takım adı olan *Herpesvirales* yazılıdır. İkincisi, *Asfarviridae* bu tabloda zarflıdır, zarfsız aileler listesinde de adı geçer; hangisini esas alacağını hocana sor.
 :::
 
 :::ozet Bölümün özeti

@@ -34,7 +34,7 @@ ad: viroloji/AileTablosu
 Bu grupta en uzun genom *Coronaviridae*'dedir (20-32 kb); aynı aile tabloda helikal simetrili tek ailedir.
 
 :::dikkat İki noktada slaytlar arasında fark var
-Tabloda *Astroviridae* için zarf durumu artı gösterilmiştir; buna karşılık zarfsız virüs aileleri listesinde *Astroviridae* de sayılmaktadır. Ayrıca tabloda *Pestiviridae* ayrı bir aile olarak yer alırken, *Flaviviridae* ailesi anlatılırken *Pestivirus* bu ailenin bir cinsi olarak verilmiştir. Her iki bilgi de ders materyalinde bu şekilde geçer.
+Tabloda *Astroviridae* için zarf durumu artı gösterilmiştir; buna karşılık zarfsız virüs aileleri listesinde *Astroviridae* de sayılmaktadır. Ayrıca tabloda *Pestiviridae* ayrı bir aile olarak yer alırken, *Flaviviridae* ailesi anlatılırken *Pestivirus* bu ailenin bir cinsi olarak verilmiştir. İki konuda da hangisini esas alacağını hocana sor.
 :::
 
 ### Picornavirales takımı ve Picornaviridae
@@ -138,6 +138,10 @@ gruplar:
 
 Bu grupta bütün aileler zarflıdır. *Filoviridae* ve *Rhabdoviridae* virionları iki boyutuyla (en x boy) verilir.
 
+:::dikkat Bornaviridae'nin simetrisi
+136. slaytta *Bornaviridae* için "kübik" yazıyor, gruptaki diğer aileler gibi helikal olması beklenir; hocana sor.
+:::
+
 ### Filoviridae
 
 | Cins | Virüsler |
@@ -192,13 +196,13 @@ Tek cins verilir: ***Orthobornavirus***. Türleri: Mammalian 1 orthobornavirus, 
 | *Betainfluenzavirus* | 8 | İnfluenza B virus |
 | *Gammainfluenzavirus* | 7 | İnfluenza C virus |
 | *Deltainfluenzavirus* | 7 | İnfluenza D virus |
-| *Isovirus* | 8 | Infectious salmon anemia virus |
+| *Isavirus* (slaytta Isovirus) | 8 | Infectious salmon anemia virus |
 | *Quaranjavirus* | 6 | - |
 | *Thogotovirus* | 6 | - |
 
 ### Arenaviridae
 
-Cins: ***Mamarenavirus*** (slaytta "24 cins içerir" notuyla). İnsanlarda etkili olan Lassa virus ve Junin virus ile deneysel çalışmalarda kullanılan lenfositik koriomeningitis virusu önemlidir.
+Cins: ***Mamarenavirus***. 143. slaytta bu cins için "24 cins içerir" yazıyor; bir cinsin altında cins değil tür bulunur, yani "24 tür" olması beklenir; hocana sor. İnsanlarda etkili olan Lassa virus ve Junin virus ile deneysel çalışmalarda kullanılan lenfositik koriomeningitis virusu önemlidir.
 
 ### Elliovirales takımı (3 segmentli)
 

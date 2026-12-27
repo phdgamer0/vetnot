@@ -14,12 +14,12 @@ bosluk:
   - { s: "Mikroorganizmaların üretilmesi için gerekli maddeleri içeren hazırlanmış ortamlara ___ denir.", c: ["besiyeri|besi yeri"], a: "Besiyerleri üretme, ayırt etme ve özellik belirlemede kullanılır." }
   - { s: "Sıvı besiyerine ___ veya broth adı da verilir.", c: ["buyyon"], a: "Test tüpü, şişe ya da flasklarda hazırlanır." }
   - { s: "Agar ___ elde edilir ve yapısında polisakkaritler ile inorganik tuzlar bulunur.", c: ["deniz yosunlarından|deniz yosunundan|deniz yosunu"], a: "Çok az miktarda protein benzeri madde de içerir." }
-  - { s: "Mycobacterium tuberculosis için kullanılan özgül besiyeri ___ besiyeridir.", c: ["Löwenstein-Jensen|Lowenstein-Jensen|Löweinstein Jensen"], a: "Corynebacterium diphtheriae için Löffler besiyeri kullanılır." }
+  - { s: "Mycobacterium tuberculosis için kullanılan özgül besiyeri ___ besiyeridir.", c: ["Löwenstein-Jensen|Lowenstein-Jensen|Loewenstein-Jensen|Löweinstein-Jensen|LJ"], a: "Corynebacterium diphtheriae için Löffler besiyeri kullanılır." }
   - { s: "Besiyerinin sterilite kontrolü etüvde ___ °C'de ___ saat inkübasyonla yapılır.", c: ["37|37 derece", "24"], a: "Üreme olmazsa besiyeri steril kabul edilir." }
   - { s: "Serum besiyerlerine ___ oranında katılır ve güç üreyen mikroorganizmaların üremesini kolaylaştırır.", c: ["%5-10|5-10|yüzde 5-10"], a: "Koyun, at ve tavşan kanından elde edilir." }
   - { s: "Salmonellaları ayırt etmek amacıyla zenginleştirilmiş besiyeri olarak ___ ve tetrathionatlı buyyon kullanılır.", c: ["Selenit F|selenit f|selenit"], a: "Zenginleştirilmiş besiyerleri istenen etkenin bol üremesini sağlar." }
-  - { s: "Petri kutusunda besiyerinin bir kenarına sürülen klinik örnek, öze ile ___ yayılır.", c: ["azaltarak"], a: "Böylece plağın sonunda ayrık tek koloniler elde edilir." }
-  - { s: "İnkübasyon ortamı ___, anaerobik ya da mikroaerofilik olabilir.", c: ["aerobik"], a: "Ortam, sıcaklık ve süre etkene göre seçilir." }
+  - { s: "Petri kutusunda besiyerinin bir kenarına sürülen klinik örnek, öze ile ___ yayılır.", c: ["azaltarak|azaltılarak"], a: "Böylece plağın sonunda ayrık tek koloniler elde edilir." }
+  - { s: "İnkübasyon ortamı ___, anaerobik ya da mikroaerofilik olabilir.", c: ["aerobik|aerob"], a: "Ortam, sıcaklık ve süre etkene göre seçilir." }
   - { s: "Mikobakterilerin inkübasyonu ___ gün sürebilir.", c: ["20-30|20|30"], a: "E. coli ve Pseudomonas 18-24 saatte ürer." }
 
 test:
@@ -32,8 +32,8 @@ test:
     c: 2
     a: "Diğer seçenekler Gram pozitifleri izole etmek, Gram negatifleri baskılamak için kullanılır."
   - s: "Laktoza etkili bağırsak bakterilerini ayırt etmede kullanılan besiyeri grubu hangisidir?"
-    o: ["Seçici besiyerleri", "Diferensiyel (ayırtıcı) besiyerleri", "Transport besiyerleri", "Sentetik besiyerleri", "Özel amaçlı besiyerleri"]
-    c: 1
+    o: ["Seçici (selektif) besiyerleri", "Transport besiyerleri", "Zenginleştirilmiş besiyerleri", "Diferensiyel besiyerleri", "Sentetik besiyerleri"]
+    c: 3
     a: "Endo agar, EMB agar ve MacConkey agar bu grupta örnek verilir."
   - s: "Bir besiyerinin bileşimine giren maddelerin kimyasal yapıları tam olarak bellidir. Bu besiyeri hangi gruptandır?"
     o: ["Zenginleştirilmiş", "Özgül", "Ayıraçlı", "Sentetik", "Transport"]
@@ -48,12 +48,12 @@ test:
     c: 1
     a: "Çizgi ekim saf kültür elde etmek, yayma ekim sayım ve duyarlılık testi içindir."
   - s: "Besiyeri hazırlamanın doğru sırası hangisidir?"
-    o: ["Dökme, tartım, sterilizasyon, saklama", "Tartım ve çözme, sterilizasyon, dökme, katılaşma, sterilite kontrolü, saklama", "Sterilizasyon, tartım, dökme, saklama", "Tartım, dökme, saklama, sterilizasyon", "Dökme, katılaşma, tartım, sterilite kontrolü"]
-    c: 1
+    o: ["Dökme, çözme, sterilizasyon, sterilite kontrolü, saklama", "Çözme, dökme, sterilite kontrolü, sterilizasyon, saklama", "Sterilizasyon, çözme, dökme, saklama, sterilite kontrolü", "Çözme, sterilizasyon, saklama, dökme, sterilite kontrolü", "Çözme, sterilizasyon, dökme, sterilite kontrolü, saklama"]
+    c: 4
     a: "Önce kimyasallar tartılıp çözülür ve pH ayarlanır, sonra sterilizasyon ve dökme gelir."
   - s: "Aşağıdakilerden hangisi zenginleştirilmiş besiyerinin hazırlanışını doğru anlatır?"
-    o: ["Katı besiyerine antibiyotik eklenir", "Sıvı temel besiyerlerine kan, serum, glukoz, yumurta gibi maddeler eklenir", "Besiyerine indikatör boya eklenir", "Agar oranı %0,3-0,5'e düşürülür", "Besiyeri filtreden geçirilir"]
-    c: 1
+    o: ["Sıvı temel besiyerine kan, serum ya da glukoz eklenir", "Katı besiyerine yüksek miktarda tuz ve antibiyotik eklenir", "Besiyerine indikatör boya ve tek bir şeker eklenir", "Agar oranı %0,3-0,5'e düşürülüp yarı katı yapılır", "Besiyeri filtreden geçirilip buzdolabında saklanır"]
+    c: 0
     a: "Bu eklemeler güç üreyen etkenlerin bol üremesini sağlar."
   - s: "Bir öğrenci hareketsiz bir bakteriyi yarı katı besiyerine dik ekmiştir. İnkübasyon sonunda beklenen görüntü nedir?"
     o: ["Tüm besiyerinde bulanık üreme", "Yalnız ekim çizgisi boyunca üreme", "Yüzeyde pelikül", "Hiç üreme olmaması", "Besiyerinin renk değiştirmesi"]
@@ -64,20 +64,20 @@ test:
     c: 3
     a: "EMB agar seçici ve diferensiyel besiyeri olarak verilir; özgül besiyeri değildir."
   - s: "Katı besiyerinin kullanım amacı aşağıdakilerden hangisidir?"
-    o: ["Dilüsyonla canlı bakteri sayımı", "Koloni morfolojisi ve hemoliz tiplerinin görülmesi", "Hareket muayenesi", "Toksinlerin elde edilmesi", "Örneğin taşınması"]
-    c: 1
-    a: "Sıvı besiyeri çok sayıda bakteri üretme ve dilüsyonla sayım için kullanılır."
+    o: ["Çok sayıda bakteri üretilmesi", "Bakterinin hareketinin incelenmesi", "Koloni morfolojisinin görülmesi", "Toksin ve enzimlerin elde edilmesi", "Örneğin laboratuvara taşınması"]
+    c: 2
+    a: "Katı besiyerinde koloni morfolojisi, kanlı agarda da hemoliz tipi görülür; çok sayıda bakteri üretmek için sıvı besiyeri kullanılır."
   - s: "Besiyerine katılacak kanın fibrinsizleştirilmesinde en iyi yöntem hangisidir?"
-    o: ["Santrifüj etmek", "Cam boncuklarının bulunduğu steril balonları kullanmak", "EDTA eklemek", "Otoklavlamak", "Filtreden geçirmek"]
-    c: 1
+    o: ["Kana EDTA ya da heparin eklemek", "Kanı otoklavda yüksek ısıda tutmak", "Kanı 3000 devirde santrifüj etmek", "Cam boncuklu steril balon kullanmak", "Kanı steril filtreden geçirmek"]
+    c: 3
     a: "Aseptik koşullarda alınan kan bu yöntemle fibrinsizleştirilir."
 
 uzun:
-  - s: "Özel besiyerlerinin sekiz grubunu örnekleriyle birlikte yazın ve her grubun hangi amaçla kullanıldığını açıklayın."
+  - s: "Özel besiyerlerinin sekiz grubunu örnekleriyle birlikte yaz ve her grubun hangi amaçla kullanıldığını açıkla."
     c: |
       Özel besiyerleri çalışma amacına göre hazırlanır.
 
-      1. **Seçici (selektif) besiyerleri:** üretilmesi istenen mikroorganizmayı baskılamayan, istenmeyenleri inhibe eden antimikrobik maddeler, kimyasallar ve safra tuzları içerir. Gram negatifleri izole etmek için kristal viyole, safra tuzları, eozin-metilen blue; Gram pozitifleri izole etmek için yüksek tuz, kolistin ve nalidiksik asit, potasyum tellurit, thallium asetat, sodyum azid kullanılır.
+      1. **Seçici (selektif) besiyerleri:** üretilmesi istenen mikroorganizmayı baskılamayan, istenmeyenleri inhibe eden antimikrobik maddeler, kimyasallar ve safra tuzları içerir. Gram negatifleri izole etmek için kristal viyole, safra tuzları, eozin-metilen mavisi; Gram pozitifleri izole etmek için yüksek tuz, kolistin ve nalidiksik asit, potasyum tellurit, talyum asetat, sodyum azid kullanılır.
       2. **Diferensiyel (ayırtıcı) besiyerleri:** indikatör ve kimyasallar yardımıyla kolonileri özelliklerine ve renklerine göre tanımlamayı sağlar. Endo agar, EMB agar, MacConkey agar; hemoliz için kanlı agar.
       3. **Zenginleştirilmiş besiyerleri:** istenmeyenlerin üremesini engelleyip aranan etkenin bol üremesini sağlar; sıvı temel besiyerine kan, serum, glukoz, yumurta eklenir. Salmonella için Selenit F ve tetrathionatlı buyyon.
       4. **Özgül besiyerleri:** tek ya da sınırlı sayıda mikroorganizma için. Löwenstein-Jensen (*M. tuberculosis*), Löffler (*C. diphtheriae*).
@@ -86,7 +86,7 @@ uzun:
       7. **Transport besiyeri:** örneğin canlılığını ve aktivitesini koruyarak laboratuvara ulaştırmak için; Stuart, Amies, Cary-Blair medium.
       8. **Sentetik besiyerleri:** bileşimindeki maddelerin kimyasal yapısı bellidir; karbon kaynağı glukoz veya laktat, inorganik nitrojen kaynağı amonyum tuzlarıdır.
     olcut: ["Sekiz grubu eksiksiz sayması", "Her gruba uygun örnek vermesi", "Seçici ve diferensiyel besiyeri farkını açıklaması", "Transport ve sentetik besiyerinin amacını doğru yazması"]
-  - s: "Bir besiyerinin hazırlanmasından kullanıma hazır hâle gelmesine kadar geçen aşamaları ve her aşamada dikkat edilecek noktaları yazın."
+  - s: "Bir besiyerinin hazırlanmasından kullanıma hazır hâle gelmesine kadar geçen aşamaları ve her aşamada dikkat edilecek noktaları yaz."
     c: |
       1. **Hazırlama:** Besiyeri, kutusunun üzerinde yazan orana göre distile su ile hazırlanır. İçeriğe giren kimyasallar tartılır, suda eritilir ve pH ayarlanır. Besiyerinin temeli sudur ve distile su kullanılır.
       2. **Sterilizasyon:** Besiyerinin yapısına göre uygun bir sterilizasyon işlemi uygulanır: otoklavlama, filtrasyon vb. Yöntem seçimi besiyerinin içeriğine bağlıdır.
@@ -97,7 +97,7 @@ uzun:
 
       Dikkat edilecek noktalar: oran kutusundaki bilgiye göre ayarlanmalı, pH kontrol edilmeli, sterilizasyon yöntemi içeriğe uygun seçilmeli, sterilite kontrolünden geçmeyen besiyeri kullanılmamalı ve saklama sıcaklığına uyulmalıdır.
     olcut: ["Altı aşamayı sırayla vermesi", "Sterilite kontrolünün koşullarını (37 °C, 24 saat) yazması", "Saklama sıcaklığını (4-10 °C) belirtmesi", "pH ve sterilizasyon yöntemi seçimine değinmesi"]
-  - s: "Katı, yarı katı ve sıvı besiyerlerine ekim tekniklerini araç, uygulama ve amaç bakımından karşılaştırın."
+  - s: "Katı, yarı katı ve sıvı besiyerlerine ekim tekniklerini araç, uygulama ve amaç bakımından karşılaştır."
     c: |
       **Katı besiyerlerine ekim:** Tüpte ya da petri kutusunda yapılır. İki tekniği vardır. Çizgi ekim (tek koloni çizme ekim), karışık örnekten saf kültür elde etmek içindir; petri kutusunda besiyerinin bir kenarına sürülen klinik örnek öze ile azaltarak yayılır. Yayma ekim ise koloni sayısını belirlemek (KOB) ve duyarlılık testleri içindir.
 
@@ -107,13 +107,13 @@ uzun:
 
       Üçünün ortak noktası, ekimlerin lezyonun bulunduğu yerden ya da bundan hazırlanan süspansiyondan yapılmasıdır; teknik ise besiyerinin kıvamına göre değişir.
     olcut: ["Üç besiyeri tipini ayrı ayrı ele alması", "Çizgi ve yayma ekimin amaç farkını vermesi", "Yarı katıda hareket muayenesini açıklaması", "Sıvı besiyerine ekimin amacını belirtmesi"]
-  - s: "İnkübasyon koşullarını açıklayın ve yanlış seçilmiş bir inkübasyon süresinin sonucu nasıl etkileyebileceğini örnekle tartışın."
+  - s: "İnkübasyon koşullarını açıkla ve yanlış seçilmiş bir inkübasyon süresinin sonucu nasıl etkileyebileceğini örnekle tartış."
     c: |
       Ekim yapıldıktan sonra tüpler ya da petriler etüvde, bakterilerin uygun üreme şartlarına göre inkübe edilir. Üç koşul ayarlanır:
 
       - **Ortam koşulları:** aerobik, anaerobik ya da mikroaerofilik.
-      - **Sıcaklık:** 35-37 °C'de mezofilikler, 20-35 °C'de psikrofilikler, 45-60 °C'de termofilikler inkübe edilir.
+      - **Sıcaklık:** 35-37 °C'de mezofilikler, 45-60 °C'de termofilikler inkübe edilir. (Slaytta psikrofilikler için 20-35 °C yazıyor; daha düşük olması beklenir, hocana sor.)
       - **Süre:** *E. coli* ve *Pseudomonas* için 18-24 saat; streptokok ve brusellalar için 2 gün; mikobakteriler için 20-30 gün.
 
       Sürenin yanlış seçilmesi doğrudan yanlış sonuca götürür. Örneğin tüberküloz şüphesiyle ekim yapılan bir plak 24 saat sonra değerlendirilip "üreme yok" diye rapor edilirse, 20-30 gün isteyen mikobakteriler henüz görünür koloni oluşturmadığı için tanı atlanır. Aynı şekilde brusella için bir gün beklemek erkendir. Bu nedenle plak, aranan etkenin beklenen üreme süresi dolmadan değerlendirilmez; ortam ve sıcaklık da etkenin isteğine göre seçilir.
-    olcut: ["Üç inkübasyon koşulunu sayması", "Sıcaklık gruplarını vermesi", "En az iki etken için süre belirtmesi", "Yanlış sürenin sonucu nasıl etkilediğini örnekle açıklaması"]
+    olcut: ["Üç inkübasyon koşulunu sayması", "Mezofilik ve termofilik sıcaklıklarını vermesi", "En az iki etken için süre belirtmesi", "Yanlış sürenin sonucu nasıl etkilediğini örnekle açıklaması"]

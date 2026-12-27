@@ -7,40 +7,40 @@ dy:
   - { s: "McFarland standart tüpleri ile tayin indirekt metodlar arasındadır.", c: true, a: "Total hacim tayini, türbidometri, kimyasal, biyokimyasal ve kuru ağırlık tayini de indirekt metodlardandır." }
   - { s: "Koloni sayımında petrilere genelde 1 mL inokulum ekilir.", c: false, a: "Petrilere genelde 0,1 cc ekilir." }
   - { s: "Bulanıklığı artan bir kültürde hücre sayısı artmıştır.", c: true, a: "Artan bulanıklık bakteri üremesine bağlı hücre sayısı artışıdır." }
-  - { s: "Frost'un lam metodu kültür metodları arasında sayılır.", c: true, a: "Dilüsyonla sayma, roller tüp, selüloz filtreleriyle sayım ve koloni sayımı da bu grubtadır." }
+  - { s: "Frost'un lam metodu kültür metodları arasında sayılır.", c: true, a: "Dilüsyonla sayma, roller tüp, selüloz filtreleriyle sayım ve koloni sayımı da bu gruptadır." }
   - { s: "Petriye ekilen inokulum drigalski spatülü ya da L şeklinde bagetle yüzeye yayılır.", c: true, a: "Homojen bir dağılım için bu araçlar kullanılır." }
 
 bosluk:
-  - { s: "kob (cfu) açılımı ___ birimidir.", c: ["koloni oluşturan"], a: "İngilizcesi colony forming unit." }
+  - { s: "kob (cfu), ___ birim anlamına gelir.", c: ["koloni oluşturan"], a: "İngilizcesi colony forming unit." }
   - { s: "Koloni sayımında kültürün ___ katlı dilüsyonları tüplerde hazırlanır.", c: ["10|on"], a: "Ekimlerde mümkünse en son 3 sulandırma kullanılır." }
   - { s: "Değerlendirmede koloni sayısı ___'den fazla ve ___'dan az olmamalıdır.", c: ["350", "10|on"], a: "Duruma göre alt sınır 5 olarak da verilir." }
-  - { s: "Canlı bakteri sayısı N = 1/V · X · D formülüyle hesaplanır; burada V ___ miktarıdır.", c: ["inokulum|ekilen inokulum"], a: "Petri kutularına ekilen inokulum miktarıdır, genelde 0,1 mL." }
-  - { s: "Formüldeki D, dilüsyonun ___ ifade eder.", c: ["ters logaritması|ters logaritmasını"], a: "10⁻² dilüsyon için D = 10²'dir." }
+  - { s: "Canlı bakteri sayısı N = 1/V · X · D formülüyle hesaplanır; burada V ___ miktarıdır.", c: ["inokulum|ekilen inokulum|inokülum|inoculum"], a: "Petri kutularına ekilen inokulum miktarıdır, genelde 0,1 mL." }
+  - { s: "Formüldeki D, dilüsyonun ___ ifade eder.", c: ["ters logaritmasını|ters logaritması|tersini|tersi"], a: "10⁻² dilüsyon için D = 10²'dir." }
   - { s: "Türbidometrik ölçümde ortam berrak ise ___ ışık, bulanık ise ___ ışık geçer.", c: ["fazla|çok", "az"], a: "Bulanıklık arttıkça geçen ışık azalır." }
   - { s: "Mikrobiyal popülasyonda hücre sayısındaki ve ___ artışındaki değişiklikler saptanabilir.", c: ["kütle"], a: "Üremenin ölçülmesi bu iki yoldan biriyle yapılır." }
   - { s: "Her dilüsyondan hazırlanan 3 petri kutusundaki koloni sayılarının ___ alınmalıdır.", c: ["aritmetik ortalaması|ortalaması"], a: "Formüldeki X değeri bu ortalamadır." }
 
 test:
   - s: "Aşağıdakilerden hangisi direkt sayım metodlarından biridir?"
-    o: ["Kuru ağırlık tayini", "Türbidometrik metod", "Froti sayımı (Breed metodu)", "Roller tüp metodu", "Koloni sayımı"]
+    o: ["Kuru ağırlık tayini", "Türbidometrik metod", "Froti sayımı", "Roller tüp metodu", "Koloni sayımı"]
     c: 2
     a: "Bakteri sayımı, froti sayımı, karşılaştırma usulü ve elektronik sayım direkt metodlardır."
   - s: "Canlı bakteri sayısını veren yöntem hangisidir?"
     o: ["Türbidometri", "Kuru ağırlık tayini", "Elektronik sayım", "Koloni sayımı", "Total hacim tayini"]
     c: 3
     a: "Koloni sayımı canlı hücre sayımıdır; üreyebilen hücreler koloni oluşturur."
-  - s: "10⁻² dilüsyondan 0,1 mL ekilen üç petride 320, 340 ve 300 koloni sayılmıştır. Orijinal süspansiyondaki bakteri sayısı nedir?"
-    o: ["32 × 10² kob/mL", "32 × 10³ kob/mL", "32 × 10⁴ kob/mL", "32 × 10⁵ kob/mL", "320 kob/mL"]
-    c: 2
-    a: "Ortalama 320; N = 1/0,1 × 320 × 10² = 32 × 10⁴ kob/mL."
+  - s: "10⁻³ dilüsyondan 0,1 mL ekilen üç petride 120, 130 ve 140 koloni sayılmıştır. Orijinal süspansiyondaki bakteri sayısı nedir?"
+    o: ["1,3 × 10³ kob/mL", "1,3 × 10⁴ kob/mL", "1,3 × 10⁵ kob/mL", "1,3 × 10⁶ kob/mL", "1,3 × 10⁷ kob/mL"]
+    c: 3
+    a: "Ortalama 130; N = 1/0,1 × 130 × 10³ = 1,3 × 10⁶ kob/mL."
   - s: "10⁻³ dilüsyondan 0,1 mL ekilen petrilerde ortalama 50 koloni sayılmıştır. N kaçtır?"
-    o: ["5 × 10³ kob/mL", "5 × 10⁴ kob/mL", "5 × 10⁵ kob/mL", "5 × 10⁶ kob/mL", "50 × 10³ kob/mL"]
+    o: ["5 × 10³ kob/mL", "5 × 10⁴ kob/mL", "5 × 10⁵ kob/mL", "5 × 10⁶ kob/mL", "5 × 10² kob/mL"]
     c: 2
     a: "N = 1/0,1 × 50 × 10³ = 10 × 50 × 1000 = 5 × 10⁵ kob/mL."
   - s: "Bir dilüsyonun petrilerinde ortalama 480 koloni sayılmıştır. Ne yapılmalıdır?"
-    o: ["Sonuç doğrudan hesaplanır", "Bu plaklar değerlendirmeye alınmaz, daha ileri bir dilüsyona bakılır", "Koloniler ikiye bölünerek sayılır", "İnkübasyon uzatılır", "Ekim hacmi 1 mL'ye çıkarılır"]
-    c: 1
-    a: "Koloni sayısı 350'den fazla olmamalıdır; bu plak sayılabilir aralığın dışındadır."
+    o: ["Sonuç bu ortalamayla doğrudan hesaplanır", "Koloni sayısı ikiye bölünüp formüle konur", "Petriler 24 saat daha inkübe edilip yeniden sayılır", "Daha ileri bir dilüsyonun plakları kullanılır", "Daha düşük bir dilüsyonun plakları kullanılır"]
+    c: 3
+    a: "Koloni sayısı 350'den fazla olmamalıdır; daha çok sulandırılmış dilüsyonun plaklarına bakılır."
   - s: "Türbidometrik yöntemle ilgili aşağıdakilerden hangisi yanlıştır?"
     o: ["Kültürün bulanıklığına dayanır", "630 nm'de okuma yapılır", "Kantitatif bilgi verir", "Yalnız canlı hücreleri ölçer", "Artan bulanıklık hücre sayısı artışını gösterir"]
     c: 3
@@ -58,7 +58,7 @@ test:
     c: 1
     a: "X, petrilerdeki koloni sayılarının aritmetik ortalamasıdır."
   - s: "Bir öğrenci kültürün bulanıklığını ölçerek üremeyi izlemek istiyor ama canlı hücre sayısını da bilmesi gerekiyor. Ne yapmalıdır?"
-    o: ["Yalnız türbidometri yeterlidir", "Yalnız kuru ağırlık tayini yapmalıdır", "Türbidometriye ek olarak koloni sayımı yapmalıdır", "Froti sayımı yapmalıdır", "Elektronik sayım yapmalıdır"]
+    o: ["Türbidometriyle yetinmelidir", "Kuru ağırlık tayini eklemelidir", "Koloni sayımı eklemelidir", "Froti sayımı eklemelidir", "Elektronik sayım eklemelidir"]
     c: 2
     a: "Türbidometri canlı ve cansızı ayırmaz; canlı sayı için kültür yöntemi olan koloni sayımı gerekir."
   - s: "Aşağıdaki yöntem-grup eşleştirmelerinden hangisi doğrudur?"
@@ -71,7 +71,7 @@ test:
     a: "Ortalama (18+20+22)/3 = 20; N = 1/0,1 × 20 × 10⁴ = 2 × 10⁶ kob/mL."
 
 uzun:
-  - s: "Bakteri sayım yöntemlerini üç ana grupta, alt yöntemleriyle birlikte yazın ve grupların birbirinden farkını açıklayın."
+  - s: "Bakteri sayım yöntemlerini üç ana grupta, alt yöntemleriyle birlikte yaz ve grupların birbirinden farkını açıkla."
     c: |
       **A. Direkt metodlar:** bakteri sayımı, froti sayımı (Breed metodu), karşılaştırma usulü, elektronik sayım. Bu ölçümlerde canlı ve ölü bakteriler ayırt edilmez; elde edilen değer toplam hücre sayısıdır.
 
@@ -81,7 +81,7 @@ uzun:
 
       Temel fark şudur: direkt ve indirekt yöntemler canlı-ölü ayrımı yapmazken, kültür yöntemiyle yapılan koloni sayımı canlı hücre sayımıdır ve sonucu kob/mL olarak verir.
     olcut: ["Üç grubu doğru adlandırması", "Her grubun alt yöntemlerini eksiksiz sayması", "Direkt ölçümde canlı-ölü ayrımı olmadığını belirtmesi", "Kültür yönteminin canlı sayım verdiğini açıklaması"]
-  - s: "Koloni sayımının uygulama kurallarını yazın ve bir örnek üzerinden kob/mL hesabını gösterin."
+  - s: "Koloni sayımının uygulama kurallarını yaz ve bir örnek üzerinden kob/mL hesabını göster."
     c: |
       **Kurallar:**
 
@@ -94,17 +94,17 @@ uzun:
 
       **Hesap:** N = 1/V · X · D. Burada N orijinal süspansiyondaki mikrop sayısı, V petri kutularına ekilen inokulum miktarı (0,1 mL), X ortalama mikrop sayısı, D dilüsyonun ters logaritmasıdır.
 
-      **Örnek:** 10⁻² dilüsyonda üç petride 320, 340 ve 300 koloni sayılmıştır. Ortalama 320'dir. 0,1 mL'de 320 koloni bulunduğuna göre orijinal süspansiyonun 1 mL'sinde: 1/0,1 · 320 · 10² = 32 · 10⁴ kob/mL bakteri vardır.
+      **Örnek:** 10⁻³ dilüsyonda üç petride 110, 120 ve 130 koloni sayılmıştır. Ortalama 120'dir. 0,1 mL'de 120 koloni bulunduğuna göre orijinal süspansiyonun 1 mL'sinde: 1/0,1 · 120 · 10³ = 1,2 · 10⁶ kob/mL bakteri vardır.
     olcut: ["Altı kuralı eksiksiz vermesi", "Formülü ve simgelerin anlamını yazması", "Örnek hesabı doğru yapması", "Sonucu kob/mL biriminde vermesi"]
-  - s: "Türbidometrik yöntemi açıklayın; hangi bilgiyi verdiğini ve hangi bilgiyi veremediğini tartışın."
+  - s: "Türbidometrik yöntemi açıkla; hangi bilgiyi verdiğini ve hangi bilgiyi veremediğini tartış."
     c: |
-      Türbidometri, kültürün bulanıklığına dayalı bir ölçümdür ve indirekt metodlar arasında yer alır. Bir kültürde artan bulanıklık, bakteri üremesine bağlı hücre sayısı artışını gösterir. Ölçüm spektrofotometre cihazında yapılır; UV spektrofotometrede A630, yani 630 nm dalga boyunda okuma alınır. Slaytta A (absorbans değeri), bakteri kültürünün içinden geçebilen, yani kültür tarafından absorblanmayan ultraviyole ışığın yoğunluğu olarak tanımlanır. Pratikte ilişki şöyledir: ortam berrak ise fazla ışık, bulanık ise az ışık geçer.
+      Türbidometri, kültürün bulanıklığına dayalı bir ölçümdür ve indirekt metodlar arasında yer alır. Bir kültürde artan bulanıklık, bakteri üremesine bağlı hücre sayısı artışını gösterir. Ölçüm spektrofotometre cihazında yapılır; UV spektrofotometrede A630, yani 630 nm dalga boyunda okuma alınır. İlişki şöyledir: ortam berrak ise fazla ışık, bulanık ise az ışık geçer.
 
       **Verdiği bilgi:** kültürdeki bakteri miktarı hakkında kantitatif bilgi verir ve ölçüm hızlıdır.
 
       **Veremediği bilgi:** hem canlı hem cansız mikroorganizmaların konsantrasyonunu birlikte ölçtüğü için canlı hücre sayısını vermez. Canlı sayı gerekiyorsa kültür yöntemine, yani koloni sayımına başvurulur ve sonuç kob/mL olarak bildirilir.
     olcut: ["Yöntemin ilkesini ve indirekt gruptaki yerini belirtmesi", "A630 okumasını yazması", "Berrak ve bulanık ortamda geçen ışık ilişkisini açıklaması", "Canlı-ölü ayrımı yapamadığını ve alternatifini söylemesi"]
-  - s: "Bir süt örneğinde canlı bakteri sayısını belirlemeniz isteniyor. İzleyeceğiniz yolu baştan sona, hangi kararları neye göre verdiğinizi de yazarak anlatın."
+  - s: "Bir süt örneğinde canlı bakteri sayısını belirlemen isteniyor. İzleyeceğin yolu baştan sona, hangi kararları neye göre verdiğini de yazarak anlat."
     c: |
       Canlı bakteri sayısı istendiği için kültür yöntemi, yani koloni sayımı seçilir; direkt ya da indirekt yöntemler canlı ile ölüyü ayırmaz.
 

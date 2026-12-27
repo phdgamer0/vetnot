@@ -84,22 +84,22 @@ Milimetre olarak yapılan zon ölçümleri, uluslararası standart kılavuzlarda
 baslik: İnhibisyon zonunun ölçülmesi
 aciklama: Agar yüzeyinde iki antibiyotik diski; birinin çevresinde geniş bir üreme olmayan zon, diğerinin çevresinde zon yok.
 kod: |
-  <svg viewBox="0 0 520 230">
-    <circle cx="140" cy="115" r="100" fill="var(--surface-2)" stroke="var(--line)" stroke-width="2"/>
+  <svg viewBox="0 0 520 244">
+    <circle cx="140" cy="115" r="100" fill="var(--c3-soft)" stroke="var(--line)" stroke-width="2"/>
     <circle cx="140" cy="115" r="56" fill="var(--surface)" stroke="var(--line)" stroke-dasharray="6 5"/>
-    <circle cx="140" cy="115" r="16" fill="var(--c1-soft)" stroke="var(--line)"/>
+    <path d="M84 115 h112" stroke="var(--accent)" stroke-width="3"/>
+    <circle cx="140" cy="115" r="16" fill="var(--surface-2)" stroke="var(--line)"/>
     <text x="140" y="121" text-anchor="middle" font-size="15" fill="var(--ink)">disk</text>
-    <path d="M140 115 h56" stroke="var(--accent)" stroke-width="3"/>
-    <text x="150" y="100" font-size="15" fill="var(--ink-2)">zon yarıçapı</text>
-    <text x="40" y="226" font-size="15" fill="var(--ink)">Zon var: üreme engellenmiş</text>
-    <circle cx="400" cy="115" r="76" fill="var(--c4-soft)" stroke="var(--line)" stroke-width="2"/>
-    <circle cx="400" cy="115" r="16" fill="var(--c1-soft)" stroke="var(--line)"/>
+    <text x="140" y="92" text-anchor="middle" font-size="15" fill="var(--ink-2)">zon çapı</text>
+    <text x="140" y="236" text-anchor="middle" font-size="15" fill="var(--ink)">Zon var: üreme engellenmiş</text>
+    <circle cx="400" cy="115" r="100" fill="var(--c3-soft)" stroke="var(--line)" stroke-width="2"/>
+    <circle cx="400" cy="115" r="16" fill="var(--surface-2)" stroke="var(--line)"/>
     <text x="400" y="121" text-anchor="middle" font-size="15" fill="var(--ink)">disk</text>
-    <text x="316" y="226" font-size="15" fill="var(--ink)">Zon yok: üreme sürmüş</text>
+    <text x="400" y="236" text-anchor="middle" font-size="15" fill="var(--ink)">Zon yok: üreme sürmüş</text>
   </svg>
 ```
 
-Slaytlarda örnek olarak verilen EUCAST kılavuz sayfası (Clinical Breakpoint Tables v13.1), standart disk difüzyon yöntemi için koşulları tek tek tanımlar: besiyeri Mueller-Hinton agar, inokulum 0,5 McFarland, inkübasyon havalı ortamda 35 ± 1 °C'de 18 ± 2 saat. Okuma kuralı da yazılıdır: zon kenarı, plağın arkasından, koyu bir zemine karşı yansıyan ışıkta bakılarak üremenin görülmediği nokta olarak okunur. Kılavuz ayrıca kalite kontrol suşunu belirtir (*Staphylococcus aureus* ATCC 29213) ve her antibiyotik için MİK sınır değerleri ile zon çapı sınır değerlerini milimetre cinsinden tablolar hâlinde verir.
+EUCAST kılavuzunun bir sayfası (Clinical Breakpoint Tables v13.1), standart disk difüzyon yöntemi için koşulları tek tek tanımlar: besiyeri Mueller-Hinton agar, inokulum 0,5 McFarland, inkübasyon havalı ortamda 35 ± 1 °C'de 18 ± 2 saat. Okuma kuralı da yazılıdır: zon kenarı, plağın arkasından, koyu bir zemine karşı yansıyan ışıkta bakılarak üremenin görülmediği nokta olarak okunur. Kılavuz ayrıca kalite kontrol suşunu belirtir (*Staphylococcus aureus* ATCC 29213) ve her antibiyotik için MİK sınır değerleri ile zon çapı sınır değerlerini milimetre cinsinden tablolar hâlinde verir.
 
 :::dikkat Zon çapı doğrudan "iyi antibiyotik" demek değildir
 Ölçülen milimetre değeri tek başına bir anlam taşımaz; CLSI ya da EUCAST kılavuzundaki sınırlarla karşılaştırıldığında dirençli, duyarlı veya orta derecede duyarlı kategorisine dönüşür.
@@ -183,7 +183,7 @@ ciftler:
   - [MİK, Üremeyi önleyen en düşük ilaç konsantrasyonu]
   - [Kirby-Bauer testi, Kâğıt disklerle yapılan kalitatif difüzyon testi]
   - [E-test, Gradient şeritle MİK saptayan difüzyon testi]
-  - [0,5 McFarland, Testlerde kullanılan standart bulanıklık]
+  - ["0,5 McFarland", Testlerde kullanılan standart bulanıklık]
   - [Mueller-Hinton agar, Difüzyon testlerinde kullanılan katı besiyeri]
   - [CLSI ve EUCAST, Zon sınırlarının alındığı uluslararası kılavuzlar]
 ```

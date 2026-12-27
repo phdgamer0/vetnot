@@ -34,8 +34,8 @@ export default function LabMikOkuma() {
                 />
                 <path
                   d={`M${x + 2} 62 h36 v48 a18 18 0 0 1 -36 0 z`}
-                  fill={bulanik ? 'var(--c4)' : 'var(--c3-soft)'}
-                  opacity={bulanik ? 0.9 : 0.45}
+                  fill={bulanik ? 'var(--c3)' : 'var(--c3-soft)'}
+                  opacity={bulanik ? 0.6 : 0.45}
                   style={{ transition: azAnimasyon ? undefined : 'fill .25s ease, opacity .25s ease' }}
                 />
                 <text x={x + 20} y="26" textAnchor="middle" fontSize="15" fill="var(--ink)">

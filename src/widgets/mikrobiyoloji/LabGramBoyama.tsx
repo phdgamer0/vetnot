@@ -51,8 +51,8 @@ const BASAMAKLAR: Basamak[] = [
 ]
 
 const DOLGU: Record<Renk, string> = {
-  mor: 'var(--c5)',
-  pembe: 'var(--c2)',
+  mor: 'var(--c1)',
+  pembe: 'var(--c4)',
   renksiz: 'var(--surface)',
 }
 

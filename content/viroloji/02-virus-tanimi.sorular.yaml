@@ -1,6 +1,6 @@
 dy:
   - { s: "Virüsler hem DNA hem RNA taşıyabilir.", c: false, a: "Virüsler nükleik asitlerden yalnız birini taşır. İkisini birlikte taşıyan bakteri, mikoplazma, riketsiya ve klamidyadır." }
-  - { s: "Poxvirus ışık mikroskobunda gözlenebilen tek virüs olarak verilir.", c: true, a: "Virüsler elektron mikroskobuyla gözlenir, Poxvirus hariç." }
+  - { s: "Poxvirus dışındaki virüsler elektron mikroskobuyla gözlenir.", c: true, a: "Virüslerin elektron mikroskobuyla gözlenmesinde istisna olarak Poxvirus verilir." }
   - { s: "Virüslerin filtre edilmesinde 220 nm gözenekli filtreler kullanılır.", c: true, a: "Seitz, Chamberland, porselen ya da membran filtreler." }
   - { s: "Bakteriler interferonlardan etkilenir.", c: false, a: "Bakteriler interferonlardan etkilenmez; virüsler ve klamidya etkilenir." }
   - { s: "Virüsler cansız ortamda üreyebildiği için besiyerinde kolayca çoğaltılır.", c: false, a: "Virüsler yalnız canlı ortamlarda üretilir: deney hayvanı ve hücre kültürü." }
@@ -12,7 +12,7 @@ dy:
 bosluk:
   - { s: "Latince terminolojide virus sözcüğü ___ anlamına gelir.", c: ["zehir"], a: "Virus = zehir." }
   - { s: "En küçük virüs olarak ___ verilir ve büyüklüğü 13-27 nm'dir.", c: ["Parvovirus|parvovirüs|parvovirus"], a: "En büyük virüs ise Mimivirus'tur." }
-  - { s: "1 nm = 10 üzeri ___ metredir.", c: ["-9|eksi 9|−9"], a: "1 nm aynı zamanda 10⁻³ µm'dir." }
+  - { s: "1 nm = 10 üzeri eksi ___ metredir.", c: ["9|dokuz"], a: "1 nm aynı zamanda 10⁻³ µm'dir." }
   - { s: "Virüslerin genel büyüklük aralığı ___ ile ___ nanometre arasındadır.", c: ["20|yirmi", "500|beş yüz"], a: "Bu aralığın dışında kalan örnekler Parvovirus ve Mimivirus'tur." }
   - { s: "Mermi biçiminin İngilizcesi ___ şeklindedir.", c: ["bullet"], a: "Diğer şekiller: küresel, çubuk, briket, tatarcık, ipliksi." }
   - { s: "Viral enfeksiyonların tedavisinde antibiyotik yerine nükleosid analogları ve ___ tercih edilir.", c: ["interferon|interferonlar"], a: "İnterferonlar antiviral, antitümöral ve immünomodülatör etkilidir." }
@@ -26,15 +26,15 @@ test:
   - { s: "Bir etken 220 nm gözenekli filtreden geçiyor, antibiyotiklerden etkilenmiyor ve yalnız canlı ortamda üretilebiliyorsa bu etken nedir?", o: ["Bakteri", "Virüs", "Mikoplazma", "Maya", "Protozoon"], c: 1, a: "Üç özellik birlikte yalnız virüste bulunur." }
   - { s: "Gen vektörü olarak kullanıldığı belirtilen virüsler hangileridir?", o: ["HSV ve vaccinia virus", "Baculovirus ve Adenovirus", "Baculovirus ve myxomavirus", "Bakteriyofaj ve Parvovirus", "Mimivirus ve Poxvirus"], c: 1, a: "HSV ve vaccinia anti-kanser ajanı, baculovirus ve myxomavirus pestisit kontrolünde kullanılır." }
   - { s: "Beşli karşılaştırma tablosuna göre cansız ortamda üreyebilen mikroorganizmalar hangileridir?", o: ["Bakteri ve mikoplazma", "Riketsiya ve klamidya", "Yalnız bakteri", "Klamidya ve virüs", "Mikoplazma ve riketsiya"], c: 0, a: "Riketsiya, klamidya ve virüs cansız ortamda üreyemez." }
-  - { s: "Virüs ile bakteriyi ayıran özellikler arasında aşağıdakilerden hangisi yanlıştır?", o: ["Virüste organel yoktur", "Bakteri ikiye bölünerek çoğalır", "Virüs yalnız canlı ortamda üretilir", "Virüs ışık mikroskobunda kolayca sayılır", "Virüs antibiyotiklerden etkilenmez"], c: 3, a: "Virüsler elektron mikroskobuyla gözlenir; Poxvirus tek istisnadır." }
+  - { s: "Virüs ile bakteriyi ayıran özellikler arasında aşağıdakilerden hangisi yanlıştır?", o: ["Virüste organel yoktur", "Bakteri ikiye bölünerek çoğalır", "Virüs yalnız canlı ortamda üretilir", "Virüs ışık mikroskobunda kolayca sayılır", "Virüs antibiyotiklerden etkilenmez"], c: 3, a: "Virüsler elektron mikroskobuyla gözlenir (Poxvirus hariç)." }
   - { s: "İnterferonların üç temel etkisi hangileridir?", o: ["Antiviral, antibakteriyel, antifungal", "Antiviral, antitümöral, immünomodülatör", "Antitümöral, antiparaziter, sitotoksik", "Antiviral, sitostatik, antibiyotik", "İmmünosüpresif, antiviral, antitümöral"], c: 1, a: "İnterferon bir sitokindir ve bu üç etkiyi gösterir." }
   - { s: "Aşağıdakilerden hangisi virüslerin enfekte ettiği canlılar arasında sayılmaz?", o: ["Mantarlar", "Bakteriler", "İnsektler", "Bitkiler", "Virüsler"], c: 4, a: "Omurgalı ve omurgasız tüm canlılar ile mikroorganizmaların çoğu enfekte olur." }
   - { s: "Bir virionun büyüklüğü 750 nm ölçülmüştür. Bu, hangi virüsün büyüklüğüdür?", o: ["Poxvirus", "Parvovirus", "Mimivirus", "Adenovirus", "Filovirus"], c: 2, a: "Mimivirus en büyük virüs olarak verilir." }
-  - { s: "Virüslerin yapısında bulunmadığı için konak hücreden sağlanması gereken şey aşağıdakilerden hangisidir?", o: ["Nükleik asit", "Kapsid proteini", "Protein ve enerji üretim mekanizması", "Glikoprotein", "Genom"], c: 2, a: "Tanımın bu bölümü virüsü zorunlu hücre içi parazit yapar." }
+  - { s: "Virüslerin yapısında bulunmadığı için konak hücreden sağlanması gereken şey aşağıdakilerden hangisidir?", o: ["Kalıtımı kontrol eden nükleik asit", "Genomu çevreleyen protein kılıf", "Protein ve enerji üretim mekanizması", "Kapsidi oluşturan alt yapı üniteleri", "Özyapının ortasında yer alan genom"], c: 2, a: "Tanımın bu bölümü virüsü zorunlu hücre içi parazit yapar." }
   - { s: "Aşağıdaki ifadelerden hangisi beşli tabloya göre virüs için artıdır?", o: ["Ribozom", "Metabolizma", "Bölünerek çoğalma", "Enfeksiyöz nükleik asit", "DNA ve RNA'yı birlikte taşıma"], c: 3, a: "Virüs yalnız üç satırda artı alır: 300 nm altı, enfeksiyöz nükleik asit, interferon duyarlılığı." }
   - { s: "Virüslerin bakterilerin geçemediği filtre sistemlerinden geçmesinde kullanılan gözenek çapı kaçtır?", o: ["20 nm", "50 nm", "220 nm", "300 nm", "750 nm"], c: 2, a: "Seitz, Chamberland, porselen ya da membran filtreler 220 nm gözeneklidir." }
 uzun:
-  - s: "Virüsün tanımını yazıp tanımdaki her bir ögenin neden ayırt edici olduğunu açıklayın."
+  - s: "Virüsün tanımını yazıp tanımdaki her bir ögenin neden ayırt edici olduğunu açıkla."
     c: |
       Virüsler, kendine özgü çoğalma stratejisine sahip, tek tip nükleik asit taşıyan, protein ve enerji üretim mekanizmaları olmayan, bu gereksinimlerini hücreden sağlayan hücre içi parazitlerdir.
 
@@ -44,7 +44,7 @@ uzun:
       - **Enerji üretimi yok:** Metabolizması yoktur.
       - **Hücre içi parazitlik:** Bu eksikler nedeniyle yalnız canlı hücrede çoğalabilir; laboratuvarda deney hayvanı ve hücre kültürü gerekir.
     olcut: ["Tanımın dört ögesini eksiksiz verme", "Her ögeyi gerekçelendirme", "Zorunlu hücre içi parazitlik ile üretim koşulunu bağlama"]
-  - s: "Virüs ile bakteri arasındaki farkları yedi başlık altında karşılaştırın."
+  - s: "Virüs ile bakteri arasındaki farkları yedi başlık altında karşılaştır."
     c: |
       1. **Üreme ortamı:** Virüs yalnız canlı ortamda (deney hayvanı, hücre kültürü); bakteri canlı ve cansız ortamda ürer.
       2. **Hücre yapısı ve çoğalma:** Bakteride hücre duvarı, kapsül, flagella ve organel vardır, ikiye bölünür. Virüste bunların hiçbiri yoktur, çoğalma nükleik asit replikasyonudur.
@@ -54,7 +54,7 @@ uzun:
       6. **Antibiyotik:** Virüs etkilenmez, tedavide nükleosid analogları ve interferon kullanılır; bakteri etkilenir.
       7. **İnterferon:** Virüsün çoğalması in vitro ve in vivo durdurulabilir, bakteri etkilenmez.
     olcut: ["Yedi başlığı da verme", "Her başlıkta iki tarafı da belirtme", "Poxvirus ve 220 nm gibi ayrıntıları doğru kullanma"]
-  - s: "Virüslerin yararlı kullanım alanlarını örnekleriyle yazın."
+  - s: "Virüslerin yararlı kullanım alanlarını örnekleriyle yaz."
     c: |
       - **Bakteriyofajlar:** Bakterileri enfekte eden virüslerdir.
       - **Virüs enzimleri:** Moleküler çalışmalarda kullanılır.
@@ -62,7 +62,7 @@ uzun:
       - **Baculovirus ve Adenovirus:** Genetik hastalıklarda gen vektörü olarak.
       - **HSV ve vaccinia virus:** Anti-kanser ajanı olarak.
     olcut: ["Beş kullanım alanını sayma", "Her alana doğru virüsü eşleştirme"]
-  - s: "Bakteri, mikoplazma, riketsiya, klamidya ve virüsü karşılaştıran tabloda virüsün hangi özelliklerde artı aldığını, bunların hangilerini başka bir etkenle paylaştığını açıklayın."
+  - s: "Bakteri, mikoplazma, riketsiya, klamidya ve virüsü karşılaştıran tabloda virüsün hangi özelliklerde artı aldığını, bunların hangilerini başka bir etkenle paylaştığını açıkla."
     c: |
       Virüs yalnız üç satırda artı alır:
 
@@ -72,11 +72,11 @@ uzun:
 
       Virüs; DNA ve RNA'yı birlikte taşıma, cansız ortamda üreme, bölünerek çoğalma, ribozom, metabolizma ve antibiyotik duyarlılığı satırlarının tamamında eksidir.
     olcut: ["Üç artıyı doğru sayma", "Enfeksiyöz nükleik asidin yalnız virüse ait olduğunu belirtme", "İnterferon duyarlılığını klamidyayla paylaştığını yazma", "Eksi satırları doğru verme"]
-  - s: "Virüs büyüklükleri ve görüntüleme arasındaki ilişkiyi, verilen sayılarla birlikte açıklayın."
+  - s: "Virüs büyüklükleri ve görüntüleme arasındaki ilişkiyi, verilen sayılarla birlikte açıkla."
     c: |
       Virüs büyüklükleri nanometre ile verilir: 1 nm = 10⁻³ µm = 10⁻⁹ m. Genel aralık 20-500 nm'dir. En küçük virüs *Parvovirus* (13-27 nm), en büyük virüs *Mimivirus*'tur (750 nm).
 
-      Işık mikroskobu 300 nm ile birkaç milimetre arasındaki büyüklükleri incelemeye uygundur. Virüslerin çoğu bu sınırın altında kaldığı için elektron mikroskobu gerekir. Tek istisna 200 x 300 nm boyutundaki *Poxvirus*'tur.
+      Işık mikroskobu 300 nm ile birkaç milimetre arasındaki büyüklükleri incelemeye uygundur. Virüslerin çoğu bu sınırın altında kaldığı için elektron mikroskobu gerekir. Slaytta istisna olarak 200 x 300 nm boyutundaki *Poxvirus* verilir.
 
       Aynı ölçek farkı filtrasyonun da temelidir: 220 nm gözenekli filtreler bakterileri tutar, virüsleri geçirir.
     olcut: ["Birim dönüşümlerini doğru verme", "En küçük ve en büyük virüsü sayılarıyla yazma", "Işık mikroskobu sınırını ve Poxvirus istisnasını belirtme", "Filtrasyonla ölçek ilişkisini kurma"]

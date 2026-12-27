@@ -15,7 +15,7 @@ Mikroorganizmaların çoğu çıplak gözle görülemeyecek kadar küçüktür. 
 
 ## Mikroskop nedir, kaç tipi vardır?
 
-**Mikroskop**, çıplak gözle görülemeyecek kadar küçük mikroorganizmaların objektif ve oküler adı verilen mercekler sistemiyle büyütülerek ayrıntılı görüntüsünün incelenmesini sağlayan alettir. Slaytlarda belirtildiğine göre ilk mikroskop 1660'ta Hollandalı Leeuwenhoek tarafından yapılmıştır. Mikrobiyolojik tanı laboratuvarlarında en çok **ışık mikroskopları** kullanılır.
+**Mikroskop**, çıplak gözle görülemeyecek kadar küçük mikroorganizmaların objektif ve oküler adı verilen mercekler sistemiyle büyütülerek ayrıntılı görüntüsünün incelenmesini sağlayan alettir. Slaytta ilk mikroskobu 1660'ta Hollandalı Leeuwenhoek'in yaptığı yazıyor (mikroskobun daha önce icat edilmiş olması beklenir; hocana sor). Mikrobiyolojik tanı laboratuvarlarında en çok **ışık mikroskopları** kullanılır.
 
 Başlıca mikroskop tipleri şunlardır: ışık mikroskobu, karanlık saha mikroskobu, faz kontrast mikroskobu, floresans mikroskobu ve elektron mikroskobu.
 
@@ -63,16 +63,16 @@ Işık kaynağından gelen ışık demetinin çapını denetlemek için **diyafr
 
 ### Mekanik kısım
 
-Oküler ve objektifleri taşıyan **tüp**, mikroskobu tutmaya yarayan **kol**, preparatı koymak için **tabla** ve mikroskobun zemine oturmasını sağlayan **ayak (taban)** bu bölümü oluşturur. Kol üzerindeki **makrometre ve mikrometre düğmeleri** objeyi tüpe, yani tüpü objeye yaklaştırır veya uzaklaştırır.
+Oküler ve objektifleri taşıyan **tüp**, mikroskobu tutmaya yarayan **kol**, preparatı koymak için **tabla** ve mikroskobun zemine oturmasını sağlayan **ayak (taban)** bu bölümü oluşturur. Kol üzerindeki **makrometre ve mikrometre düğmeleri** objeyi tüpe (veya tüpü objeye) yaklaştırır ya da uzaklaştırır.
 
 ```esles
 baslik: Mikroskop parçasını görevi ile eşleştir
 ciftler:
   - [Oküler, Gözle bakılan büyütücü mercek]
-  - [Objektif, Revolver üzerinde duran, 4X-100X arası büyüten mercek]
+  - [Objektif, "Revolver üzerinde duran, 4X-100X arası büyüten mercek"]
   - [Kondansatör, Işığı obje üzerinde toplar]
   - [Diyafram, Işık demetinin çapını ayarlar]
-  - [Makrometre, Kaba netlik için tüple obje arası mesafeyi değiştirir]
+  - [Makrometre, Objeyi tüpe yaklaştırıp uzaklaştırır]
   - [Tabla, Preparatın yerleştirildiği yüzey]
 ```
 
@@ -81,7 +81,7 @@ ad: mikrobiyoloji/LabMikroskop
 ```
 
 :::dikkat Diyafram ışık kısma düğmesi değildir
-Öğrencilerin en sık yaptığı hata, saha fazla parlak geldiğinde diyaframı kısmaktır. Diyaframın görevi ışığın şiddetini azaltmak değil, en iyi kontrast ve rezolüsyonu verecek ışık çapını ayarlamaktır. İmmersiyonla çalışırken diyafram tam açık, kondansatör yukarıda olmalıdır.
+Saha fazla parlak geldiğinde diyaframı kısma. Diyaframın görevi ışığın şiddetini azaltmak değil, en iyi kontrast ve rezolüsyonu verecek ışık çapını ayarlamaktır. İmmersiyonla çalışırken diyafram tam açık, kondansatör yukarıda olmalıdır.
 :::
 
 ## Mikroskop nasıl kullanılır?
@@ -133,13 +133,12 @@ baslik: Fiziksel ve kimyasal tespit
 sutunlar: [Fiziksel tespit, Kimyasal tespit]
 satirlar:
   - { ozellik: Uygulama, degerler: ["Alevden 3 defa geçirme", "Metanol, etanol, alkol eter, alkol aseton"] }
-  - { ozellik: Süre, degerler: ["Birkaç saniye", "Metil alkol 3-4 dk, etil alkol 10 dk"] }
+  - { ozellik: Süre, degerler: ["Süre verilmez, 3 geçiş", "Metil alkol 3-4 dk, etil alkol 10 dk"] }
   - { ozellik: Sonrasında, degerler: ["Doğrudan boyamaya geçilir", "Hafif akan suda yıkanır"] }
   - { ozellik: Kullanıldığı materyal, degerler: ["Kültürlerden hazırlanan preparatlar", "Kan ve doku preparatları"] }
-  - { ozellik: Gerekçe, degerler: ["Hızlı ve pratik", "Hücre yapısı bozulmasın diye"] }
 ```
 
-Tespit yönteminin seçimi materyale bağlıdır ve bu seçim boyamanın başarısını belirler. Kültürden hazırlanan preparatta hızlı ve pratik olan ısı yeterlidir; kan ve dokuda ise hücrelerin yapısı bozulmasın diye kimyasal tespit gerekir. Kimyasal tespitte süre, kullanılan alkole göre değişir ve süre sonunda preparat hafif akan suda yıkanır.
+Tespit yönteminin seçimi materyale bağlıdır ve bu seçim boyamanın başarısını belirler. Kültürden hazırlanan preparatta ısı kullanılır; kan ve dokuda ise hücrelerin yapısı bozulmasın diye kimyasal tespit gerekir. Kimyasal tespitte süre, kullanılan alkole göre değişir ve süre sonunda preparat hafif akan suda yıkanır.
 
 ## İndirekt boyama: negatif boyama
 
@@ -149,7 +148,7 @@ Sonuç şaşırtıcı görünür ama kuralı tektir: bakteriler boyanmaz, saha b
 
 ![Negatif boyamada koyu zeminde renksiz görülen kümeler](mikrobiyoloji/c-negatif-boyama-koklar.webp)
 
-![Negatif boyamada koyu zeminde parlak görülen ince kıvrımlı yapılar](mikrobiyoloji/c-negatif-boyama-spiroket.webp)
+![Negatif boyamada koyu zeminde parlak görülen çomak biçimli bakteriler](mikrobiyoloji/c-negatif-boyama-spiroket.webp)
 
 :::bilgi Neden boya hücreye girmez?
 Asidik, yani negatif yüklü boyalar bakteri yüzeyiyle birleşmez; zemine çöker. Böylece hücrenin kendisi değil, çevresi renklenir.
@@ -198,7 +197,7 @@ ogeler: ["Lam üzerinde süspansiyon hazırla", "Havada kurut", "Tespit et", "Ba
 ```
 
 :::klinik Basit boyama ne söyler, ne söylemez?
-Basit boyama size bakterinin şeklini ve büyüklüğünü verir: kok mu, basil mi, kümeli mi, zincirli mi. Hücre duvarı farkını, aside direnci ya da sporu söylemez; bunun için bileşik boyamalar gerekir.
+Basit boyama sana bakterinin şeklini ve büyüklüğünü verir: kok mu, basil mi, kümeli mi, zincirli mi. Hücre duvarı farkını, aside direnci ya da sporu söylemez; bunun için bileşik boyamalar gerekir.
 :::
 
 :::ozet Bölümün özeti

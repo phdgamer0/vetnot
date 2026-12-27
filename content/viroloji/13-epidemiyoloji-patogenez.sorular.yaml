@@ -1,0 +1,76 @@
+dy:
+  - { s: "İnsidens, sağlık konumundan hastalık konumuna geçişi gösterir.", c: true, a: "Atak oranı olarak da adlandırılır." }
+  - { s: "Sörvelans, detaylı monitöring olarak tanımlanır.", c: true, a: "Monitöring sağlık, verim ve çevre parametrelerinin kayıt altına alınmasıdır." }
+  - { s: "Subakut ve latent enfeksiyonlarda tanı klinik gözlemle konur.", c: false, a: "Bu enfeksiyonlarda laboratuvar tanısı gerekir; klinik gözlem akut vakalar içindir." }
+  - { s: "Virokinler, virüs tarafından kodlanan ve çoğalma için zorunlu olan proteinlerdir.", c: false, a: "Çoğalma için zorunlu olmayan proteinlerdir; poksvirüslerde görülür." }
+  - { s: "BVD ve Akabane virüsleri transplasental yolla yavruya geçebilir.", c: true, a: "Border, mavi dil, IBR, EHV-4, EVA ve panlökopeni de kongenital bulaşır." }
+  - { s: "Tanımlı 500 arbovirüsün 100'ü hayvanlarda hastalık yapar.", c: false, a: "100'ü insanlarda, 40'ı hayvanlarda hastalık yapar." }
+  - { s: "Pasif viremide virüs kan hücrelerinde çoğalır.", c: false, a: "Pasif viremide virüs kanda çoğalmadan taşınır; çoğalma aktif viremidedir." }
+  - { s: "Kuduz ve herpesvirüsler sinirler yoluyla, aksonal taşınmayla yayılır.", c: true, a: "Periferik sinirlerde aksonal taşınma görülür." }
+  - { s: "Püstül, içi sıvı dolu keselerle karakterizedir.", c: false, a: "İçi sıvı dolu keseler veziküldür; püstülde irin vardır." }
+  - { s: "Teratojenik etki riski, organogenezis döneminde en yüksektir.", c: true, a: "Fötal gelişim bozuklukları bu dönemde şekillenir." }
+bosluk:
+  - { s: "Bir noktadaki toplam hasta durumunu gösteren kavram ___ olarak adlandırılır.", c: ["prevalans"], a: "Sağlıktan hastalığa geçiş insidenstir." }
+  - { s: "Gözlem veya klinikle saptanamayan hastalıkların laboratuvar tanısıyla prevalansının belirlenmesine ___ denir.", c: ["screening|tarama"], a: "Diagnostik sörvey olarak tanımlanır." }
+  - { s: "Patojenitenin derecesine, hastalığın şiddetinin ölçüsüne ___ denir.", c: ["virülans|virulens|virulans"], a: "Hastalık oluşturmayan suşlar apatojen ya da avirulenttir." }
+  - { s: "Etkenin yabancı olarak tanınmaması ve bağışık yanıt gelişmemesi durumuna ___ denir.", c: ["immünotolerans|immunotolerans"], a: "Yanıt oluşturabilme yeteneği immünokompetenstir." }
+  - { s: "Papillomatozis ___ enfeksiyonlara örnek verilir.", c: ["lokal"], a: "Virüs giriş kapısındaki dokuda çoğalır, kana geçmez." }
+  - { s: "Virüsün birçok farklı dokuda çoğalabilmesine ___ denir.", c: ["pantropizm"], a: "Belirli dokuda çoğalma eğilimi tropizmdir." }
+  - { s: "Şap hastalığının kronik formu ___ persiste enfeksiyona örnektir.", c: ["kronik"], a: "Yaşlı köpek ensefaliti slow persiste örneğidir." }
+  - { s: "Lenfositik koriomeningitis ___ persiste enfeksiyon örneği olarak verilir.", c: ["immünotolere|immunotolere"], a: "Dört persiste tipten biridir." }
+  - { s: "Fötal gelişim sırasında ortaya çıkan gelişim bozukluklarına ___ denir.", c: ["teratogenezis|teratogenez"], a: "Buna neden olan etkenlere teratojen denir." }
+test:
+  - { s: "Sınırlı bir popülasyonda belli zaman diliminde gözleme dayalı yapılan ve prevalans saptamaya yönelik çalışma hangisidir?", o: ["Screening", "Sörvey", "Monitöring", "Sörvelans", "İnsidens"], c: 1, a: "Screening diagnostik sörveydir." }
+  - { s: "Aşağıdakilerden hangisi konakçıya ait hastalık belirleyicilerden biri değildir?", o: ["Sürü bağışıklığı", "Irk", "Doku tropizmi", "Yaş", "Rezervuar türlerin bulunması"], c: 2, a: "Doku tropizmi virüse ait özelliklerdendir." }
+  - { s: "Çevresel faktörler arasında aşağıdakilerden hangisi sayılır?", o: ["Coğrafi konum", "İklim değişiklikleri", "Meteorolojik etkenler", "Vektörler", "Genetik özellikler"], c: 3, a: "İlk üçü ekolojik, sonuncusu konakçıya ait faktördür." }
+  - { s: "Aşağıdakilerden hangisi horizontal bulaşma yolları arasında yer almaz?", o: ["Aerosollerle bulaşma", "İatrojenik bulaşma", "Kontamine gıdalar", "Germinal bulaşma", "Arthropodlarla bulaşma"], c: 3, a: "Germinal bulaşma kongenital, yani vertikal bulaşmadır." }
+  - { s: "Arbovirüs içeren aileler arasında aşağıdakilerden hangisi sayılmaz?", o: ["Flaviviridae", "Togaviridae", "Reoviridae", "Picornaviridae", "Rhabdoviridae"], c: 3, a: "Bunyaviridae ve Retroviridae de sayılır." }
+  - { s: "Virüslerin doğadaki devamlılığını sağlayan etkenler arasında hangisi yoktur?", o: ["Persiste enfeksiyon oluşturması", "Rezervuar konakçıların bulunması", "Çevre şartlarına dayanıklılık", "Antibiyotiklere direnç", "Vektörlerle nakledilebilme"], c: 3, a: "Virüsler antibiyotiklerden zaten etkilenmez; listede yer almaz." }
+  - { s: "Doğum sırasında doğum kanalı ve kan temasıyla geçen enfeksiyon hangi dönemde gerçekleşir?", o: ["Prenatal", "Perinatal", "Postnatal", "Neonatal", "Embriyonal"], c: 1, a: "HIV örnek verilir." }
+  - { s: "Bovine herpesvirus-1 ve BVD virüsü için verilen giriş yolu hangisidir?", o: ["Solunum kanalı", "Sindirim kanalı", "Deri", "Genital kanal", "Konjunktiva"], c: 3, a: "Konjunktiva yolunda alfaherpesvirüsler ve enterovirüsler verilir." }
+  - { s: "Doku hasarı olmadan şekillenen fonksiyon bozukluğu hangi başlıkta incelenir?", o: ["Direkt doku hasarı", "Kronik doku hasarı", "Pato-fizyolojik değişiklikler", "Sekonder enfeksiyonların teşviki", "İmmünopatolojik değişiklikler"], c: 2, a: "İmmünopatolojik değişiklik bağışık yanıtın yol açtığı hasardır." }
+  - { s: "Enterik viral enfeksiyonlarda ishale giden süreçte aşağıdakilerden hangisi görülmez?", o: ["Villus epitelinde dökülme", "Enzimatik aktivitede azalma", "Laktoz birikimi", "Na-K pompasının çökmesi", "Kan-beyin bariyerinin aşılması"], c: 4, a: "Kan-beyin bariyeri MSS enfeksiyonlarının patogenezindedir." }
+  - { s: "Viral onkojen taşımayan retrovirüsler tümörü hangi yolla oluşturur?", o: ["Hücresel kromozoma v-onc eklemekle", "c-onc genine yakın bölgeden entegre olup regülasyonu ele geçirmekle", "X proteini sentezlemekle", "Tümör baskılayıcılarını inaktive etmekle", "Hücresel DNA tamirini engellemekle"], c: 1, a: "Son üç şık DNA virüslerinin mekanizmalarıdır." }
+  - { s: "Teratojenik etkili DNA virüsleri hangi ailelerde verilir?", o: ["Parvoviridae ve Herpesviridae", "Poxviridae ve Adenoviridae", "Papillomaviridae ve Polyomaviridae", "Asfarviridae ve Iridoviridae", "Circoviridae ve Hepadnaviridae"], c: 0, a: "Feline panlökopeni ve herpes simplex virus örnek verilir." }
+uzun:
+  - s: "Viral enfeksiyonlarda hastalık belirleyicileri dört başlık altında yaz."
+    c: |
+      **A. Virüse ait özellikler:** Patojenite, etkenin virülansı, enfeksiyözite gücü (titre), genetik ve antijenik değişimler, farklı serotiplerin bulunması, doku tropizmi, viral gen aktivatörleri ve transkripsiyon faktörleri (retro, herpes, hepadna), virokinler (poks).
+
+      **B. Konakçıya ait özellikler:** Hayvan türü, ırk, yaş, cinsiyet, hücre bölünmesi ve farklılaşması, immün yanıt (Ir) genleri, aktif veya pasif bağışıklık düzeyi, sürü bağışıklığı, fizyolojik durum, genetik özellikler, duyarlı konakçı sayısı, rezervuar hayvan türlerinin bulunması, çoklu enfeksiyonlar.
+
+      **C. Çevresel faktörler:** Barınma koşulları, vektörler, nakil, ilaç uygulamaları.
+
+      **D. Ekolojik faktörler:** Coğrafi konum, iklim değişiklikleri, meteorolojik etkenler.
+    olcut: ["Dört başlığı verme", "Virüse ait sekiz özelliği sayma", "Konakçı ve çevre faktörlerini ayırma"]
+  - s: "Virüslerin bulaşma yollarını örnekleriyle yaz ve vertikal bulaşmanın sonuçlarını belirt."
+    c: |
+      **Horizontal bulaşma:** Direkt temas, indirekt temas, kontamine gıdalar, aerosoller (damlacık enfeksiyonu), arthropodlar, iatrojenik bulaşma.
+
+      **Vertikal bulaşma:** Herediter bulaşma (retrovirüsler); kongenital bulaşma (germinal ve transplasental): BVD, Border, mavi dil, Akabane, IBR, EHV-4, EVA, panlökopeni. Suni tohumlama ve embriyo nakli de bu başlıkta verilir.
+
+      **Sonuçları:** Erken embriyonal ölüm, fötal mumifikasyon, kongenital anomali oluşumu, yavru atma ve persiste enfekte hayvan.
+    olcut: ["Altı horizontal yolu sayma", "Vertikal bulaşmanın alt tipleri", "Virüs örnekleri", "Beş sonucu yazma"]
+  - s: "Virüsün organizmada yayılışını lokal ve sistemik enfeksiyon başlıklarında açıkla; tropizmi etkileyen faktörleri ekle."
+    c: |
+      **Lokal enfeksiyonlar:** Virüs giriş kapısındaki dokuda çoğalır, kana geçmez. Örnek: papillomatozis.
+
+      **Sistemik enfeksiyonlar:** Virüs giriş yerinden uzaktaki hedef dokulara taşınır.
+      - **Kan yolu:** Pasif viremide virüs kanda çoğalmadan taşınır, aktif viremide kan hücrelerinde çoğalır. Önce primer, sonra sekonder viremi görülür.
+      - **Sinir yolu:** Periferik sinirlerde aksonal taşınma; kuduz ve herpesvirüsler.
+
+      **Tropizmi etkileyen faktörler:** Hücre yüzey reseptörleri, ko-reseptörler, hücresel transkripsiyon faktörleri, virionun sıcaklık duyarlılığı, virionun pH duyarlılığı, anatomik bariyerler.
+    olcut: ["Lokal ve sistemik ayrımı", "Pasif ve aktif viremi farkı", "Primer ve sekonder viremi", "Altı tropizm faktörü"]
+  - s: "Virüs-tümör ilişkisini açıkla: hangi virüsler tümör oluşturur ve mekanizmalar nelerdir?"
+    c: |
+      Tümör oluşturan virüsler, in vitro kültüre edilen hücrelerde hücre transformasyonuna neden olur.
+
+      **DNA virüsleri:** Poks, herpes, adeno, polyoma, papilloma, hepadna. **RNA virüsleri:** Retrovirus, *Hepaciviridae*.
+
+      **Retrovirüslerin mekanizmaları:**
+      1. Viral onkojen (v-onc) taşıyanlar: integre olurken hücresel kromozoma onkojen eklerler.
+      2. Taşımayanlar: c-onc genine yakın bölgeden entegre olup genin hücresel regülasyonunu kontrol altına alırlar.
+      3. Düzenleyici protein sentezleyenler: hücresel genlerin transkripsiyonunu bozan proteinleri kodlarlar.
+
+      **DNA virüslerinin mekanizmaları:** Transforme edici protein sentezi, tümör baskılayıcılarının inaktive edilmesi, X proteini sentezi, hücresel DNA tamirinin engellenmesi, transkripsiyonun aktive edilmesi, hücrelerin ölümsüzleştirilmesi.
+    olcut: ["Virüs gruplarını sayma", "Üç retrovirüs mekanizması", "Altı DNA virüsü mekanizması", "Hücre transformasyonu kavramı"]

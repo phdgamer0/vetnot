@@ -1,0 +1,26 @@
+- no: 1
+  ad: Isınma
+  seviye: 1
+  sure: 20
+  aciklama: Temel tanımlar, kavramlar ve virüsün yapısı.
+  sorular:
+    - { t: test, s: "Latince virus sözcüğünün anlamı nedir?", o: ["Küçük", "Zehir", "Parazit", "Tohum", "Bulaşıcı"], c: 1, a: "Virus = zehir." }
+    - { t: test, s: "Virüs büyüklükleri hangi birimle ifade edilir?", o: ["Mikrometre", "Milimetre", "Nanometre", "Angström", "Santimetre"], c: 2, a: "1 nm = 10⁻⁹ m." }
+    - { t: test, s: "Virüsün nükleik asidini saran protein kılıfın adı nedir?", o: ["Zarf", "Peplomer", "Kapsid", "Özyapı", "Matriks"], c: 2, a: "Alt üniteleri kapsomerdir." }
+    - { t: test, s: "Nükleokapsid hangi iki yapıdan oluşur?", o: ["Zarf ve kapsid", "Nükleik asit ve kapsid", "Nükleik asit ve zarf", "Kapsid ve peplomer", "Özyapı ve zarf"], c: 1, a: "Zarf bu yapının dışındadır." }
+    - { t: test, s: "Aşağıdaki virüs ailelerinden hangisi zarfsızdır?", o: ["Herpesviridae", "Coronaviridae", "Adenoviridae", "Rhabdoviridae", "Retroviridae"], c: 2, a: "Adenoviridae zarfsız aileler arasında sayılır." }
+    - { t: test, s: "Virüsleri sınıflandıran uluslararası komitenin kısaltması nedir?", o: ["WHO", "WOAH", "ICTV", "FAO", "CDC"], c: 2, a: "International Committee on Taxonomy of Viruses." }
+    - { t: test, s: "Aile adları hangi ekle biter?", o: ["-virales", "-viridae", "-virinae", "-virus", "-virinae ayrı yazılır"], c: 1, a: "Takım -virales, alt aile -virinae, cins -virus ekini alır." }
+    - { t: test, s: "Kuduz virüsü hangi cinste yer alır?", o: ["Vesiculovirus", "Lyssavirus", "Ephemerovirus", "Morbillivirus", "Novirhabdovirus"], c: 1, a: "Rhabdoviridae ailesi, Alpharhabdovirinae alt ailesi." }
+    - { t: test, s: "Şap virüsü hangi ailededir?", o: ["Caliciviridae", "Picornaviridae", "Togaviridae", "Reoviridae", "Astroviridae"], c: 1, a: "Aphthovirus cinsindedir." }
+    - { t: test, s: "Virüs üretiminde kullanılan in vitro sistem hangisidir?", o: ["Deney hayvanı", "Embriyolu tavuk yumurtası", "Hücre kültürü", "Kuluçka makinesi", "Kan agar"], c: 2, a: "İlk ikisi in vivo sistemlerdir." }
+    - { t: dy, s: "Virüsler enerji üretebilir.", c: false, a: "Enerji ve protein üretim mekanizmaları yoktur." }
+    - { t: dy, s: "Virüsler nükleik asitlerden yalnız birini taşır.", c: true, a: "Ya DNA ya RNA." }
+    - { t: dy, s: "Zarflı virüsler hücreden tomurcuklanarak çıkar.", c: true, a: "Zarfsızlar lizisle çıkar." }
+    - { t: dy, s: "Prionlar nükleik asit taşır.", c: false, a: "Nükleik asit taşımadıkları kabul edilir; protein yapısındadırlar." }
+    - { t: dy, s: "İkosahedron 20 yüzlü bir şekildir.", c: true, a: "12 köşesi ve 30 kenarı vardır." }
+    - { t: dy, s: "Virüsler antibiyotiklerden etkilenir.", c: false, a: "Tedavide nükleosid analogları ve interferonlar kullanılır." }
+    - { t: bosluk, s: "Enfektif özellik kazanmış, olgun ve hücre dışı virüs partikülüne ___ denir.", c: ["virion"], a: "Basit ve kompleks virion olarak ikiye ayrılır." }
+    - { t: bosluk, s: "En küçük virüs olarak ___ verilir.", c: ["Parvovirus|parvovirüs"], a: "13-27 nm büyüklüğündedir." }
+    - { t: bosluk, s: "Virüsün belirli doku ya da hücrede çoğalma eğilimine ___ denir.", c: ["tropizm"], a: "Birçok dokuda çoğalabilmesi pantropizmdir." }
+    - { t: bosluk, s: "Bir hastalığın belirli bir bölgede sürekli ve beklenen düzeyde görülmesine ___ denir.", c: ["endemi|endemik"], a: "Ani artış epidemidir." }

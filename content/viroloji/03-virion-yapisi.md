@@ -51,7 +51,7 @@ Virüsün yapısında **nükleik asit** ve **kapsid** önemlidir. Bu temel yapı
 | **Kapsomer** | Kapsidin alt yapı üniteleri |
 | **Protomer** | Kapsomerlerin alt birimleri |
 
-Yani en küçük parça protomerdir; protomerler birleşip kapsomeri, kapsomerler birleşip kapsidi oluşturur. Virüs partikülünün "önceden şekillenmiş komponentlerin birleşmesiyle" oluşması tam olarak budur: hücre önce bu protein birimlerini üretir, sonra bunlar kendiliğinden bir araya gelerek kabuğu kurar.
+Yani en küçük parça protomerdir; protomerler birleşip kapsomeri, kapsomerler birleşip kapsidi oluşturur. Virüs partikülünün "önceden şekillenmiş komponentlerin birleşmesiyle" oluşması tam olarak budur: önce protein birimleri üretilir, sonra bunlar bir araya gelerek kabuğu kurar.
 
 ### Kapsidin görevleri
 
@@ -59,7 +59,7 @@ Yani en küçük parça protomerdir; protomerler birleşip kapsomeri, kapsomerle
 2. **Viral enfeksiyona katılmak**
 3. **Antijeniteyi paylaşmak**
 
-Üç görev birbirini tamamlar: kapsid nükleik asidi dış ortamdan korur, enfeksiyon sürecine katılır ve antijenik yapının bir parçasıdır; kapsid proteinlerine karşı antikor oluşur.
+Üç görev birbirini tamamlar: kapsid nükleik asidi dış ortamdan korur, enfeksiyon sürecine katılır ve antijenik yapının bir parçasıdır.
 
 ### Özyapı (core)
 
@@ -145,7 +145,7 @@ Maddeler birbirine bağlıdır: asit ve deterjandan etkilenmeyen partikül asit 
 **Zarfsız virüs aileleri:** *Picornaviridae*, *Adenoviridae*, *Reoviridae*, *Birnaviridae*, *Astroviridae*, *Papillomaviridae*, *Polyomaviridae*, *Asfarviridae*.
 
 :::dikkat İki ailenin zarfı tablolarda farklı
-Bu listede yer alan *Astroviridae* ve *Asfarviridae*, sınıflandırma bölümündeki aile tablolarında zarflı (+) gösterilir. İki bilgi birbirini tutmuyor.
+Bu listede yer alan *Astroviridae* ve *Asfarviridae*, sınıflandırma bölümündeki aile tablolarında zarflı (+) gösterilir. İki bilgi birbirini tutmuyor; hangisini esas alacağını hocana sor.
 :::
 
 ## Zarf (envelope) ve zarflı virüsler
@@ -162,7 +162,7 @@ Virüs ailelerinin bazıları **zarf** içerir. Zarf genel olarak **lipid** içe
 - Gastrointestinal sistemde etkili olmayabilirler.
 - **Kan, sekresyonlar ve organ transplantasyonu** en önemli bulaş yoludur.
 
-Zarfın kaynağı virüsün kendisi değildir. Zarflı virüsler çoğalma sırasında konak hücrenin zarından yeni bir membran edinir; montajdan sonra bu membrana virüs spesifik proteinler yerleşir. Yani zarf, hücreden alınan lipid tabaka ile virüsün kendi proteinlerinden oluşur; antijeniteden, dirençten ve enfektiviteden sorumlu tutulmasının nedeni budur.
+Zarfın kaynağı virüsün kendisi değildir. Zarflı virüsler çoğalma sırasında konak hücrenin zarından yeni bir membran edinir; montajdan sonra bu membrana virüs spesifik proteinler yerleşir. Yani zarf, hücreden alınan lipid tabaka ile virüsün kendi proteinlerinden oluşur.
 
 **Zarflı virüs aileleri:** *Herpesviridae*, *Poxviridae*, *Hepadnaviridae*, *Flaviviridae*, *Coronaviridae*, *Togaviridae*, *Orthomyxoviridae*, *Rhabdoviridae*, *Bunyaviridae*, *Retroviridae*.
 
@@ -177,7 +177,6 @@ satirlar:
   - { ozellik: Görece virülans, degerler: [Daha virülent, Daha az virülent] }
   - { ozellik: Sindirim sistemi, degerler: [Enfekte edebilir, Etkili olmayabilir] }
   - { ozellik: Başlıca bulaşma, degerler: ["Fekal-oral, tozlar, araç gereç", "Kan, sekresyonlar, organ nakli"] }
-  - { ozellik: Bağışıklıkta önemli nokta, degerler: [Sistemik ve lokal antikor birlikte, Sistemik yanıt] }
 ```
 
 ```gruplandir

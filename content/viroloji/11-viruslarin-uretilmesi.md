@@ -184,7 +184,33 @@ Dört yerden üçünde 9-12 günlük embriyo kullanılır. Sarı kesesinde embri
 ![Primer hücrenin taramalı elektron mikroskobu görüntüsü](viroloji/primer-hucre.webp)
 ![Transforme hücrenin taramalı elektron mikroskobu görüntüsü](viroloji/transforme-hucre.webp)
 
-Kültüre edilmiş hücreler ışık mikroskobunda bu şekilde görülür. Aşağıdaki görüntü MDBK hücrelerine aittir.
+Kültürdeki hücrenin biçimi hangi tipte olduğunu ele verir: fibroblast hücreleri mekik (iğ) benzeri uzun, epitel benzeri hücreler ise yan yana dizilmiş düzgün sınırlı hücrelerdir.
+
+```svg
+baslik: Fibroblastoid ve epitheloid hücre biçimi (şematik)
+aciklama: Solda mekik benzeri uzun fibroblastoid hücreler, sağda yan yana dizilmiş düzgün sınırlı epitheloid hücreler.
+kod: |
+  <svg viewBox="0 0 520 260">
+    <g font-size="16" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="130" y="24">Fibroblastoid</text><text x="390" y="24">Epitheloid</text></g>
+    <line x1="260" y1="36" x2="260" y2="240" stroke="var(--line)" stroke-width="2"/>
+    <g fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="2.5">
+      <path d="M24 90 C70 70 120 86 168 72 C120 104 74 100 24 90 Z"/>
+      <path d="M36 150 C84 128 134 146 186 132 C134 164 86 160 36 150 Z"/>
+      <path d="M20 206 C72 186 118 204 172 190 C118 220 70 216 20 206 Z"/>
+      <path d="M150 112 C188 96 226 110 244 100 C214 130 182 126 150 112 Z"/>
+    </g>
+    <g fill="var(--c2)"><ellipse cx="92" cy="88" rx="12" ry="7"/><ellipse cx="108" cy="148" rx="12" ry="7"/><ellipse cx="92" cy="204" rx="12" ry="7"/><ellipse cx="196" cy="111" rx="10" ry="6"/></g>
+    <g fill="var(--c1-soft)" stroke="var(--c1)" stroke-width="2.5">
+      <path d="M296 56 h62 v56 h-62z"/><path d="M362 56 h62 v56 h-62z"/><path d="M428 56 h60 v56 h-60z"/>
+      <path d="M296 116 h62 v56 h-62z"/><path d="M362 116 h62 v56 h-62z"/><path d="M428 116 h60 v56 h-60z"/>
+      <path d="M296 176 h62 v56 h-62z"/><path d="M362 176 h62 v56 h-62z"/><path d="M428 176 h60 v56 h-60z"/>
+    </g>
+    <g fill="var(--c1)"><circle cx="327" cy="84" r="10"/><circle cx="393" cy="84" r="10"/><circle cx="458" cy="84" r="10"/><circle cx="327" cy="144" r="10"/><circle cx="393" cy="144" r="10"/><circle cx="458" cy="144" r="10"/><circle cx="327" cy="204" r="10"/><circle cx="393" cy="204" r="10"/><circle cx="458" cy="204" r="10"/></g>
+    <g font-size="15" fill="var(--ink-2)" text-anchor="middle"><text x="130" y="252">Mekik benzeri, uzun</text><text x="390" y="252">Düzgün sınırlı, yan yana</text></g>
+  </svg>
+```
+
+Aşağıdaki fotoğraf kültüre edilmiş MDBK hücrelerine aittir.
 
 ![Kültüre edilmiş MDBK hücreleri](viroloji/kultur-hucre.webp)
 
@@ -227,7 +253,7 @@ Laboratuvar ekipmanı: UV ile steril edilmiş çalışma zemini; cam malzeme (t�
 baslik: Primer hücre kültürünün hazırlanışı
 adimlar:
   - { ad: Zarın soyulması, metin: Doku üzerindeki zar veya kapsül soyulur. }
-  - { ad: Küçültme, metin: Petri kabına makasla doku parçaları alınır, makas ve çift bistüri yöntemiyle iyice küçültülür. }
+  - { ad: Küçültme, metin: "Petri kabına makasla doku parçaları alınır, makas ve çift bistüri yöntemiyle iyice küçültülür." }
   - { ad: Yıkama, metin: Erlene aktarılan dokular PBS ile tekrarlayan kereler yıkanır. }
   - { ad: Tripsinizasyon, metin: "Isıtılmış **tripsin** ile hücreler arası bağ doku ayrılır. Karışım her 20 dakikada bir behere alınır ve ısısı düşürülür. İşlem dokular iyice parçalanana kadar sürer." }
   - { ad: Santrifüj, metin: Elde edilen hücre ve tripsin karışımı santrifüjle ayrılır. }

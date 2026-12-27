@@ -77,7 +77,7 @@ Virüs büyüklükleri **nanometre** (nm) ile ifade edilir:
 | **En büyük virüs** (*Mimivirus*) | 750 nm |
 
 :::bilgi Ölçek neden önemli?
-Işık mikroskobu 300 nm ile birkaç milimetre arasındaki yapıları göstermeye uygundur. Virüslerin çoğu bu sınırın altında kaldığı için elektron mikroskobu gerekir. Tek istisna, 200 x 300 nm boyutundaki *Poxvirus*'tur. Aynı ölçek bilgisi filtrasyonun da temelidir: 220 nm gözenekli bir filtre bakterileri tutar, virüslerin çoğunu geçirir.
+Işık mikroskobu 300 nm ile birkaç milimetre arasındaki yapıları göstermeye uygundur. Virüslerin çoğu bu sınırın altında kaldığı için elektron mikroskobu gerekir. Slaytta istisna olarak 200 x 300 nm boyutundaki *Poxvirus* verilir. Aynı ölçek bilgisi filtrasyonun da temelidir: 220 nm gözenekli bir filtre bakterileri tutar, virüslerin çoğunu geçirir.
 :::
 
 ### Ölçek üzerinde yerleri
@@ -155,7 +155,7 @@ Virüslerin üremesi ve çoğalması için mutlaka **canlı ortam** gerekir. Bak
 
 ### 2. Hücre yapısı ve çoğalma
 
-Bakterilerde görülen hücre yapısı virüslerde yoktur. **Flagella, kapsül ve hücre duvarı** gibi oluşumlar virüs morfolojisinde yer almaz; virüslerin hücre organelleri de yoktur. Bakteriler **ikiye bölünerek** çoğalır: hücre büyür, genomunu eşler, ortadan ikiye ayrılır. Virüslerde çoğalma **nükleik asit replikasyonu** biçimindedir; ortada bölünen bir hücre değil, ayrı ayrı üretilip sonradan birleştirilen parçalar vardır.
+Bakterilerde görülen hücre yapısı virüslerde yoktur. **Flagella, kapsül ve hücre duvarı** gibi oluşumlar virüs morfolojisinde yer almaz; virüslerin hücre organelleri de yoktur. Bakteriler **ikiye bölünerek** çoğalır. Virüslerde çoğalma **nükleik asit replikasyonu** biçimindedir; ortada bölünen bir hücre değil, ayrı ayrı üretilip sonradan birleştirilen parçalar vardır.
 
 ### 3. Nükleik asit
 

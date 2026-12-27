@@ -75,7 +75,7 @@ RNA taşıyan virüsler, DNA taşıyanlara göre **daha komplike** bir yapıya s
 - Tek iplikçikli RNA virüsleri **pozitif polariteli** ve **negatif polariteli** olmak üzere ikiye ayrılır.
 
 :::bilgi Nükleik asit miktarı
-Olgun bir virionda nükleik asit miktarı ağırlıkça **%20-50** oranında değişir. Kapsidin tamamı proteindir; zarflı virüslerde ağırlığa lipit de katılır.
+Olgun bir virionda nükleik asit miktarı **%20-50** oranında değişir. Kapsidin tamamı proteindir; zarflı virüslerde ağırlığa lipit de katılır.
 :::
 
 ## Polarite: genom mRNA gibi davranabiliyor mu?
@@ -103,8 +103,10 @@ dugumler:
     not: Ancak bundan sonra ribozoma gidilir
 ```
 
-:::dikkat Slaytlar arasında çelişki var
-Pozitif ve negatif polariteli aile listeleri derste iki ayrı yerde veriliyor ve bu iki liste birbirini tutmuyor. 88. slayttaki listede *Retroviridae*, *Coronaviridae*, *Flaviviridae* ve *Togaviridae* gibi aileler pozitif, *Reoviridae*, *Picornaviridae* ve *Caliciviridae* negatif gösterilirken; 225 ve 226. slaytlarda pozitif polariteli aileler *Picornaviridae*, *Dicistroviridae*, *Caliciviridae*, *Iflaviridae*, *Astroviridae*, *Togaviridae*, *Flaviviridae*, *Arteriviridae*, *Retroviridae* ve koronavirüsler (10 aile), negatif polariteli aileler ise *Paramyxoviridae*, *Rhabdoviridae*, *Bornaviridae*, *Filoviridae*, *Orthomyxoviridae*, *Bunyaviridae* ve *Arenaviridae* (7 aile) olarak sıralanıyor. İkinci liste, "negatif polariteli virüslerin virionunda RNA bağımlı RNA polimeraz bulunur" kuralıyla da uyumludur. Bu konudaki ayrıntıyı viral nükleik asit bölümünde ele alacağız.
+:::dikkat Polarite listelerinde slaytlar çelişiyor
+88. slaytta *Arenaviridae*, *Bunyaviridae*, *Orthomyxoviridae*, *Filoviridae*, *Rhabdoviridae* ve *Paramyxoviridae* pozitif; *Picornaviridae*, *Caliciviridae* ve *Astroviridae* negatif yazıyor. 225 ve 226. slaytlara göre tam tersi olması beklenir; hocana sor. 88. slaytın negatif listesindeki *Reoviridae* ve iki listede birden geçen *Birnaviridae* ise çift iplikçikli RNA taşır.
+
+Bu notlarda 225 ve 226. slaytlar esas alındı: pozitif polariteli aileler *Picornaviridae*, *Dicistroviridae*, *Caliciviridae*, *Iflaviridae*, *Astroviridae*, *Togaviridae*, *Flaviviridae*, *Arteriviridae*, *Retroviridae* ve koronavirüsler (10 aile), negatif polariteli aileler ise *Paramyxoviridae*, *Rhabdoviridae*, *Bornaviridae*, *Filoviridae*, *Orthomyxoviridae*, *Bunyaviridae* ve *Arenaviridae*'dir (7 aile). Ayrıntısı "Viral genom ve mutasyonlar" bölümünde.
 :::
 
 ### Helikal simetrili RNA virüs aileleri
@@ -183,7 +185,7 @@ x: [Virionda nükleik asit, Zarflı virüste lipit, Lipit içinde fosfolipit]
 seriler:
   - { ad: En az, veri: [20, 30, 50] }
   - { ad: En çok, veri: [50, 35, 60] }
-not: İlk iki değer virion ağırlığına, üçüncüsü zarf lipidine oranlanmıştır. Lipidin fosfolipit dışında kalan kısmı kolesteroldür.
+not: Fosfolipit değeri virionun tamamına değil, zarf lipidine oranlanmıştır. Lipidin fosfolipit dışında kalan kısmı kolesteroldür.
 ```
 
 ## Enzimler
@@ -226,7 +228,7 @@ kartlar:
   - { on: Pozitif polarite, arka: Genom doğrudan mRNA gibi davranır }
   - { on: Negatif polarite, arka: Protein sentezi için önce mRNA sentezlenmesi gerekir }
   - { on: Segmentli genom, arka: "Genomun birden çok parçaya bölünmüş olması; reassortmentin ön koşulu" }
-  - { on: Yapısal protein, arka: Virionun morfolojik yapısında yer alan, kapsidi oluşturan protein }
+  - { on: Yapısal protein, arka: "Virionun morfolojik yapısında yer alan, kapsidi oluşturan protein" }
   - { on: Revers transkriptaz, arka: "RNA bağımlı DNA polimeraz; retrovirüslerin virionunda bulunur" }
   - { on: Peplomer, arka: "Zarf üzerindeki glikoprotein çıkıntı; karbonhidrat taşır" }
 ```

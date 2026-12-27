@@ -12,7 +12,7 @@ hedefler:
   - İzolat, suş, referans suş, serotip, alt tip, serogrup, biyotip ve genotip kavramlarını ayırt edebilmek
 ---
 
-Bugüne kadar binlerce virüs tanımlandı ve her yıl yenileri ekleniyor. Bu kalabalığı düzene sokmak için ortak bir sınıflandırma ve adlandırma sistemi gerekir. Bu bölümde o sistemi kuran kurulu, kullandığı ölçütleri ve virüs adlarının yazım kurallarını göreceğiz. Son kısımdaki kavramlar (suş, serotip, biyotip, genotip) laboratuvar raporlarında sürekli karşına çıkacak.
+Bugüne kadar binlerce virüs tanımlandı ve her yıl yenileri ekleniyor. Bu kalabalığı düzene sokmak için ortak bir sınıflandırma ve adlandırma sistemi gerekir. Bu bölümde o sistemi kuran kurulu, kullandığı ölçütleri ve virüs adlarının yazım kurallarını göreceğiz. Son kısımda aynı türün içindeki grupları ayıran kavramlar var: suş, serotip, biyotip, genotip.
 
 ## Önce birkaç konak adı
 
@@ -169,7 +169,7 @@ Bir virüs türünü tanımladıktan sonra iş bitmez. Aynı tür içinde serolo
 - **Suş (strain):** Saha izolatlarının ayrıntılı özellikleri tam bilinmez. Değişik bölgelerden ya da ülkelerden elde edilen, serolojik, biyolojik ve genetik gibi karakteristik özellikleri belirlenerek tiplendirilmiş izolatlara suş adı verilir.
 - **Referans suş (laboratuvar suşu):** Bazı suşlar yoğun kullanım alanı bulur; bunlara referans suş ya da laboratuvar suşu denir. Örnek: *Bovine viral diarrhea virus* NADL suşu, *Herpes simplex virus* tip KOS suşu.
 
-Aradaki fark aslında **bilgi düzeyidir**: izolat eldeki örnektir, suş tiplendirilmiş izolattır, referans suş ise herkesin karşılaştırma için kullandığı, iyi tanımlanmış suştur.
+Aradaki fark aslında **bilgi düzeyidir**: izolat eldeki örnektir, suş tiplendirilmiş izolattır, referans suş ise yoğun kullanım alanı bulmuş suştur.
 
 ### Serotip, alt tip, serogrup
 
@@ -178,7 +178,7 @@ Aradaki fark aslında **bilgi düzeyidir**: izolat eldeki örnektir, suş tiplen
 - **Serogrup:** Bir virüs türünün farklı suşları arasındaki serolojik benzerliklerdir. 29 serotipi olan mavi dil virüsü ile 10 serotipi olan *Epizootic haemorrhagic disease virus* aynı serogrup içinde yer alır. *Bunyaviridae* ailesindeki *Orthobunyavirus* cinsinde **19 serogrup** bulunur; bu grupların büyük çoğunluğu Bunyamwera ve Simbu serogrubundadır.
 
 :::dikkat Mavi dil virüsünün serotip sayısı iki ayrı yerde farklı veriliyor
-Aynı slaytta mavi dil virüsü için önce 30 serotip, serogrup açıklamasında ise 29 serotip yazılmıştır. İki sayı da ders materyalinde geçtiği için burada olduğu gibi aktarıldı.
+Aynı slaytta mavi dil virüsü için önce 30 serotip, serogrup açıklamasında ise 29 serotip yazılmıştır. İki sayı burada olduğu gibi aktarıldı; hangisini esas alacağını hocana sor.
 :::
 
 ### Biyotip ve genotip
@@ -204,7 +204,7 @@ kartlar:
   - { on: Serbest cins, arka: "Henüz aile düzeyinde sınıflandırılmamış cins; örnek Deltavirus" }
   - { on: İzolat, arka: Sahadan ya da belirli bir kaynaktan elde edilen örnek }
   - { on: Suş, arka: Karakteristik özellikleri belirlenerek tiplendirilmiş izolat }
-  - { on: Referans suş, arka: "Yoğun kullanılan, iyi tanımlanmış laboratuvar suşu" }
+  - { on: Referans suş, arka: "Yoğun kullanım alanı bulan suş; laboratuvar suşu da denir" }
   - { on: Biyotip, arka: Biyolojik özellikler yönünden ayrılan grup }
   - { on: Genotip, arka: Genomik farklılığa dayanan grup }
 ```

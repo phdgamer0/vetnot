@@ -93,7 +93,7 @@ export default function GenomSinifi() {
         </p>
       </div>
       <p className="mt-3 text-xs text-[var(--ink-2)]">
-        Pozitif ve negatif polariteli aileler 225 ve 226. slaytlardaki listelere göredir.
+        Pozitif ve negatif polariteli aileler 225 ve 226. slaytlardaki listelere göredir. 88. slayttaki listeler bunlarla çelişir; hocana sor.
       </p>
     </div>
   )

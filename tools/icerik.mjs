@@ -58,11 +58,18 @@ const zorunlu = {
   grafik: ['tur', 'x', 'seriler'], esles: ['ciftler'], sirala: ['ogeler'], gruplandir: ['gruplar'], zaman: ['olaylar'], svg: ['kod'], etiketli: ['noktalar'], widget: ['ad'],
 }
 
+/** Tırnaksız virgül yüzünden bölünen metinleri yakalar: { not: a, b } -> b: null */
+function bosAnahtar(d, hata, yol = '') {
+  if (Array.isArray(d)) d.forEach((x, i) => bosAnahtar(x, hata, `${yol}[${i}]`))
+  else if (d && typeof d === 'object') for (const [k, v] of Object.entries(d)) { if (v === null) hata(`${yol}.${k}: boş değer (tırnaksız virgül olabilir)`); else bosAnahtar(v, hata, `${yol}.${k}`) }
+}
 async function blokCoz(tur, ham, hata) {
   if (!BLOK.includes(tur)) { hata(`bilinmeyen blok: ${tur}`); return null }
   let d
   try { d = YAML.parse(ham) } catch (e) { hata(`${tur} YAML: ${e.message.split('\n')[0]}`); return null }
   if (!d || typeof d !== 'object') { hata(`${tur}: boş`); return null }
+  bosAnahtar(tur === 'grafik' ? { ...d, seriler: d.seriler?.map(({ veri, ...r }) => r) } : d, (e) => hata(`${tur}${e}`))
+  if (tur === 'esles') for (const c of d.ciftler ?? []) if (!Array.isArray(c) || c.length !== 2) hata(`esles: çift 2 ögeli değil: ${JSON.stringify(c)}`)
   for (const z of zorunlu[tur]) if (d[z] == null) { hata(`${tur}: "${z}" eksik`); return null }
   if (tur === 'adimlar') for (const a of d.adimlar) { a.html = md(a.metin); if (a.gorsel) a.gorsel = await resim(a.gorsel, hata) }
   if (tur === 'svg') svgDenetle(d.kod, hata)
@@ -128,6 +135,8 @@ export async function bolumCoz(ham, hata = () => {}) {
 export function soruDenetle(q, t, hata) {
   if (!q || typeof q.s !== 'string') return hata(`${t}: soru metni (s) yok`)
   const k = `${t} "${q.s.slice(0, 40)}…"`
+  bosAnahtar(q, (e) => hata(`${k}${e}`))
+  const izin = ['s', 'c', 'a', 'o', 'olcut', 't', 'puan']; for (const x of Object.keys(q)) if (!izin.includes(x)) hata(`${k}: beklenmeyen alan "${x}"`)
   if (t === 'dy') { if (typeof q.c !== 'boolean') hata(`${k}: c true/false olmalı`) }
   else if (t === 'test') { if (!Array.isArray(q.o) || q.o.length !== 5) hata(`${k}: 5 şık olmalı`); else { if (!Number.isInteger(q.c) || q.c < 0 || q.c >= q.o.length) hata(`${k}: c geçersiz`); if (new Set(q.o.map(String)).size !== q.o.length) hata(`${k}: şık tekrarı`) } }
   else if (t === 'bosluk') { const n = (q.s.match(/_{3,}/g) ?? []).length; if (!Array.isArray(q.c) || q.c.length !== n || !n) hata(`${k}: ${n} boşluk, ${q.c?.length ?? 0} cevap`) }

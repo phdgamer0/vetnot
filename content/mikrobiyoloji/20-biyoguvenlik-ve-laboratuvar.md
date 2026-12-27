@@ -11,7 +11,7 @@ hedefler:
   - Öğrenci uygulama laboratuvarında uyulması gereken kuralları ve atık ayrımını uygulayabilmek
 ---
 
-Mikrobiyoloji laboratuvarı, canlı mikroorganizmalarla ve onların toksik ürünleriyle çalışılan bir yerdir. Buraya gelen her örnek hasta bir hayvandan alınmıştır ve içinde ne olduğu henüz bilinmez. Bu yüzden laboratuvarda çalışan kişi yalnız kendini değil, diğer çalışanları, toplumu ve çevreyi de korumak zorundadır. Bunun için duygusal tedbirler değil, aktif, etkin ve kanıta dayalı işlemler kullanılır.
+Mikrobiyoloji laboratuvarı, canlı mikroorganizmalarla ve onların toksik ürünleriyle çalışılan bir yerdir. Buraya gelen her örnek hasta bir hayvandan alınmıştır ve içinde ne olduğu henüz bilinmez. Bu yüzden laboratuvarda çalışan kişi yalnız kendini değil, diğer çalışanları, toplumu ve çevreyi de korumak zorundadır. Bunun için aktif, etkin ve kanıta dayalı işlemler kullanılır.
 
 ## Veteriner mikrobiyoloji laboratuvarının görevleri
 
@@ -60,7 +60,7 @@ Korunma, laboratuvar çalışanının standart veya özel mikrobiyolojik uygulam
 Korunmanın ikinci unsuru **güvenlik ekipmanlarıdır**. Bunlar tehlikeli biyolojik materyallere maruziyetin önüne geçmek için tasarlanmıştır. En önemli güvenlik ekipmanı biyogüvenlik kabinidir. Diğerleri kişisel koruyucu ekipmanlardır: eldiven, önlük, ayakkabı koruyucuları, bot, maske, yüz koruyucu ve koruyucu gözlük. Kişisel koruyucu ekipman ile biyogüvenlik kabini, çalışılan ajana veya materyale göre birlikte, kombine edilerek kullanılmalıdır.
 
 :::dikkat Ekipman tek başına yetmez
-Kabin, eldivenin ya da iyi tekniğin yerini tutmaz. Kuralın işleyişi şudur: önce doğru teknik, sonra kişisel koruyucu ekipman, sonra kabin; üçü birlikte kullanılır.
+Kabin, eldivenin ya da iyi tekniğin yerini tutmaz. Korunmanın temeli doğru tekniktir; kişisel koruyucu ekipman ile kabin, çalışılan ajana göre bunun üzerine eklenir.
 :::
 
 ## Risk gruplarının belirlenmesi
@@ -108,7 +108,7 @@ kod: |
     <text x="26" y="180" font-size="15" fill="var(--ink-2)">Örnek: Salmonella spp.</text>
     <rect x="10" y="200" width="500" height="56" rx="10" fill="var(--c1-soft)" stroke="var(--line)"/>
     <text x="26" y="224" font-size="16" fill="var(--ink)">BGS-1 · Temel laboratuvar</text>
-    <text x="26" y="244" font-size="15" fill="var(--ink-2)">Örnek: Bacillus subtilis</text>
+    <text x="26" y="244" font-size="15" fill="var(--ink-2)">Risk grubu 1 örneği: Bacillus subtilis</text>
   </svg>
 ```
 
@@ -183,21 +183,21 @@ Laboratuvar çöp sepetlerinin içinde otoklavlanabilir poşet bulunmalı; çöp
 ![Laboratuvar otoklavları](mikrobiyoloji/c-otoklav.webp)
 
 ```esles
-baslik: Atığı doğru kapla eşleştir
+baslik: Malzemeyi doğru kapla eşleştir
 ciftler:
-  - [İğne ve bistüri ucu, Sert plastik delici kesici atık kabı]
+  - [İğne ve diğer delici kesiciler, Sert plastik atık kabı]
   - [Tıbbi atık, Kırmızı plastik torba]
-  - [Kontamine katı atık, Otoklavlanabilir poşet]
-  - [Kullanılmış besiyeri ve kültürler, Otoklav]
+  - [Laboratuvar çöpü, Otoklavlanabilir poşet]
+  - [Taşınacak örnek, Sızıntıyı önleyen kapaklı kutu]
 ```
 
 :::onemli Çıkmadan önce
-Atık ayrımı bir tercih değil, zorunluluktur: kontamine malzeme otoklavdan geçmeden laboratuvar dışına çıkmaz. Tezgâh temizlenir, eller yıkanır, önlük laboratuvarda bırakılır.
+Atık ayrımı bir tercih değil, zorunluluktur: kontamine malzeme otoklavdan geçmeden laboratuvar dışına çıkmaz. Tezgâh temizlenir, malzeme yerine konur, eller yıkanır.
 :::
 
 ```sirala
 baslik: Laboratuvara giriş ve çıkış sırası
-ogeler: ["Önlüğü giy, düğmeleri kapat", "Saçı topla, takıları çıkar", "Gereken kişisel koruyucu ekipmanı tak", "Çalışmayı yap", "Malzemeyi yerine bırak, tezgâhı temizle", "Atıkları doğru kaba ayır", "Eldiveni çıkar, elleri yıka"]
+ogeler: ["Önlüğü düğmele, saçı topla, takıları çıkar", "Gereken kişisel koruyucu ekipmanı tak", "Çalışmayı yap", "Atıkları ayır, tezgâhı temizle, malzemeyi yerine bırak", "Ellerini yıka"]
 ```
 
 :::ozet Bölümün özeti

@@ -7,13 +7,13 @@ const V: Satir[] = [
   { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Mastadenovirus', tur: 'Mastadenovirus bovidae, M. canidae (infeksiyöz köpek hepatitisi), M. equi' },
   { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Aviadenovirus', tur: 'Aviadenovirus gallinae, A. gallopavoprimum' },
   { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Barthadenovirus', tur: 'Barthadenovirus galloanserae (Egg drop sendromu 76)' },
-  { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Icthadenovirus', tur: '-' },
+  { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Ichtadenovirus', tur: '-' },
   { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Testadenovirus', tur: '-' },
   { grup: 'dsDNA', aile: 'Adenoviridae', cins: 'Siadenovirus', tur: '-' },
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Alphaherpesvirinae', cins: 'Simplexvirus', tur: 'Herpes simplexvirus 1 ve 2, BoHV-2' },
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Alphaherpesvirinae', cins: 'Varicellovirus', tur: 'HHV-3, BoHV-1, BoHV-5, CpHV-1, EHV-1, EHV-4, SuHV-1' },
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Alphaherpesvirinae', cins: 'Mardivirus', tur: 'GaHV-2 ve GaHV-3' },
-  { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Alphaherpesvirinae', cins: 'İltovirus', tur: 'GaHV-1' },
+  { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Alphaherpesvirinae', cins: 'Iltovirus', tur: 'GaHV-1' },
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Alphaherpesvirinae', cins: 'Scutavirus', tur: '-' },
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Betaherpesvirinae', cins: 'Cytomegalovirus', tur: 'HHV-5 (human cytomegalovirus)' },
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Betaherpesvirinae', cins: 'Muromegalovirus', tur: 'Fare herpesvirus tip 1 (Murid herpesvirus 1)' },
@@ -25,14 +25,15 @@ const V: Satir[] = [
   { grup: 'dsDNA', aile: 'Orthoherpesviridae', altaile: 'Gammaherpesvirinae', cins: 'Percavirus', tur: 'EHV-2' },
   { grup: 'dsDNA', aile: 'Alloherpesviridae', cins: '-', tur: 'Balık herpesvirüsleri' },
   { grup: 'dsDNA', aile: 'Malacoherpesviridae', cins: '-', tur: 'Deniz kabuklularının herpesvirüsleri' },
-  { grup: 'dsDNA', aile: 'Papillomaviridae', altaile: 'Firstpapillomavirinae', cins: '-', tur: 'İnsanda 100’den fazla papillomavirus cinsi, sığırda 14 cins (BPV 1-14)' },
-  { grup: 'dsDNA', aile: 'Papillomaviridae', altaile: 'Secondpapillomavirinae', cins: '-', tur: 'At, kedi ve tavşanlarda papillomavirus enfeksiyonları' },
+  { grup: 'dsDNA', aile: 'Papillomaviridae', altaile: 'Firstpapillomavirinae', cins: '-', tur: '-' },
+  { grup: 'dsDNA', aile: 'Papillomaviridae', altaile: 'Secondpapillomavirinae', cins: '-', tur: '-' },
+  { grup: 'dsDNA', aile: 'Papillomaviridae', cins: '-', tur: 'İnsanda 100’den fazla, sığırda 14 papillomavirus cinsi (BPV 1-14); at, kedi ve tavşanda da enfeksiyon görülür' },
   { grup: 'dsDNA', aile: 'Poxviridae', altaile: 'Chordopoxvirinae', cins: 'Orthopoxvirus', tur: 'Cowpox virus, Vaccinia virus, Smallpox virus (Variola), Monkeypox virus' },
   { grup: 'dsDNA', aile: 'Poxviridae', altaile: 'Chordopoxvirinae', cins: 'Parapoxvirus', tur: 'Orf virus, Bovine papular stomatitis virus, Pseudocowpox virus' },
   { grup: 'dsDNA', aile: 'Poxviridae', altaile: 'Chordopoxvirinae', cins: 'Capripoxvirus', tur: 'Koyun çiçeği virusu, Keçi çiçeği virusu, Lumpy skin disease virus' },
   { grup: 'dsDNA', aile: 'Poxviridae', altaile: 'Entomopoxvirinae', cins: '-', tur: 'İnsektlerde bulunan poksvirüsler' },
   { grup: 'dsDNA', aile: 'Hepadnaviridae', cins: 'Orthohepadnavirus', tur: 'Hepatitis B virus' },
-  { grup: 'dsDNA', aile: 'Hepadnaviridae', cins: 'Avihepadnavirus', tur: 'Chicken anemia virus' },
+  { grup: 'dsDNA', aile: 'Hepadnaviridae', cins: 'Avihepadnavirus', tur: 'Slaytta Chicken anemia virus yazıyor; ördek hepatit B virüsü olması beklenir, hocana sor' },
   { grup: 'dsDNA', aile: 'Iridoviridae', altaile: 'Alphairidovirinae', cins: 'Lymphocystivirus, Ranavirus, Megalocytivirus', tur: '-' },
   { grup: 'dsDNA', aile: 'Iridoviridae', altaile: 'Betairidovirinae', cins: 'Iridovirus, Chloriridovirus, Decapodiridovirus', tur: '-' },
   { grup: 'dsDNA', aile: 'Asfarviridae', cins: 'Asfivirus', tur: 'Asfivirus haemorrhagiae (Afrika domuz vebası virusu)' },
@@ -91,7 +92,7 @@ const V: Satir[] = [
   { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Betainfluenzavirus (8 segment)', tur: 'İnfluenza B virus' },
   { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Gammainfluenzavirus (7 segment)', tur: 'İnfluenza C virus' },
   { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Deltainfluenzavirus (7 segment)', tur: 'İnfluenza D virus' },
-  { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Isovirus (8 segment)', tur: 'Infectious salmon anemia virus' },
+  { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Isavirus (8 segment; slaytta Isovirus)', tur: 'Infectious salmon anemia virus' },
   { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Quaranjavirus (6 segment)', tur: '-' },
   { grup: 'segmentli (−)', aile: 'Orthomyxoviridae', cins: 'Thogotovirus (6 segment)', tur: '-' },
   { grup: 'segmentli (−)', aile: 'Arenaviridae', cins: 'Mamarenavirus', tur: 'Lassa virus, Junin virus, lenfositik koriomeningitis virusu' },
@@ -134,7 +135,7 @@ export default function AileTablosu() {
     <div className="text-[var(--ink)]">
       <h4 className="font-[650] text-lg">Virüs aileleri, alt aileleri ve cinsleri</h4>
       <p className="mt-1 text-sm text-[var(--ink-2)]">
-        Derste geçen bütün aileler, alt aileler, cinsler ve örnek virüsler. Aile, cins ya da virüs adı yazarak ara, genom grubuna göre süz.
+        Derste geçen aileler, alt aileler, cinsler ve örnek virüsler. Aile, cins ya da virüs adı yazarak ara, genom grubuna göre süz.
       </p>
 
       <label className="mt-3 block">

@@ -13,12 +13,12 @@ dy:
 bosluk:
   - { s: "Mikrobiyolojik tanı laboratuvarlarında en çok ___ mikroskopları kullanılır.", c: ["ışık"], a: "Rutin bakteriyolojik incelemenin temel aleti ışık mikroskobudur." }
   - { s: "100X objektife ___ objektifi de denir.", c: ["immersiyon"], a: "Bu objektifle çalışırken lam ile objektif arasına immersiyon yağı konur." }
-  - { s: "Işığı obje üzerinde toplayan parçaya ___ denir.", c: ["kondansatör|kondenser"], a: "Kondansatör aydınlatma kısmının parçasıdır." }
-  - { s: "Fiziksel tespitte preparat alevden ___ defa geçirilir.", c: ["3|üç"], a: "Isı ile tespit hızlı bir işlemdir." }
+  - { s: "Işığı obje üzerinde toplayan parçaya ___ denir.", c: ["kondansatör|kondansör|kondenser"], a: "Kondansatör aydınlatma kısmının parçasıdır." }
+  - { s: "Fiziksel tespitte preparat alevden ___ defa geçirilir.", c: ["3|üç"], a: "Alevden geçirme, ısı ile yapılan fiziksel tespittir." }
   - { s: "Kimyasal tespitte metil alkol ile ___ dakika, etil alkol ile ___ dakika beklenir.", c: ["3-4|3|4", "10|on"], a: "Süre sonunda preparat hafif akan suda yıkanır." }
   - { s: "Negatif boyamada lam üzerine bir damla ___ veya nigrosin konur.", c: ["çini mürekkebi|çini mürekkep"], a: "Her ikisi de negatif yüklü asidik boyadır." }
   - { s: "İnceleme bitince objektifteki immersiyon yağı ___ veya ksilen ile temizlenir.", c: ["eter"], a: "Yağın objektif üzerinde bırakılması görüntüyü bozar." }
-  - { s: "Basit boyama mikroorganizmaların ___ ve ___ hakkında bilgi verir.", c: ["morfolojisi|morfoloji|şekli", "büyüklüğü|büyüklük|boyutu"], a: "Daha ayrıntılı gruplama için bileşik boyama gerekir." }
+  - { s: "Basit boyama mikroorganizmaların ___ ve ___ hakkında bilgi verir.", c: ["morfolojisi|morfolojileri|morfoloji|şekli|şekilleri|şekil|büyüklüğü|büyüklükleri|büyüklük", "büyüklüğü|büyüklükleri|büyüklük|boyutu|boyutları|boyut|morfolojisi|morfolojileri|morfoloji|şekli|şekilleri"], a: "Daha ayrıntılı gruplama için bileşik boyama gerekir." }
   - { s: "Katı besiyerinden alınan koloni, preparat için steril ___ içinde süspanse edilir.", c: ["fizyolojik tuzlu su|FTS|serum fizyolojik"], a: "Böylece lam üzerinde homojen ince bir yayma yapılabilir." }
 
 test:
@@ -29,15 +29,15 @@ test:
   - s: "Aşağıdakilerden hangisi aydınlatma kısmının parçası değildir?"
     o: ["Işık kaynağı", "Ayna", "Kondansatör", "Diyafram", "Revolver"]
     c: 4
-    a: "Revolver objektifleri taşır ve optik kısmın parçasıdır."
+    a: "Revolver objektifleri taşır; mikroskop şeklinde mekanik kısımlar arasında gösterilir."
   - s: "İmmersiyon yağının görevi aşağıdakilerden hangisidir?"
-    o: ["Preparatı tespit etmek", "Boyayı hücre içine sokmak", "Işığın lam çıkışında kırılmasını önlemek", "Işık şiddetini azaltmak", "Preparatı kurutmak"]
-    c: 2
+    o: ["Preparatı lam üzerine tespit etmek", "Boyanın hücreye girmesini sağlamak", "Işık demetinin çapını ayarlamak", "Işığın lam çıkışında kırılmasını önlemek", "Objektifi çizilmeye karşı korumak"]
+    c: 3
     a: "Kırıcılık katsayısı camınkiyle aynı olduğundan ışık düz olarak yoluna devam eder."
-  - s: "Kan frotisinden boyama yapılacaktır. Doğru tespit yöntemi hangisidir?"
-    o: ["Alevden üç kez geçirme", "Kaynar su banyosu", "Metanol gibi kimyasal maddeyle tespit", "Tespit yapılmaz", "Kurutma kâğıdıyla bastırma"]
-    c: 2
-    a: "Kan ve dokuda hücre yapısı bozulmasın diye kimyasal tespit kullanılır."
+  - s: "Dokudan hazırlanan bir preparatta hücre yapısının bozulmaması isteniyor. Hangi tespit uygulanır?"
+    o: ["Alkol ya da asetonla kimyasal tespit", "Alevden üç kez geçirerek fiziksel tespit", "Kaynar su banyosunda ısıyla tespit", "Kurutma kâğıdıyla bastırarak tespit", "Tespit yapmadan doğrudan boyama"]
+    c: 0
+    a: "Dokuda hücre yapısı bozulmasın diye aseton, alkol gibi maddelerle kimyasal tespit yapılır; ısı ile tespit kültürler içindir."
   - s: "Negatif boyama ile ilgili aşağıdakilerden hangisi yanlıştır?"
     o: ["Asidik, negatif yüklü boyalar kullanılır", "Fikzasyon yapılmaz", "Bakteriler renksiz veya parlak görülür", "Kapsül ve spiroketleri göstermede yararlıdır", "Bakteri hücresi koyu mor boyanır"]
     c: 4
@@ -51,12 +51,12 @@ test:
     c: 1
     a: "Kondansatör kaldırılır, diyafram tam açılır; alan makrovidayla bulunur, netlik mikrovidayla yapılır."
   - s: "Bir öğrenci katı besiyerindeki koloniden preparat hazırlayacaktır. Doğru sıralama hangisidir?"
-    o: ["Boyama, yayma, kurutma, tespit", "Koloniyi fizyolojik tuzlu suda süspanse etme, yayma, kurutma, tespit, boyama", "Tespit, yayma, kurutma, boyama", "Yayma, boyama, tespit, kurutma", "Kurutma, yayma, boyama, tespit"]
+    o: ["Boyama, süspanse etme, yayma, kurutma, tespit", "Süspanse etme, yayma, kurutma, tespit, boyama", "Tespit, süspanse etme, yayma, kurutma, boyama", "Süspanse etme, yayma, boyama, tespit, kurutma", "Yayma, tespit, süspanse etme, kurutma, boyama"]
     c: 1
-    a: "Koloni önce süspanse edilir; yayma, kurutma ve tespitten sonra boyama yapılır."
+    a: "Koloni önce fizyolojik tuzlu suda süspanse edilir; yayma, kurutma ve tespitten sonra boyama yapılır."
   - s: "Mikroskopta objeyi tüpe yaklaştırıp uzaklaştıran parçalar hangileridir?"
-    o: ["Oküler ve objektif", "Ayna ve kondansatör", "Makrometre ve mikrometre düğmeleri", "Tabla ve klips", "Revolver ve diyafram"]
-    c: 2
+    o: ["Oküler ile objektif merceği", "Ayna ile kondansatör", "Tabla ile sıkıştırma klipsleri", "Revolver ile diyafram", "Makrometre ile mikrometre"]
+    c: 4
     a: "Bu düğmeler kol üzerinde bulunur ve netleme sağlar."
   - s: "Aşağıdaki eşleştirmelerden hangisi doğrudur?"
     o: ["4X objektif, immersiyon objektifi", "10X objektif, high power", "40X objektif, scanning power", "100X objektif, immersiyon objektifi", "25X objektif, low power"]
@@ -71,12 +71,12 @@ test:
     c: 1
     a: "Kristal viyole ve safranin 20-30 saniye, karbol fuksin 5-10 saniye, metilen mavisi 5-8 dakika uygulanır."
   - s: "Preparat hazırlarken yayma için materyal nereden alınır?"
-    o: ["Yalnız kan örneğinden", "Sıvı kültür süspansiyonundan ya da katı besiyerinden alınan koloni süspansiyonundan", "Yalnız doku kesitinden", "Doğrudan besiyeri agarından", "Yalnız idrar tortusundan"]
-    c: 1
+    o: ["Doğrudan katı besiyerinin agarından", "Yalnız santrifüjlenmiş idrar tortusundan", "Sıvı kültür ya da koloni süspansiyonundan", "Yalnız dondurulmuş doku kesitinden", "Sterilite kontrolündeki boş besiyerinden"]
+    c: 2
     a: "Her iki kaynaktan da bir öze dolusu alınarak lam üzerine yayma yapılır."
 
 uzun:
-  - s: "Işık mikroskobunun üç ana bölümünü parçalarıyla birlikte yazın ve her parçanın görevini açıklayın."
+  - s: "Işık mikroskobunun üç ana bölümünü parçalarıyla birlikte yaz ve her parçanın görevini açıkla."
     c: |
       **Optik kısım:** Objeleri büyüten kısımdır.
 
@@ -93,7 +93,7 @@ uzun:
 
       **Mekanik kısım:** Oküler ve objektifleri taşıyan tüp, mikroskobu tutmaya yarayan kol, preparatın konduğu tabla ve zemine oturmayı sağlayan ayak (taban). Kol üzerindeki makrometre ve mikrometre düğmeleri objeyi tüpe yaklaştırır ya da uzaklaştırır.
     olcut: ["Üç bölümü doğru adlandırması", "Her bölümün parçalarını eksiksiz sayması", "Toplam büyütme formülünü vermesi", "İmmersiyon yağı ve diyaframın görevini doğru açıklaması"]
-  - s: "Katı besiyerindeki bir koloniden basit boyalı preparat hazırlama sürecini baştan sona anlatın; tespit seçiminizi gerekçelendirin."
+  - s: "Katı besiyerindeki bir koloniden basit boyalı preparat hazırlama sürecini baştan sona anlat; tespit seçimini gerekçelendir."
     c: |
       Önce lam üzerinde süspansiyon hazırlanır. Katı besiyerinden alınan koloni steril fizyolojik tuzlu suda süspanse edilir ve bir öze dolusu alınarak lam üzerine ince bir tabaka hâlinde yayılır. Sıvı kültür kullanılacaksa doğrudan bir öze dolusu kültürden yayma yapılır.
 
@@ -105,7 +105,7 @@ uzun:
 
       Bu boyama mikroorganizmanın morfolojisi ve büyüklüğü hakkında bilgi verir.
     olcut: ["Süspansiyon hazırlama, kurutma, tespit, boyama, yıkama, kurutma sırasını doğru vermesi", "Isı ile tespiti seçip gerekçelendirmesi", "En az iki boyayı süresiyle birlikte yazması", "İmmersiyonla inceleme koşullarını belirtmesi"]
-  - s: "Negatif boyama ile basit boyamayı ilke, uygulama basamakları ve mikroskoptaki görüntü bakımından karşılaştırın."
+  - s: "Negatif boyama ile basit boyamayı ilke, uygulama basamakları ve mikroskoptaki görüntü bakımından karşılaştır."
     c: |
       **İlke:** Negatif boyama indirekt bir yöntemdir; kullanılan boya negatif yüklü, asidik bir boyadır (çini mürekkebi, nigrosin) ve bakteriye bağlanmaz, sahayı boyar. Basit boyama ise direkt bir yöntemdir; pozitif yüklü bazik boya doğrudan mikroorganizmaya bağlanır.
 
@@ -115,7 +115,7 @@ uzun:
 
       **Kullanım alanı:** Negatif boyama özellikle kapsül ve spiroketleri göstermede yararlıdır. Basit boyama mikroorganizmaların morfolojisi ve büyüklüğü hakkında bilgi verir.
     olcut: ["Asidik ve bazik boya ayrımını yapması", "Fikzasyon farkını belirtmesi", "İki yöntemde görüntünün nasıl olduğunu doğru anlatması", "Kullanım alanlarını vermesi"]
-  - s: "Bir öğrenci 100X objektifte incelediği preparatta hiçbir şey göremiyor. Mikroskop kullanımının basamaklarını sırasıyla yazarak öğrencinin kontrol etmesi gereken noktaları açıklayın."
+  - s: "Bir öğrenci 100X objektifte incelediği preparatta hiçbir şey göremiyor. Mikroskop kullanımının basamaklarını sırasıyla yazarak öğrencinin kontrol etmesi gereken noktaları açıkla."
     c: |
       Doğru basamaklar şunlardır:
 

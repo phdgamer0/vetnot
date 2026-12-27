@@ -34,7 +34,7 @@ test:
   - { s: "Bir laboratuvar, hücreleri tek katlı tabaka hâlinde kaba tutunmuş olarak üretiyor. Bu hücreler nasıl adlandırılır?", o: ["Süspanse", "Yerleşik, stationer", "Yerleşik, roller", "Organ kültürü", "Doku kültürü"], c: 1, a: "Roller kültürde kap döner; süspanse hücreler kaba tutunmaz." }
   - { s: "Aşağıdaki inokülasyon yollarından hangisinin karşılığı yanlıştır?", o: ["Intradermal: deri içi", "Subkutan: deri altı", "Intratrakeal: trake içi", "Peroral: rektumdan", "Intraserebral: beyin içi"], c: 3, a: "Peroral ağızdan, rektal rektumdandır." }
 uzun:
-  - s: "Deney hayvanı tiplerini tanımlayıp kullanım alanlarıyla birlikte karşılaştırın."
+  - s: "Deney hayvanı tiplerini tanımlayıp kullanım alanlarıyla birlikte karşılaştır."
     c: |
       - **Konvansiyonel hayvanlar:** Özel bakım ve besleme programı uygulanmayan hayvanlardır. Hiperimmun serum eldesinde kullanılır.
       - **SPF hayvanlar:** Üzerinde çalışılan patojeni ve ona ait serolojik yanıtı taşımazlar. Özel bakım ve besleme uygulanır, sürekli virolojik ve serolojik kontrol edilirler. Profilaktik ürünlerin potens ve sterilite kontrollerinde kullanılır.
@@ -42,7 +42,7 @@ uzun:
 
       Çalışmaya başlamadan önce duyarlı hayvan türü, uygun inokülasyon yolu, virüsün saflığı ve titresi ile kontrol grupları göz önüne alınmalıdır.
     olcut: ["Üç tipin tanımı", "Kullanım alanlarını eşleştirme", "Dikkat edilecek beş noktayı sayma"]
-  - s: "Embriyolu tavuk yumurtasındaki dört inokülasyon yerini embriyo yaşı, örnek virüsler ve üremenin saptanmasıyla birlikte yazın."
+  - s: "Embriyolu tavuk yumurtasındaki dört inokülasyon yerini embriyo yaşı, örnek virüsler ve üremenin saptanmasıyla birlikte yaz."
     c: |
       | Yer | Yaş | Virüsler | Saptama |
       |---|---|---|---|
@@ -53,13 +53,13 @@ uzun:
 
       CAM'a ekimde kabuk pencere biçiminde açılır, zara damla hâlinde virüs bırakılır ve damla altı enjektör ucuyla çizilir (skarifikasyon). Çıkarılan CAM, PBS ile yıkanıp kontrol yumurtanın CAM'ıyla karşılaştırılır.
     olcut: ["Dört yeri verme", "Embriyo yaşlarını doğru yazma", "Virüs örnekleri", "Saptama yöntemleri"]
-  - s: "Hücre kültürü tiplerini tanımlayın ve kültür ortamının özelliklerini yazın."
+  - s: "Hücre kültürü tiplerini tanımla ve kültür ortamının özelliklerini yaz."
     c: |
       **Tipler:** Primer kültür (dokudan ilk adaptasyon, ilk subkültüre kadar geçerli, genellikle ölümlü); permanent kültür (sınırsız çoğalır, karyotipik olarak tamamen farklılaşmış); diploid kültür (primer kültürün subkültürü, %20-30 karyotipik fark); fibroblast kültürü (embriyonal dokudan, mekik benzeri morfoloji); subkültür (hücrelerin başka ortama aktarılması).
 
       **Ortam:** Şişeler cam ya da plastik, steril ve nötr olmalıdır. Vasat steril, besleyici, izotonik, nötr pH'lı ve vücut ısısında olmalı; şişe hacminin %10'u kadar eklenmeli ve %5-20 inaktif dana serumu içermelidir. Vasat besin, uyarıcı ve mineral kaynağıdır, homeostatik ortamı sağlar, atık yeridir. Serum pH'ı düzenler, tutunma faktörleri ile hormon ve taşıyıcı maddeleri içerir.
     olcut: ["Beş tanımı verme", "Vasatın özellikleri", "Vasat ve serumun görev ayrımı"]
-  - s: "Virüs titrasyonunu tanımlayın, yöntemlerini ve kullanılan birimleri açıklayın."
+  - s: "Virüs titrasyonunu tanımla, yöntemlerini ve kullanılan birimleri açıkla."
     c: |
       Bir virüs süspansiyonunun enfeksiyözite gücünün rakamsal ifadesi **titre**, bu gücün tespit edilmesi **virüs titrasyonudur**. Süspansiyondaki viral partikülün yalnız 1/5-1/1000'i enfektiftir.
 

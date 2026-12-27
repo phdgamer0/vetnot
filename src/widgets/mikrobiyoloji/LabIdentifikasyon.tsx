@@ -9,26 +9,31 @@ type Test = {
   pozitifRenk: string
   negatifRenk: string
   bicim: 'tup' | 'lam'
+  /** Yalnız pozitif sonuçta çizilen ek işaret. */
+  ek?: 'halka' | 'pihti' | 'kabarcik'
 }
+
+/** Sarımsı besiyeri; koyu temada da açık kalsın diye karışım. */
+const SARI = 'color-mix(in srgb, var(--c3) 38%, white)'
 
 const TESTLER: Test[] = [
   {
     ad: 'Üreaz',
     grup: 'Genel',
     arar: 'Üreyi hidrolize ederek amonyak oluşturma yeteneği',
-    pozitif: 'Amonyak oluşur, pH yükselir',
-    negatif: 'Besiyerinde değişiklik olmaz',
-    pozitifRenk: 'var(--c2)',
-    negatifRenk: 'var(--c6-soft)',
+    pozitif: 'Amonyak oluşur, pH yükselir, besiyeri pembeleşir',
+    negatif: 'Besiyeri sarı-turuncu kalır',
+    pozitifRenk: 'var(--c4)',
+    negatifRenk: 'var(--c3)',
     bicim: 'tup',
   },
   {
     ad: 'Oksidaz',
     grup: 'Genel',
     arar: 'Hücre içi oksidaz (sitokrom C oksidaz) enziminin varlığı',
-    pozitif: 'Aerobik bakteride sitokrom oksidaz sistemi var',
-    negatif: 'Sitokrom oksidaz saptanmaz',
-    pozitifRenk: 'var(--c5)',
+    pozitif: 'Sitokrom oksidaz var, koyu mor renk oluşur',
+    negatif: 'Sitokrom oksidaz saptanmaz, renk oluşmaz',
+    pozitifRenk: 'var(--c1)',
     negatifRenk: 'var(--surface-2)',
     bicim: 'lam',
   },
@@ -36,30 +41,31 @@ const TESTLER: Test[] = [
     ad: 'İndol',
     grup: 'Gram negatif ayrımı',
     arar: 'Triptofanaz enzimiyle triptofandan indol oluşturma',
-    pozitif: 'İndol oluşur',
-    negatif: 'İndol oluşmaz',
-    pozitifRenk: 'var(--c2)',
-    negatifRenk: 'var(--c6-soft)',
+    pozitif: 'İndol oluşur, üstte kırmızı halka görülür',
+    negatif: 'İndol oluşmaz, halka sarı kalır',
+    pozitifRenk: SARI,
+    negatifRenk: SARI,
     bicim: 'tup',
+    ek: 'halka',
   },
   {
     ad: 'Metil kırmızısı (MR)',
     grup: 'Gram negatif ayrımı',
     arar: 'Glukoz fermentasyonunda organik asit son ürünü',
-    pozitif: 'Organik asit oluşmuş',
-    negatif: 'Organik asit saptanmaz',
-    pozitifRenk: 'var(--c2)',
-    negatifRenk: 'var(--c6-soft)',
+    pozitif: 'Organik asit oluşmuş, renk kırmızı',
+    negatif: 'Organik asit saptanmaz, renk sarı',
+    pozitifRenk: 'var(--c4)',
+    negatifRenk: SARI,
     bicim: 'tup',
   },
   {
     ad: 'Voges-Proskauer (VP)',
     grup: 'Gram negatif ayrımı',
     arar: 'Glukoz fermentasyonunda nötral son ürün asetoin',
-    pozitif: 'Asetoin oluşmuş',
-    negatif: 'Asetoin saptanmaz',
-    pozitifRenk: 'var(--c2)',
-    negatifRenk: 'var(--c6-soft)',
+    pozitif: 'Asetoin oluşmuş, renk kırmızı',
+    negatif: 'Asetoin saptanmaz, kırmızı renk oluşmaz',
+    pozitifRenk: 'var(--c4)',
+    negatifRenk: SARI,
     bicim: 'tup',
   },
   {
@@ -69,18 +75,19 @@ const TESTLER: Test[] = [
     pozitif: 'Mavi renk (Prusya mavisi)',
     negatif: 'Besiyerinin orijinal yeşil rengi değişmez',
     pozitifRenk: 'var(--c5)',
-    negatifRenk: 'var(--c3)',
+    negatifRenk: 'var(--c6)',
     bicim: 'tup',
   },
   {
     ad: 'Katalaz',
     grup: 'Gram pozitif ayrımı',
     arar: 'Hidrojen peroksiti su ve oksijene parçalayan katalaz enzimi',
-    pozitif: 'Taze hidrojen peroksit damlatılınca reaksiyon görülür',
-    negatif: 'Reaksiyon görülmez',
-    pozitifRenk: 'var(--c1)',
+    pozitif: 'Hidrojen peroksit damlatılınca kabarcıklar çıkar',
+    negatif: 'Kabarcık çıkmaz',
+    pozitifRenk: 'var(--surface-2)',
     negatifRenk: 'var(--surface-2)',
     bicim: 'lam',
+    ek: 'kabarcik',
   },
   {
     ad: 'Koagülaz',
@@ -88,18 +95,19 @@ const TESTLER: Test[] = [
     arar: 'Fibrinojeni fibrine çevirip plazmayı pıhtılaştıran enzim',
     pozitif: 'Sulandırılmış plazma pıhtılaşır',
     negatif: 'Plazma sıvı kalır',
-    pozitifRenk: 'var(--c1)',
-    negatifRenk: 'var(--c6-soft)',
+    pozitifRenk: SARI,
+    negatifRenk: SARI,
     bicim: 'tup',
+    ek: 'pihti',
   },
   {
     ad: 'Eskülin ayrışması',
     grup: 'Gram pozitif ayrımı',
     arar: 'Bir glikozid olan eskülinin enzimlerle hidrolizi',
-    pozitif: 'Eskülin ayrışır',
-    negatif: 'Eskülin ayrışmaz',
-    pozitifRenk: 'var(--ink)',
-    negatifRenk: 'var(--c6-soft)',
+    pozitif: 'Eskülin ayrışır, besiyeri koyu kahverengi-siyah olur',
+    negatif: 'Eskülin ayrışmaz, renk koyulaşmaz',
+    pozitifRenk: 'color-mix(in srgb, var(--c3) 25%, black)',
+    negatifRenk: SARI,
     bicim: 'tup',
   },
 ]
@@ -114,8 +122,8 @@ export default function LabIdentifikasyon() {
     <div className="text-[var(--ink)]">
       <h4 className="text-lg font-semibold mb-1">Biyokimyasal test paneli</h4>
       <p className="text-sm text-[var(--ink-2)] mb-4">
-        Bir test seç, pozitif ve negatif sonucu karşılaştır. Görseller şematiktir; renkler yalnız iki sonucu ayırt
-        etmek içindir.
+        Bir test seç, pozitif ve negatif sonucu karşılaştır. Görseller şematiktir; renkler gerçek
+        tüp ve lamların rengine yakındır.
       </p>
 
       <div className="flex flex-wrap gap-2 mb-4">
@@ -148,12 +156,21 @@ export default function LabIdentifikasyon() {
                   strokeWidth="2"
                 />
                 <path d="M88 70 h44 v66 a22 22 0 0 1 -44 0 z" fill={renk} opacity="0.85" />
+                {pozitif && t.ek === 'halka' && <rect x="88" y="70" width="44" height="14" fill="var(--c4)" />}
+                {pozitif && t.ek === 'pihti' && (
+                  <path d="M90 122 q8 -10 18 -4 q12 -8 22 4 v14 a20 20 0 0 1 -40 0 z" fill="color-mix(in srgb, var(--c3) 10%, white)" stroke="var(--c3)" strokeWidth="2" />
+                )}
                 <rect x="82" y="10" width="56" height="10" rx="5" fill="var(--surface-2)" stroke="var(--line)" />
               </>
             ) : (
               <>
                 <rect x="30" y="40" width="160" height="90" rx="6" fill="var(--surface)" stroke="var(--line)" strokeWidth="2" />
                 <circle cx="110" cy="85" r="26" fill={renk} opacity="0.85" stroke="var(--line)" />
+                {pozitif &&
+                  t.ek === 'kabarcik' &&
+                  [[100, 76, 4], [114, 72, 5], [122, 86, 4], [106, 90, 6], [94, 92, 3], [116, 99, 4], [104, 102, 3]].map(([x, y, r]) => (
+                    <circle key={`${x}-${y}`} cx={x} cy={y} r={r} fill="var(--surface)" stroke="var(--ink-2)" />
+                  ))}
               </>
             )}
           </svg>

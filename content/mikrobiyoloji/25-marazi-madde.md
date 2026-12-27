@@ -19,7 +19,7 @@ hedefler:
 - Araştırma amaçlı çalışmalar.
 - Hastalığın gelişmesinin (prognoz), tedavisinin ve komplikasyonların izlenmesi.
 - Survey ve epidemiyolojik çalışmalar.
-- İthalat ve arı işletme kontrolü.
+- İthalat ve ari (hastalıktan arınmış) işletme kontrolü.
 - Kalıntı izleme.
 - Gıda ve ilaç denetimi.
 
@@ -111,6 +111,10 @@ Kan, antikoagülan madde (sodyum sitrat, heparin, EDTA vb.) içeren antikoagüla
 
 Hastalığın teşhisi için kan frotisi hazırlanır: bir damla kandan ince bir froti yapılır. Kan, kulağa yapılan bir kesitle kulak venasından ya da enjektörle herhangi bir venadan alınabilir. Froti havada kurutulduktan sonra mutlaka **alevde fikse edilmelidir**. Ayrıca ağız, burun, anüs ve vulvadan kan geliyorsa steril svablara emdirilmiş kan örneği tüp içinde laboratuvara gönderilmelidir.
 
+:::dikkat Kan frotisi nasıl tespit edilir?
+Slayt 143'te kan frotisinin alevde fikse edilmesi yazıyor; slayt 13 ve 36'da ise kan yayması metanol gibi maddelerle kimyasal olarak tespit edilir. Kanda hücre yapısı korunsun diye kimyasal tespit beklenir; hocana sor.
+:::
+
 ![Lam üzerine kan frotisi hazırlama](mikrobiyoloji/c-kan-frotisi.webp)
 
 ![Taşıma besiyerli steril eküvyon çubukları](mikrobiyoloji/c-ekuvyon-svap.webp)
@@ -165,7 +169,7 @@ Mikrobiyolojik incelemede örnek kesinlikle fikse edilmez ve formolle gönderilm
 ```gruplandir
 baslik: Örneği doğru muayeneye yönlendir
 gruplar:
-  Serolojik muayene: [Kan serumu, Süt serumu, Sperma]
+  Serolojik muayene: [Süt, Süt serumu, Sperma]
   Histopatolojik muayene: ["%10 formol içinde organ parçası"]
   Parazitolojik muayene: [Deri kazıntısı, Yün ve kıllar, Gaita]
 ```

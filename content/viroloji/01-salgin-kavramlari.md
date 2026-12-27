@@ -21,9 +21,9 @@ Bulaşıcı hastalıklarda dünya ölçeğinde iki kuruluşun adı geçer: biri 
 | Kısaltma | Açılımı | Türkçesi | Alanı |
 |---|---|---|---|
 | **WHO** | World Health Organization | Dünya Sağlık Örgütü (DSÖ), Birleşmiş Milletler kuruluşu | İnsan sağlığı |
-| **WOAH** (eski kısaltmasıyla OIE) | World Organization for Animal Health | Dünya Hayvan Sağlığı Örgütü | Hayvan sağlığı |
+| **WOAH** (OIE) | World Organization for Animal Health | Dünya Hayvan Sağlığı Örgütü | Hayvan sağlığı |
 
-Bir salgın sınırları aşıp başka ülkeleri de tehdit etmeye başladığında **PHEIC** ilan edilir. Açılımı *Public Health Emergency of International Concern*, yani **uluslararası öneme sahip halk sağlığı acil durumu**.
+Salgın haberlerinde sık göreceğin bir kısaltma da **PHEIC**. Açılımı *Public Health Emergency of International Concern*, yani **uluslararası öneme sahip halk sağlığı acil durumu**.
 
 ## Endemi, epidemi, pandemi
 
@@ -69,7 +69,7 @@ kod: |
 
 ### Bir patojenin pandemi yapması için ne gerekir?
 
-Her salgın pandemiye dönmez; çoğu bölgesel kalır ve söner. Dört koşulun bir araya gelmesi gerekir:
+Her salgın pandemiye dönmez. Dört koşulun bir araya gelmesi gerekir:
 
 1. Patojen **yeni** olmalı, yani toplum onu tanımamalı.
 2. Kökeni **hayvan** olmalı.
@@ -90,9 +90,9 @@ ciftler:
 
 ## Bulaşıcılık katsayısı: R₀
 
-**R₀** (temel üreme sayısı, *basic reproduction number*), enfekte olmuş bir bireyin hastalığı ortalama kaç kişiye bulaştıracağını gösteren matematiksel ölçüttür. Hesabın önemli bir varsayımı var: toplumdaki herkes **duyarlıdır**, yani virüse ya da bakteriye karşı hiç kimsenin bağışıklığı yoktur. Bu varsayım R₀'ı gerçek hayattan çok bir laboratuvar değeri gibi yapar; virüsün biyolojik bulaştırma gücünü ölçer, o günkü salgının hızını değil.
+**R₀** (temel üreme sayısı, *basic reproduction number*), enfekte olmuş bir bireyin hastalığı ortalama kaç kişiye bulaştıracağını gösteren matematiksel ölçüttür. Hesabın önemli bir varsayımı var: toplumdaki herkes **duyarlıdır**, yani virüse ya da bakteriye karşı hiç kimsenin bağışıklığı yoktur. Yani R₀, virüsün ideal koşullardaki biyolojik bulaştırma gücünü ölçer, o günkü salgının hızını değil.
 
-Değerin yorumu eşik değer olan 1 etrafında döner. Bir hasta tam olarak bir kişiye bulaştırıyorsa zincirin uzunluğu değişmez; birden azına bulaştırıyorsa zincir her kuşakta kısalır ve sonunda kopar; birden fazlasına bulaştırıyorsa her kuşakta katlanarak büyür.
+Değerin yorumu eşik değer olan 1 etrafında döner. Bir hasta ortalama bir kişiye bulaştırıyorsa vaka sayısı değişmez; birden azına bulaştırıyorsa her kuşakta azalır ve zincir sonunda kopar; birden fazlasına bulaştırıyorsa her kuşakta artar.
 
 | Değer | Ne olur? | Salgının gidişi |
 |---|---|---|
@@ -119,7 +119,7 @@ ad: viroloji/BulasmaZinciri
 
 ### Kızamık çok bulaşıcı, peki neden pandemi yapmıyor?
 
-Kızamık ve suçiçeğinin R₀ değeri 12-18. Mevsimsel gribin yaklaşık on katı. Yine de bu iki hastalık bugün pandemi listesinde yok, oysa COVID-19 çok daha düşük bir R₀ ile (2-5) pandemi yaptı. Buna rağmen bu iki hastalık bugün pandemi oluşturmuyor. Dört nedeni var:
+Kızamık ve suçiçeğinin R₀ değeri 12-18. Mevsimsel gribin yaklaşık on katı. Yine de bu iki hastalık bugün pandemi oluşturmuyor, oysa COVID-19 çok daha düşük bir R₀ ile (2-5) pandemi yaptı. Dört nedeni var:
 
 - **Yeterince duyarlı kişi yok.** Aşılama ve geçirilmiş enfeksiyonlar yüzünden toplumun bağışıklığı yüksek.
 - **Toplum bağışıklığı** (sürü bağışıklığı, *herd immunity*) bulaşma zincirini keser. Gerçek hayattaki bulaşmayı gösteren **etkin üreme sayısı (Rₑ)** bu yüzden 1'in altına inebilir.
@@ -132,7 +132,7 @@ Yüksek R₀ yalnızca hastalığın çok bulaşıcı olduğunu söyler. Pandemi
 
 ## Eradikasyon: bir hastalığı yeryüzünden silmek
 
-**Eradikasyon**, bir hastalığın ortadan kaldırılması, yani enfeksiyonların tanımlanmış bir coğrafi alanda sıfıra indirilmesidir. Bu noktaya gelindiğinde iki şey birden doğrudur: hastalığa neden olan etken artık mevcut değildir ve müdahale önlemleri (aşılama, karantina, kesim) artık gerekli değildir. İkinci koşul birincisi kadar önemlidir; önlemler sürdüğü sürece hastalık baskılanmış sayılır, eradike edilmiş sayılmaz.
+**Eradikasyon**, bir hastalığın ortadan kaldırılması, yani enfeksiyonların tanımlanmış bir coğrafi alanda sıfıra indirilmesidir. Bu noktaya gelindiğinde iki şey birden doğrudur: hastalığa neden olan etken artık mevcut değildir ve müdahale önlemleri artık gerekli değildir.
 
 Fikrin babası Edward Jenner'dir. İnsan çiçeğine karşı aşılamanın başarılı olduğunu görünce, 1801'de "Bu uygulama bu belayı yeryüzünden silecektir" demişti. Çiçeğin eradike edildiği ise 1980'de ilan edildi.
 
@@ -215,7 +215,7 @@ seriler:
 
 ### Ebola 2026 ve öldürücülük
 
-Pandemiler çok kişiyi etkiler, ama en öldürücü salgınlar bunlar değildir. 2026 Ebola verileri bunu açıkça gösterir:
+En çok kişiyi etkileyen salgın, en öldürücü salgın olmayabilir. 2026 Ebola verileri bunu açıkça gösterir:
 
 | | Vaka | Ölüm | CFR |
 |---|---|---|---|
@@ -225,14 +225,14 @@ Pandemiler çok kişiyi etkiler, ama en öldürücü salgınlar bunlar değildir
 COVID-19 yüz milyonlarca kişiyi enfekte etti ama yakalananların yaklaşık yüzde biri öldü. Ebola'da ise toplam vaka sayısı altı binin altındadır, buna karşılık yakalananların neredeyse yarısı hayatını kaybetmiştir. Bir salgını değerlendirirken "kaç kişi" ile "kaçta kaçı" sorularının ayrı ayrı sorulması gerekir.
 
 :::bilgi Vaka-ölüm oranı (CFR) nasıl okunur?
-CFR, tanı konan vakaların yüzde kaçının öldüğünü gösterir: ölüm sayısı ÷ vaka sayısı × 100. COVID-19'da 704.753.890 vakaya karşılık 7.010.061 ölüm var; oran yaklaşık %1. 2026 Ebola salgınında ise 5794 vakanın 2786'sı öldü; oran %48,1. Ebola'nın toplam kurbanı çok daha az, ama yakalanan için çok daha öldürücü.
+CFR, vakaların yüzde kaçının öldüğünü gösterir: ölüm sayısı ÷ vaka sayısı × 100. COVID-19'da 704.753.890 vakaya karşılık 7.010.061 ölüm var; oran yaklaşık %1. 2026 Ebola salgınında ise 5794 vakanın 2786'sı öldü; oran %48,1. Ebola'nın toplam kurbanı çok daha az, ama yakalanan için çok daha öldürücü.
 :::
 
-### 1918'den kalan bir afiş
+### İspanyol gribi döneminden bir afiş
 
 ABD Halk Sağlığı Servisi'nin İspanyol gribi döneminde bastırdığı afiş, gribin burun ve boğazdan saçılan **damlacıklarla** yayıldığını anlatıyor. Öğütler tanıdık gelecek: öksürürken ve hapşırırken mendil kullan, kalabalıktan kaçın, mümkünse işe yürüyerek git, yere tükürme, ortak bardak ve havlu kullanma, aşırı yorulma, hastalanırsan yat ve hekim çağır.
 
-![1918 influenza salgınında halkı uyaran ABD Halk Sağlığı Servisi afişi](viroloji/influenza-afisi.webp)
+![İspanyol gribi döneminde halkı uyaran ABD Halk Sağlığı Servisi afişi](viroloji/influenza-afisi.webp)
 
 ```sirala
 baslik: Pandemileri başlangıç tarihine göre sırala
@@ -244,5 +244,5 @@ ogeler: [İspanyol gribi, Asya gribi, Hong Kong gribi, HIV/AIDS, Domuz gribi, CO
 - R₀ < 1 ise salgın söner, R₀ = 1 ise sabit kalır, R₀ > 1 ise büyür.
 - Yüksek R₀ tek başına pandemi yapmaz; duyarlı nüfus ve sürekli yayılım şarttır.
 - Çiçek (1980) ve sığır vebası (2011) eradike edildi. Çocuk felcinde küresel çalışma sürüyor.
-- Altı pandeminin dördü influenzadır. En çok kişiyi COVID-19 enfekte etti, en çok can kaybı İspanyol gribinde yaşandı.
+- Altı pandeminin dördü influenzadır. Rakamları verilen üç pandemi içinde en çok kişiyi COVID-19 enfekte etti, en çok can kaybı İspanyol gribinde yaşandı.
 :::

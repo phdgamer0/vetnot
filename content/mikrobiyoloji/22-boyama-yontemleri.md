@@ -11,7 +11,7 @@ hedefler:
   - Bir preparatın renk görüntüsünden hangi boyamanın yapıldığını ve hangi etkenin aranmış olabileceğini çıkarabilmek
 ---
 
-Bileşik boyamada birden fazla boya kullanılır ve amaç bakteriyi yalnız görünür kılmak değil, gruplara ayırmaktır. Bu bölümde dört bileşik boyamayı göreceksin: hücre duvarına göre ayıran Gram boyama, aside dirençli bakterileri gösteren Ziehl-Neelsen boyama, kan ve doku preparatlarında kullanılan Giemsa boyama ve endosporu gösteren spor boyama. Dördünde de aynı mantık işler: önce bir ana boya verilir, sonra bir basamakta bazı hücreler boyayı bırakır, en sonda karşıt boya bırakanları yeniden renklendirir. Hangi hücrenin hangi basamakta boyayı bıraktığı, sonuçtaki rengi ve dolayısıyla tanıyı belirler.
+Bileşik boyamada birden fazla boya kullanılır ve amaç bakteriyi yalnız görünür kılmak değil, gruplara ayırmaktır. Bu bölümde dört bileşik boyamayı göreceksin: hücre duvarına göre ayıran Gram boyama, aside dirençli bakterileri gösteren Ziehl-Neelsen boyama, kan ve doku preparatlarında kullanılan Giemsa boyama ve endosporu gösteren spor boyama. Giemsa dışındaki üçünde aynı mantık işler: önce bir ana boya verilir, sonra bir basamakta bazı hücreler boyayı bırakır, en sonda karşıt boya bırakanları yeniden renklendirir. Hangi hücrenin hangi basamakta boyayı bıraktığı, sonuçtaki rengi ve dolayısıyla tanıyı belirler.
 
 ## Gram boyama
 
@@ -21,7 +21,7 @@ Bu yöntemle bakteriler **Gram pozitif (+)** ve **Gram negatif (-)** olarak ikiy
 | --- | --- |
 | *Bacillus*, *Listeria*, *Staphylococcus*, *Streptococcus*, *Enterococcus*, *Corynebacterium*, *Clostridium* | *Escherichia coli*, *Salmonella*, *Shigella*, *Brucella*, *Pasteurella*, *Campylobacter*, *Vibrio*, spiroketler |
 
-Tablodaki adların ezberlenmesi gerekir, çünkü laboratuvarda sonuç okunurken önce renk, sonra morfoloji, en sonunda da bu listeler yardımıyla olasılıklar daraltılır. Gram pozitif grupta hem koklar (*Staphylococcus*, *Streptococcus*, *Enterococcus*) hem basiller (*Bacillus*, *Listeria*, *Corynebacterium*, *Clostridium*) bulunur. Gram negatif grupta *Escherichia coli*, *Salmonella*, *Shigella*, *Brucella*, *Pasteurella*, *Campylobacter*, *Vibrio* ve spiroketler yer alır.
+Tablodaki adları ezberle: laboratuvarda sonuç okunurken önce renge, sonra morfolojiye bakılır, ardından bu listeler yardımıyla olasılıklar daraltılır.
 
 ### Basamaklar ve süreler
 
@@ -64,14 +64,14 @@ kod: |
     <text x="452" y="44" text-anchor="middle" font-size="15" fill="var(--ink-2)">30 sn</text>
     <text x="14" y="104" font-size="15" fill="var(--ink)">Gram (+)</text>
     <text x="14" y="184" font-size="15" fill="var(--ink)">Gram (-)</text>
-    <rect x="34" y="112" width="52" height="30" rx="14" fill="var(--c5)" stroke="var(--line)"/>
-    <rect x="154" y="112" width="52" height="30" rx="14" fill="var(--c5)" stroke="var(--line)"/>
-    <rect x="294" y="112" width="52" height="30" rx="14" fill="var(--c5)" stroke="var(--line)"/>
-    <rect x="426" y="112" width="52" height="30" rx="14" fill="var(--c5)" stroke="var(--line)"/>
-    <rect x="34" y="192" width="52" height="30" rx="14" fill="var(--c5)" stroke="var(--line)"/>
-    <rect x="154" y="192" width="52" height="30" rx="14" fill="var(--c5)" stroke="var(--line)"/>
+    <rect x="34" y="112" width="52" height="30" rx="14" fill="var(--c1)" stroke="var(--line)"/>
+    <rect x="154" y="112" width="52" height="30" rx="14" fill="var(--c1)" stroke="var(--line)"/>
+    <rect x="294" y="112" width="52" height="30" rx="14" fill="var(--c1)" stroke="var(--line)"/>
+    <rect x="426" y="112" width="52" height="30" rx="14" fill="var(--c1)" stroke="var(--line)"/>
+    <rect x="34" y="192" width="52" height="30" rx="14" fill="var(--c1)" stroke="var(--line)"/>
+    <rect x="154" y="192" width="52" height="30" rx="14" fill="var(--c1)" stroke="var(--line)"/>
     <rect x="294" y="192" width="52" height="30" rx="14" fill="var(--surface)" stroke="var(--line)"/>
-    <rect x="426" y="192" width="52" height="30" rx="14" fill="var(--c2)" stroke="var(--line)"/>
+    <rect x="426" y="192" width="52" height="30" rx="14" fill="var(--c4)" stroke="var(--line)"/>
     <text x="320" y="212" text-anchor="middle" font-size="15" fill="var(--ink-2)">renksiz</text>
     <path d="M94 127 h52" stroke="var(--line)" stroke-width="2"/>
     <path d="M214 127 h72" stroke="var(--line)" stroke-width="2"/>
@@ -124,6 +124,10 @@ Her bakteri bu yöntemle boyanmaz. Dört grup Gram boyama dışında kalır:
 3. **Spiroketler:** *Treponema*, *Borrelia*, *Leptospira*.
 4. **Zorunlu hücre içi, besiyerinde üretilemeyen bakteriler:** *Chlamydia*, *Rickettsia*, *Coxiella*.
 
+:::dikkat Spiroketler ve Corynebacterium iki listede birden geçiyor
+Slayt 19'da spiroketler Gram negatif, *Corynebacterium* Gram pozitif yazıyor; slayt 28'de ikisi de Gram ile boyanmayanlar arasında. Spiroketlerin Gram ile iyi boyanmaması, *Corynebacterium*'un ise Gram pozitif boyanması beklenir; hocana sor.
+:::
+
 :::onemli Boyanmıyorsa başka yöntem gerekir
 Gram boyamada hiçbir şey görülmemesi "bakteri yok" demek değildir. Yukarıdaki gruplar söz konusuysa aside dirençli boyama, negatif boyama ya da başka yöntemlere geçilir.
 :::
@@ -135,6 +139,7 @@ Bu dört grubun ortak yanı, Gram boyamanın dayandığı ölçütün onlarda i�
 Bu yöntem, tüberküloz ve paratüberküloz gibi **aside dirençli bakterilerin hücre duvarı yapısına sahip olan mikobakterilerin** boyanması için kullanılır. İncelenecek numune olarak daha çok çeşitli dokulardaki tüberküloz lezyonlarından, yani tüberkellerden froti hazırlanır.
 
 Mikobakterilerin boyanması için **yoğun fenollü eriyiklerin ısı ile birlikte uygulanması** gerekir. Yöntemin ısıtma basamağı buradan gelir: karbol fuksin, lipidden zengin hücre duvarını ancak ısı yardımıyla aşabilir. Isıtma 4-5 dakika sürer ve bu sırada iki şeye dikkat edilir; preparat kaynamamalı ve kurumamalıdır.
+
 ```adimlar
 baslik: Ziehl-Neelsen boyama yöntemi
 adimlar:
@@ -220,7 +225,7 @@ baslik: Endospordan serbest spora
 yon: yatay
 dugumler:
   - ad: Vejetatif bakteri
-    not: Uygun olmayan koşullar
+    not: Belirli koşullarda
     ok: spor oluşumu
   - ad: Endospor
     not: Hücre içinde, dış etmenlere dirençli
@@ -245,7 +250,7 @@ Spor boyama, malaşit yeşilinin spora girmesini sağlamak için ısı ve sürek
 
 Sonuçta **bakteriler pembe-kırmızı, sporlar yeşil** olarak görülür.
 
-![Spor boyama preparatında kırmızı vejetatif hücreler, hücre içindeki endosporlar ve serbest sporlar](mikrobiyoloji/c-spor-boyama-preparat.webp)
+![Spor boyama preparatında kırmızı vejetatif hücreler, hücre içindeki endosporlar ve serbest sporlar (yeşil sporlar bu fotoğrafta mavimsi görünüyor)](mikrobiyoloji/c-spor-boyama-preparat.webp)
 
 ```sirala
 baslik: Spor boyamanın basamaklarını sırala
@@ -261,7 +266,7 @@ Spor boyamanın diğerlerinden farkı, boyanın preparat üzerinde sürekli yeni
 | Gram | Kristal viyolet, 2-3 dk | Absolut alkol, 10-15 sn | Safranin-eozin ya da sulu fuksin, 30 sn | Gram (+) mavi-mor, Gram (-) kırmızı-pembe |
 | Ziehl-Neelsen | Karbol fuksin, alttan 4-5 dk ısı | Asit-alkol (%5 asit + %95 alkol) | Metilen mavisi, 10-15 sn | Aside dirençli etken kırmızı, diğerleri mavi |
 | Giemsa | Azur-eozin ve metilen mavisi, %5 ile 20-30 dk | Yok | Yok | Kapsül kırmızı hâle, bakteri eflatun; bipolar boyanma görülebilir |
-| Spor | %5 malaşit yeşili, kaynar su banyosunda 5-6 dk | Yok | Bazik fuksin ya da safranin %0.5, 20-30 sn | Spor yeşil, bakteri pembe-kırmızı |
+| Spor | %5 malaşit yeşili, kaynar su banyosunda 5-6 dk | Su ile yıkama | Bazik fuksin ya da safranin %0.5, 20-30 sn | Spor yeşil, bakteri pembe-kırmızı |
 
 ```esles
 baslik: Boyamayı amacıyla eşleştir
@@ -279,8 +284,8 @@ kartlar:
   - { on: Mavi-mor kok kümeleri, arka: "Gram pozitif kok; örneğin Staphylococcus aureus üzüm salkımı gibi kümelenir" }
   - { on: Pembe basiller, arka: "Gram negatif basil; örneğin Escherichia coli" }
   - { on: Mavi zeminde kırmızı ince çomaklar, arka: "Ziehl-Neelsen pozitif, aside dirençli etken" }
-  - { on: Eflatun bakteri, çevresinde kırmızı hâle, arka: "Giemsa ile gösterilen Bacillus anthracis kapsülü" }
-  - { on: İki ucu boyalı, ortası soluk hücreler, arka: "Bipolar boyanma; Yersinia pestis ve pastörellozis etkenleri" }
+  - { on: "Eflatun bakteri, çevresinde kırmızı hâle", arka: "Giemsa ile gösterilen Bacillus anthracis kapsülü" }
+  - { on: "İki ucu boyalı, ortası soluk hücreler", arka: "Bipolar boyanma; Yersinia pestis ve pastörellozis etkenleri" }
   - { on: Pembe hücre içinde yeşil oval yapı, arka: "Spor boyamada endospor" }
 ```
 

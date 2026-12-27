@@ -68,8 +68,8 @@ ad: fizyoloji/OksijenEgrisi
 ```gruplandir
 baslik: Eğri hangi yöne kayar?
 gruplar:
-  Sağa: [pH düşmesi, PCO₂ artışı, Isı artışı, 2,3-BPG artışı]
-  Sola: [pH yükselmesi, PCO₂ azalması, Isı düşmesi, 2,3-BPG azalması]
+  Sağa: [pH düşmesi, PCO₂ artışı, Isı artışı, "2,3-BPG artışı"]
+  Sola: [pH yükselmesi, PCO₂ azalması, Isı düşmesi, "2,3-BPG azalması"]
 ```
 
 ## Karbondioksitin taşınması

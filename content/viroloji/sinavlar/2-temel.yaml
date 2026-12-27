@@ -1,0 +1,31 @@
+- no: 2
+  ad: Temel
+  seviye: 2
+  sure: 25
+  aciklama: Yapı, sınıflandırma, aileler ve laboratuvarın temelleri.
+  sorular:
+    - { t: test, s: "Helikal simetrili insan ve hayvan virüsleri için hangisi doğrudur?", o: ["Tamamı DNA taşır", "Tamamı RNA taşır ve zarflıdır", "Tamamı zarfsızdır", "Tamamı segmentlidir", "Tamamı sirküler genomludur"], c: 1, a: "Bunya, rhabdo, orthomyxo ve arenavirüsler örnektir." }
+    - { t: test, s: "Aşağıdaki ailelerden hangisinin genomu sirkülerdir?", o: ["Poxviridae", "Herpesviridae", "Papillomaviridae", "Adenoviridae", "Reoviridae"], c: 2, a: "Circoviridae ve Polyomaviridae de sirkülerdir." }
+    - { t: test, s: "Kompleks simetrili DNA virüs ailesi hangisidir?", o: ["Adenoviridae", "Poxviridae", "Herpesviridae", "Iridoviridae", "Asfarviridae"], c: 1, a: "Diğer dsDNA aileleri kübik simetrilidir." }
+    - { t: test, s: "Orthomyxoviridae ailesinin genomu kaç segmentlidir?", o: ["2", "3", "6-8", "10-12", "11"], c: 2, a: "Reoviridae 10-12, Bunyaviridae 3 segmentlidir." }
+    - { t: test, s: "Aşağıdakilerden hangisi Morbillivirus cinsinde yer alır?", o: ["Kuduz virüsü", "Sığır vebası virüsü", "Newcastle hastalığı virüsü", "Kabakulak virüsü", "Nipah virüsü"], c: 1, a: "Distemper, PPR ve kızamık da aynı cinstedir." }
+    - { t: test, s: "Afrika domuz vebası virüsünün ailesi hangisidir?", o: ["Asfarviridae", "Iridoviridae", "Poxviridae", "Herpesviridae", "Flaviviridae"], c: 0, a: "Asfivirus haemorrhagiae türüdür." }
+    - { t: test, s: "Virionunda revers transkriptaz taşıyan virüs grubu hangisidir?", o: ["Negatif polariteli RNA virüsleri", "Retrovirüsler", "Çift iplikçikli RNA virüsleri", "Pozitif polariteli RNA virüsleri", "Çekirdekte çoğalan DNA virüsleri"], c: 1, a: "Enzim RNA bağımlı DNA polimerazdır." }
+    - { t: test, s: "Replikasyonda kılıftan sıyrılmadan hemen sonra hangi aşama gelir?", o: ["Tutunma", "Penetrasyon", "Sentez (eklips)", "Olgunlaşma", "Dışarı dökülme"], c: 2, a: "Sıralama: tutunma, penetrasyon, sıyrılma, sentez, olgunlaşma, dökülme." }
+    - { t: test, s: "Embriyolu tavuk yumurtasında sarı kesesine inokülasyon için embriyo yaşı kaç gündür?", o: ["3-5", "6-8", "9-12", "13-15", "16-18"], c: 1, a: "Diğer üç yerde 9-12 günlük embriyo kullanılır." }
+    - { t: test, s: "Hücre üretme vasatı hangi oranda inaktif dana serumu içerir?", o: ["%1-2", "%5-20", "%30-40", "%50", "%70"], c: 1, a: "Vasat, şişe hacminin %10'u kadar eklenir." }
+    - { t: test, s: "Kuduzda görülen inklüzyon cisimciği nerede bulunur?", o: ["Çekirdekte", "Sitoplazmada", "Hücre zarında", "Mitokondride", "Golgide"], c: 1, a: "Negri cisimciği intrasitoplazmiktir." }
+    - { t: test, s: "Aşağıdakilerden hangisi vertikal bulaşma yoludur?", o: ["Aerosol", "Direkt temas", "Transplasental geçiş", "Kontamine gıda", "Arthropodlar"], c: 2, a: "Germinal geçiş ve herediter bulaşma da vertikaldir." }
+    - { t: test, s: "Virüs titrasyonunda sulandırma yöntemiyle belirlenen değer hangisidir?", o: ["Plak sayısı", "HA titresi", "Enfektif doz 50", "CPE derecesi", "Koloni sayısı"], c: 2, a: "DKİD50, YİD50, İD50 veya LD50 olarak gösterilir." }
+    - { t: test, s: "Kapsidin görevleri arasında hangisi yoktur?", o: ["Nükleik asidi korumak", "Viral enfeksiyona katılmak", "Antijeniteyi paylaşmak", "Enerji üretmek", "Hiçbiri"], c: 3, a: "Virüslerin enerji üretim mekanizması yoktur." }
+    - { t: dy, s: "Zarfsız virüsler asit ve safraya dayanıklı olduğu için sindirim sistemini enfekte edebilir.", c: true, a: "Fekal-oral bulaşma bu nedenle önemlidir." }
+    - { t: dy, s: "Pozitif polariteli RNA virüsleri virionlarında RNA polimeraz taşır.", c: false, a: "Genomları doğrudan mRNA gibi davranır, hücrenin enzimini kullanırlar." }
+    - { t: dy, s: "Reoviridae ailesi zarfsız ve kübik simetrilidir.", c: true, a: "Genomu 10-12 segmentli dsRNA'dır." }
+    - { t: dy, s: "Viroidler çoğalmak için yardımcı virüse ihtiyaç duyar.", c: false, a: "Yardımcı virüs gerektirenler uydu enfeksiyöz ajanlardır." }
+    - { t: dy, s: "SPF hayvanlar üzerinde çalışılan patojeni taşımaz.", c: true, a: "Germ free hayvanlarda hiçbir mikroorganizma bulunmaz." }
+    - { t: dy, s: "Apoptoziste apoptotik cisimcikleri makrofajlar fagosite eder.", c: true, a: "Yangı oluşmaz." }
+    - { t: dy, s: "İnterferonlar yalnız antiviral etki gösterir.", c: false, a: "Antiviral, antitümöral ve immünomodülatör etkileri vardır." }
+    - { t: bosluk, s: "Zarf üzerindeki glikoprotein çıkıntılara ___ denir.", c: ["peplomer|peplomerler"], a: "Yapılarında karbonhidrat taşırlar." }
+    - { t: bosluk, s: "Eritrositleri aglütine eden viral protein ___ olarak kısaltılır.", c: ["HA|hemaglutinin"], a: "HA testinin temelidir." }
+    - { t: bosluk, s: "Viral genomdaki bilginin mRNA moleküllerine aktarılmasına ___ denir.", c: ["transkripsiyon"], a: "mRNA'nın proteine çevrilmesi translasyondur." }
+    - { t: bosluk, s: "Prionların oluşturduğu hastalık grubunun kısaltması ___ şeklindedir.", c: ["TSE"], a: "Transmissible spongiform encephalopathy." }

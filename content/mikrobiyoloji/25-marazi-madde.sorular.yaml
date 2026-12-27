@@ -3,7 +3,7 @@ dy:
   - { s: "Mikrobiyolojik inceleme için gönderilecek örnekler formol içinde gönderilir.", c: false, a: "Mikrobiyolojide örnek kesinlikle fikse edilmez; formol yalnız histopatolojik muayene içindir." }
   - { s: "Materyaller +4 °C'de en fazla 18 saat bekletilebilir.", c: true, a: "Bu süre aşılmadan laboratuvara ulaştırılmalıdır." }
   - { s: "Antraks şüpheli hayvanlara nekropsi yapılmaz.", c: true, a: "Teşhis için kan frotisi hazırlanır." }
-  - { s: "Kan frotisi havada kurutulduktan sonra alevde fikse edilmelidir.", c: true, a: "Froti için bu kural slaytta ayrıca vurgulanır." }
+  - { s: "Antraks şüphesinde ağız, burun ya da anüsten kan geliyorsa steril svaba emdirilmiş kan örneği gönderilir.", c: true, a: "Svab tüp içinde laboratuvara gönderilir; hayvana nekropsi yapılmaz." }
   - { s: "İdrar örneğinde ilk idrar toplanır, sonrası atılır.", c: false, a: "İlk idrar atılır, sonraki steril bir tüpe ya da kaba alınır." }
   - { s: "Süt örnekleri her memeden ayrı ayrı steril tüplere alınır.", c: true, a: "Örnek, antibiyotik kullanımından önce ve mastitisin ilk semptomlarından sonra en kısa sürede alınır." }
   - { s: "Akut dönemde etken kanda bulunmaz, bu nedenle idrar ve süt alınır.", c: false, a: "Bu tanım kronik döneme aittir; akut dönemde kanda fazla miktarda etken bulunur." }
@@ -12,27 +12,27 @@ dy:
 
 bosluk:
   - { s: "Enfeksiyonun kesin tanısı amacıyla laboratuvar incelemesi yapılan materyale ___ denir.", c: ["marazi madde|numune"], a: "Anamnez, klinik ve otopsi bulguları değerlendirilerek alınır." }
-  - { s: "Teşhis sırasında anamnez ve klinik bulgulardan sonra ___ bulguları değerlendirilir.", c: ["otopsi"], a: "Sonra doğru marazi madde alımı ve laboratuvar muayenesi gelir." }
-  - { s: "Kronik dönemde etken, sekretler ve ___ ile dışarı atılır.", c: ["ekskretler|ekskretlerle"], a: "Sekretlere süt, sperma, tükürük; ekskretlere idrar, gaita, balgam örnek verilir." }
+  - { s: "Teşhis sırasında anamnez ve klinik bulgulardan sonra ___ bulguları değerlendirilir.", c: ["otopsi|nekropsi"], a: "Sonra doğru marazi madde alımı ve laboratuvar muayenesi gelir." }
+  - { s: "Kronik dönemde etken, sekretler ve ___ ile dışarı atılır.", c: ["ekskretler|ekskretlerle|ekskret"], a: "Sekretlere süt, sperma, tükürük; ekskretlere idrar, gaita, balgam örnek verilir." }
   - { s: "Büyük hayvanlarda ___ cc, küçük hayvanlarda ___ cc idrar inceleme için yeterlidir.", c: ["10|on", "5|beş"], a: "İdrar laboratuvarda en geç 2 saat içinde işlenmelidir." }
   - { s: "İdrar tortusu için idrar ___ devirde ___ dakika santrifüj edilir.", c: ["3000", "20|yirmi"], a: "Hem direkt hem tortudan ekim yapılır." }
   - { s: "Enterotoksemi teşhisinde toksin tespiti için en az ___ mL ince bağırsak içeriği alınır.", c: ["2|iki"], a: "Örnek ileumdan alınır." }
   - { s: "Süt örneği, birkaç sağım atıldıktan sonra bir sonraki sağımdan ___ mL olarak alınır.", c: ["3-5|3|5"], a: "Tüpün kapağı bekletilmeden kapatılır." }
-  - { s: "Atık vakalarında plasentadan bir parça, ___ teşhisi için gereklidir.", c: ["chlamydiosis|klamidyozis|klamidyoz"], a: "Ayrıca fötus organları ve 5-6 kotiledon gönderilir." }
+  - { s: "Atık vakalarında plasentadan bir parça, ___ teşhisi için gereklidir.", c: ["chlamydiosis|klamidyozis|klamidyoz|klamidiyozis|klamidiyoz|chlamydia|klamidya"], a: "Ayrıca fötus organları ve 5-6 kotiledon gönderilir." }
   - { s: "Deri lezyonlarında püstül ya da vezikül varsa yüzey ___ alkol ile dezenfekte edilir.", c: ["%70|70|yüzde 70"], a: "Sonra kurutulup steril şırıngayla içerik alınır." }
   - { s: "Mikoplazmaların izolasyonunda ___ agar kullanılır.", c: ["PPLO|pplo"], a: "Mantar etkenleri için Sabouraud Dekstroz Agar kullanılır." }
 
 test:
   - s: "Teşhis zincirinin doğru sırası hangisidir?"
-    o: ["Laboratuvar muayenesi, anamnez, klinik bulgular, otopsi, örnek alma", "Anamnez, klinik bulgular, otopsi bulguları, doğru marazi maddenin alınması, laboratuvar muayenesi", "Klinik bulgular, laboratuvar muayenesi, anamnez, otopsi, örnek alma", "Otopsi, anamnez, örnek alma, klinik bulgular, laboratuvar muayenesi", "Örnek alma, anamnez, otopsi, klinik bulgular, laboratuvar muayenesi"]
-    c: 1
+    o: ["Laboratuvar muayenesi, anamnez, klinik bulgular, otopsi, örnek alma", "Örnek alma, anamnez, otopsi, klinik bulgular, laboratuvar muayenesi", "Klinik bulgular, laboratuvar muayenesi, anamnez, otopsi, örnek alma", "Otopsi, anamnez, örnek alma, klinik bulgular, laboratuvar muayenesi", "Anamnez, klinik bulgular, otopsi, örnek alma, laboratuvar muayenesi"]
+    c: 4
     a: "Zincir anamnezle başlar, laboratuvar muayenesiyle biter."
   - s: "Örneğin alınacağı yer seçilirken aşağıdakilerden hangisi gözetilir?"
-    o: ["Hayvanın en kolay tutulabildiği bölge", "Kuşkulanılan mikroorganizmanın en bol bulunduğu ve florayla en az kontamine olacak bölge", "Her zaman kan alınması", "Lezyonsuz bölgeler", "Deri yüzeyi"]
-    c: 1
+    o: ["Hayvanın en kolay tutulabildiği bölge olması", "Lezyonsuz, sağlıklı dokudan oluşan bir bölge olması", "Etkenin bol, florayla bulaşmanın az olması", "Flora bakterilerinin en yoğun olduğu yüzey olması", "Dönemden bağımsız olarak kan alınabilen yer olması"]
+    c: 2
     a: "Örnek en bol etken bulunan ve flora bakterileriyle en az bulaşacak yerden alınır."
   - s: "Serolojik teşhis için kan hangi tüpe alınır?"
-    o: ["EDTA'lı tüpe", "Heparinli tüpe", "Sodyum sitratlı tüpe", "Antikoagülan içermeyen normal tüpe", "Transport besiyerli tüpe"]
+    o: ["EDTA içeren antikoagülanlı tüpe", "Heparin içeren antikoagülanlı tüpe", "Sodyum sitrat içeren tüpe", "Antikoagülan içermeyen tüpe", "Transport besiyeri içeren tüpe"]
     c: 3
     a: "Serum elde edilmesi gerektiği için antikoagülansız tüp kullanılır."
   - s: "Kan oda sıcaklığında bekletildiğinde serum ne kadar sürede ayrılır?"
@@ -48,8 +48,8 @@ test:
     c: 2
     a: "Mikrobiyolojik örnekler kesinlikle fikse edilmez ve formolle gönderilmez."
   - s: "Mantar şüphesi olan bir deri lezyonundan nasıl örnek alınır?"
-    o: ["Yalnız svapla sürüntü alınır", "Lezyonlu bölgedeki kıllar koparılır, skalpelle kabuk kaldırılarak derin kazıntı alınır", "Lezyon formolle fikse edilir", "Kan alınır", "Lezyon üzerine antiseptik sürülüp beklenir"]
-    c: 1
+    o: ["Lezyondan yalnız svapla sürüntü alınarak", "Lezyon formolle fikse edilip kesilerek", "Kulak venasından kan frotisi yapılarak", "Kıllar koparılıp derin kazıntı alınarak", "Lezyona antiseptik sürülüp sıvı çekilerek"]
+    c: 3
     a: "Kıllar ve kazıntıdan elde edilen kabuklar steril bir kap içinde gönderilir."
   - s: "Antraks şüpheli ölü bir hayvanda doğru yaklaşım hangisidir?"
     o: ["Hemen nekropsi yapıp organ örneği almak", "Nekropsi yapmadan kan frotisi hazırlamak", "Dalağı çıkarıp formole koymak", "Kemik iliği örneği almak", "Örnek almadan gömmek"]
@@ -60,12 +60,12 @@ test:
     c: 2
     a: "Örnek sistemik ya da meme içi antibiyotik kullanımından önce alınmalıdır."
   - s: "Toksikolojik muayene için hangi materyaller gönderilir?"
-    o: ["Kan serumu ve süt serumu", "Deri kazıntısı ve kıllar", "Mide, mide içeriği, iç organlar ve kaplayan yağlar, ilaçlar, yem, ot", "%10 formolde organ parçaları", "Lenf yumrusu ve müköz"]
+    o: ["Kan serumu, süt serumu ve sperma", "Deri kazıntısı, yün, kıl ve gaita", "Mide içeriği, ilaçlar, yem ve ot", "%10 formol içinde organ parçaları", "Lenf yumrusu, müköz ve lezyon kazıntısı"]
     c: 2
-    a: "Bu liste ölen hayvanlardan toksikolojik inceleme için istenen materyallerdir."
+    a: "Toksikolojik inceleme için ölen hayvanlardan mide, mide içeriği, iç organlar ve kaplayan yağlar ile ilaçlar, yem ve ot gönderilir."
   - s: "Bir ineğin akut dönemde kan örneği alınmış, ancak örnek oda sıcaklığında bir gün bekletildikten sonra kargoya verilmiştir. Hangi kural çiğnenmiştir?"
-    o: ["Aseptik alım", "Etiketleme", "Soğuk zincir ve +4 °C'de en fazla 18 saat bekletme", "Antibiyotikten önce alma", "Doğru dönemde alma"]
-    c: 2
+    o: ["Soğuk zincirde gönderim", "Aseptik koşullarda alım", "Kabın etiketlenmesi", "Antibiyotikten önce alım", "Doğru dönemde alım"]
+    c: 0
     a: "Materyal soğuk zincirde gönderilmeli ve +4 °C'de en fazla 18 saat bekletilmelidir."
   - s: "Laboratuvar muayenesinin ilk basamağı aşağıdakilerden hangisidir?"
     o: ["Nükleik asit temelli testler", "Bakteriyoskopi", "Patojenite ve toksijenite", "Bakteriyofajlara duyarlılık", "Serolojik ve allerjik testler"]
@@ -77,7 +77,7 @@ test:
     a: "Süt örneği mastitis şüphesinde alınır; atık vakasında sayılan materyaller fötus, kotiledon ve plasenta parçasıdır."
 
 uzun:
-  - s: "Marazi madde alımında uyulması gereken kuralları başlıklar hâlinde yazın ve her kuralın gerekçesini slayttaki bilgilere dayanarak açıklayın."
+  - s: "Marazi madde alımında uyulması gereken kuralları başlıklar hâlinde yaz ve her kuralı gerekçesiyle açıkla."
     c: |
       **1. Materyalin alınacağı dönem:** Örnek hastalığın akut döneminde, tipik klinik belirtilerin görüldüğü dönemde alınmalıdır; bu dönemde kanda fazla miktarda etken saptanabileceğinden kan alınır. Kronik dönemde etken kanda yoktur, doku ve organlara yerleşir ve sekretlerle (süt, sperma, tükürük) ya da ekskretlerle (idrar, gaita, balgam, burun ve uterus akıntıları) atılır; bu dönemde bu örnekler alınır. Sürü problemlerinde klinik belirti gösteren ve temas eden hayvanlardan örnek almak yararlıdır. Örnek, kuşkulanılan mikroorganizmanın en bol bulunduğu yerden ve flora bakterileriyle en az kontamine olacak biçimde alınır. BOS ve periton sıvısı gibi kapalı, florasız bölgelerden alınacak örneklerde deri önce dezenfekte edilir. Hayvan ölmüşse zaman geçirmeden otopsi yapılır ve lezyonlu doku ile organlardan aseptik koşullarda örnek alınır.
 
@@ -88,10 +88,10 @@ uzun:
       **4. Aseptik alım ve etiketleme:** Örnek aseptik koşullarda alınır, steril kaba konur, kabın ağzı sıkıca kapatılır; etikete numunenin cinsi, alınma tarihi, hayvanın bilgileri ve şüphelenilen hastalık yazılır.
 
       **5. Soğuk zincir ve paketleme:** Materyal, türü ve mesafe ne olursa olsun soğuk zincirde, kapalı kutu ya da termos içinde buz kalıpları arasında gönderilir. +4 °C'de en fazla 18 saat bekletilebilir. Halk sağlığı gözetilerek taşıyıcıları ve laboratuvar çalışanlarını koruyacak şekilde paketlenir, uyarı etiketi yazılır; kırılabilecek cam malzemeden kaçınılır.
-    olcut: ["Beş kural başlığını da vermesi", "Akut ve kronik dönem ayrımını açıklaması", "Fikse etmeme ve etiketleme kurallarını yazması", "Soğuk zincir ve 18 saat sınırını belirtmesi"]
-  - s: "Kan, idrar ve süt örneklerinin alınma yöntemlerini karşılaştırmalı olarak yazın."
+    olcut: ["Beş kural başlığını vermesi", "Akut ve kronik dönem ayrımını açıklaması", "Fikse etmeme ve etiketleme kurallarını yazması", "Soğuk zincir ve 18 saat sınırını belirtmesi"]
+  - s: "Kan, idrar ve süt örneklerinin alınma yöntemlerini karşılaştırmalı olarak yaz."
     c: |
-      **Kan:** Antikoagülan madde (sodyum sitrat, heparin, EDTA) içeren tüplere alınır. Serolojik teşhis için antikoagülan içermeyen normal tüpler kullanılır. Kan oda sıcaklığında bekletilince kısa sürede pıhtılaşır, 1-2 saat içinde serum ayrılır ve ayrılan serum steril başka bir tüpe alınarak gönderilir. Kan frotisi için bir damla kandan ince froti yapılır; kan kulak venasından bir kesitle ya da enjektörle herhangi bir venadan alınabilir, froti havada kurutulduktan sonra alevde fikse edilir.
+      **Kan:** Antikoagülan madde (sodyum sitrat, heparin, EDTA) içeren tüplere alınır. Serolojik teşhis için antikoagülan içermeyen normal tüpler kullanılır. Kan oda sıcaklığında bekletilince kısa sürede pıhtılaşır, 1-2 saat içinde serum ayrılır ve ayrılan serum steril başka bir tüpe alınarak gönderilir. Kan frotisi için bir damla kandan ince froti yapılır; kan kulak venasından bir kesitle ya da enjektörle herhangi bir venadan alınabilir, froti havada kurutulup tespit edilir (slayt 143'te alevde, slayt 36'da metanolle yazıyor; hocana sor).
 
       **İdrar:** Normalde sterildir. Kateter ya da sonda ile alınır; ilk idrar atılır, sonraki steril bir tüpe veya kaba alınır ve hemen laboratuvara gönderilir. Büyük hayvanlarda 10 cc, küçük hayvanlarda 5 cc yeterlidir. Laboratuvarda en geç 2 saat içinde işlenir. Kanlı agar ve EMB agara direkt ve tortudan ekim yapılır; tortu için 3000 devirde 20 dakika santrifüj edilir. Ekimler 37 °C'de 24-48 saat inkübe edilir, üreyen bakterilerin identifikasyonu yapılır.
 
@@ -99,7 +99,7 @@ uzun:
 
       Ortak noktalar: üçünde de aseptik alım, uygun kap, hızlı ulaştırma ve soğuk zincir geçerlidir; farklar örneğin alındığı yol, miktar ve işlenme süresindedir.
     olcut: ["Üç örnek türünü ayrı ayrı anlatması", "Antikoagülanlı ve antikoagülansız tüp farkını vermesi", "İdrar için miktar, süre ve besiyerlerini yazması", "Süt için antibiyotik öncesi alım ve ilk sağımın atılmasını belirtmesi"]
-  - s: "Laboratuvar muayenesinin basamaklarını yazın; izolasyon ve identifikasyon kavramlarını tanımlayıp kültür aşamasında kullanılan özel besiyerlerine örnek verin."
+  - s: "Laboratuvar muayenesinin basamaklarını yaz; izolasyon ve identifikasyon kavramlarını tanımlayıp kültür aşamasında kullanılan özel besiyerlerine örnek ver."
     c: |
       Laboratuvara gelen materyalden bakterinin izolasyonu ve identifikasyonu yapılır. **İzolasyon** bakterilerin elde edilmesi, **identifikasyon** ise izole edilen bakterilerin ayırt edilip isimlendirilmesidir.
 
@@ -115,13 +115,13 @@ uzun:
 
       Sıralama bir mantık taşır: önce örnekten doğrudan bakılır, sonra etken üretilir, ardından üretilen etkenin özellikleri belirlenerek isimlendirilir.
     olcut: ["İzolasyon ve identifikasyon tanımlarını doğru vermesi", "Yedi basamağı sıralaması", "En az üç özel besiyerini etkeniyle eşleştirmesi", "Bakteriyoskopide basit ve bileşik boyamayı ayırması"]
-  - s: "Sürüsünde atık (abort) görülen bir çiftlikten örnek istenmiştir. Hangi materyalleri, nasıl alıp göndereceğinizi ve laboratuvarda nasıl işleneceğini yazın."
+  - s: "Sürüsünde atık (abort) görülen bir çiftlikten örnek istenmiştir. Hangi materyalleri, nasıl alıp göndereceğini ve laboratuvarda nasıl işleneceğini yaz."
     c: |
       **Öncesi:** Önce anamnez alınır; hastaların yaşı, hastalığın ne zaman ve nasıl başladığı, sürüde ölen hayvan olup olmadığı, aşı uygulanıp uygulanmadığı sorulur. Klinik bulgular ve varsa otopsi bulguları değerlendirilir.
 
       **Alınacak materyaller:** Atık vakalarında tüm fötus ya da fötusa ait akciğer, dalak, karaciğer ve enjektöre çekilerek alınan mide içeriği gönderilir. Bunlara 5-6 adet kotiledon ve plasentadan bir parça eklenir; plasenta parçası klamidyozis teşhisi için gereklidir. Serolojik inceleme istenirse kan, kan serumu, süt veya süt serumu da gönderilebilir.
 
-      **Alma ve gönderme:** Örnekler antibiyotik kullanılmasından önce, aseptik ve antisepsi kurallarına uyularak alınır. Her organ ayrı ayrı steril kap ya da naylon poşete konur. Örnekler fikse edilmez, formol kullanılmaz. Kapların ağzı sıkıca kapatılır ve etiketlerine numunenin cinsi, alınma tarihi, hayvanın bilgileri ve şüphelenilen hastalık yazılır. Gönderim soğuk zincirde, kapalı kutu veya termos içinde buz kalıpları arasında yapılır; materyal +4 °C'de en fazla 18 saat bekletilebilir. Paketleme taşıyıcıyı ve laboratuvar çalışanlarını koruyacak biçimde yapılır, uyarı etiketi yazılır, kırılabilecek cam malzemeden kaçınılır.
+      **Alma ve gönderme:** Örnekler antibiyotik kullanılmasından önce, asepsi ve antisepsi kurallarına uyularak alınır. Her organ ayrı ayrı steril kap ya da naylon poşete konur. Örnekler fikse edilmez, formol kullanılmaz. Kapların ağzı sıkıca kapatılır ve etiketlerine numunenin cinsi, alınma tarihi, hayvanın bilgileri ve şüphelenilen hastalık yazılır. Gönderim soğuk zincirde, kapalı kutu veya termos içinde buz kalıpları arasında yapılır; materyal +4 °C'de en fazla 18 saat bekletilebilir. Paketleme taşıyıcıyı ve laboratuvar çalışanlarını koruyacak biçimde yapılır, uyarı etiketi yazılır, kırılabilecek cam malzemeden kaçınılır.
 
       **Laboratuvarda:** Önce bakteriyoskopi yapılır (basit ya da bileşik boyama), sonra genel ve özel besiyerlerine ekim yapılarak izolasyon sağlanır. Üreyen etkenin biyokimyasal özellikleri belirlenir, gerekirse patojenite, serolojik ve nükleik asit temelli testlerle identifikasyon tamamlanır.
     olcut: ["Atık vakasında istenen materyalleri eksiksiz sayması", "Plasenta parçasının gerekçesini belirtmesi", "Aseptik alım, etiketleme ve soğuk zincir kurallarını uygulaması", "Laboratuvardaki işlem sırasını yazması"]

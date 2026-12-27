@@ -11,7 +11,7 @@ hedefler:
   - İnkübasyon koşullarını (ortam, sıcaklık, süre) etkene göre ayarlayabilmek
 ---
 
-Mikroorganizmayı görmek için önce üretmek gerekir. **Besiyeri**, mikroorganizmaların üretilmeleri için gerekli maddeleri içeren hazırlanmış ortamlardır. Besiyerleri yalnız üretmeye yaramaz; mikroorganizmaları benzerlerinden ayırt etmede ve özelliklerini belirlemede de kullanılır. Her besiyeri, farklı tipte mikroorganizmaların ihtiyaç duyduğu genel gıda maddeleri ve üreme faktörleri göz önünde tutularak hazırlanır.
+Mikroorganizmayı görmek için önce üretmek gerekir. **Besiyeri**, mikroorganizmaların üretilmeleri için gerekli maddeleri içeren hazırlanmış ortamdır. Besiyerleri yalnız üretmeye yaramaz; mikroorganizmaları benzerlerinden ayırt etmede ve özelliklerini belirlemede de kullanılır. Her besiyeri, farklı tipte mikroorganizmaların ihtiyaç duyduğu genel gıda maddeleri ve üreme faktörleri göz önünde tutularak hazırlanır.
 
 Bakterilerin istekleri bu noktada ikiye ayrılır. **Prototrof bakteriler** üreyebilmek için basit ortamlara gerek duyar. **Okzotrof bakteriler** ise üreyebilmek için organik ve inorganik maddelere ve üretme faktörlerine gerek duyar.
 
@@ -59,7 +59,7 @@ Genel besiyerleri, laboratuvarda her zaman hazırlanan ve kullanılan, hazırlan
 ![Sıvı besiyeri, nutrient agar, kanlı agar ve tüpteki katı besiyerleri](mikrobiyoloji/c-sivi-kati-besiyeri.webp)
 
 :::bilgi Katı mı, sıvı mı seçmeli?
-Soru "ne göreceğim?" sorusudur. Koloni morfolojisi ve hemoliz görmek istiyorsan katı besiyeri, çok sayıda bakteri üretmek ya da dilüsyonla sayım yapmak istiyorsan sıvı besiyeri kullanılır.
+Önce ne görmek istediğini sor. Koloni morfolojisi ve hemoliz görmek istiyorsan katı, çok sayıda bakteri üretmek ya da dilüsyonla sayım yapmak istiyorsan sıvı besiyeri kullan.
 :::
 
 ## Özel besiyerleri
@@ -68,11 +68,11 @@ Soru "ne göreceğim?" sorusudur. Koloni morfolojisi ve hemoliz görmek istiyors
 
 ### a) Seçici (selektif) besiyerleri
 
-Bu besiyerlerinin içinde, üretilmesi istenen mikroorganizmayı baskılamayan ancak istenmeyen mikroorganizmaların üremesini inhibe eden seçici antimikrobik maddeler, kimyasal maddeler ve safra tuzları bulunur. Gram negatifleri izole etmek ve Gram pozitifleri baskılamak için kristal viyole, safra tuzları ve eozin-metilen blue katılır. Gram pozitifleri izole etmek ve Gram negatifleri baskılamak için yüksek miktarda tuz, kolistin ve nalidiksik asit, potasyum tellurit, thallium asetat ve sodyum azid gibi inhibitör maddeler eklenir.
+Bu besiyerlerinin içinde, üretilmesi istenen mikroorganizmayı baskılamayan ancak istenmeyen mikroorganizmaların üremesini inhibe eden seçici antimikrobik maddeler, kimyasal maddeler ve safra tuzları bulunur. Gram negatifleri izole etmek ve Gram pozitifleri baskılamak için kristal viyole, safra tuzları ve eozin-metilen mavisi katılır. Gram pozitifleri izole etmek ve Gram negatifleri baskılamak için yüksek miktarda tuz, kolistin ve nalidiksik asit, potasyum tellurit, talyum asetat ve sodyum azid gibi inhibitör maddeler eklenir.
 
 ### b) Diferensiyel (ayırtıcı) besiyerleri
 
-Bu besiyerlerinde, gelişmesi istenen mikroorganizmanın yanında diğer mikroorganizmalar da gelişebilir. Besiyerine katılan çeşitli indikatörler ve kimyasal maddeler yardımıyla, üreyen kolonilerin özelliklerine ve aldıkları renge göre mikroorganizmaları tanımlamak mümkün olur. Örneğin laktoza etkili bağırsak bakterilerini farklı kolonilerden ayırt etmede Endo agar, EMB (eozin metilen blue) agar ve MacConkey agar kullanılır. Hemoliz reaksiyonları için kanlı agar kullanılır.
+Bu besiyerlerinde, gelişmesi istenen mikroorganizmanın yanında diğer mikroorganizmalar da gelişebilir. Besiyerine katılan çeşitli indikatörler ve kimyasal maddeler yardımıyla, üreyen kolonilerin özelliklerine ve aldıkları renge göre mikroorganizmaları tanımlamak mümkün olur. Örneğin laktoza etkili bağırsak bakterilerini farklı kolonilerden ayırt etmede Endo agar, EMB (eozin-metilen mavisi) agar ve MacConkey agar kullanılır. Hemoliz reaksiyonları için kanlı agar kullanılır.
 
 ### c) Zenginleştirilmiş besiyerleri
 
@@ -105,11 +105,11 @@ ciftler:
   - [Diferensiyel besiyeri, EMB ve MacConkey agar]
   - [Zenginleştirilmiş besiyeri, Selenit F ve tetrathionatlı buyyon]
   - [Özgül besiyeri, Löwenstein-Jensen besiyeri]
-  - [Transport besiyeri, Stuart, Amies, Cary-Blair]
-  - [Ayıraçlı besiyeri, Üre ve sitrat içeren, indikatörlü ortamlar]
+  - [Transport besiyeri, "Stuart, Amies, Cary-Blair"]
+  - [Ayıraçlı besiyeri, "Üre ya da sitrat içeren, indikatörlü ortamlar"]
 ```
 
-Bu sekiz grup birbirini dışlamaz. Aynı besiyeri hem seçici hem ayırtıcı olabilir: içindeki inhibitör maddeler istenmeyen grubu baskılarken, indikatörler üreyenleri renge göre ayırır. Besiyeri seçimi her zaman sorudan başlar: etkeni yalnız üretmek mi, karışık floradan ayıklamak mı, yoksa biyokimyasal bir özelliğini görmek mi istiyoruz?
+Bu sekiz grup birbirini dışlamaz. Aynı besiyeri hem seçici hem ayırtıcı olabilir: içindeki inhibitör maddeler istenmeyen grubu baskılarken, indikatörler üreyenleri renge göre ayırır. Besiyeri seçimi her zaman sorudan başlar: etkeni yalnız üretmek mi, karışık floradan ayıklamak mı, yoksa biyokimyasal bir özelliğini görmek mi istiyorsun?
 
 ## Besiyerlerinin içeriğine giren maddeler
 
@@ -210,6 +210,10 @@ Ekim yapıldıktan sonra tüpler veya petriler etüvde, bakterilerin uygun ürem
 - **Ortam:** aerobik, anaerobik ya da mikroaerofilik.
 - **Sıcaklık:** 35-37 °C'de mezofilikler, 20-35 °C'de psikrofilikler, 45-60 °C'de termofilikler.
 - **Süre:** *E. coli* ve *Pseudomonas* için 18-24 saat, streptokok ve brusellalar için 2 gün, mikobakteriler için 20-30 gün.
+
+:::dikkat Psikrofillerin sıcaklığı
+Slaytta psikrofilikler için 20-35 °C yazıyor. Psikrofiller soğuğu sever; en iyi 10-15 °C'de üremeleri, üst sınırlarının da 20 °C'nin altında olması beklenir (üreme koşulları bölümündeki tabloya bak). Hocana sor.
+:::
 
 ```grafik
 tur: cubuk

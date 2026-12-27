@@ -34,7 +34,7 @@ test:
   - { s: "Aşağıdakilerden hangisi iyi bir antiviral ilaçta aranan özelliklerden değildir?", o: ["Geniş etki spektrumu", "Uzun plazma yarı ömrü", "Mutasyonu az tetiklemesi", "Bağışıklık sistemini baskılaması", "Hücre fonksiyonunu etkilememesi"], c: 3, a: "İlaç bağışıklık sistemini baskılamamalıdır." }
   - { s: "İnterferonların antiproliferatif etkisi için hangisi doğrudur?", o: ["Neoplazik hücrede geri dönüşümsüz sitostaz yapar", "Normal hücreyi öldürür", "NK hücrelerini baskılar", "Yalnız bakterilerde görülür", "Onkojen virüslerin etkisini artırır"], c: 0, a: "Normal hücredeki sitostaz geri dönüşümlüdür." }
 uzun:
-  - s: "Virüsün hücreye tutunmasından nükleik asidinin serbest kalmasına kadar geçen basamakları açıklayın."
+  - s: "Virüsün hücreye tutunmasından nükleik asidinin serbest kalmasına kadar geçen basamakları açıkla."
     c: |
       **Tutunma:** Virüs spesifik reseptöre bağlanır. Uygun ısı, pH ve Mg<sup>+2</sup> gerekir. Geri dönüşümlüdür, antikorlar engelleyebilir. Örnek: influenza A ve Newcastle virüsü siyalik asite, HIV CD4<sup>+</sup> T yardımcı hücresine tutunur.
 
@@ -45,13 +45,13 @@ uzun:
 
       **Kılıftan sıyrılma:** Füzyon proteini olan virüslerde nükleokapsid sitoplazmaya salınır. Endozomda H<sup>+</sup> artışı ve asitleşme nükleik asidi serbest bırakır. Zarfsız virüslerde nükleokapsid enzimlerle parçalanır.
     olcut: ["Tutunma koşulları ve reseptör örneği", "Penetrasyonun üç yolu", "Asitleşmenin rolü", "Zarfsız virüslerdeki yol"]
-  - s: "Pozitif ve negatif polariteli ssRNA virüslerinin mRNA ve protein sentezini karşılaştırın."
+  - s: "Pozitif ve negatif polariteli ssRNA virüslerinin mRNA ve protein sentezini karşılaştır."
     c: |
       **Pozitif polariteli (grup 4):** Genom doğrudan mRNA'dır, ribozomda translasyona girer. Virionda RNA polimeraz yoktur. Bir grupta (*Picornavirales*, *Caliciviridae*, *Astroviridae*, *Togaviridae*, *Flaviviridae*) polisistronik RNA'nın ürünü sonradan kesilir. *Coronaviridae* ve *Arteriviridae* nested set mRNA yapar.
 
       **Negatif polariteli (grup 5):** Genom okunamaz. Virionda taşınan RNA bağımlı RNA polimeraz RNA'yı eşler ve mRNA'yı yapar. Erken dönemde daha çok NS, geç dönemde daha çok S proteinleri sentezlenir.
     olcut: ["Genomun mRNA görevini ayırma", "Virion enzimi farkı", "Pozitif polaritelilerin iki alt grubu", "Erken ve geç protein ayrımı"]
-  - s: "Retrovirüs ve hepadnavirüsün çoğalmasında revers transkriptazın yerini karşılaştırın."
+  - s: "Retrovirüs ve hepadnavirüsün çoğalmasında revers transkriptazın yerini karşılaştır."
     c: |
       **Retrovirüs:** Genom RNA'dır. Revers transkriptaz RNA'dan cDNA'yı, sonra dsDNA'yı yapar. dsDNA konak genomuna entegre olur (provirus). Hücresel RNA polimeraz II mRNA'yı sentezler, translasyon gerçekleşir.
 
@@ -59,7 +59,7 @@ uzun:
 
       Birincisi RNA'dan başlayıp DNA'dan geçer, ikincisi DNA'dan başlayıp RNA'dan geçer.
     olcut: ["Retrovirüs basamakları", "Provirus kavramı", "Hepadnavirüs basamakları", "Yön farkını kurma"]
-  - s: "Antiviral ilaçları etkiledikleri replikasyon basamağına göre sınıflandırın ve asiklovirin etki mekanizmasını açıklayın."
+  - s: "Antiviral ilaçları etkiledikleri replikasyon basamağına göre sınıflandır ve asiklovirin etki mekanizmasını açıkla."
     c: |
       - **Tutunma ve giriş:** Dekstran sülfat, süramin sodyum; fostemsavir (bağlanma), enfuvirtid (füzyon)
       - **Kılıftan sıyrılma:** Amantadin, rimantadin

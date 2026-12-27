@@ -78,7 +78,7 @@ function Suren({ S, d, kaydet, bitir }: { S: Sinav; d: Durum; kaydet: (f: (e: Du
         <div className="mt-2 h-1 overflow-hidden rounded-full bg-[var(--surface-2)]"><div className={`h-full transition-[width] duration-500 ${az ? 'bg-[var(--kotu)]' : 'bg-[var(--accent)]'}`} style={{ width: `${Math.max(0, (kalan / (S.sure * 60)) * 100)}%` }} /></div>
       </div>
       <span className="sr-only" aria-live="assertive">{az ? 'Süre azalıyor' : ''}</span>
-      <div className="mt-5 grid gap-6 lg:grid-cols-[1fr_250px]">
+      <div className="mt-5 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-[minmax(0,1fr)_250px]">
         <div>
           <div className="panel p-4 sm:p-6">
             <div className="mb-4 flex items-center justify-between text-sm text-[var(--ink-2)]"><span>{TUR_ADI[q.t]}{q.t === 'uzun' && ', 5 puan'}</span>
@@ -126,7 +126,7 @@ function Sonuc({ S, ders, cevap, gecen, sureDoldu, tekrar }: { S: Sinav; ders: D
       </div>
       <div className="mt-8 flex flex-wrap items-center justify-between gap-3"><h2 className="text-2xl">Cevapların</h2>
         <div className="flex gap-1 rounded-lg bg-[var(--surface-2)] p-1">{(['hepsi', 'yanlis'] as const).map((x) => <button key={x} aria-pressed={suz === x} onClick={() => setSuz(x)} className={`min-h-10 rounded-md px-3 text-[.95rem] font-medium ${suz === x ? 'bg-[var(--surface)] shadow-sm' : 'text-[var(--ink-2)]'}`}>{x === 'hepsi' ? 'Tümü' : 'Yanlış ve boş'}</button>)}</div></div>
-      <ol className="mt-3 grid gap-3">
+      <ol className="mt-3 grid grid-cols-[minmax(0,1fr)] gap-3">
         {S.sorular.map((q, i) => { const ok = al(q, i) > 0; if (suz === 'yanlis' && q.t !== 'uzun' && ok) return null; return (
           <li key={i} className={`panel border-l-4 p-4 sm:p-5 ${q.t === 'uzun' ? 'border-l-[var(--accent)]' : ok ? 'border-l-[var(--iyi)]' : 'border-l-[var(--kotu)]'}`}>
             {q.t !== 'uzun' && !cevapli(q, cevap[i]) && <div className="mb-1 text-sm font-medium text-[var(--kotu)]">Boş bıraktın</div>}

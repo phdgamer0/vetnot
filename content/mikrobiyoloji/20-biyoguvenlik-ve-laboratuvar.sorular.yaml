@@ -14,12 +14,12 @@ bosluk:
   - { s: "Mikroorganizmalar DSÖ ve OIE tarafından ___ risk grubuna ayrılmıştır.", c: ["4|dört"], a: "Risk grupları 1'den 4'e kadar tanımlanmıştır." }
   - { s: "Biyogüvenlik kabinlerinde havadaki partikülleri tutan filtrelere ___ filtre denir.", c: ["HEPA|hepa"], a: "Kabinlerin ventilasyon yolu üzerine HEPA filtreler yerleştirilir." }
   - { s: "BGS-3 laboratuvarları ___ laboratuvarı, BGS-4 laboratuvarları ise ___ laboratuvarı olarak adlandırılır.", c: ["tecrit", "maksimum tecrit"], a: "BGS-1 ve BGS-2 temel laboratuvar, BGS-3 tecrit, BGS-4 maksimum tecrit laboratuvarıdır." }
-  - { s: "Kaza ile yaralanmalarda cilt hemen ___ ve ___ ile yıkanarak mekanik uzaklaştırma yapılır.", c: ["su", "sabun|sabunla"], a: "Mekanik uzaklaştırma ilk ve en hızlı önlemdir." }
-  - { s: "Laboratuvarda kesici delici atıklar ___ plastik kaplarda toplanır.", c: ["sert"], a: "Delinmeyen, sert plastik kutular kullanılır." }
+  - { s: "Kaza ile yaralanmalarda cilt hemen ___ ve ___ ile yıkanarak mekanik uzaklaştırma yapılır.", c: ["su|sabun", "sabun|su"], a: "Mekanik uzaklaştırma ilk ve en hızlı önlemdir." }
+  - { s: "Laboratuvarda kesici delici atıklar ___ plastik kaplarda toplanır.", c: ["sert|delinmeyen|delinmez|sağlam"], a: "Delinmeyen, sert plastik kutular kullanılır." }
   - { s: "Risk grubu 2-3 mikroorganizmalarla çalışırken Sınıf ___ biyogüvenlik kabini önerilir.", c: ["II|2|iki"], a: "Sınıf II kabinler hem personeli hem ürünü korur." }
   - { s: "Laboratuvar çöp sepetlerinde ___ poşet bulunmalı, çöpler ___ sonra atılmalıdır.", c: ["otoklavlanabilir", "otoklavlandıktan"], a: "Kontamine atık sterilize edilmeden laboratuvar dışına çıkmaz." }
   - { s: "Biyolojik orijinli, insanlar üzerinde zararlı etki oluşturma kapasitesine sahip her türlü etkene ___ denir.", c: ["biyolojik tehlike"], a: "Mikroorganizmalar bu tanımın tipik örneğidir." }
-  - { s: "Sınıf III kabinlerde çalışma yüzeyine, kabine bağlı dayanıklı ___ yoluyla ulaşılır.", c: ["lastik eldiven|eldiven|eldivenler"], a: "Kabin tamamen kapalı bir sistemdir." }
+  - { s: "Sınıf III kabinlerde çalışma yüzeyine, kabine bağlı dayanıklı ___ yoluyla ulaşılır.", c: ["lastik eldiven|lastik eldivenler|eldiven|eldivenler"], a: "Kabin tamamen kapalı bir sistemdir." }
 
 test:
   - s: "Aşağıdakilerden hangisi laboratuvarda direkt temasla bulaş yollarından biri değildir?"
@@ -39,7 +39,7 @@ test:
     c: 1
     a: "B. subtilis sağlıklı insanlarda hastalığa yol açmayan risk grubu 1 etkenidir; diğerleri risk grubu 3'tedir."
   - s: "Kırım-Kongo hemorajik ateş virüsü ile çalışmanın koşulu aşağıdakilerden hangisidir?"
-    o: ["Tezgâh üzerinde alev yakınında çalışma", "BGS-2 laboratuvar", "Yalnız Sınıf I kabin", "Odanın tamamının BGS-4 koşullarını taşıması", "Sıradan çeker ocak"]
+    o: ["Tezgâh üzerinde alev yakınında dikkatli çalışma", "BGS-2 laboratuvarında Sınıf I kabin kullanma", "Yalnız kabinin BGS-4 koşullarını taşıması", "Odanın tümünün BGS-4 koşullarını taşıması", "BGS-3 laboratuvarında maske ve gözlük takma"]
     c: 3
     a: "BGS-4'te yalnız kabin değil, çalışılan odanın tümü bu koşullara sahip olmalıdır."
   - s: "Veteriner mikrobiyoloji laboratuvarının görevleri arasında aşağıdakilerden hangisi yer almaz?"
@@ -51,16 +51,16 @@ test:
     c: 2
     a: "Kimyasal dökülmesi ve cam kırıklarına karşı daima kapalı ayakkabı giyilir; diğer seçeneklerin hepsi yasaktır."
   - s: "Sınıf II kabinde dış ortam havası çalışma yüzeyine ulaşmadan önce ne olur?"
-    o: ["Isıtılır", "HEPA filtrelerden geçirilerek temizlenir", "UV ile kurutulur", "Nemlendirilir", "Doğrudan çalışma yüzeyine verilir"]
-    c: 1
+    o: ["Isıtılarak kurutulur", "Kimyasal dezenfektandan geçirilir", "UV ışığıyla sterilize edilir", "Doğrudan çalışma yüzeyine verilir", "HEPA filtrelerden geçirilip temizlenir"]
+    c: 4
     a: "Hava önce HEPA filtreye yönlendirilir; böylece çalışma yüzeyi temiz kalır, personel ve çevre de korunur."
   - s: "Biyogüvenlik kavramının temel ilkeleri arasında aşağıdakilerden hangisi sayılmaz?"
     o: ["Enfeksiyöz ajanlar için risk değerlendirmesi", "Mühendislik teknolojileri", "Kişisel koruyucu ekipman ve güvenlik malzemeleri", "İyi laboratuvar uygulamaları", "Örneklerin formolde saklanması"]
     c: 4
     a: "Formolde saklama biyogüvenlik ilkesi değildir; sayılan dört başlık temel ilkelerdir."
   - s: "Bir öğrenci laboratuvarda kültür ekimi sırasında parmağını cam kırığıyla kesti. İlk yapılması gereken aşağıdakilerden hangisidir?"
-    o: ["Yarayı hemen bantla kapatıp çalışmayı sürdürmek", "Cildi hemen su ve sabunla yıkayarak mekanik uzaklaştırma yapmak", "Eldiveni değiştirip devam etmek", "Yarayı alkol lambasına tutmak", "Çalışma bitene kadar beklemek"]
-    c: 1
+    o: ["Cildi hemen su ve sabunla yıkamak", "Yarayı bantla kapatıp ekimi sürdürmek", "Eldiveni değiştirip çalışmaya devam etmek", "Yarayı alkol lambasının alevine tutmak", "Yıkamayı çalışma bitene kadar ertelemek"]
+    c: 0
     a: "Kaza yaralanmalarında cilt hemen su ve sabunla yıkanır; mekanik uzaklaştırma önceliklidir."
   - s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?"
     o: ["BGS-2, Salmonella spp.", "BGS-3, Mycobacterium tuberculosis", "BGS-4, Ebola virüsü", "Risk grubu 2, hepatit B virüsü", "Risk grubu 1, Yersinia pestis"]
@@ -72,7 +72,7 @@ test:
     a: "İğnenin kılıfına takılması batma riskini artırır; bu nedenle yasaktır."
 
 uzun:
-  - s: "Mikrobiyoloji laboratuvarında enfeksiyöz ajanların bulaş yollarını sayın ve her bulaş yoluna karşı alınan somut önlemleri bu yollarla ilişkilendirerek açıklayın."
+  - s: "Mikrobiyoloji laboratuvarında enfeksiyöz ajanların bulaş yollarını say ve her bulaş yoluna karşı alınan somut önlemleri bu yollarla ilişkilendirerek açıkla."
     c: |
       **Bulaş yolları üç başlıkta toplanır.**
 
@@ -89,7 +89,7 @@ uzun:
 
       Tüm bu önlemlerin üstünde, korunmanın en önemli unsuru iyi laboratuvar uygulamaları ve tekniklerdir; kişisel koruyucu ekipman ile kabin, çalışılan ajana göre birlikte kullanılır.
     olcut: ["Üç bulaş yolunu alt başlıklarıyla doğru sayması", "Her bulaş yoluna en az bir uygun önlem eşleştirmesi", "İyi laboratuvar uygulamalarının önceliğini belirtmesi", "Kişisel koruyucu ekipman ile kabinin birlikte kullanıldığını söylemesi"]
-  - s: "Risk grupları ile biyogüvenlik seviyeleri arasındaki ilişkiyi, her seviyeden örnek etken vererek açıklayın."
+  - s: "Risk grupları ile biyogüvenlik seviyeleri arasındaki ilişkiyi, her seviyeden örnek etken vererek açıkla."
     c: |
       Mikroorganizmalar bulaş riskine göre dört risk grubuna ayrılır. Bir etkenin hangi gruba gireceği patojenite, bulaş yolu ve konakçı dağılımı, etkili korunma yollarının varlığı ve etkili tedavi yollarının mevcudiyeti ile belirlenir; ayrıca enfeksiyöz doz, çevreye dayanıklılık ve çalışılacak materyalin hacmi ile konsantrasyonu da dikkate alınır. Sınıflandırmayı DSÖ ve OIE yapar.
 
@@ -100,7 +100,7 @@ uzun:
 
       Risk grupları dikkate alınarak laboratuvarlar dört güvenlik seviyesinde tasarlanır: BGS-1 ve BGS-2 temel laboratuvarlar, BGS-3 tecrit laboratuvarı, BGS-4 maksimum tecrit laboratuvarı. BGS-2, insan hastalıklarıyla geniş çapta ilişkili ancak solunum yoluyla enfeksiyon yaptığı bilinmeyen etkenler içindir, örneği *Salmonella* spp.'dir ve tezgâh üzerinde alev yakınında dikkatli çalışılabilir. BGS-3, solunumla bulaşma potansiyeli olan ve ölümcül olabilen etkenler içindir, örneği *Mycobacterium tuberculosis*'tir ve seviye 3 kabin gerektirir. BGS-4, hava ile bulaşabilen, aşısı ya da tedavisi olmayan ajanlar içindir; odanın tamamı bu koşullara sahip olmalı, dış ortamla hava bağlantısını kesen özel kıyafetler giyilmelidir, örneği Kırım-Kongo hemorajik ateşidir.
     olcut: ["Risk grubunu belirleyen ölçütleri sayması", "Dört risk grubunu örnekle vermesi", "Dört biyogüvenlik seviyesini adlandırması", "Seviye ile örnek etkeni doğru eşleştirmesi"]
-  - s: "Üç biyogüvenlik kabini sınıfını hava akımı ve sağladıkları koruma bakımından karşılaştırın."
+  - s: "Üç biyogüvenlik kabini sınıfını hava akımı ve sağladıkları koruma bakımından karşılaştır."
     c: |
       Biyogüvenlik kabinleri, personeli ve çevreyi enfeksiyöz aerosol ve sıçramalardan korumak için tasarlanmış, hava akımı düzenlenmiş cihazlardır. Kontrollü hava akımı sağlar ve havadaki mikroskobik partikülleri, ventilasyon ya da mekanik hava yolu üzerindeki HEPA filtrelerle elimine eder.
 
@@ -110,7 +110,7 @@ uzun:
 
       Özetle koruma kapsamı Sınıf I'den Sınıf III'e doğru genişler: Sınıf I personel ve çevre, Sınıf II bunlara ek olarak ürün, Sınıf III ise tam izolasyon sağlar.
     olcut: ["Kabinlerin genel çalışma ilkesini ve HEPA filtreyi açıklaması", "Üç sınıfın hava akımını doğru anlatması", "Ürün koruma farkını belirtmesi", "Her sınıf için uygun kullanım alanını vermesi"]
-  - s: "Bir öğrenci uygulama laboratuvarında çalışmaya başlamadan önce, çalışma sırasında ve çalışma bittikten sonra uyulması gereken kuralları sırasıyla yazın; atık ayrımını da açıklayın."
+  - s: "Bir öğrenci uygulama laboratuvarında çalışmaya başlamadan önce, çalışma sırasında ve çalışma bittikten sonra uyulması gereken kuralları sırasıyla yaz; atık ayrımını da açıkla."
     c: |
       **Başlamadan önce:** Laboratuvara önlük giyilmeden girilmez, önlüğün düğmeleri daima kapalı olur. Palto, ceket, şapka, çanta gibi kişisel eşyalar tezgâha konmaz. Saçlar toplanır. Yüzük, künye, kolye, bilezik gibi takılar çıkarılır, çünkü kimyasalın deriyle temas süresini uzatır. Kapalı ayakkabı giyilir. Kontak lens kullanılmaz. Her türlü açık yara yara bandıyla kapatılır. Güvenlik malzemelerinin ve çıkış kapılarının yeri, acil durumda ne yapılacağı öğrenilir.
 

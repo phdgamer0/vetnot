@@ -68,7 +68,11 @@ Direkt ölçümlerde canlı ve ölü bakteriler ayırt edilmez. Elinde yalnız t
 
 Türbidometri, kültürün **bulanıklığına** dayalı bir ölçümdür. Bir kültürde artan bulanıklık, bakteri üremesine bağlı hücre sayısı artışıdır. Bu yöntemde hem canlı hem cansız mikroorganizmaların konsantrasyonu ölçülür ve kültürdeki bakteri miktarı hakkında kantitatif bilgi verir.
 
-Ölçüm spektrofotometre cihazında yapılır. UV spektrofotometrede **A630**, yani 630 nm dalga boyunda okuma yapılır. Slaytta A (absorbans değeri), bakteri kültürünün içinden geçebilen, yani kültür tarafından absorblanmayan ultraviyole ışığın yoğunluğu olarak tanımlanır. Pratikte akılda tutulacak ilişki şudur: ortam berrak ise fazla ışık, ortam bulanık ise az ışık geçer.
+Ölçüm spektrofotometre cihazında yapılır. UV spektrofotometrede **A630**, yani 630 nm dalga boyunda okuma yapılır. Akılda tutulacak ilişki şudur: ortam berrak ise fazla ışık, ortam bulanık ise az ışık geçer.
+
+:::dikkat Absorbansın tanımı
+Slaytta absorbans (A), kültürün içinden **geçebilen** ultraviyole ışığın yoğunluğu diye yazıyor. Absorbansın kültürün **geçirmediği** ışığı göstermesi, yani bulanıklık arttıkça yükselmesi beklenir; 630 nm de ultraviyole değil, görünür ışıktır. Hocana sor.
+:::
 
 ```svg
 baslik: Bulanıklık ve geçen ışık
@@ -82,7 +86,7 @@ kod: |
     <path d="M40 70 h104" stroke="var(--c3)" stroke-width="6"/>
     <path d="M266 70 h150" stroke="var(--c3)" stroke-width="6"/>
     <text x="424" y="76" font-size="15" fill="var(--ink-2)">çok</text>
-    <rect x="150" y="124" width="110" height="52" rx="8" fill="var(--c4-soft)" stroke="var(--line)"/>
+    <rect x="150" y="124" width="110" height="52" rx="8" fill="var(--c3-soft)" stroke="var(--line)"/>
     <text x="205" y="156" text-anchor="middle" font-size="15" fill="var(--ink)">Bulanık</text>
     <path d="M40 150 h104" stroke="var(--c3)" stroke-width="6"/>
     <path d="M266 150 h60" stroke="var(--c3)" stroke-width="6"/>
@@ -94,7 +98,7 @@ kod: |
 McFarland standart tüpleri ile tayin de indirekt yöntemler arasındadır. Antibiyotik duyarlılık testlerinde kullanılan 0,5 McFarland bulanıklık standardı bu mantığın pratikteki karşılığıdır.
 :::
 
-Türbidometrinin üstünlüğü hızıdır: kültür tüpü cihaza konur ve sonuç okunur, inkübasyon beklenmez. Karşılığında bir şey verir, canlı-ölü ayrımını: ölçüm hem canlı hem cansız mikroorganizmaların konsantrasyonunu birlikte gösterir. Bu nedenle türbidometri, bakteri miktarını izlemek ve standart yoğunluk ayarlamak için uygundur; canlı sayıyı bildirmek için değil.
+Türbidometrinin üstünlüğü hızıdır: kültür tüpü cihaza konur ve sonuç okunur, inkübasyon beklenmez. Karşılığında canlı-ölü ayrımı yapılamaz: ölçüm hem canlı hem cansız mikroorganizmaların konsantrasyonunu birlikte gösterir. Bu nedenle türbidometri, bakteri miktarını izlemek ve standart yoğunluk ayarlamak için uygundur; canlı sayıyı bildirmek için değil.
 
 ## Koloni sayımı
 
@@ -117,31 +121,34 @@ Değerlendirmeye alınacak plakta koloni sayısı 350'den fazla ve 10'dan az (du
 
 ```svg
 baslik: On katlı seri dilüsyon ve ekim
-aciklama: Kültürden art arda on katlı sulandırmalar yapılıp her tüpten petriye 0,1 mL ekildiğini gösteren şema.
+aciklama: Kültürden art arda on katlı sulandırmalar yapılıp son üç tüpten petriye 0,1 mL ekildiğini gösteren şema.
 kod: |
   <svg viewBox="0 0 520 220">
-    <text x="12" y="22" font-size="15" fill="var(--ink-2)">Kültür</text>
-    <rect x="12" y="34" width="54" height="74" rx="8" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <rect x="128" y="34" width="54" height="74" rx="8" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <rect x="244" y="34" width="54" height="74" rx="8" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <rect x="360" y="34" width="54" height="74" rx="8" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <text x="155" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻²</text>
-    <text x="271" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻³</text>
-    <text x="387" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻⁴</text>
-    <path d="M70 70 h52" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
-    <path d="M186 70 h52" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
-    <path d="M302 70 h52" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
-    <path d="M155 112 v28" stroke="var(--line)" stroke-width="2"/>
-    <path d="M271 112 v28" stroke="var(--line)" stroke-width="2"/>
-    <path d="M387 112 v28" stroke="var(--line)" stroke-width="2"/>
-    <circle cx="155" cy="172" r="30" fill="var(--surface-2)" stroke="var(--line)"/>
-    <circle cx="271" cy="172" r="30" fill="var(--surface-2)" stroke="var(--line)"/>
-    <circle cx="387" cy="172" r="30" fill="var(--surface-2)" stroke="var(--line)"/>
-    <text x="155" y="178" text-anchor="middle" font-size="15" fill="var(--ink-2)">yoğun</text>
-    <text x="271" y="178" text-anchor="middle" font-size="15" fill="var(--ink-2)">orta</text>
-    <text x="387" y="178" text-anchor="middle" font-size="15" fill="var(--ink-2)">seyrek</text>
-    <text x="446" y="76" font-size="15" fill="var(--ink-2)">0,1 mL</text>
-    <text x="446" y="96" font-size="15" fill="var(--ink-2)">ekim</text>
+    <text x="34" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">Kültür</text>
+    <rect x="10" y="34" width="48" height="74" rx="8" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <path d="M61 70 h40" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
+    <text x="128" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻¹</text>
+    <rect x="104" y="34" width="48" height="74" rx="8" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <path d="M155 70 h40" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
+    <text x="222" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻²</text>
+    <rect x="198" y="34" width="48" height="74" rx="8" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <path d="M249 70 h40" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
+    <path d="M222 112 v28" stroke="var(--line)" stroke-width="2"/>
+    <circle cx="222" cy="172" r="30" fill="var(--surface-2)" stroke="var(--line)"/>
+    <text x="222" y="178" text-anchor="middle" font-size="15" fill="var(--ink-2)">yoğun</text>
+    <text x="316" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻³</text>
+    <rect x="292" y="34" width="48" height="74" rx="8" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <path d="M343 70 h40" stroke="var(--accent)" stroke-width="3" class="anim-akis" stroke-dasharray="7 5"/>
+    <path d="M316 112 v28" stroke="var(--line)" stroke-width="2"/>
+    <circle cx="316" cy="172" r="30" fill="var(--surface-2)" stroke="var(--line)"/>
+    <text x="316" y="178" text-anchor="middle" font-size="15" fill="var(--ink-2)">orta</text>
+    <text x="410" y="24" text-anchor="middle" font-size="15" fill="var(--ink)">10⁻⁴</text>
+    <rect x="386" y="34" width="48" height="74" rx="8" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <path d="M410 112 v28" stroke="var(--line)" stroke-width="2"/>
+    <circle cx="410" cy="172" r="30" fill="var(--surface-2)" stroke="var(--line)"/>
+    <text x="410" y="178" text-anchor="middle" font-size="15" fill="var(--ink-2)">seyrek</text>
+    <text x="14" y="168" font-size="15" fill="var(--ink-2)">Her tüpten</text>
+    <text x="14" y="188" font-size="15" fill="var(--ink-2)">petriye 0,1 mL ekim</text>
   </svg>
 ```
 
@@ -160,12 +167,16 @@ kod: |
 
 Değerlendirme sırası şudur: son 3 dilüsyondan 3'er petri kutusuna yapılan ekimlerde üreyen koloniler sayılır, her dilüsyon için aritmetik ortalama bulunur ve formül uygulanır.
 
-Formülün iki çarpanı, laboratuvarda yapılan iki işlemi geri alır. 1/V çarpanı, petriye 1 mL değil 0,1 mL ektiğimiz için sonucu 1 mL'ye çevirir; 0,1 mL ekildiğinde bu çarpan 10'dur. D çarpanı ise yaptığımız sulandırmayı geri alır: 10⁻² dilüsyonda çalışıldıysa D = 10²'dir. Ortalama koloni sayısı önce 10 ile, sonra dilüsyon katsayısıyla çarpılınca orijinal süspansiyonun 1 mL'sindeki canlı bakteri sayısına ulaşılır.
+Formülün iki çarpanı, laboratuvarda yapılan iki işlemi geri alır. 1/V çarpanı, petriye 1 mL değil 0,1 mL ektiğin için sonucu 1 mL'ye çevirir; 0,1 mL ekildiğinde bu çarpan 10'dur. D çarpanı ise yaptığın sulandırmayı geri alır: 10⁻² dilüsyonda çalışıldıysa D = 10²'dir. Ortalama koloni sayısı önce 10 ile, sonra dilüsyon katsayısıyla çarpılınca orijinal süspansiyonun 1 mL'sindeki canlı bakteri sayısına ulaşılır.
 
-:::klinik Slayttaki örnek hesap
+:::klinik Örnek hesap
 Her dilüsyondan 3 petri kutusuna ekim yapılmış; 10⁻² dilüsyonda 320, 340 ve 300 koloni elde edilmiştir. 10⁻² dilüsyonda 0,1 mL'de ortalama 320 koloni bulunursa, orijinal süspansiyonun 1 mL'sinde:
 
-1/0,1 · 320 · 10² = 32 · 10⁴ kob/mL bakteri vardır.
+1/0,1 · 320 · 10² = 32 · 10⁴ (3,2 · 10⁵) kob/mL bakteri vardır.
+:::
+
+:::dikkat Örneğin öteki dilüsyonları tutmuyor
+Slaytta 10⁻³ için 160, 170, 150; 10⁻⁴ için 16, 17, 15 koloni yazıyor. On katlı dilüsyonda koloni sayısının her basamakta onda birine inmesi beklenir. 10⁻³ ve 10⁻⁴ birbirini tutar, ikisi de 1,6 · 10⁶ kob/mL verir; 10⁻² ise 3,2 · 10⁵ verir. Hesap yolu doğru, sayıları hocana sor.
 :::
 
 ```widget

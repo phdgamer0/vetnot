@@ -30,13 +30,13 @@ test:
   - { s: "Köpek gençlik hastalığında yüzey glikoproteinlerinin değişmesi hangi etkinin örneğidir?", o: ["Aşılama üzerine etki", "İlaç direnci", "Yeni tür oluşumu", "Bulaşma yolunun değişmesi", "Virüsün eradikasyonu"], c: 0, a: "Yüzey glikoproteini değişince aşılama etkilenir." }
   - { s: "Kedilerin enterik koronavirüsünden FIP'in ortaya çıkması neyi örnekler?", o: ["Reaktivasyonu", "Attenüasyonu", "Hastalık patogenezinin değişmesini", "Transdüksiyonu", "Fenotipik karışımı"], c: 2, a: "Genetik değişim hastalığın oluş biçimini değiştirmiştir." }
 uzun:
-  - s: "Rekombinasyonun üç biçimini tanımlayın ve örneklendirin."
+  - s: "Rekombinasyonun üç biçimini tanımla ve örneklendir."
     c: |
       - **İntramoleküler rekombinasyon:** Yakın iki virüsün koenfeksiyonunda nükleik asit sentezi sırasında gen alışverişi olur. HSV-1 ve HSV-2'den intertipik rekombinantlar oluşur. Hücre genomuyla da olabilir (influenza, retrovirüsler, BVDV'nin ncp-cp dönüşümü).
       - **Reassortment:** Segmentli genomlu iki yakın virüs segment değiştirir. İnfluenzada sıktır; reassortantlar seçilerek aşı suşu yapılabilir.
       - **Reaktivasyon:** İnaktif virüsten enfeksiyöz partikül oluşur. İki inaktif virüsle multiplicity, bir aktif ve bir inaktif virüsle çapraz reaktivasyon.
     olcut: ["Üç biçimi tanımlama", "Örnek verme", "Reaktivasyonun iki türünü ayırma"]
-  - s: "Antijen sürüklenmesi ile antijen kaymasını karşılaştırın; 1918, 1957 ve 1968 pandemilerini alt tipleriyle yorumlayın."
+  - s: "Antijen sürüklenmesi ile antijen kaymasını karşılaştır; 1918, 1957 ve 1968 pandemilerini alt tipleriyle yorumla."
     c: |
       **Drift:** Yüzey glikoproteinlerinde nokta mutasyon birikir. Benzer ama farklı suş çıkar, her yıl grip salgını olur.
 
@@ -44,7 +44,7 @@ uzun:
 
       1918 H1N1; 1957 H2N2 (HA ve NA yeni); 1968 H3N2 (yalnız HA yeni). İkisi de kayma tanımına uyar.
     olcut: ["Mekanizma farkı", "Sonuç farkı", "Alt tipleri doğru yazma", "HA ve NA değişimini yorumlama"]
-  - s: "Komplementasyon, fenotipik karışım, transkapsidasyon, poliploidi ve heteroploidiyi açıklayın. Bunlar neden genetik değişim sayılmaz?"
+  - s: "Komplementasyon, fenotipik karışım, transkapsidasyon, poliploidi ve heteroploidiyi açıkla. Bunlar neden genetik değişim sayılmaz?"
     c: |
       - **Komplementasyon:** Bir virüsün yapamadığı proteini öbürü sağlar; örnek adenovirüs ve AAV.
       - **Fenotipik karışım:** Kılıf iki virüsün proteinlerinden oluşur.
@@ -54,7 +54,7 @@ uzun:
 
       Hiçbirinde genom değişmez. Translasyon sonrası gen ürünleri paylaşılır; fenotip ve antijenite etkilenir, yeni nesil defektif genlerini taşımayı sürdürür.
     olcut: ["Beş kavramın tanımı", "AAV örneği", "Genomun değişmediğini gerekçelendirme"]
-  - s: "Genetik değişimlerin viral enfeksiyonlara altı etkisini örnekleriyle yazın."
+  - s: "Genetik değişimlerin viral enfeksiyonlara altı etkisini örnekleriyle yaz."
     c: |
       1. Yeni virüs türü: FPV'den CPV-2
       2. Patogenez: Kedi enterik koronavirüsünden FIP; HIV ve MVV
