@@ -32,7 +32,7 @@ test:
     c: 3
     a: "Brucella Gram negatiftir; diğerleri Gram pozitif grupta verilmiştir."
   - s: "Gram boyama ile boyanmayan bakteriler arasında aşağıdakilerden hangisi yoktur?"
-    o: ["Mycoplasma", "Nocardia", "Treponema", "Coxiella", "Staphylococcus"]
+    o: ["Mycoplasma", "Nocardia", "Chlamydia", "Coxiella", "Staphylococcus"]
     c: 4
     a: "Staphylococcus Gram pozitif boyanır; diğerleri Gram ile boyanmayan gruplardandır."
   - s: "Ziehl-Neelsen boyamada diğer bakterilerin mavi görünmesinin nedeni nedir?"

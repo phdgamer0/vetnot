@@ -11,7 +11,7 @@ hedefler:
   - Koloni sayımı kurallarını uygulayıp kob/mL hesabı yapabilmek
 ---
 
-Bir kültürde kaç bakteri olduğunu bilmek, mikrobiyolojide hem rutin hem araştırma işlerinin temelidir. Bu bölümde üremenin neden ölçüldüğünü, hangi yöntemlerle ölçülebildiğini ve laboratuvarda en çok kullanılan canlı sayım yöntemi olan koloni sayımının hesabını göreceksiniz.
+Bir kültürde kaç bakteri olduğunu bilmek, mikrobiyolojide hem rutin hem araştırma işlerinin temelidir. Bu bölümde üremenin neden ölçüldüğünü, hangi yöntemlerle ölçülebildiğini ve laboratuvarda en çok kullanılan canlı sayım yöntemi olan koloni sayımının hesabını göreceksin.
 
 ## Üreme neden ölçülür?
 
@@ -61,7 +61,7 @@ kok:
 ```
 
 :::dikkat Direkt ölçümün sınırı
-Direkt ölçümlerde canlı ve ölü bakteriler ayırt edilmez. Elinizde yalnız toplam sayı olur; bunların kaçının üreyebileceğini bilemezsiniz. Canlı sayı gerekiyorsa kültür yöntemine, yani koloni sayımına geçilir.
+Direkt ölçümlerde canlı ve ölü bakteriler ayırt edilmez. Elinde yalnız toplam sayı olur; bunların kaçının üreyebileceğini bilemezsin. Canlı sayı gerekiyorsa kültür yöntemine, yani koloni sayımına geçilir.
 :::
 
 ## Türbidometrik (spektrofotometrik) yöntem

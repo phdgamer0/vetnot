@@ -212,7 +212,7 @@ Ruminantın midesi dört bölmelidir. İlk üç bölmede (rumen, retikulum, omas
 
 Ruminant rasyonunda yağ oranı çok düşüktür, bağırsakta az trigliserid bulunur. Bu trigliseridler mikroflora tarafından hidrolize edilir, çıkan yağ asitleri de **hidrojenle doyurulur**. Sonuçta ruminantın bağırsağında daha çok **doymuş serbest yağ asidine** rastlanır.
 
-Slaytlara göre yağların hidrolizinde gliserol ve galaktoz da açığa çıkar. Bunlar rumende uçucu yağ asitlerine çevrilir:
+Slaytlara göre yağların hidrolizinde gliserol ve galaktoz da açığa çıkar (slaytta "doymamış yağ asitleri hidrolize olduğunda" yazıyor; bu iki madde yağ asidinden değil lipidden ayrıldığı için "lipidler" olması beklenir, hocana sor). Bunlar rumende uçucu yağ asitlerine çevrilir:
 
 - Gliserolden daha çok **propiyonik asit** oluşur.
 - Galaktozdan **asetik, propiyonik ve bütirik asitler** oluşur.

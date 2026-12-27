@@ -130,7 +130,7 @@ kod: |
 
 ## Tükürük bezleri ve tükürük salgısı
 
-Tükürük üç büyük bez çifti ile yanaktaki küçük bezlerden gelir. Aşağıdaki yüzdeler insandaki paylardır.
+Tükürük üç büyük bez ile yanaktaki diğer bezlerden gelir. Aşağıdaki yüzdeler insandaki paylardır.
 
 | Bez | Salgının niteliği | Pay (insan) |
 |---|---|---|

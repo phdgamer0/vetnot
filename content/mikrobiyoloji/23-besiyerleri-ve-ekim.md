@@ -59,7 +59,7 @@ Genel besiyerleri, laboratuvarda her zaman hazırlanan ve kullanılan, hazırlan
 ![Sıvı besiyeri, nutrient agar, kanlı agar ve tüpteki katı besiyerleri](mikrobiyoloji/c-sivi-kati-besiyeri.webp)
 
 :::bilgi Katı mı, sıvı mı seçmeli?
-Soru "ne göreceğim?" sorusudur. Koloni morfolojisi ve hemoliz görmek istiyorsanız katı besiyeri, çok sayıda bakteri üretmek ya da dilüsyonla sayım yapmak istiyorsanız sıvı besiyeri kullanılır.
+Soru "ne göreceğim?" sorusudur. Koloni morfolojisi ve hemoliz görmek istiyorsan katı besiyeri, çok sayıda bakteri üretmek ya da dilüsyonla sayım yapmak istiyorsan sıvı besiyeri kullanılır.
 :::
 
 ## Özel besiyerleri

@@ -11,7 +11,7 @@ hedefler:
   - Bir preparatın renk görüntüsünden hangi boyamanın yapıldığını ve hangi etkenin aranmış olabileceğini çıkarabilmek
 ---
 
-Bileşik boyamada birden fazla boya kullanılır ve amaç bakteriyi yalnız görünür kılmak değil, gruplara ayırmaktır. Bu bölümde dört bileşik boyamayı göreceksiniz: hücre duvarına göre ayıran Gram boyama, aside dirençli bakterileri gösteren Ziehl-Neelsen boyama, kan ve doku preparatlarında kullanılan Giemsa boyama ve endosporu gösteren spor boyama. Dördünde de aynı mantık işler: önce bir ana boya verilir, sonra bir basamakta bazı hücreler boyayı bırakır, en sonda karşıt boya bırakanları yeniden renklendirir. Hangi hücrenin hangi basamakta boyayı bıraktığı, sonuçtaki rengi ve dolayısıyla tanıyı belirler.
+Bileşik boyamada birden fazla boya kullanılır ve amaç bakteriyi yalnız görünür kılmak değil, gruplara ayırmaktır. Bu bölümde dört bileşik boyamayı göreceksin: hücre duvarına göre ayıran Gram boyama, aside dirençli bakterileri gösteren Ziehl-Neelsen boyama, kan ve doku preparatlarında kullanılan Giemsa boyama ve endosporu gösteren spor boyama. Dördünde de aynı mantık işler: önce bir ana boya verilir, sonra bir basamakta bazı hücreler boyayı bırakır, en sonda karşıt boya bırakanları yeniden renklendirir. Hangi hücrenin hangi basamakta boyayı bıraktığı, sonuçtaki rengi ve dolayısıyla tanıyı belirler.
 
 ## Gram boyama
 
@@ -245,7 +245,7 @@ Spor boyama, malaşit yeşilinin spora girmesini sağlamak için ısı ve sürek
 
 Sonuçta **bakteriler pembe-kırmızı, sporlar yeşil** olarak görülür.
 
-![Spor boyamada kırmızı vejetatif hücreler ve yeşil sporlar](mikrobiyoloji/c-spor-boyama-preparat.webp)
+![Spor boyama preparatında kırmızı vejetatif hücreler, hücre içindeki endosporlar ve serbest sporlar](mikrobiyoloji/c-spor-boyama-preparat.webp)
 
 ```sirala
 baslik: Spor boyamanın basamaklarını sırala

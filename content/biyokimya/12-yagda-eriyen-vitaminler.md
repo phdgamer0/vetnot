@@ -254,6 +254,10 @@ Nedenler, etkinleşme yolunun hangi noktasının aksadığına göre gruplanabil
 
 Slaytta ayrıca malignitede görülen hiperkalsemi, hiperfosfatemi, hipoparatiroidizm ve hipomagnezemi de sayılır.
 
+:::dikkat Slaytta çelişen nokta
+Slaytta hiperkalsemi ve hiperfosfatemi D vitamini eksikliği başlığı altında yazıyor. D vitamini kalsiyum ve fosfat emilimini artırdığından eksikliğinde ikisinin de düşmesi beklenir; bu maddelerin neden mi sonuç mu sayıldığını hocana sor.
+:::
+
 :::klinik D vitamini ne zaman önem kazanır?
 Hiperkalsemi, hiperkalsiüri ve hipokalsemide; kemik ve mineral metabolizması bozukluklarında; tüberküloz, lenfoma, raşitizm ve hiperparatiroidizmde.
 :::

@@ -13,7 +13,7 @@ bosluk:
   - { s: "Glikolizin net kazancı ___ ATP ve ___ NADH'dir.", c: ["2|iki", "2|iki"], a: "4 ATP üretilir, 2 ATP harcanır." }
   - { s: "Oksijensiz kasta piruvat ___ maddesine indirgenir.", c: ["laktat|laktata|laktik asit"], a: "Enzim laktat dehidrojenazdır, NADH harcanır." }
   - { s: "Asetil-KoA'nın oksaloasetatla birleşmesinden ___ oluşur.", c: ["sitrat|sitrik asit"], a: "Enzim sitrat sentazdır." }
-  - { s: "Döngüde FADH₂ üreten enzim ___ dehidrojenazdır.", c: ["süksinat"], a: "Süksinatı fumarata çevirir." }
+  - { s: "Döngüde FADH₂ üreten enzim ___ dehidrojenazdır.", c: ["süksinat|suksinat"], a: "Süksinatı fumarata çevirir." }
   - { s: "Bir mol glikozun tam yıkımından toplam ___ mol ATP elde edilir.", c: ["38"], a: "2 + 6 + 6 + 18 + 4 + 2 = 38." }
   - { s: "Zarlar arası boşluktaki H⁺ matrikse ___ kompleksinden geri döner.", c: ["ATP sentaz"], a: "Bu geçiş ADP'den ATP yapılmasını sağlar." }
   - { s: "Glioksalat döngüsünün enzimleri bitkide ___ denen organellerde bulunur.", c: ["glioksizom|glioksozom"], a: "Bu döngüyle lipidler karbonhidrata çevrilir." }
@@ -22,7 +22,7 @@ test:
   - { s: "Piruvat kinazı inhibe etmeyen hangisidir?", o: ["ATP", "Asetil-KoA", "Alanin", "Fosfoenolpiruvat", "Bunların hepsi inhibe eder"], c: 3, a: "Fosfoenolpiruvat enzimin substratıdır." }
   - { s: "Glikolizde NADH hangi basamakta oluşur?", o: ["Glikoz-6-fosfat oluşumu", "Fruktoz-1,6-bisfosfatın bölünmesi", "Gliseraldehit-3-fosfatın oksidasyonu", "Fosfoenolpiruvat oluşumu", "Piruvat oluşumu"], c: 2, a: "Gliseraldehit-3-fosfat dehidrojenaz NAD⁺'yi indirger." }
   - { s: "Oksijensiz ortamda piruvatın laktata çevrilmesinin glikolize katkısı nedir?", o: ["Ek ATP üretmesi", "CO₂ vermesi", "Asetil-KoA sağlaması", "NAD⁺'yi yenilemesi", "Glikozu fosforlaması"], c: 3, a: "NAD⁺ olmadan gliseraldehit-3-fosfat oksitlenemez." }
-  - { s: "TCA döngüsünde CO₂ ayrılan iki basamağın ürünleri hangileridir?", o: ["Sitrat ve izositrat", "α-ketoglutarat ve süksinil-KoA", "Süksinat ve fumarat", "Fumarat ve malat", "Malat ve oksaloasetat"], c: 1, a: "İzositrat dehidrojenaz ve α-ketoglutarat dehidrojenaz kompleksi CO₂ ayırır." }
+  - { s: "TCA döngüsünde CO₂ ayrılan iki basamağın ürünleri hangileridir?", o: ["Sitrat ve izositrat", "α-ketoglutarat ve süksinil-KoA", "Süksinat ve fumarat", "Fumarat ve malat", "Süksinil-KoA ve oksaloasetat"], c: 1, a: "İzositrat dehidrojenaz ve α-ketoglutarat dehidrojenaz kompleksi CO₂ ayırır." }
   - { s: "Bir asetil-KoA'nın döngüde kazandırdığı ATP kaçtır? (NADH 3, FADH₂ 2, GTP 1)", o: ["10", "24", "15", "9", "12"], c: 4, a: "3 × 3 + 1 × 2 + 1 = 12." }
   - { s: "Porfirin sentezinin ön maddesi olan ara ürün hangisidir?", o: ["Sitrat", "Fumarat", "Malat", "Süksinil-KoA", "Oksaloasetat"], c: 3, a: "Oksaloasetat aspartat üzerinden pirimidinlere gider." }
   - { s: "Elektron taşıma zincirinin son elektron alıcısı nedir?", o: ["NAD⁺", "Oksijen", "Sitokrom c", "ADP", "FAD"], c: 1, a: "Oksijen elektron ve H⁺ alarak suya dönüşür." }

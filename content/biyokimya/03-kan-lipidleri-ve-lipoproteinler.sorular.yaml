@@ -10,7 +10,7 @@ dy:
   - { s: "Hücrede kolesterol artınca LDL reseptörü sentezi de artar.", c: false, a: "Reseptör sentezi azalır; hücre LDL alımını kısar." }
 bosluk:
   - { s: "Açlıkta plazma ortalama ___ mg/dl total lipid içerir.", c: ["500-600|500 - 600|500–600"], a: "Sınırlar 350-800 mg/dl arasında değişebilir." }
-  - { s: "LDL'nin temel apoproteini ___ olur.", c: ["apoB-100|apo B-100|B-100|B100|apoB100"], a: "Hücre yüzeyindeki LDL reseptörü bu proteini tanır." }
+  - { s: "LDL'nin temel apoproteini ___ olarak adlandırılır.", c: ["apoB-100|apo B-100|B-100|B100|apoB100"], a: "Hücre yüzeyindeki LDL reseptörü bu proteini tanır." }
   - { s: "VLDL ile LDL arasındaki geçiş lipoproteini ___ kısaltmasıyla bilinir.", c: ["IDL"], a: "Trigliserid ve kolesterolü yaklaşık eşit miktarda taşır." }
   - { s: "Oksitlenmiş LDL'yi yutan makrofaj ___ hücresine dönüşür.", c: ["köpük"], a: "Köpük hücreler yağlı çizgileri oluşturur." }
   - { s: "Şilomikron kalıntısını karaciğer hücresi ___ reseptörüyle tanır.", c: ["apoE|apo E|ApoE|E"], a: "Kalıntı endositozla alınıp yıkılır." }
@@ -23,11 +23,11 @@ test:
   - { s: "Karaciğerde VLDL yapımı durursa ilk beklenen sonuç nedir?", o: ["Şilomikron artışı", "Karaciğerde trigliserid birikmesi", "Kolesterol esterinin azalması", "HDL'nin LDL'ye dönüşmesi", "Safra asidi artışı"], c: 1, a: "Endojen trigliserid karaciğerden çıkamaz, yağlanma gelişir." }
   - { s: "Hangi eşleştirme yanlıştır?", o: ["Şilomikron: apoB-48", "VLDL: apoB-100", "LDL: apoB-100", "HDL: apoA", "LDL: apoB-48"], c: 4, a: "ApoB-48 bağırsakta yapılan şilomikrona aittir." }
   - { s: "Hücre içine alınan LDL'den gelen kolesterol hangi enzimin etkinliğini azaltır?", o: ["ACAT", "Lipoprotein lipaz", "HMG-KoA redüktaz", "Hepatik lipaz", "Asit lipaz"], c: 2, a: "Yeni kolesterol sentezi bu yolla kısılır; ACAT ise uyarılır." }
-  - { s: "ApoC-II eksik olan bir hayvanda hangisi beklenir?", o: ["LDL'nin hızla artması", "Şilomikron trigliseridinin parçalanamaması", "HDL'nin hiç yapılamaması", "Şilomikronun bağırsaktan çıkamaması", "Köpük hücrelerin kaybolması"], c: 1, a: "ApoC-II, LPL'nin etkinleştiricisidir; o olmadan trigliserid parçalanamaz." }
+  - { s: "ApoC-II eksik olan bir hayvanda hangisi beklenir?", o: ["LDL'nin hızla artması", "Şilomikron trigliseridinin parçalanamaması", "HDL'nin hiç yapılamaması", "Şilomikronun enterositten lenfe verilememesi", "Köpük hücrelerin kaybolması"], c: 1, a: "ApoC-II, LPL'nin etkinleştiricisidir; o olmadan trigliserid parçalanamaz." }
   - { s: "Elektroforezde başlangıç noktasında kalan lipoprotein hangisidir?", o: ["VLDL", "HDL", "Şilomikron", "LDL", "IDL"], c: 2, a: "Protein oranı çok düşük, tanecik çok büyüktür." }
   - { s: "Plak gelişiminde köpük hücrelerin toplandığı en erken görünüm hangisidir?", o: ["Yağlı çizgi", "Fibröz plak", "Kireçlenme", "Kanama", "Fibröz kapak"], c: 0, a: "Yağlı çizgiler gençlerde de görülür; fibröz plak daha sonra gelişir." }
   - { s: "LDL-kolesterolü 145 mg/dl ölçülen birey hangi risk grubundadır?", o: ["Risk yok", "Düşük", "Orta", "Yüksek", "Bu değer riski göstermez"], c: 2, a: "130-160 mg/dl orta, 160 mg/dl üzeri yüksek risktir." }
-  - { s: "IDL için hangisi doğrudur?", o: ["Bağırsakta sentezlenir", "Yalnız proteinden oluşur", "En küçük ve en yoğun lipoproteindir", "Trigliserid ve kolesterolü yakındır", "Temel apoproteini B-48'dir"], c: 3, a: "VLDL trigliserid kaybettikçe IDL oluşur; karaciğer onu apoE reseptörüyle alabilir." }
+  - { s: "IDL için hangisi doğrudur?", o: ["Kolesterolü dokulardan alıp karaciğere taşır", "Yalnız proteinden oluşur", "En küçük ve en yoğun lipoproteindir", "Trigliserid ve kolesterolü eşite yakındır", "Temel apoproteini B-48'dir"], c: 3, a: "VLDL trigliserid kaybettikçe IDL oluşur; karaciğer onu apoE reseptörüyle alabilir." }
   - { s: "İnsülin tok durumda yağ hücresinde trigliserid depolanmasını nasıl destekler?", o: ["LPL'yi ve glikoz girişini birlikte baskılayarak", "Glikoz girişini ve LPL etkinliğini artırarak", "HDL sentezini durdurarak", "Hormona duyarlı lipazı fosforlayıp uyararak", "Safra tuzu salgılatarak"], c: 1, a: "Glikoz gliserol-3-fosfatı, LPL yağ asidini sağlar." }
 uzun:
   - s: "Lipoproteinleri oluştukları yer, temel içerik, apoprotein ve görevleri açısından karşılaştırın."

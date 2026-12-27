@@ -11,7 +11,7 @@ dy:
 bosluk:
   - { s: "A vitamininin bitkilerdeki başlıca provitamini ___ olarak bilinir.", c: ["β-karoten|beta karoten|beta-karoten|karoten"], a: "Bağırsakta dioksijenazla retinale çevrilir." }
   - { s: "Görme pigmenti rodopsin, 11-cis-retinal ile ___ proteininden oluşur.", c: ["opsin"], a: "Işık rodopsini trans-retinal ve opsine ayırır." }
-  - { s: "D vitamininin etkin biçimi ___ dihidroksikolekalsiferoldür.", c: ["1,25|1-25"], a: "Diğer adı kalsitrioldür." }
+  - { s: "D vitamininin etkin biçimi ___ dihidroksikolekalsiferoldür.", c: ["1,25|1-25|1 ve 25|125"], a: "Diğer adı kalsitrioldür." }
   - { s: "D vitamini düzeyi en iyi ___ ölçümüyle belirlenir.", c: ["25-hidroksikolekalsiferol|25-hidroksi-kolekalsiferol|25 hidroksikolekalsiferol|25-hidroksi D vitamini"], a: "Karaciğerde oluşan biçimdir." }
   - { s: "E vitamininin en aktif şekli ___ adını alır.", c: ["tokoferol"], a: "Bitkilerde sentezlenir, çimlenen hububatta boldur." }
   - { s: "K vitamini, pıhtılaşma faktörlerindeki ___ asit birimlerinin karboksilasyonunda koenzimdir.", c: ["glutamik|glutamat"], a: "Faktör II, VII, IX ve X bu yolla etkinleşir." }
@@ -23,7 +23,7 @@ test:
   - { s: "Epitel hücrelerinin farklılaşmasını sağlayan A vitamini biçimi hangisidir?", o: ["Retinoik asit", "Retinal", "Beta karoten", "Kriptoksantin", "11-cis-retinal"], c: 0, a: "Retinal görme pigmentinin öncülüdür, retinol hormon etkisi gösterir." }
   - { s: "Hipokalseminin kalsitriolü artırma yolu hangisidir?", o: ["Karaciğer 25-hidroksilazını doğrudan uyararak", "Kalsitonini artırarak", "PTH salgısını uyararak", "Fosfat emilimini durdurarak", "Deride UV emilimini artırarak"], c: 2, a: "Etki dolaylıdır: PTH böbrekte 1,25-dihidroksi biçiminin sentezini artırır." }
   - { s: "Kalsitriol bağırsakta kalsiyum emilimini nasıl artırır?", o: ["Kalsiyumu safra tuzlarıyla birlikte misele katarak", "Kalsiyum bağlayıcı protein sentezini uyararak", "Safra tuzu salgılatarak", "Kalsitonini etkinleştirip mobilizasyonu artırarak", "Şilomikron oluşturarak"], c: 1, a: "Reseptörüyle DNA'ya etki eder, gen ifadesini uyarır." }
-  - { s: "Şiddetli karaciğer hastalığında D vitamini eksikliğinin nedeni hangisidir?", o: ["1-hidroksilasyonun durması", "Güneş ışığının emilememesi", "25-hidroksilasyonun yetersizliği", "Kalsitoninin artması", "Ergosterolün birikmesi"], c: 2, a: "25-hidroksilaz karaciğerdedir." }
+  - { s: "Şiddetli karaciğer hastalığında D vitamini eksikliğinin nedeni hangisidir?", o: ["Böbrekte 1-hidroksilasyonun durması", "Güneş ışığının emilememesi", "25-hidroksilasyonun yetersizliği", "Kalsitoninin artması", "Ergosterolün birikmesi"], c: 2, a: "25-hidroksilaz karaciğerdedir." }
   - { s: "Beyaz kas hastalığı hangi vitaminin eksikliğinde görülür?", o: ["A", "D", "K", "C", "E"], c: 4, a: "E vitamini kas bütünlüğü için gereklidir." }
   - { s: "K vitaminine bağımlı pıhtılaşma faktörleri hangileridir?", o: ["I, V, VIII, XIII", "II, VII, IX, X", "III, IV, V, VI", "II, V, VIII, XI", "VII, VIII, XI, XII"], c: 1, a: "Protrombin (II), prokonvertin (VII), IX ve Stuart faktörü (X)." }
   - { s: "Antikoagülanların kanama eğilimi yaratmasının nedeni nedir?", o: ["Eritrosit zarını bozmaları", "Safra tuzunu bağlamaları", "K vitamini döngüsünü inhibe etmeleri", "Bağırsak bakterilerini öldürmeleri", "Protrombini doğrudan parçalamaları"], c: 2, a: "İndirgenmiş K vitamini yenilenemez, faktörler oluşamaz." }

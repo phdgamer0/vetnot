@@ -75,6 +75,8 @@ Basamakların yeri, enzimi ve ilaçla nerede durdurulabileceği tabloda bir arad
 | T₃ ve T₄'ün ayrılıp dolaşıma girmesi | Lizozom | Proteinazlar | |
 | Artan MIT ve DIT'in iyotunun geri kazanılması | Hücre içi | Deiyodinaz | |
 
+(Tiroglobülin sentezi için slaytlardan birinde **düz**, ötekinde **taneli** endoplazmik retikulum yazıyor. Tiroglobülin bir glikoprotein olduğu için taneli olması beklenir; hocana sor.)
+
 Tablodan çıkan sonuç nettir: **peroksidaz** üç basamakta birden çalışır, bu yüzden propiltiyourasil tek başına üç basamağı durdurur. Perklorat ve tiyosiyanat ise iyodun hücreye girişini keser. Kullanılmayan MIT ve DIT de israf edilmez, iyot ve tirozin yeniden kullanılır.
 
 ```esles
@@ -215,7 +217,11 @@ seriler:
   - { ad: Pay, veri: [50, 41, 9] }
 ```
 
-İnorganik fosfat hücre dışı sıvıda **HPO₄²⁻** (1,05 mmol/L) ve **H₂PO₄⁻** (0,26 mmol/L) biçimlerinde bulunur. Toplam derişim erişkinde 3-4 mg/dL, çocukta 4-5 mg/dL'dir. Slaytta, hücre dışı sıvının pH'sı artarsa H₂PO₄⁻'nin görece arttığı yazılıdır.
+İnorganik fosfat hücre dışı sıvıda **HPO₄²⁻** (1,05 mmol/L) ve **H₂PO₄⁻** (0,26 mmol/L) biçimlerinde bulunur. Toplam derişim erişkinde 3-4 mg/dL, çocukta 4-5 mg/dL'dir.
+
+:::dikkat pH artınca hangi fosfat artar?
+Slaytta hücre dışı sıvının pH'sı artarsa **H₂PO₄⁻**'nin görece arttığı yazıyor. pH artınca H⁺ azaldığı için **HPO₄²⁻**'nin artması beklenir; hocana sor.
+:::
 
 ### Kalsiyum düşerse, yükselirse
 

@@ -17,7 +17,7 @@ bosluk:
   - { s: "Fundus bölgesindeki enterokromafin benzeri hücreler ___ salgılar.", c: ["histamin"], a: "Histamin, asetilkolinle birlikte asit salgısının uyaranları arasında anılır." }
   - { s: "Pariyetal hücrede CO₂ ile suyun birleşmesini ___ enzimi hızlandırır.", c: ["karbonik anhidraz|karbonik anhidraz enzimi"], a: "Oluşan karbonik asit H⁺ ve HCO₃⁻ iyonlarına ayrılır." }
   - { s: "Parakazein ___ iyonuyla birleşince suda erimeyen süt pıhtısı oluşur.", c: ["kalsiyum|Ca|Ca²⁺|Ca2+"], a: "Pıhtının kimyasal adı kalsiyum parakazeinattır." }
-  - { s: "Sığırda günlük tükürük miktarı ___ ile 180 litre arasındadır.", c: ["130"], a: "Koyunda 3-10, atta 10-12 litre/gündür." }
+  - { s: "Sığırda günlük tükürük miktarı ___ ile 180 litre arasındadır.", c: ["130|yüz otuz"], a: "Koyunda 3-10, atta 10-12 litre/gündür." }
 test:
   - { s: "Aşağıdakilerden hangisi sindirim kanalının sentez görevine örnektir?", o: ["Toksinlerin safrayla atılması", "Vitamin yapılması", "Amino asidin kana geçmesi", "Besinin çiğnenmesi", "Ca ve P'nin rektumla atılması"], c: 1, a: "Kanalda protein, yağ asidi, nişasta ve vitamin sentezlenir. Diğerleri ekskresyon, emilim ya da sindirimdir." }
   - { s: "Ruminantta kan glikozunun düşük olmasını en iyi hangisi açıklar?", o: ["Nişasta rumende uçucu yağ asitlerine çevrilir", "Nişasta ince bağırsakta sindirilemeden atılır", "Ruminant hiç nişasta tüketmez", "Glikoz böbrekten sürekli kaybedilir", "Glikoz tükürükle ön mideye geri döner"], c: 0, a: "Çözünebilir karbonhidrat rumende mikroorganizmalarca UYA'ya dönüştürüldüğü için bağırsağa çok az glikoz ulaşır." }
@@ -28,9 +28,9 @@ test:
   - { s: "Mide pH'sı 1,5'e düştüğünde beklenen ilk düzenleyici yanıt hangisidir?", o: ["G hücrelerinden gastrin salınması", "D hücrelerinden somatostatin salınması", "Enterokromafin benzeri hücrelerden histamin salınması", "Kollum hücrelerinden HCl salınması", "Principal hücrelerden rennin salınması"], c: 1, a: "pH'nın 2'nin altına inmesi somatostatini uyarır, o da gastrin ve HCl'yi baskılar." }
   - { s: "Principal hücrelerin süt emen yavruda ayrıca salgıladığı madde hangisidir?", o: ["Gastrin", "Histamin", "Müsin", "HCl", "Rennin"], c: 4, a: "Rennin, prorennin olarak bu hücrelerden salınır." }
   - { s: "HCl yapımı sırasında pariyetal hücreden doku sıvısına geçen ve alkali dalgayı oluşturan iyon hangisidir?", o: ["Cl⁻", "H⁺", "HCO₃⁻", "Na⁺", "PO₄"], c: 2, a: "HCO₃⁻ doku sıvısına çıkarken Cl⁻ hücreye girer." }
-  - { s: "Sütün midede pıhtılaşmasının temel yararı nedir?", o: ["Pepsinin etki edebilmesi için süre kazandırması", "Kalsiyumun dışkıyla atılması", "Mide pH'sının yükselmesi", "Laktozun parçalanması", "Müsin salgısının azalması"], c: 0, a: "Pıhtı mideden yavaş geçer, pepsin proteinlere daha uzun süre etki eder." }
+  - { s: "Sütün midede pıhtılaşmasının temel yararı nedir?", o: ["Pepsine etki süresi kazandırması", "Kalsiyumun dışkıyla atılmasını sağlaması", "Mide pH'sının yükselmesi", "Laktozun parçalanması", "Müsin salgısının azalması"], c: 0, a: "Pıhtı mideden yavaş geçer, pepsin proteinlere daha uzun süre etki eder." }
   - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["Kardiya bezi: mukus", "Pariyetal hücre: HCl", "Kollum hücresi: müsin", "D hücresi: gastrin", "Principal hücre: pepsinojen"], c: 3, a: "D hücresi somatostatin salgılar, gastrini G hücresi salgılar." }
-  - { s: "Müsinin en önemli koruyucu görevi hangisine karşıdır?", o: ["Tükürük amilazına", "Pankreas lipazına", "Safra tuzlarına", "Rumen mikroorganizmalarına", "HCl ile pepsinin ortak sindirici etkisine"], c: 4, a: "Müsin mide yüzeyini tümüyle örterek asit ve pepsinin mukozayı sindirmesini önler." }
+  - { s: "Müsinin en önemli koruyucu görevi hangisine karşıdır?", o: ["Tükürük amilazına", "Pankreas lipazına", "Safra tuzlarına", "Rumen mikroorganizmalarının enzimlerine", "HCl ile pepsinin ortak etkisine"], c: 4, a: "Müsin mide yüzeyini tümüyle örterek asit ve pepsinin mukozayı sindirmesini önler." }
 uzun:
   - s: "Ruminant ile tek tırnaklı herbivorların besinden yararlanma biçimini karbonhidrat, protein ve kan glikozu açısından karşılaştırın."
     c: |

@@ -257,7 +257,11 @@ sematik: true
 not: Kolaylaştırılmış difüzyonda taşıyıcılar dolunca eğri düzleşir.
 ```
 
-Slaytlara göre az miktarda glikoz, amino asit ve klorür gibi elektrolitler basit difüzyonla da emilebilir. Fruktoz gibi bazı maddelerin emiliminde Na⁺ gibi taşıyıcı iyonların yardımından söz edilir.
+Bir slayta göre az miktarda glikoz, amino asit ve klorür gibi elektrolitler basit difüzyonla da emilebilir. Aynı slaytta fruktoz gibi bazı maddelerin Na⁺ gibi taşıyıcı iyonların yardımıyla emildiği ve buna kolaylaştırılmış transport dendiği yazıyor.
+
+:::dikkat Slaytta çelişen noktalar
+Glikoz ve amino asit polardır; sonraki slayt bunların zardan doğrudan geçemeyip protein istediğini söylüyor. Na⁺ yardımıyla emilen şekerin de fruktoz değil glikoz olması beklenir. Slaytta emilim yeri olarak yalnız ileum geçiyor; asıl yerin jejunum olması beklenir. Üçünü de hocana sor.
+:::
 
 ### Büyük moleküller
 

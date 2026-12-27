@@ -18,7 +18,7 @@ hedefler:
 
 Solunum sistemi oksijeni alıp karbondioksiti verir. Türler bunu farklı organlarla yapar: memelilerde akciğer, balıkta operkulumun altındaki **solungaç** yaprakları, kuşta akciğere bağlı **hava keseleri** görev alır. Yılanda gövde boyunca uzanan bir sağ akciğer dikkat çeker. Memeliler arasında bile giriş kapısı değişir, atın, sığırın, koyunun, domuzun ve köpeğin burun deliği biçimce birbirine benzemez.
 
-Atın baş kesitinde hava burun boşluğundaki **dorsal ve ventral konkaların** arasından geçer, farinkse ulaşır, **epiglottis** ve **glottisin** önünden trakeaya girer. Yumuşak damak ağız boşluğunu bu yoldan ayırır. Yemek borusu trakeanın arkasında uzanır.
+Atın baş kesitinde hava burun boşluğundaki **dorsal ve ventral konkaların** arasından geçer, farinkse ulaşır, **epiglottis** ve **glottisin** önünden trakeaya girer. Yumuşak damak ağız boşluğunu bu yoldan ayırır. Yemek borusu trakeanın üst (dorsal) tarafında uzanır.
 
 ## Solunum yolları
 

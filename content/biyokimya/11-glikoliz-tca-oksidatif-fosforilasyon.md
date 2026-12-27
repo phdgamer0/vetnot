@@ -212,7 +212,7 @@ TCA ara ürünleri başka sentezlerin ön maddesidir:
 
 ## Bir mol glikozun enerji bilançosu
 
-NADH ve FADH₂ enerjiyi elektron olarak taşır. Bunların oksidatif fosforilasyonla ATP karşılığı şöyledir: 1 mol NADH **3 ATP**, 1 mol FADH₂ **2 ATP**. 1 mol GTP de 1 ATP'ye eşittir.
+NADH ve FADH₂ enerjiyi elektron olarak taşır. Bunların oksidatif fosforilasyonla ATP karşılığı şöyledir: 1 mol NADH **3 ATP**, 1 mol FADH₂ **2 ATP**. 1 mol GTP de 1 ATP'ye eşittir. Bunlar slaytlarda kullanılan eski katsayılardır; güncel kaynaklarda NADH ve FADH₂ için daha düşük değerler, dolayısıyla 38'den küçük bir toplam görebilirsin.
 
 | Evre | Ürün | ATP |
 |---|---|---|

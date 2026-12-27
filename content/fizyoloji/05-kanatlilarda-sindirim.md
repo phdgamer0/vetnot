@@ -135,7 +135,7 @@ Memelide prolaktin **meme bezinde** süt yapımını uyarır. Güvercinde aynı 
 
 ### Proventrikulus: kimyasal mide
 
-Proventrikulus (ön mide), tek mideli memelilerdeki **bezli midenin karşılığıdır**. Slayta göre tavuk ve güvercinde oldukça büyüktür. Leylek, karabatak ve martı gibi **balık yiyen** bazı türlerde de büyüktür ve daha da genişleyebilir. Bu türlerde ve **kursağı olmayan** kuşlarda proventrikulus depo görevini de üstlenir.
+Proventrikulus (ön mide), tek mideli memelilerdeki **bezli midenin karşılığıdır**. Leylek, karabatak ve martı gibi **balık yiyen** bazı türlerde büyüktür ve daha da genişleyebilir. (Slaytta tavuk ve güvercinde de "oldukça büyük" yazıyor, "küçük" olması beklenir; hocana sor.) Bu türlerde ve **kursağı olmayan** kuşlarda proventrikulus depo görevini de üstlenir.
 
 Duvarında iki tip bez vardır:
 

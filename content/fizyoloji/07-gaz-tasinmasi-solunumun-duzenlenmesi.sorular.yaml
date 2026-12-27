@@ -14,12 +14,12 @@ bosluk:
   - { s: "Dokuda HCO₃⁻ eritrositten çıkarken yerine ___ iyonu girer.", c: ["Cl⁻|Cl|Cl-|klor|klorür"], a: "Akciğerde bu değişim tersine döner." }
   - { s: "1 g hemoglobin en çok ___ mL oksijen taşır.", c: ["1,34|1.34"], a: "Tersinden bakılırsa 1 mL O₂ için 0,75 g Hb gerekir." }
   - { s: "Siyanozun görülmesi için 100 mL kılcal kanda ___ gramdan fazla redükte hemoglobin bulunmalıdır.", c: ["5|beş"], a: "Normalde ortalama yaklaşık 2,5 gramdır." }
-  - { s: "DRG'nin uyarıları diyaframa ___ sinirle ulaşır.", c: ["frenik|n. phrenicus|phrenicus"], a: "DRG'ye bilgi ise vagus ve glossofaringeal sinirlerle gelir." }
+  - { s: "DRG'nin uyarıları diyaframa ___ sinirle ulaşır.", c: ["frenik|n. phrenicus|phrenicus|frenikus"], a: "DRG'ye bilgi ise vagus ve glossofaringeal sinirlerle gelir." }
   - { s: "Akciğer gerilim refleksinin diğer adı ___ refleksidir.", c: ["Hering-Breuer|Hering Breuer"], a: "Akciğer gerilince inspirasyon baskılanır." }
   - { s: "Kuşlarda gaz değişiminin yapıldığı tersiyer bronşlara ___ denir.", c: ["parabronş|parabronşlar"], a: "Kuş akciğerinde alveol yoktur." }
   - { s: "Kuşlarda toplam ___ hava kesesi vardır.", c: ["9|dokuz"], a: "2 servikal, 1 klaviküler, 2 kraniyal torasik, 2 kaudal torasik, 2 abdominal." }
 test:
-  - { s: "PO₂ 100 mmHg'dan 80 mmHg'ya düştüğünde doygunluğun çok az değişmesinin nedeni nedir?", o: ["Plazmadaki oksijenin artması", "Eğrinin yüksek PO₂ bölgesinde yatay olması", "Karbonik anhidrazın durması", "Hemoglobin miktarının artması", "Venöz kanın arter kanına karışması"], c: 1, a: "S biçimli eğrinin üst bölümü düzdür, bu yüzden akciğerde yükleme güvendedir." }
+  - { s: "PO₂ 100 mmHg'dan 80 mmHg'ya düştüğünde doygunluğun çok az değişmesinin nedeni nedir?", o: ["Plazmadaki oksijenin artması", "Eğrinin yüksek PO₂'de yatay olması", "Karbonik anhidrazın durması", "Hemoglobin miktarının artması", "Venöz kanın arter kanına karışması"], c: 1, a: "S biçimli eğrinin üst bölümü düzdür, bu yüzden akciğerde yükleme güvendedir." }
   - { s: "Aşağıdakilerden hangisi hemoglobinin oksijeni dokuya daha kolay bırakmasını sağlar?", o: ["Isının düşmesi", "pH'nın 7,6'ya çıkması", "PCO₂'nin 20 mmHg'ya inmesi", "2,3-BPG'nin artması", "2,3-BPG'nin azalması"], c: 3, a: "2,3-BPG artışı eğriyi sağa kaydırır. Diğerleri sola kaydırır." }
   - { s: "150 g/L hemoglobin içeren kanın hemoglobine bağlı taşıyabileceği oksijen yaklaşık kaçtır?", o: ["3,7 mL/L", "26 mL/L", "112 mL/L", "200 mL/L", "300 mL/L"], c: 3, a: "150 × 1,34 yaklaşık 200 mL/L eder." }
   - { s: "Dokuda eritrositte oluşan H⁺ iyonlarına ne olur?", o: ["Hemoglobin tarafından tamponlanır", "Alveole verilir", "Klorla birlikte plazmaya çıkar", "Karbonik anhidrazı durdurur", "Oksijenle birleşip su olur"], c: 0, a: "Oksijenini bırakan hemoglobin H⁺ bağlar." }
@@ -30,7 +30,7 @@ test:
   - { s: "PaCO₂ 80 mmHg'ya yaklaştığında dakika solunum hacminin azalması nasıl adlandırılır?", o: ["Bohr etkisi", "Hering-Breuer refleksi", "CO₂ narkozu", "Hipoksik vazokonstriksiyon", "Deflasyon refleksi"], c: 2, a: "Aşırı CO₂ solunum merkezini baskılamaya başlar." }
   - { s: "Kuşta birinci ekspirasyonda hava nereye geçer?", o: ["Trakeadan dışarı", "Ön hava keselerine", "Arka hava keselerine", "Kemiklere", "Akciğere"], c: 4, a: "Hava 1. inspirasyonda arka keselere, 1. ekspirasyonda akciğere geçer." }
   - { s: "Solungaçta kanın PO₂'sinin suyun çıkıştaki PO₂'sinden yüksek olabilmesi hangi düzenle sağlanır?", o: ["Hava keseleri", "Ters akım", "Klor değişimi", "Hipoksik vazokonstriksiyon", "Tidal akım"], c: 1, a: "Su ile kan ters yönde akar: suyun çıkışı 80,3, kanın çıkışı 99,8 mmHg'dır." }
-  - { s: "Dalıcı memelilerin uyumlarından biri aşağıdakilerden hangisi değildir?", o: ["Daha fazla miyoglobin", "Daha fazla hemoglobin", "Dalmadan önce derin inspirasyonla akciğeri doldurma", "İkincil organlarda O₂ tüketimini azaltma", "Bazı türlerde anaerobik metabolizma"], c: 2, a: "Dalıcı memeliler inspirasyonu keser, ekspirasyonla akciğerlerini boşaltır." }
+  - { s: "Dalıcı memelilerin uyumlarından biri aşağıdakilerden hangisi değildir?", o: ["Daha fazla miyoglobin", "Daha fazla hemoglobin", "Derin inspirasyonla akciğeri doldurma", "İkincil organlarda O₂ tüketimini azaltma", "Bazı türlerde anaerobik metabolizma"], c: 2, a: "Dalıcı memeliler inspirasyonu keser, ekspirasyonla akciğerlerini boşaltır." }
 uzun:
   - s: "Karbondioksitin dokudan akciğere taşınmasını, eritrositte gerçekleşen olaylarla açıkla."
     c: |

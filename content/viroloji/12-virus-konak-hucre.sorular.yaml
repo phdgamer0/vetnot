@@ -1,0 +1,72 @@
+dy:
+  - { s: "Monolayer kültürlere hücreler kabın %70'ini kapladığında ekim yapılır.", c: true, a: "Üretim 37 °C'de yapılır." }
+  - { s: "Rhinovirüsler 33 °C'de daha iyi ürer.", c: true, a: "CHV-1, EHV-3 ve BHV-2 de bu gruptadır." }
+  - { s: "Sitopatik etki, sitosidal virüslerin hücre kültürlerinde oluşturduğu hasarın görünümüdür.", c: true, a: "Histolojik ve morfolojik görünüm olarak tanımlanır." }
+  - { s: "Kuduz virüsünün Negri cisimciği intranükleer bir inklüzyondur.", c: false, a: "Negri cisimciği intrasitoplazmiktir (IS)." }
+  - { s: "Morbillivirüslerde inklüzyon cisimcikleri hem çekirdekte hem sitoplazmada görülür.", c: true, a: "IN + IS olarak gösterilir." }
+  - { s: "Apoptoziste yangısal reaksiyon belirgindir.", c: false, a: "Apoptoziste yangı oluşmaz." }
+  - { s: "Apoptoziste hücre DNA'sı 180-200 nükleotidlik parçalara ayrılır.", c: true, a: "Bu işi DNase enzimi yapar." }
+  - { s: "Retrovirüsler virüsü hücre bölünmesiyle yeni hücrelere aktarabilir.", c: true, a: "Paramyxovirüsler hücreden hücreye nakle örnektir." }
+  - { s: "Herpesvirüsler zarfını Golgi aparatından alır.", c: false, a: "Herpesviridae çekirdek zarından alır; Golgi Bunyaviridae ve Poxviridae içindir." }
+  - { s: "Bulutumsu dejenerasyon, membran geçirgenliğinin artması sonucu oluşur.", c: true, a: "Flavivirüste ER proliferasyonu, herpeste çekirdek zarı sentezi görülür." }
+bosluk:
+  - { s: "Virüsün konakçıda giriş yerine yerleşip çoğalması ve hedef organlara yayılmasına ___ denir.", c: ["viral patogenez|patogenez"], a: "Hastalık oluşturma kapasitesi virülanstır." }
+  - { s: "Virüsün belirli organ ya da hücre popülasyonlarına yerleşme kapasitesine ___ denir.", c: ["tropizm"], a: "Birçok dokuda çoğalabilmesi pantropizmdir." }
+  - { s: "Permisiv etkinin üç başlığı sitosidal etki, nonsitosidal etki ve ___ şeklindedir.", c: ["transformasyon"], a: "Sitosidal etki nekroz ve apoptozis olarak ayrılır." }
+  - { s: "Poks virüslerinde çekirdek zarının ___ görülür.", c: ["hiperkromazisi|hiperkromazi"], a: "Çekirdekçik büyümesi herpes, parvo ve bornada görülür." }
+  - { s: "BVD virüsü hücre sitoplazmasında ___ oluşumuna yol açar.", c: ["vakuol"], a: "Sitoplazmik değişiklikler arasında sayılır." }
+  - { s: "Monolayer hücrelerin yığın hâlinde çoğalmasına ___ etki denir.", c: ["proliferatif"], a: "Polyoma ve adenovirüsler düzensiz yığınlar oluşturur." }
+  - { s: "Apoptoziste önce ___ enzimleri aktive edilir.", c: ["kaspaz|kaspaz (1-14)"], a: "Ardından DNase DNA'yı keser." }
+  - { s: "Nekrozun en önemli belirtisi ___ yıkımdır.", c: ["mitokondrial|mitokondriyal"], a: "Apoptoziste ise hücre küçülüp büzüşür." }
+  - { s: "Tomurcuklanmada apikal yüz ___ açılır.", c: ["lümene|lumene"], a: "Bazal yüz hücreye veya kan dolaşımına açılır." }
+test:
+  - { s: "Aşağıdakilerden hangisi hücre membranında görülen CPE formudur?", o: ["Vakuol oluşumu", "Çekirdekçik büyümesi", "Sinsityum ve dev hücre oluşması", "İnklüzyon cisimciği", "Çekirdeğin parçalanması"], c: 2, a: "Hemadsorbsiyon da membran değişikliğidir." }
+  - { s: "İntranükleer inklüzyon cisimciği oluşturan virüsler hangileridir?", o: ["Poks ve paramyxovirüs", "Herpes, adenovirüs ve parvovirüs", "Kuduz ve poks", "Morbillivirüs ve BVDV", "Rhinovirüs ve enterovirüs"], c: 1, a: "Kuduz (Negri), poks ve paramyxovirüs intrasitoplazmiktir." }
+  - { s: "Sitopatojen olmayan virüslerin üremesini saptamada kullanılmayan yöntem hangisidir?", o: ["Hemadsorbsiyon testi", "İmmünperoksidaz testi", "İnterferens", "Elektron mikroskopi", "Plak morfolojisinin incelenmesi"], c: 4, a: "Beş yöntem arasında immünfloresan da vardır." }
+  - { s: "ncp BVD virüsünün saptanmasında kullanılan ve NCD ile yapılan test hangisidir?", o: ["Hemadsorbsiyon", "İmmünfloresan", "İnterferens (End testi)", "İmmünperoksidaz", "Nötralizasyon"], c: 2, a: "CPE oluşturmayan virüsler interferens fenomeniyle gösterilebilir." }
+  - { s: "Variola virüsünün HeLa hücresinde üremesi hangi değişikliğe örnektir?", o: ["Sinsityum oluşumu", "Tümör oluşturmayan virüslerde üreme odakları", "Vakuol oluşumu", "Hemadsorbsiyon", "Apoptozis"], c: 1, a: "İç yapıları kaybolmuş, koyu görünümlü ve kısmen düzgün odaklardır." }
+  - { s: "Apoptotik hücre için aşağıdakilerden hangisi yanlıştır?", o: ["Hücre küçülüp büzüşür", "Membran bütünlüğünü korur", "Kromatin kondenzasyonu görülür", "Apoptotik cisimcikler makrofajlarca fagosite edilir", "Belirgin yangı oluşur"], c: 4, a: "Apoptoziste yangı oluşmaz." }
+  - { s: "Aşağıdaki virüslerden hangisi konak genomuna entegre olanlar arasında sayılmaz?", o: ["Retrovirüsler", "Herpesvirüsler", "Papillomavirüsler", "Poksvirüsler", "Hiçbiri"], c: 3, a: "Genom integrasyonu retro, herpes ve papillomavirüslerde verilir." }
+  - { s: "Köpek gençlik hastalığı virüsünün sitoplazmada bozduğu yapı hangisidir?", o: ["Aktin filamenti", "Çekirdek zarı", "Golgi aparatı", "Ribozom", "Mitokondri"], c: 0, a: "Sitoskeleton defektleri CDV'de aktin filamenti üzerinden verilir." }
+  - { s: "Zarfını Golgi aparatından alan aileler hangileridir?", o: ["Flaviviridae ve Coronaviridae", "Bunyaviridae ve Poxviridae", "Togaviridae ve Retroviridae", "Herpesviridae ve Iridoviridae", "Filoviridae ve Arenaviridae"], c: 1, a: "Flavi, Arteri ve Corona endoplazmik retikulumdan alır." }
+  - { s: "Hücre kültüründe plak oluşumunun temelinde hangi nakil yolu yatar?", o: ["Kültür vasatı aracılığıyla nakil", "Hücre bölünmesiyle nakil", "Hücreden hücreye nakil", "Vektörle nakil", "Aerosol yolu"], c: 2, a: "Paramyxovirüsler örnek verilir." }
+  - { s: "Bir hücre hattı virüsün çoğalmasına izin vermiyorsa nasıl adlandırılır?", o: ["Permisiv", "Non-permisiv", "Diploid", "Primer", "Transforme"], c: 1, a: "Yeni keşfedilen virüslerde primer veya diploid kültürler kullanılır." }
+  - { s: "Sistemik seyirli enfeksiyonlar organizma düzeyinde nasıl yayılır?", o: ["Yalnız hücreden hücreye", "Dolaşım ve sinir yoluyla", "Yalnız kültür vasatıyla", "Yalnız hücre bölünmesiyle", "Yayılmaz"], c: 1, a: "Lokal enfeksiyonlar hücreden hücreye yayılır." }
+uzun:
+  - s: "Sitopatojen virüslerin üremesine bağlı değişiklikleri hücre bölgesine göre sınıflandırıp örneklendirin."
+    c: |
+      **1. Hücre membranı:** Sinsityum ve dev hücre oluşması, hemadsorbsiyon.
+
+      **2. Hücre çekirdeği:** Çekirdeğin büyümesi ve parçalanması; çekirdekçik (nükleoli) büyümesi (herpes, parvo, borna); çekirdek zarının hiperkromazisi (poks).
+
+      **3. Hücre sitoplazması:** Sitoskeleton defektleri (CDV'de aktin filamenti, enterovirüs); hücrelerin erimesi; yuvarlaklaşma ve agregasyon; inklüzyon cisimcikleri (kuduzda Negri ve poks, paramyxovirüs intrasitoplazmik; herpes, adeno, parvovirüs intranükleer; morbillivirüs her ikisi); vakuol oluşumu (BVD).
+    olcut: ["Üç bölgeye ayırma", "Her bölgede değişiklikleri sayma", "İnklüzyon cisimciği örneklerini doğru eşleştirme"]
+  - s: "Sitopatojen olmayan virüslerin üremesi nasıl saptanır? Örnek virüsleri de yazın."
+    c: |
+      LCM, BVDV ve Border hastalığı virüsü gibi virüsler hücrede gözle görülür hasar yapmaz. Beş yöntem kullanılır:
+
+      1. **Hemadsorbsiyon testi:** PI-3, kabakulak, kızamık, influenza, PPR
+      2. **İmmünperoksidaz testi**
+      3. **İmmünfloresan testi**
+      4. **İnterferens:** ncp BVD virüsü ile NCD (End testi)
+      5. **Elektron mikroskopi**
+    olcut: ["Beş yöntemi sayma", "Örnek virüsleri verme", "İnterferens örneğini doğru yazma"]
+  - s: "Apoptozisi tanımlayıp basamaklarını ve hücredeki görünümünü yazın; nekrozdan farkını belirtin."
+    c: |
+      Apoptozis, programlı ya da kontrollü hücre ölümüdür. Kalıcı DNA hasarı alan ve enfekte hücrelere uygulanır; sitotoksik T hücreleri de başlatabilir.
+
+      **Basamaklar:** Kaspaz (1-14) enzimleri aktive olur, hücre DNA'sı DNase ile 180-200 nükleotidlik parçalara ayrılır.
+
+      **Görünüm:** Hücre küçülüp büzüşür; membran bütünlüğünü korur ama cepler vardır; kromatin çekirdek membranında toplanır (agregasyon) ve kondenzasyon görülür; hücre organelleri içeren apoptotik cisimciklere parçalanır; bunları makrofajlar fagosite eder; yangı oluşmaz.
+
+      **Nekrozdan farkı:** Nekrozun en önemli belirtisi mitokondrial yıkımdır ve apoptozisten farklı bir süreçtir.
+    olcut: ["Tanım ve başlatıcılar", "Kaspaz ve DNase basamakları", "Hücresel görünüm maddeleri", "Yangı ve mitokondrial yıkım farkı"]
+  - s: "Zarflı virüslerin zarfını nereden aldığını ve olgunlaşma yerini en az sekiz aile üzerinden yazın."
+    c: |
+      - **Plazma membranı:** *Togaviridae* (S), *Retroviridae* (N), *Filoviridae* (S), *Rhabdoviridae* (S), *Paramyxoviridae* (S), *Orthomyxoviridae* (N), *Arenaviridae* (S), *Iridoviridae* (S), *Asfarviridae* (S)
+      - **Endoplazmik retikulum:** *Flaviviridae* (S), *Arteriviridae* (S), *Coronaviridae* (S)
+      - **Golgi aparatı:** *Bunyaviridae* (S), *Poxviridae* (S)
+      - **Çekirdek zarı:** *Herpesviridae* (N)
+
+      *Bornaviridae* için kaynak slaytta belirtilmemiştir (N). Zarfsız aileler bu listede yer almaz: *Reoviridae*, *Birnaviridae*, *Picobirnaviridae*, *Caliciviridae*, *Astroviridae*, *Parvoviridae*, *Adenoviridae*, circovirüsler, *Papillomaviridae*, *Polyomaviridae*.
+    olcut: ["Dört kaynağı ayırma", "En az sekiz aileyi doğru yerleştirme", "S ve N ayrımını verme"]

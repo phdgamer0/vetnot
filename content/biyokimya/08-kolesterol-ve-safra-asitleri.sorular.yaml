@@ -14,11 +14,11 @@ bosluk:
   - { s: "Altı izopren biriminden oluşan 30 karbonlu düz zincirli ara ürün ___ adını alır.", c: ["squalen|skualen"], a: "İki farnesil pirofosfattan squalen sentazla oluşur." }
   - { s: "Dört halkayı taşıyan ilk ara ürün ___ olarak adlandırılır.", c: ["lanosterol"], a: "Squalen-2,3-epoksidin halkalaşmasıyla oluşur." }
   - { s: "Primer safra asitleri ___ asit ve ___ asittir.", c: ["kolik", "kenodeoksikolik|kenodezoksikolik"], a: "Karaciğerde sentezlenirler." }
-  - { s: "Safra asitleri amino asit türevi olarak glisin ya da ___ ile konjuge edilir.", c: ["taurin|taurinle"], a: "Taurin sistein türevidir." }
+  - { s: "Safra asitleri glisin ya da ___ ile konjuge edilir.", c: ["taurin|taurinle"], a: "Taurin sistein türevidir." }
   - { s: "Safra asidi yapımının ilk basamağı kolesterolün ___ hidroksilasyonudur.", c: ["7α|7-alfa|7 alfa|7alfa"], a: "O₂, NADPH ve sitokrom P-450 gerektirir." }
   - { s: "Kanda safra asitlerinin yükselmesine ___, idrara geçmesine ___ denir.", c: ["kolemi", "kolüri"], a: "Koledok tıkanıklığında görülür, kaşıntıya yol açar." }
-  - { s: "Dışkıdaki başlıca nötr steroid ___ olarak bilinir.", c: ["koprosterin"], a: "Emilemeyen safra asidi türevleriyle birlikte atılır." }
-  - { s: "Derideki 7-dehidrokolesterol UV ışığıyla ___ dönüşür.", c: ["kolekalsiferole|kolekalsiferol|vitamin D3|D3 vitaminine|D3 vitamini|vitamin D₃"], a: "Vitamin D₃'ün diğer adıdır." }
+  - { s: "Dışkıdaki başlıca nötr steroid ___ olarak bilinir.", c: ["koprosterin|koprosterol"], a: "Emilemeyen safra asidi türevleriyle birlikte atılır." }
+  - { s: "Derideki 7-dehidrokolesterol UV ışığıyla ___ dönüşür.", c: ["kolekalsiferole|kolekalsiferol|vitamin D3|D3|D₃|D3 vitaminine|D3 vitamini|vitamin D₃"], a: "Vitamin D₃'ün diğer adıdır." }
 test:
   - { s: "Kolesterol sentezinin dört evresi hangi sıradadır?", o: ["Squalen → mevalonat → izopren → kolesterol", "Mevalonat → squalen → izopren → kolesterol", "Mevalonat → izopren → squalen → kolesterol", "İzopren → mevalonat → squalen → kolesterol", "Lanosterol → squalen → mevalonat → kolesterol"], c: 2, a: "6C mevalonat, 5C izopren, 30C squalen, 27C kolesterol." }
   - { s: "Mevalonatın aktif izoprene dönüşümünde kaç ATP harcanır?", o: ["1", "2", "3", "4", "6"], c: 2, a: "Üç ATP kullanılır, son tepkimede CO₂ ayrılır." }
@@ -27,7 +27,7 @@ test:
   - { s: "Safra asidi yapımında propiyonil-KoA'nın ayrılması neyi açıklar?", o: ["Halkanın açılmasını", "27 karbondan 24 karbona inilmesini", "Taurinle birleşmeyi", "7. karbona hidroksil eklenmesini", "Sodyum tuzu oluşmasını"], c: 1, a: "Propiyonil üç karbonludur: 27 - 3 = 24." }
   - { s: "Litokolik asidin hidroksil grubu hangi karbonlardadır?", o: ["3, 7, 12", "3, 7", "3, 12", "Yalnız 3", "7, 12"], c: 3, a: "Kenodeoksikolik asitten 7-OH'nin kaybıyla oluşur." }
   - { s: "Primer safra asitlerini sekonder safra asitlerine çeviren nedir?", o: ["Bağırsak bakterileri", "Safra kesesi epiteli", "Pankreas esterazı", "Karaciğer mikrozomları", "Adrenal korteks"], c: 0, a: "Dönüşüm ileumda gerçekleşir." }
-  - { s: "7α-hidroksilasyonu azaltan etken hangisidir?", o: ["Kolesterolle beslenmenin sürmesi", "Hücrede NADPH ve oksijen bolluğu", "Oksijen", "Sitokrom P-450", "Safra asitlerinin karaciğere dönmesi"], c: 4, a: "Safra asitleri geri bildirimle inhibe eder." }
+  - { s: "7α-hidroksilasyonu azaltan etken hangisidir?", o: ["Kolesterolle beslenmenin sürmesi", "Hücrede NADPH bolluğu", "Hücrede moleküler oksijen bolluğu", "Sitokrom P-450", "Safra asitlerinin karaciğere dönmesi"], c: 4, a: "Safra asitleri geri bildirimle inhibe eder." }
   - { s: "İleumu cerrahi olarak çıkarılan bir hayvanda ilk beklenen nedir?", o: ["Kolik asidin primer yapısını yitirmesi", "Safra asidi kaybının artması", "Kolesterol sentezinin durması", "Safranın taurinsiz kalması", "Kolemi gelişmesi"], c: 1, a: "Safra asitlerinin emilim yeri ileumdur; geri dönüş azalır, dışkıyla kayıp artar." }
   - { s: "Koledok taşı olan hastadaki kaşıntının nedeni hangisidir?", o: ["Kanda kolesterolün azalması", "Laktat birikmesi", "Safra asitlerinin kanda artması", "Dışkıyla koprosterin atılması", "Aseton artışı"], c: 2, a: "Kolemi kaşıntıya yol açar." }
   - { s: "Squalenin epoksitlenmesi için gerekenler hangileridir?", o: ["ATP ve biotin", "NAD⁺ ve KoA", "NADPH ve O₂", "FAD ve su", "GTP ve CO₂"], c: 2, a: "Squalen monooksijenaz moleküler oksijenden bir atomu squalene ekler." }

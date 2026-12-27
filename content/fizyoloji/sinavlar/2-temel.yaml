@@ -12,7 +12,7 @@
     - { t: test, s: "Maltozu glikoza ayıran fırça kenar enzimi hangisidir?", o: ["Laktaz", "Maltaz", "Lipaz", "Sükraz", "Enterokinaz"], c: 1, a: "Laktaz laktozu, sükraz sükrozu parçalar." }
     - { t: test, s: "Nişastayı sindiren rumen bakterilerine ne ad verilir?", o: ["Selülolitik", "Proteolitik", "Amilolitik", "Metanojen", "Hemiselülolitik"], c: 2, a: "Amilolitik bakteriler primer bakteriler arasındadır." }
     - { t: bosluk, s: "Rumenin 1 mL'sinde yaklaşık 1 ___ protozoon bulunur.", c: ["milyon"], a: "Bakteri sayısı ise 10-50 milyar/mL'dir." }
-    - { t: test, s: "Uçucu yağ asitlerinden hangisi rumen papillalarının gelişimini uyarır?", o: ["Asetik asit", "Laktik asit", "Süksinik asit", "Bütirik asit", "Malik asit"], c: 3, a: "Bütirik asit konsantre yemden gelir." }
+    - { t: test, s: "Aşağıdaki asitlerden hangisi rumen papillalarının gelişimini uyarır?", o: ["Asetik asit", "Laktik asit", "Süksinik asit", "Bütirik asit", "Malik asit"], c: 3, a: "Bütirik asit konsantre yemden gelir." }
     - { t: dy, s: "Güvercinde kursak sütü protein ve yağdan zengindir.", c: true, a: "Kalsiyum ise içermez." }
     - { t: test, s: "Tavukta HCl ve pepsinojen salgılayan yapı hangisidir?", o: ["Proventrikulusun bileşik bezleri", "Taşlığın kas duvarı", "Kursağın epiteli", "Proventrikulusun basit bezleri", "Kör bağırsaklar"], c: 0, a: "Basit bezler mukus salgılar." }
     - { t: test, s: "Dinlenirken 500 mL tidal volüm hangi canlıya aittir?", o: ["At", "Sığır", "Köpek", "Kedi", "İnsan"], c: 4, a: "At 6000, sığır 3800, köpek 200, kedi 30 mL'dir." }

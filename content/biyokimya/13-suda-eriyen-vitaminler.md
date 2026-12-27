@@ -216,12 +216,16 @@ kod: |
   <rect x="92.0" y="296" width="240" height="54" rx="10" fill="var(--surface)" stroke="var(--line)" stroke-width="1.5"/><text x="212.0" y="320" text-anchor="middle" font-size="17" fill="var(--ink)" font-weight="700">Mukoza hücresi</text><text x="212.0" y="340" text-anchor="middle" font-size="15.5" fill="var(--ink-2)">kobalamin serbest kalır</text>
   <line x1="212" y1="352" x2="212.0" y2="381.0" stroke="var(--accent)" stroke-width="2.5"/><polygon points="212.0,390.0 206.5,381.0 217.5,381.0" fill="var(--accent)"/>
   <text x="198" y="376" text-anchor="end" font-size="16" fill="var(--ink-2)" font-style="italic">kapiller, portal ven</text>
-  <rect x="92.0" y="392" width="240" height="54" rx="10" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="1.5"/><text x="212.0" y="416" text-anchor="middle" font-size="17" fill="var(--ink)" font-weight="700">Karaciğer</text><text x="212.0" y="436" text-anchor="middle" font-size="15.5" fill="var(--ink-2)">200 günlük depo</text></svg>
+  <rect x="92.0" y="392" width="240" height="54" rx="10" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="1.5"/><text x="212.0" y="416" text-anchor="middle" font-size="17" fill="var(--ink)" font-weight="700">Karaciğer</text><text x="212.0" y="436" text-anchor="middle" font-size="15.5" fill="var(--ink-2)">depolanır</text></svg>
 ```
 
 Emilim iki taşıyıcının sırayla görev almasına dayanır. Tükürükteki **haptokorrine** bağlanan kobalamini bağırsakta pankreas enzimleri serbest bırakır. Serbest kobalamin **intrinsik faktörle** birleşir, mukoza hücresinin reseptörüne bağlanır ve içeri girer. Hücrede yeniden serbest kalır; mukoza kapilleri ve portal ven yoluyla karaciğere gelip depolanır.
 
 Slayta göre karaciğer 200 günlük gereksinimi karşılayacak kadar kobalamin depolar; beslenmeyle sağlanamadığında ya da metabolik bozukluklarda eksiklik 5 yılda ortaya çıkar.
+
+:::dikkat İki sayı birbirini tutmuyor
+200 günlük depo bir yıl bile yetmez, oysa aynı slaytta eksikliğin 5 yılda görüldüğü yazıyor. Eksiklik 5 yılda çıkıyorsa deponun yıllarca yetecek büyüklükte olması beklenir; hangi sayının esas alınacağını hocana sor.
+:::
 
 ### Görevi
 

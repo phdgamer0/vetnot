@@ -72,7 +72,7 @@ export default function LabGramBoyama() {
     <div className="text-[var(--ink)]">
       <h4 className="text-lg font-semibold mb-1">Gram boyama simülasyonu</h4>
       <p className="text-sm text-[var(--ink-2)] mb-4">
-        Basamakları ilerletin; solda Gram pozitif kok, sağda Gram negatif basilin aldığı renk değişir. Şematiktir.
+        Basamakları ilerlet; solda Gram pozitif kok, sağda Gram negatif basilin aldığı renk değişir. Şematiktir.
       </p>
 
       <div className="rounded-xl border border-[var(--line)] bg-[var(--surface-2)] p-3">

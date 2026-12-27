@@ -23,7 +23,7 @@ Laboratuvara gelen klinik örnek ne olursa olsun mutlaka "enfeksiyon kaynağı" 
 
 ## Biyolojik tehlike ve biyogüvenlik
 
-**Biyolojik tehlike**, insanlar üzerinde zararlı etki oluşturma kapasitesine sahip biyolojik orijinli her türlü ajan, etken veya maddedir; mikroorganizmalar bunun tipik örneğidir. Laboratuvar kapılarında ve atık kaplarında gördüğünüz üç halkalı sarı işaret, içeride biyolojik tehlike bulunduğunu bildirir.
+**Biyolojik tehlike**, insanlar üzerinde zararlı etki oluşturma kapasitesine sahip biyolojik orijinli her türlü ajan, etken veya maddedir; mikroorganizmalar bunun tipik örneğidir. Laboratuvar kapılarında ve atık kaplarında gördüğün üç halkalı sarı işaret, içeride biyolojik tehlike bulunduğunu bildirir.
 
 ![Biyolojik tehlike uyarı levhası](mikrobiyoloji/c-biyolojik-tehlike.webp)
 

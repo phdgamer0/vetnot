@@ -114,7 +114,7 @@ export default function LabIdentifikasyon() {
     <div className="text-[var(--ink)]">
       <h4 className="text-lg font-semibold mb-1">Biyokimyasal test paneli</h4>
       <p className="text-sm text-[var(--ink-2)] mb-4">
-        Bir test seçin, pozitif ve negatif sonucu karşılaştırın. Görseller şematiktir; renkler yalnız iki sonucu ayırt
+        Bir test seç, pozitif ve negatif sonucu karşılaştır. Görseller şematiktir; renkler yalnız iki sonucu ayırt
         etmek içindir.
       </p>
 

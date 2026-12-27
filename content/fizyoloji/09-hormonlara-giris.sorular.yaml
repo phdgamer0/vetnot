@@ -15,9 +15,9 @@ bosluk:
   - { s: "Kan Ca²⁺ düzeyinin düşmesiyle parathormon salınması ___ uyarıya örnektir.", c: ["humoral"], a: "Uyaran, kandaki bir maddenin düzeyidir." }
   - { s: "Hormonların kandan temizlenmesine metabolik ___ denir.", c: ["klirens|clearance"], a: "Enzimler, karaciğer ve böbrekler bu işi yapar." }
   - { s: "Prostaglandinler, tromboksanlar ve lökotrienler ___ grubunda yer alır.", c: ["eikozanoit|eikozanoid|eikozanoitler|eikozanoidler"], a: "Hormon çeşitleri arasında ayrı bir gruptur." }
-  - { s: "Ovulasyonu başlatan ani ve yüksek LH artışına preovulatör LH ___ denir.", c: ["piki|pik|dalgası"], a: "Pulsatil LH salınımı ise ovaryum gelişimini ve steroit salgısını sağlar." }
+  - { s: "Ovulasyonu başlatan ani ve yüksek LH artışına preovulatör LH ___ denir.", c: ["piki|pik|dalgası|dalga"], a: "Pulsatil LH salınımı ise ovaryum gelişimini ve steroit salgısını sağlar." }
 test:
-  - { s: "Endokrin sistemde uyarının şiddetini hangisi belirler?", o: ["Hormonun dozu, süresi ve reseptör sayısı", "Sinir lifi sayısı", "Uyarım frekansı", "Sinir telinin uzunluğu", "Lif sayısı ile frekansın çarpımı"], c: 0, a: "Lif sayısı ve frekans sinir sistemine aittir." }
+  - { s: "Endokrin sistemde uyarının şiddetini hangisi belirler?", o: ["Hormonun dozu, süresi ve reseptör sayısı", "Sinir lifi sayısı", "Uyarım frekansı", "Sinir telinin uzunluğu", "Uyarılan sinir lifi sayısı ile frekansın çarpımı"], c: 0, a: "Lif sayısı ve frekans sinir sistemine aittir." }
   - { s: "Aşağıdaki hormonlardan hangisi amino asit türevidir?", o: ["Oksitosin", "Kortizol", "T₃", "FSH", "Kalsitonin"], c: 2, a: "Adrenalin, noradrenalin, dopamin, T₃ ve T₄ amino asit türevidir." }
   - { s: "Aşağıdakilerden hangisi hücre içi reseptöre bağlanmaz?", o: ["Östrojen", "Tiroit hormonları", "Glikokortikoitler", "Glukagon", "1,25-(OH)₂D₃"], c: 3, a: "Glukagon adenilat siklaz (cAMP) yolunu kullanır." }
   - { s: "ADH'nin V₂ reseptörü hangi yolla çalışır?", o: ["Tirozin kinaz", "Adenilat siklaz", "Guanilat siklaz", "Fosfolipaz C", "Hücre içi reseptör"], c: 1, a: "V₂ adenilat siklazı, V₁ fosfolipaz C yolunu kullanır." }

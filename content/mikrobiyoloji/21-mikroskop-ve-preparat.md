@@ -11,7 +11,7 @@ hedefler:
   - Negatif boyama ile basit boyamayı ilke, uygulama ve sonuç bakımından ayırt edebilmek
 ---
 
-Mikroorganizmaların çoğu çıplak gözle görülemeyecek kadar küçüktür. Mikrobiyoloji laboratuvarında ilk basamak, bu canlıları önce görünür kılmak, sonra renklendirerek birbirinden ayırmaktır. Bu bölümde mikroskobun kendisini, lam üzerinde preparat hazırlamayı, tespit yöntemlerini ve ilk iki boyamayı, yani negatif ve basit boyamayı göreceksiniz. Üçü birbirine bağlıdır: hangi tespiti yaptığınız hangi boyamayı yapabileceğinizi, hangi boyamayı yaptığınız da mikroskopta ne göreceğinizi belirler.
+Mikroorganizmaların çoğu çıplak gözle görülemeyecek kadar küçüktür. Mikrobiyoloji laboratuvarında ilk basamak, bu canlıları önce görünür kılmak, sonra renklendirerek birbirinden ayırmaktır. Bu bölümde mikroskobun kendisini, lam üzerinde preparat hazırlamayı, tespit yöntemlerini ve ilk iki boyamayı, yani negatif ve basit boyamayı göreceksin. Üçü birbirine bağlıdır: hangi tespiti yaptığın hangi boyamayı yapabileceğini, hangi boyamayı yaptığın da mikroskopta ne göreceğini belirler.
 
 ## Mikroskop nedir, kaç tipi vardır?
 
@@ -190,7 +190,7 @@ Lam üzerinde sıvı kültür süspansiyonu ya da katı besiyerinden alınan kol
 | Safranin | 20-30 saniye |
 | Metilen mavisi | 5-8 dakika |
 
-Tablodaki farklar rastgele değildir: aynı işi gören boyaların preparat üzerinde kalma süresi birbirinden çok ayrıdır. Karbol fuksin saniyelerle ölçülürken metilen mavisi dakikalarca bekletilir. Süreyi karıştırmak, ya çok soluk ya da aşırı boyanmış bir preparatla sonuçlanır; bu yüzden hangi boyayı kullandığınızı ve o boyanın süresini baştan bilmek gerekir.
+Tablodaki farklar rastgele değildir: aynı işi gören boyaların preparat üzerinde kalma süresi birbirinden çok ayrıdır. Karbol fuksin saniyelerle ölçülürken metilen mavisi dakikalarca bekletilir. Süreyi karıştırmak, ya çok soluk ya da aşırı boyanmış bir preparatla sonuçlanır; bu yüzden hangi boyayı kullandığını ve o boyanın süresini baştan bilmek gerekir.
 
 ```sirala
 baslik: Basit boyamanın basamaklarını sırala

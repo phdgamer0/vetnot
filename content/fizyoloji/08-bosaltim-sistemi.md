@@ -127,6 +127,10 @@ dugumler:
   - ad: Glomerüler filtrasyon oranı artar
 ```
 
+:::dikkat Afferent mi, efferent mi?
+Slaytta anjiyotensin II'nin **afferent** arteriollerdeki basıncı artırdığı yazıyor. Filtrasyonu artırması için **efferent** arteriolü daraltması beklenir; hocana sor.
+:::
+
 ## Proksimal tubul: en büyük geri alım
 
 Filtrattaki **su, Na⁺ ve Cl⁻'nin yaklaşık %65'i** burada geri emilir. Dakikada 125 mL filtrat geldiği düşünülürse, bu bölümden sonra geriye yaklaşık 44 mL kalır.
@@ -186,7 +190,7 @@ kod: |
 
 **İnen kol:** Suya geçirgen, solütlere geçirgen değildir. Burada Na⁺ ve Cl⁻ çıkışı olmaz. Filtrat yoğun ortama ilerledikçe ozmotik dengeyi korumak için **sürekli su kaybeder** ve kulpun dibinde **1200 mOsm** yoğunluğa ulaşır.
 
-**Çıkan kol:** Solütlere geçirgen, suya geçirgen değildir. Yoğunlaşmış filtrat az yoğun ortama doğru çıkarken içinden **Na⁺, K⁺ ve Cl⁻** uzaklaştırılır. Su içeride kaldığı için filtratın yoğunluğu yeniden **azalır**.
+**Çıkan kol:** Solütlere geçirgen, suya geçirgen değildir. Yoğunlaşmış filtrat az yoğun ortama doğru çıkarken içinden **Na⁺, K⁺ ve Cl⁻** uzaklaştırılır. Su içeride kaldığı için filtratın yoğunluğu yeniden **azalır**. (Slaytın son cümlesinde kulptan çıkan filtratın "yoğunlaştırılmış" olduğu yazıyor, "seyreltilmiş" olması beklenir; hocana sor.)
 
 ```gruplandir
 baslik: Hangi kol?

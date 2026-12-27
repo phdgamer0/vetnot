@@ -10,12 +10,12 @@ dy:
 bosluk:
   - { s: "Adacıkların beta hücreleri ___, alfa hücreleri ___ salgılar.", c: ["insülin", "glukagon"], a: "Delta hücreleri ise somatostatin salgılar." }
   - { s: "İnsülini başlıca karaciğerde yıkan enzim ___ adını taşır.", c: ["insülinaz"], a: "Böbrek, kas ve diğer dokularda da daha az ölçüde yıkım olur." }
-  - { s: "Fruktozu taşıyan glikoz taşıyıcısı ailesi üyesi ___ taşıyıcısıdır.", c: ["GLUT5|GLUT 5|GLUT-5"], a: "Glikoza affinitesi düşüktür, ince bağırsakta bulunur." }
+  - { s: "GLUT ailesinde fruktozu taşıyan tip ___ olarak adlandırılır.", c: ["GLUT5|GLUT 5|GLUT-5|5"], a: "Glikoza affinitesi düşüktür, ince bağırsakta bulunur." }
   - { s: "İnsülin sentezi endoplazmik retikulumda ___ ile başlar.", c: ["preproinsülin"], a: "Molekül Golgi'de ileri parçalanır ve paketlenir." }
   - { s: "Glukagon derişimi, kan glikozu ___ mg/dL'nin altına inince birkaç kat artar.", c: ["90|doksan"], a: "Güçlü bir hiperglisemik etkendir." }
   - { s: "Somatostatinin kandaki yarı ömrü ___ dakikadır.", c: ["3|üç"], a: "Besin alımıyla ilgili etkenler salınımını uyarır." }
   - { s: "İnsülin hipotalamusta nöropeptit ___ sentezini azaltarak besin alımını düşürür.", c: ["Y"], a: "İnsülin ayrıca yağ dokusunda leptin yapımını uyarır." }
-  - { s: "Glikojenin glikoza yıkılması olayına ___ denir.", c: ["glikojenoliz"], a: "Glukagon bu olayı uyarır." }
+  - { s: "Glikojenin glikoza yıkılması olayına ___ denir.", c: ["glikojenoliz|glikojenolizis|glikogenoliz"], a: "Glukagon bu olayı uyarır." }
 test:
   - { s: "Pankreas beta hücresinin glikozu algılamasında rol alan düşük affiniteli taşıyıcı hangisidir?", o: ["GLUT1", "GLUT2", "GLUT3", "GLUT4", "GLUT5"], c: 1, a: "GLUT2 karaciğer, böbrek ve ince bağırsakta da bulunur." }
   - { s: "İnsülin reseptöründen sonraki olayların doğru sırası hangisidir?", o: ["İRS, tirozin fosforilasyonu, PKB, fosfoinozitit 3-kinaz", "Tirozin fosforilasyonu, İRS, fosfoinozitit 3-kinaz, PKB", "PKB, İRS, tirozin fosforilasyonu, GLUT4", "AMPK, İRS, PKB, GLUT4", "Fosfoinozitit 3-kinaz, AMPK, İRS, PKB"], c: 1, a: "Zincirin sonunda GLUT4 taşıyan vezikül zara kayar. AMPK egzersizin yoludur." }

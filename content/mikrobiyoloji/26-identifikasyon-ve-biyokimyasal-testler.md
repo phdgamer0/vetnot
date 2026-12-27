@@ -11,7 +11,7 @@ hedefler:
   - Oksidaz, üreaz, IMVIC, katalaz, koagülaz ve eskülin testlerinin ilkelerini ve sonuçlarını açıklayabilmek
 ---
 
-Doğru ve kesin bakteri identifikasyonu ile patojen tespiti üç nedenle önemlidir: doğru hastalık teşhisi, enfeksiyonun tedavisi ve mikrobiyal enfeksiyonlarla ilişkili hastalık salgınlarının izlenmesi. Bu bölümde, laboratuvara gelen örnekten isim konmuş bir bakteriye nasıl ulaşıldığını adım adım göreceksiniz.
+Doğru ve kesin bakteri identifikasyonu ile patojen tespiti üç nedenle önemlidir: doğru hastalık teşhisi, enfeksiyonun tedavisi ve mikrobiyal enfeksiyonlarla ilişkili hastalık salgınlarının izlenmesi. Bu bölümde, laboratuvara gelen örnekten isim konmuş bir bakteriye nasıl ulaşıldığını adım adım göreceksin.
 
 ## İzolasyon ve identifikasyon basamakları
 

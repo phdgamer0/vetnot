@@ -4,15 +4,15 @@ dy:
   - { s: "Enterokinaz ince bağırsak epitelinin fırça kenarında bulunur.", c: true, a: "Tripsinojeni hidrolizle tripsine çevirir." }
   - { s: "Pankreas sıvısı asidiktir, bu nedenle duodenumda pepsinin etkisini sürdürür.", c: false, a: "Pankreas sıvısının pH'sı 8,0'dır, mide asidini nötrler." }
   - { s: "Safra tuzlarının büyük bölümü dışkıyla atılır.", c: false, a: "Yaklaşık %90'ı geri emilip karaciğere döner. Büyük bölümü dışkıyla atılan safra pigmentleridir." }
-  - { s: "Uçucu yağ asitleri ince bağırsaktan değil, kalın bağırsaktan emilir.", c: true, a: "Slayta göre UYA ince bağırsakta emilemez." }
+  - { s: "Kalın bağırsakta hem su hem uçucu yağ asitleri emilir.", c: true, a: "Su, Na⁺ konsantrasyon gradyentine karşı bile emilebilir." }
   - { s: "Glikozun bağırsak hücresine girişi ATP'nin doğrudan harcandığı bir taşımadır.", c: false, a: "Giriş Na⁺ gradyentine dayanır. Enerji dolaylı kullanıldığı için sekonder aktif transport denir." }
   - { s: "Şilomikronlar bağırsak hücresinden çıkınca laktealle lenfe geçer.", c: true, a: "Kan kılcallarına giremez, lenf yoluyla vena kavaya ulaşır." }
   - { s: "Yenidoğanda protein makromolekülleri hücreye pinositozla alınıp ekzositozla kana verilir.", c: true, a: "Yenidoğan bağırsağı büyük molekülleri bütün hâlde geçirebilir." }
 bosluk:
   - { s: "Duktus hücrelerinden bikarbonat salgısını ___ hormonu uyarır.", c: ["sekretin"], a: "Enzim salgısının hormonu ise CCK'dır." }
-  - { s: "Tripsinojen, ___ enziminin etkisiyle tripsine dönüşür.", c: ["enterokinaz|enteropeptidaz"], a: "Aynı enzimin iki adıdır." }
+  - { s: "Tripsinojen, ___ enziminin etkisiyle tripsine dönüşür.", c: ["enterokinaz|enteropeptidaz"], a: "Enzimin diğer adı enteropeptidazdır." }
   - { s: "Safranın yaklaşık yüzde ___ kadarı sudur.", c: ["97"], a: "Kalan bölümde safra tuzları, pigmentler ve diğer maddeler bulunur." }
-  - { s: "Bilirubin karaciğerde ___ asitle birleşerek suda çözünür hâle gelir.", c: ["glukuronik|glukuronik asit"], a: "Oluşan bileşik bilirubin glukuronittir." }
+  - { s: "Bilirubin karaciğerde ___ asitle birleşerek suda çözünür hâle gelir.", c: ["glukuronik|glukronik|glukoronik"], a: "Oluşan bileşik bilirubin glukuroniddir." }
   - { s: "Safra asitleri bağırsağın ___ bölümünden geri emilir.", c: ["ileum"], a: "Geri emilen oran %90'dır." }
   - { s: "Bağırsak epitelinde mukus salgılayan hücrelere ___ hücreleri denir.", c: ["goblet|kadeh"], a: "Emilimi ise kolumnar hücreler yapar." }
   - { s: "Pankreatik lipaz bir trigliseridi bir ___ ve iki serbest yağ asidine ayırır.", c: ["monogliserit|monogliserid"], a: "Bu ürünler misellerle taşınır." }
@@ -20,16 +20,16 @@ bosluk:
   - { s: "Laktoz, laktaz etkisiyle ___ ve glikoza ayrılır.", c: ["galaktoz"], a: "Sükrozdan ise glikoz ve fruktoz çıkar." }
 test:
   - { s: "Duodenuma yağ ve protein ulaştığında enzim salgısını başlatan zincir hangisidir?", o: ["Gastrin, duktus hücresi, bikarbonat", "CCK, asinus hücresi, enzim", "Sekretin, asinus hücresi, enzim", "Somatostatin, asinus hücresi, enzim", "CCK, duktus hücresi, bikarbonat"], c: 1, a: "Yağ ve protein CCK salınımını uyarır, CCK asinus hücrelerinden enzim çıkışını artırır." }
-  - { s: "Proteazların inaktif biçimde salgılanmasının yararı nedir?", o: ["Pankreas dokusunun kendi enzimleriyle sindirilmesini önler", "Enzimlerin midede etki etmesini sağlar", "Safra salgısını hızlandırır", "Bikarbonat yapımını artırır", "Yağların emülsiyonunu kolaylaştırır"], c: 0, a: "Akut pankreatitiste bu güvenlik bozulur ve enzimler erken etkinleşir." }
+  - { s: "Proteazların inaktif biçimde salgılanmasının yararı nedir?", o: ["Pankreasın kendi enzimleriyle sindirilmesini önler", "Enzimlerin mide asidinde bozulmadan çalışmasını sağlar", "Safra salgısını hızlandırır", "Bikarbonat yapımını artırır", "Yağların emülsiyonunu kolaylaştırır"], c: 0, a: "Akut pankreatitiste bu güvenlik bozulur ve enzimler erken etkinleşir." }
   - { s: "Aşağıdakilerden hangisi tripsinin etkinleştirdiği proenzimlerden değildir?", o: ["Kimotripsinojen", "Prokarboksipeptidaz", "Amilaz", "Prokolipaz", "Profosfolipaz"], c: 2, a: "Amilaz zaten aktif biçimde salgılanır." }
   - { s: "NaHCO₃ ile HCl tepkimesinden oluşan karbonik asit duodenumda ne olur?", o: ["Kana geçip asidoz yapar", "Kalsiyumla çöker", "Safra tuzuna bağlanır", "Su ve karbondioksite ayrılır", "Pepsinojeni etkinleştirir"], c: 3, a: "Karbonik asit kararsızdır, hemen H₂O ve CO₂'ye dönüşür." }
   - { s: "Bağırsak yüzeyini tek başına en çok katlayan yapı hangisidir?", o: ["Kıvrımlar", "Villuslar", "Goblet hücreleri", "Mikrovilluslar", "Laktealler"], c: 3, a: "Mikrovilluslar alanı 20 kat artırır. Villuslar 10, kıvrımlar 3 kat artırır." }
-  - { s: "Safra pigmentlerinin kökeni hangisidir?", o: ["Kolesterol sentezi", "Amino asitlerin deaminasyonu", "Pankreas nükleazları", "Glikojen yıkımı", "Alyuvarların yıkımıyla ortaya çıkan hem"], c: 4, a: "Hemoglobindeki hem yıkılınca bilirubin oluşur." }
+  - { s: "Safra pigmentlerinin kökeni hangisidir?", o: ["Kolesterol sentezi", "Amino asitlerin deaminasyonu", "Pankreas nükleazları", "Glikojen yıkımı", "Alyuvar yıkımıyla çıkan hem"], c: 4, a: "Hemoglobindeki hem yıkılınca bilirubin oluşur." }
   - { s: "Sükrozun fırça kenarda parçalanmasıyla oluşan ürünler hangileridir?", o: ["Galaktoz ve glikoz", "İki glikoz", "Glikoz ve fruktoz", "Maltoz ve glikoz", "Fruktoz ve galaktoz"], c: 2, a: "Sükraz, sükrozu glikoz ve fruktoza ayırır." }
   - { s: "Di- ve tripeptitler bağırsak hücresine hangi iyonla birlikte girer?", o: ["K⁺", "Cl⁻", "Na⁺", "HCO₃⁻", "H⁺"], c: 4, a: "Serbest amino asitler Na⁺ ile, di- ve tripeptitler H⁺ ile birlikte taşınır." }
   - { s: "Miselin yağ emilimindeki işlevi nedir?", o: ["Trigliseridi yeniden sentezlemek", "Şilomikronu kana vermek", "Lipazı etkisizleştirmek", "Sindirilmiş yağı sulu ortamda taşımak", "Safra tuzlarını dışkıyla atmak"], c: 3, a: "Dış yüzü suyu, iç yüzü yağı sever, yağ asitleri ve monogliseritleri epitele ulaştırır." }
-  - { s: "Şemadaki değerlere göre ince bağırsaktan emilen su kaç mL'dir?", o: ["1400", "6700", "8200", "100", "1200"], c: 1, a: "Toplam 8200 mL girer; ince bağırsak 6700, kolon 1400 mL emer, 100 mL dışkıyla atılır." }
-  - { s: "Na⁺-K⁺ ATPaz çalışmazsa glikoz emilimi neden aksar?", o: ["GLUT2 yalnızca K⁺ taşır", "Pinositoz durur", "Lümenle hücre arasındaki Na⁺ gradyenti kaybolur", "Sükraz etkisini yitirir", "Glikoz lenfe yönelir"], c: 2, a: "Glikoz girişi Na⁺ gradyentinden güç alır, pompa bu gradyenti korur." }
+  - { s: "Sindirim kanalına toplam 8200 mL sıvı girer, 1400 mL'si kolondan emilir, 100 mL'si dışkıyla atılır. İnce bağırsaktan kaç mL emilir?", o: ["5300", "6700", "6800", "8100", "1500"], c: 1, a: "8200 − 1400 − 100 = 6700 mL." }
+  - { s: "Na⁺-K⁺ ATPaz çalışmazsa glikoz emilimi neden aksar?", o: ["GLUT2 yalnızca K⁺ taşır", "Pinositoz durur", "Na⁺ gradyenti kaybolur", "Sükraz etkisini yitirir", "Glikoz lenfe yönelir"], c: 2, a: "Glikoz girişi Na⁺ gradyentinden güç alır, pompa bu gradyenti korur." }
   - { s: "Ağır hipotansiyonda bağırsak mukozasında ilk beklenen değişim hangisidir?", o: ["Mukozal hipoksi", "Villusların uzaması", "Safra salgısının artması", "Mikrovillus sayısının artması", "Şilomikron üretiminin artması"], c: 0, a: "Mezenterik kan akımı ve ters akımla madde değişimi azalınca mukoza oksijensiz kalır, ardından villus nekrozu gelişir." }
 uzun:
   - s: "Pankreasın iki tip salgısını; kaynak hücre, uyaran, bileşim ve görev açısından karşılaştırın."

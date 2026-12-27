@@ -15,7 +15,7 @@ bosluk:
   - { s: "Kasta piruvattan alanin oluşturan enzimin kısaltması ___ olarak yazılır.", c: ["ALT"], a: "Azotu amino asitlerden alır." }
   - { s: "G6PD eksikliğinde oksidan yük altında ___ anemi gelişir.", c: ["hemolitik"], a: "NADPH azalır, glutatyon indirgenmiş kalamaz." }
   - { s: "Galaktozemide yokluğu görülen enzim galaktoz-1-fosfat ___ enzimidir.", c: ["üridil transferaz|üridiltransferaz|uridil transferaz"], a: "Galaktoz-1-fosfat birikir ve ATP tükenir." }
-  - { s: "Glikojendeki düz zincir bağı ___, dallanma bağı ___ türündedir.", c: ["α-1,4|alfa-1,4|1,4", "α-1,6|alfa-1,6|1,6"], a: "Dallanma çözünürlüğü ve depolama hızını artırır." }
+  - { s: "Glikojendeki düz zincir bağı ___, dallanma bağı ___ türündedir.", c: ["α-1,4|alfa-1,4|1,4|α-1-4|alfa-1-4|1-4", "α-1,6|alfa-1,6|1,6|α-1-6|alfa-1-6|1-6"], a: "Dallanma çözünürlüğü ve depolama hızını artırır." }
   - { s: "Nükleotid sentezi için pentoz fosfat yolundan ___ sağlanır.", c: ["riboz-5-fosfat|riboz 5 fosfat"], a: "Oksidatif olmayan evrenin ürünüdür." }
   - { s: "Glukuronik asidi maddelere bağlayarak suda çözünür yapan enzim ___ olarak adlandırılır.", c: ["glukuronil transferaz|glukuroniltransferaz"], a: "Bilirubin, ilaç ve steroidlerin atılması için gereklidir." }
 test:

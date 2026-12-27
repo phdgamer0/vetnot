@@ -87,7 +87,7 @@ gruplar:
 
 ## Zimojenler ve tripsinin anahtar rolü
 
-Tripsin gibi hücre zarına zarar verebilecek enzimler, **zimojen granüllerde inaktif biçimde** (tripsinojen) saklanır. Amilaz ve lipaz ise aktif hâlde depolanır. Bu önlem olmasa güçlü enzimler bağırsağa ulaşmadan pankreas dokusunu kısa sürede sindirirdi.
+Tripsin gibi hücre zarına zarar verebilecek enzimler, **zimojen granüllerde inaktif biçimde** (tripsinojen) saklanır. Amilaz ve lipaz ise aktif hâlde depolanır (başka bir slaytta tripsinin inaktif lipazları da etkinleştirdiği yazıyor; lipaz için hangisinin geçerli olduğunu hocana sor). Bu önlem olmasa güçlü enzimler bağırsağa ulaşmadan pankreas dokusunu kısa sürede sindirirdi.
 
 Tripsinojen ince bağırsağa varınca, epitel hücrelerinin fırça kenarındaki **enterokinaz** (enteropeptidaz) tarafından **tripsine** çevrilir. Tripsin çok çeşitli proteinleri hidrolize edebilen güçlü bir proteazdır. Hem yeni tripsinojenleri hem de öteki proenzimleri etkinleştirir. Bu yüzden başlangıçta az miktarda tripsin yeterlidir, zincir kendini büyütür. Amilaz gibi bazı enzimlerin tripsine ihtiyacı yoktur.
 
@@ -144,13 +144,20 @@ kok:
       not: "kolesterol, lesitin, ürobilinojen, müsin"
 ```
 
-- **Safra asitlerini** oluşturanlar glikokolik asit, taurokolik asit ve fosfolipidler olarak sayılır. Safra tuzları, safra asitlerinin **sodyum ve potasyum tuzlarıdır**.
-- Kolik asit ve deoksikolik asit gibi safra tuzları karaciğer hücrelerinde **kolesterolden** sentezlenir. Karaciğer vücudun en önemli kolesterol üreticisidir. Slaytta, bu kolesterolün büyük kısmının yağ asitlerinin sentezinde kullanıldığı yazılıdır.
+- **Safra asitleri** glikokolik ve taurokolik asittir. Safra tuzları, safra asitlerinin **sodyum ve potasyum tuzlarıdır**.
+- Kolik asit ve deoksikolik asit gibi safra tuzları karaciğer hücrelerinde **kolesterolden** sentezlenir. Karaciğer vücudun en önemli kolesterol üreticisidir.
 - Safra yollarından **sekretin** etkisiyle ayrıca **HCO₃⁻** salınır. Demek ki sekretin hem pankreasa hem safra yollarına aynı işi yaptırır: duodenuma bikarbonat göndermek.
+
+:::dikkat Slaytta iki şüpheli cümle
+- Slaytta kolesterolün büyük kısmının **yağ asitlerinin** sentezinde kullanıldığı yazıyor, **safra asitlerinin** olması beklenir.
+- Slaytta fosfolipidler safra asitlerini oluşturanlar arasında sayılıyor. Fosfolipidin (lesitin) safranın ayrı bir bileşeni olması beklenir.
+
+İkisini de hocana sor.
+:::
 
 ### Bilirubin nereden gelir?
 
-Yaşlanan alyuvarlar yıkılınca hemoglobindeki **hem** parçalanır ve **bilirubin** oluşur. Karaciğer hücreleri bilirubini kandan alır, glukuronik asitle birleştirir. Ortaya çıkan **bilirubin glukuronid** suda çözünür, sarı renklidir ve safraya rengini verir.
+Alyuvarlar yıkılınca hemoglobindeki **hem** parçalanır ve **bilirubin** oluşur. Karaciğer hücreleri bilirubini kandan alır, glukuronik asitle birleştirir. Ortaya çıkan **bilirubin glukuronid** suda çözünür, sarı renklidir ve safraya rengini verir.
 
 ### Enterohepatik dolaşım
 
@@ -199,6 +206,10 @@ satirlar:
   - { ozellik: Enzim salgısı, degerler: [Var, "–"] }
   - { ozellik: Su, degerler: [Emilir, "Emilir, Na⁺ konsantrasyon gradyentine karşı bile (aktif)"] }
 ```
+
+:::dikkat Kalın bağırsakta villus
+Slaytta kalın bağırsakta "sadece villuslar bulunur" yazıyor. Kalın bağırsakta villus olmaması, mikrovillus olması beklenir; hocana sor.
+:::
 
 :::klinik Hipotansiyonda villus neden ölür?
 Ekstraselüler sıvı hacmi azalınca kan basıncı düşer. Kalbin pompaladığı kan azalır, sempatik sistem ve anjiyotensin devreye girer. Mezenterik kan akımı düştüğünde villustaki **ters akımla madde değişimi** verimsizleşir. Ardından mukozal hipoksi, villus nekrozu, toksinlerin emilmesi ve geri dönüşümsüz şok gelir.

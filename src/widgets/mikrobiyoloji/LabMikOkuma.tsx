@@ -15,8 +15,8 @@ export default function LabMikOkuma() {
     <div className="text-[var(--ink)]">
       <h4 className="text-lg font-semibold mb-1">Tüp dilüsyonda MİK okuma</h4>
       <p className="text-sm text-[var(--ink-2)] mb-4">
-        Her tüpte antibiyotik konsantrasyonu iki kat artar. Kaydırıcıyla bulanık (üreme olan) tüp sayısını değiştirin ve
-        MİK değerinin nasıl okunduğunu görün. Şematiktir.
+        Her tüpte antibiyotik konsantrasyonu iki kat artar. Kaydırıcıyla bulanık (üreme olan) tüp sayısını değiştir ve
+        MİK değerinin nasıl okunduğunu gör. Şematiktir.
       </p>
 
       <div className="rounded-xl border border-[var(--line)] bg-[var(--surface-2)] p-3">

@@ -1,0 +1,71 @@
+dy:
+  - { s: "Virüs üretiminde kullanılan embriyolu tavuk yumurtası in vivo bir sistemdir.", c: true, a: "Deney hayvanı ve ETY in vivo, hücre kültürü in vitro sistemdir." }
+  - { s: "SPF hayvanlar hiçbir mikroorganizma taşımaz.", c: false, a: "Hiçbir patojen ya da apatojen taşımayanlar germ free hayvanlardır. SPF'de yalnız çalışılan patojen yoktur." }
+  - { s: "Eprüvasyon, daha önce immünize edilen bireylerin virulent virüsle tekrar inoküle edilmesidir.", c: true, a: "İnokülasyon ise etkenin herhangi bir yolla organizmaya verilmesidir." }
+  - { s: "ETY'de ilk 48 saat içinde görülen embriyo ölümleri virüs üremesine bağlanır.", c: false, a: "Bu ölümler uygulama hatası olarak kabul edilir." }
+  - { s: "Sarı kesesine inokülasyonda 6-8 günlük embriyo kullanılır.", c: true, a: "Diğer üç yerde 9-12 günlük embriyo kullanılır." }
+  - { s: "Primer hücre kültürü tanımı, ilk subkültürün yapıldığı ana kadar geçerlidir.", c: true, a: "Sonrasında diploid hücre kültürlerinden söz edilir." }
+  - { s: "Permanent hücre kültürleri karyotipik olarak orijin aldıkları dokuyla aynıdır.", c: false, a: "Tamamen farklılaşmışlardır. Diploid kültürlerde fark %20-30'dur." }
+  - { s: "Hücre üretme vasatı, şişe hacminin yaklaşık %10'u kadar eklenir.", c: true, a: "Vasat %5-20 inaktif dana serumu içerir." }
+  - { s: "Bir virüs süspansiyonundaki partiküllerin tamamı enfektiftir.", c: false, a: "Partikülün yalnız 1/5-1/1000'i enfektiftir." }
+  - { s: "Süspanse hücreler içinde bulundukları kaba tutunmaz.", c: true, a: "Tutunanlara yerleşik denir; stationer ve roller olarak ayrılır." }
+bosluk:
+  - { s: "Virüsün ürediği canlı sisteme ___ adı verilir.", c: ["konak|konakçı"], a: "In vivo ve in vitro olarak ikiye ayrılır." }
+  - { s: "Profilaktik ürünlerin potens ve sterilite kontrollerinde ___ hayvanlar kullanılır.", c: ["SPF|spesifik patojen free|spesific pathogen free"], a: "Germ free hayvanlar özel patogenez çalışmalarında kullanılır." }
+  - { s: "ETY için seçilen yumurtalar beyaz renkli ve yaklaşık ___ gram ağırlıkta olmalıdır.", c: ["55-60"], a: "Hastalıksız sürülerden döllü yumurtalar alınır." }
+  - { s: "Kuluçka makineleri ___ derece ısıya ve %40-70 rölatif rutubete sahiptir.", c: ["35-37"], a: "İnkübasyon boyunca her gün canlılık kontrolü yapılır." }
+  - { s: "Newcastle virüsü ETY'de ___ kavitesine inoküle edilir.", c: ["koryoallantoik|koryoallantoyik|CAK|khorioallantoik"], a: "Üreme allantois sıvısına yapılan HA testiyle saptanır." }
+  - { s: "CAM'a inokülasyonda damla altına gelen yerlerin enjektör ucuyla çizilmesine ___ denir.", c: ["skarifikasyon"], a: "Kabuk pencere biçiminde açılır." }
+  - { s: "Embriyonal dokulardan köken alan, mekik benzeri morfolojideki hücrelere ___ hücre kültürü denir.", c: ["fibroblast|fibroblastoid"], a: "Epitheloid hücreler düzgün sınırlı ve yan yanadır." }
+  - { s: "Primer hücre kültürü hazırlanırken hücreler arası bağ dokuyu ayırmak için ___ kullanılır.", c: ["tripsin"], a: "%0,25'lik tripsin ısıtılarak uygulanır." }
+  - { s: "Bir virüs süspansiyonunun enfeksiyözite gücünün rakamsal ifadesine o virüsün ___ denir.", c: ["titresi|titre"], a: "Belirlenmesine virüs titrasyonu denir." }
+  - { s: "Hücre idamesi ___ ve dondurma ile sağlanır.", c: ["subkültür|subkultur|pasaj"], a: "Subkültür, hücrelerin başka bir ortama aktarılmasıdır." }
+test:
+  - { s: "Aşağıdakilerden hangisi virüslerin üretilme amaçları arasında sayılmaz?", o: ["İzolasyon ve identifikasyon", "Profilaktik ürün elde etmek", "Serolojik testlerde kullanmak", "Antibiyotik duyarlılığını ölçmek", "Hiperimmun serum elde etmek"], c: 3, a: "Virüsler antibiyotiklerden etkilenmez." }
+  - { s: "Hiperimmun serum eldesinde kullanılan deney hayvanı tipi hangisidir?", o: ["Germ free", "SPF", "Konvansiyonel", "Transgenik", "Diploid"], c: 2, a: "SPF profilaktik ürün kontrollerinde, germ free özel patogenez çalışmalarında kullanılır." }
+  - { s: "Virüsün duyarlı bireye verilmesinden sonra çoğalmasına ne denir?", o: ["İnokülasyon", "Enfeksiyon", "Hastalık", "Eprüvasyon", "Titrasyon"], c: 1, a: "İnokülasyon verme işlemi, hastalık ise klinik sonucudur." }
+  - { s: "İnfluenza virüsü ETY'de hangi bölgeye inoküle edilir?", o: ["Koryoallantoik membran", "Koryoallantoik kavite", "Amnion kavitesi", "Sarı kesesi", "Hava kesesi"], c: 2, a: "Kabakulak virüsü de amnion kavitesine verilir; üreme HA testiyle saptanır." }
+  - { s: "Poks ve herpesvirüs gibi epitelyotrop virüsler hangi bölgeye ekilir?", o: ["Koryoallantoik membran", "Amnion kavitesi", "Sarı kesesi", "Albumin", "Hava kesesi"], c: 0, a: "Üreme lokal damarlaşma, opasite ve pok oluşumuyla izlenir." }
+  - { s: "Sarı kesesine inoküle edilen virüsün üremesi nasıl saptanır?", o: ["Allantois sıvısında HA testi", "Amnion sıvısında HA testi", "Sarı kesesi zarının boyanıp inklüzyon cisimciklerinin taranması", "CAM'da pok sayımı", "Plak sayımı"], c: 2, a: "HA testi CAK ve AK için kullanılır." }
+  - { s: "Diploid hücre kültürlerinin karyotipik farklılığı hangi orandadır?", o: ["%1-5", "%5-10", "%20-30", "%50", "Tamamen farklı"], c: 2, a: "Permanent hücreler tamamen farklılaşmıştır." }
+  - { s: "Serumun görevleri arasında aşağıdakilerden hangisi yoktur?", o: ["pH regülasyonu", "Tutunma ve bağlanma faktörleri sağlamak", "Hormon ve taşıyıcı maddeler içermek", "Metabolitler için atık yeri olmak", "Hiçbiri"], c: 3, a: "Atık yeri olmak vasatın görevidir." }
+  - { s: "Primer hücre kültürü için doku seçiminde aşağıdakilerden hangisi yanlıştır?", o: ["Donör genç, mümkünse fötus olmalı", "Donör sağlıklı olmalı", "Doku dondurulmuş olabilir", "Doku kimyasalla temas etmemeli", "Soğuk ortamda nakledilmeli"], c: 2, a: "Alınan doku ya da organ dondurulmamalıdır." }
+  - { s: "Enfektif doz 50 değerleri hangi titrasyon yönteminde belirlenir?", o: ["Plak testi", "Sulandırma yöntemi", "Hemaglutinasyon", "İmmünfloresan", "Elektron mikroskopi"], c: 1, a: "Plak testi sayma yöntemidir." }
+  - { s: "Bir laboratuvar, hücreleri tek katlı tabaka hâlinde kaba tutunmuş olarak üretiyor. Bu hücreler nasıl adlandırılır?", o: ["Süspanse", "Yerleşik, stationer", "Yerleşik, roller", "Organ kültürü", "Doku kültürü"], c: 1, a: "Roller kültürde kap döner; süspanse hücreler kaba tutunmaz." }
+  - { s: "Aşağıdaki inokülasyon yollarından hangisinin karşılığı yanlıştır?", o: ["Intradermal: deri içi", "Subkutan: deri altı", "Intratrakeal: trake içi", "Peroral: rektumdan", "Intraserebral: beyin içi"], c: 3, a: "Peroral ağızdan, rektal rektumdandır." }
+uzun:
+  - s: "Deney hayvanı tiplerini tanımlayıp kullanım alanlarıyla birlikte karşılaştırın."
+    c: |
+      - **Konvansiyonel hayvanlar:** Özel bakım ve besleme programı uygulanmayan hayvanlardır. Hiperimmun serum eldesinde kullanılır.
+      - **SPF hayvanlar:** Üzerinde çalışılan patojeni ve ona ait serolojik yanıtı taşımazlar. Özel bakım ve besleme uygulanır, sürekli virolojik ve serolojik kontrol edilirler. Profilaktik ürünlerin potens ve sterilite kontrollerinde kullanılır.
+      - **Germ free hayvanlar:** Hiçbir patojen veya apatojen mikroorganizma taşımaz. GF ebeveynlerden elde edilir, yem ve ortam havaları steril verilir, kan ile bütün sekret ve ekskretleri kontrol edilir. Özel patogenez çalışmalarında kullanılır.
+
+      Çalışmaya başlamadan önce duyarlı hayvan türü, uygun inokülasyon yolu, virüsün saflığı ve titresi ile kontrol grupları göz önüne alınmalıdır.
+    olcut: ["Üç tipin tanımı", "Kullanım alanlarını eşleştirme", "Dikkat edilecek beş noktayı sayma"]
+  - s: "Embriyolu tavuk yumurtasındaki dört inokülasyon yerini embriyo yaşı, örnek virüsler ve üremenin saptanmasıyla birlikte yazın."
+    c: |
+      | Yer | Yaş | Virüsler | Saptama |
+      |---|---|---|---|
+      | CAM | 9-12 gün | Epitelyotrop virüsler: poks, herpesvirüs | Lokal damarlaşma, opasite, pok oluşumu |
+      | CAK | 9-12 gün | Newcastle virüsü | Allantois sıvısında HA testi |
+      | AK | 9-12 gün | İnfluenza, kabakulak virüsü | Amnion sıvısında HA testi |
+      | Sarı kesesi | 6-8 gün | Kuduz, mavi dil, EHV-1, EHV-4 | Sarı kesesi zarı boyanır, inklüzyon cisimcikleri taranır |
+
+      CAM'a ekimde kabuk pencere biçiminde açılır, zara damla hâlinde virüs bırakılır ve damla altı enjektör ucuyla çizilir (skarifikasyon). Çıkarılan CAM, PBS ile yıkanıp kontrol yumurtanın CAM'ıyla karşılaştırılır.
+    olcut: ["Dört yeri verme", "Embriyo yaşlarını doğru yazma", "Virüs örnekleri", "Saptama yöntemleri"]
+  - s: "Hücre kültürü tiplerini tanımlayın ve kültür ortamının özelliklerini yazın."
+    c: |
+      **Tipler:** Primer kültür (dokudan ilk adaptasyon, ilk subkültüre kadar geçerli, genellikle ölümlü); permanent kültür (sınırsız çoğalır, karyotipik olarak tamamen farklılaşmış); diploid kültür (primer kültürün subkültürü, %20-30 karyotipik fark); fibroblast kültürü (embriyonal dokudan, mekik benzeri morfoloji); subkültür (hücrelerin başka ortama aktarılması).
+
+      **Ortam:** Şişeler cam ya da plastik, steril ve nötr olmalıdır. Vasat steril, besleyici, izotonik, nötr pH'lı ve vücut ısısında olmalı; şişe hacminin %10'u kadar eklenmeli ve %5-20 inaktif dana serumu içermelidir. Vasat besin, uyarıcı ve mineral kaynağıdır, homeostatik ortamı sağlar, atık yeridir. Serum pH'ı düzenler, tutunma faktörleri ile hormon ve taşıyıcı maddeleri içerir.
+    olcut: ["Beş tanımı verme", "Vasatın özellikleri", "Vasat ve serumun görev ayrımı"]
+  - s: "Virüs titrasyonunu tanımlayın, yöntemlerini ve kullanılan birimleri açıklayın."
+    c: |
+      Bir virüs süspansiyonunun enfeksiyözite gücünün rakamsal ifadesi **titre**, bu gücün tespit edilmesi **virüs titrasyonudur**. Süspansiyondaki viral partikülün yalnız 1/5-1/1000'i enfektiftir.
+
+      **Yöntemler:** Sulandırma ve sayma (plak testi).
+
+      **Sulandırma yönteminde** enfektif doz 50 değeri belirlenir: DKİD50, YİD50, İD50 veya LD50. Bu değerler, sistemlerin yarısında etki oluşturan sulandırmayı gösterir.
+
+      Titrasyon hem in vivo hem in vitro yapılabilir.
+    olcut: ["Titre ve titrasyon tanımı", "Enfektif partikül oranı", "İki yöntemi verme", "Doz 50 kısaltmalarını yazma"]

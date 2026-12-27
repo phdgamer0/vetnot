@@ -180,7 +180,7 @@ Birinci evrede yağ asidi ikişer karbonluk asetil-KoA'lara bölünür. İkinci 
 | Etkinleştirme | | − 2 |
 | **Net** | | **129** |
 
-Etkinleştirmede tek ATP harcanır, ama AMP'ye kadar yıkıldığı için iki yüksek enerjili bağ gider; hesaba 2 ATP olarak yazılır.
+Etkinleştirmede tek ATP harcanır, ama AMP'ye kadar yıkıldığı için iki yüksek enerjili bağ gider; hesaba 2 ATP olarak yazılır. Hesap, slaytlardaki eski katsayılarla (NADH 3 ATP, FADH₂ 2 ATP) yapılmıştır; güncel kaynaklarda daha düşük katsayılar görebilirsin.
 
 ```widget
 ad: biyokimya/BetaOksidasyon

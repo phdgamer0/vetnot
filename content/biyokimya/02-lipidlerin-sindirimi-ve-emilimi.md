@@ -311,7 +311,7 @@ Bağırsaktan gelen kolesterol karaciğerde, orada sentezlenen kolesterolle kar�
 
 ## Kanda taşınma biçimleri
 
-Lipidler suda çözünmediği için kanda ancak özel proteinlere bağlanıp **lipoprotein** oluşturarak taşınır. **Serbest yağ asitleri albümine** bağlanır; albümin azlığı bu taşımayı aksatabilir. Slaytlara göre kandaki yağlı maddeler üç biçimdedir: şilomikron denen parçacıklar, görülmeyen yağlı parçalar ve albümine bağlı olanlar.
+Lipidler suda çözünmediği için kanda ancak özel proteinlere bağlanıp **lipoprotein** oluşturarak taşınır. **Serbest yağ asitleri albümine** bağlanır; albümin azlığı bu taşımayı aksatabilir. Slaytlara göre kandaki yağlı maddeler üç biçimdedir: şilomikron denen parçacıklar, görülmeyen yağlı parçalar ve albümine bağlı olanlar (slaytta "albümine bağlı esterleşmiş" yazıyor; albümin serbest yağ asidini taşıdığından "esterleşmemiş" olması beklenir, hocana sor).
 
 ## Emilim bozuklukları
 

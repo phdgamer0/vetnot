@@ -321,7 +321,11 @@ Bu döngünün tehlikesi, düşen pH'nın önce tüketicileri etkisizleştirmesi
 | CH₄ | %30-40 |
 | N₂, H₂S, H₂, O₂ | çok az |
 
-Slayta göre sığırda dakikada 12-30 litre gaz oluşur ve özefagusun dakikada 3-17 kez genişlemesiyle dışarı atılır. Bu olaya **erüktasyon** (geğirme) denir.
+Oluşan gaz, özefagusun dakikada 3-17 kez genişlemesiyle dışarı atılır. Bu olaya **erüktasyon** (geğirme) denir.
+
+:::dikkat Gaz miktarının birimi
+Slaytta sığırda gaz oluşumu **12-30 L/dk** olarak yazıyor. Bu, günde on binlerce litre eder. Birimin **L/saat** olması beklenir; hocana sor.
+:::
 
 ```gruplandir
 baslik: Hangi bakteri neyi kullanır?

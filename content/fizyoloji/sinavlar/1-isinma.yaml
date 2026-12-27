@@ -15,7 +15,7 @@
     - { t: test, s: "Gaz değişimi solunum yolunun hangi bölümünde yapılır?", o: ["Trakea", "Larinks", "Alveoller", "Bronşlar", "Farinks"], c: 2, a: "Diğerleri havayı yalnızca iletir." }
     - { t: dy, s: "Tidal volüm, normal bir solukta alınan ve verilen gaz hacmidir.", c: true, a: "Solunum tipi ne olursa olsun bu hacme tidal volüm denir." }
     - { t: test, s: "Dokuların yeterince oksijen alamamasına ne ad verilir?", o: ["Siyanoz", "Apnea", "Eupnea", "Hipoksi", "Pnömotoraks"], c: 3, a: "Siyanoz ise deri ve mukozanın mavimsi renk almasıdır." }
-    - { t: bosluk, s: "Kan plazmasının glomerulusta süzülmesine ___ denir.", c: ["filtrasyon|süzülme"], a: "Gerekli maddelerin geri alınmasına ise reabsorpsiyon denir." }
+    - { t: bosluk, s: "Kan plazmasının glomerulusta süzülmesine ___ denir.", c: ["filtrasyon|glomerüler filtrasyon|ultrafiltrasyon|süzülme"], a: "Gerekli maddelerin geri alınmasına ise reabsorpsiyon denir." }
     - { t: test, s: "Henle kulpundan sonra gelen nefron bölümü hangisidir?", o: ["Bowman kapsülü", "Distal tubul", "Proksimal tubul", "Glomerulus", "Üreter"], c: 1, a: "Distal tubulü toplama kanalı izler." }
     - { t: dy, s: "Endokrin bezler salgılarını kana verir.", c: true, a: "Hormon kanla uzaktaki hedef hücreye ulaşır." }
     - { t: test, s: "Tiroksin hangi bezden salgılanır?", o: ["Paratiroit", "Hipofiz", "Pankreas", "Pineal bez", "Tiroit"], c: 4, a: "Tiroit folikülleri T₃ ve T₄ üretir." }

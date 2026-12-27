@@ -47,17 +47,17 @@ export default function LabMikroskop() {
   const parlaklik = isik ? 1 : 0.25
   const net = bulanik < 0.6 && !yagEksik
 
-  let durum = 'Saha net. İncelemeye geçebilirsiniz.'
+  let durum = 'Saha net. İncelemeye geçebilirsin.'
   if (!isik) durum = 'Işık kaynağı kapalı: saha karanlık görünür.'
   else if (yagEksik) durum = '100X immersiyon objektifinde sedir yağı olmadan görüntü netleşmez.'
-  else if (bulanik >= 0.6) durum = 'Görüntü bulanık: mikrovida ile netlik ayarı yapın.'
+  else if (bulanik >= 0.6) durum = 'Görüntü bulanık: mikrovida ile netlik ayarı yap.'
   if (yagFazla && isik && net) durum = 'Saha net, ancak immersiyon yağı yalnız 100X objektifte kullanılır.'
 
   return (
     <div className="text-[var(--ink)]">
       <h4 className="text-lg font-semibold mb-1">Büyütme ve netleme denemesi</h4>
       <p className="text-sm text-[var(--ink-2)] mb-4">
-        Oküler ile objektifi seçin, gereken yerde sedir yağını ekleyin ve mikrovidayla netleyin. Saha şematiktir.
+        Oküler ile objektifi seç, gereken yerde sedir yağını ekle ve mikrovidayla netle. Saha şematiktir.
       </p>
 
       <div className="grid gap-4 sm:grid-cols-2">

@@ -3,21 +3,11 @@ import { AlertTriangle, CheckCircle2, RotateCcw } from 'lucide-react'
 
 const DILUSYONLAR = [2, 3, 4, 5, 6]
 
-const USTLER = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹']
-function ust(n: number): string {
-  return String(n)
-    .split('')
-    .map((k) => USTLER[Number(k)] ?? k)
-    .join('')
-}
-
-function bilimsel(n: number): string {
-  if (!isFinite(n) || n <= 0) return '0'
+function bilimsel(n: number): { kat: string; us: number } {
+  if (!isFinite(n) || n <= 0) return { kat: '0', us: 0 }
   const us = Math.floor(Math.log10(n))
-  const kat = n / Math.pow(10, us)
-  const yuvarlak = Math.round(kat * 100) / 100
-  const katMetin = String(yuvarlak).replace('.', ',')
-  return `${katMetin} × 10${ust(us)}`
+  const kat = Math.round((n / Math.pow(10, us)) * 100) / 100
+  return { kat: kat.toFixed(2).replace('.', ','), us }
 }
 
 export default function LabKoloniSayim() {
@@ -41,7 +31,7 @@ export default function LabKoloniSayim() {
     <div className="text-[var(--ink)]">
       <h4 className="text-lg font-semibold mb-1">Koloni sayımı ve kob/mL hesabı</h4>
       <p className="text-sm text-[var(--ink-2)] mb-4">
-        Bir dilüsyondan ekilen üç petrinin koloni sayısını girin; ortalama ve N = 1/V · X · D sonucu hesaplansın.
+        Bir dilüsyondan ekilen üç petrinin koloni sayısını gir; ortalama ve N = 1/V · X · D sonucu hesaplansın.
       </p>
 
       <div className="grid gap-4 sm:grid-cols-2">
@@ -131,7 +121,9 @@ export default function LabKoloniSayim() {
                 N = 1 / {String(hacim).replace('.', ',')} × {ortalama.toFixed(1).replace('.', ',')} × 10
                 <sup>{us}</sup>
               </p>
-              <p className="mt-2 text-base font-semibold">N ≈ {bilimsel(N)} kob/mL</p>
+              <p className="mt-2 text-base font-semibold">
+                N ≈ {bilimsel(N).kat} × 10<sup>{bilimsel(N).us}</sup> kob/mL
+              </p>
               <p
                 className={`mt-3 flex items-start gap-2 rounded-lg border px-2 py-2 text-sm ${
                   aralikta
@@ -150,7 +142,7 @@ export default function LabKoloniSayim() {
               </p>
             </>
           ) : (
-            <p className="text-sm text-[var(--ink-2)]">Üç petri için de sayı girin.</p>
+            <p className="text-sm text-[var(--ink-2)]">Üç petri için de sayı gir.</p>
           )}
         </div>
       </div>
