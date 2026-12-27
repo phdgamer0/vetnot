@@ -83,7 +83,7 @@ ciftler:
   - [İyodür pompası, Bazal membran]
   - [Peroksidaz etkisi, Apikal membran]
   - [Hormonun tiroglobülinden ayrılması, Lizozom]
-  - [Hormon yapımının depolandığı yer, Kolloit]
+  - [Hormon öncülünün depolandığı yer, Kolloit]
 ```
 
 ## Hormonun kandaki yolculuğu
@@ -163,7 +163,7 @@ Belirtileri ezberlemene gerek yok: **hipertiroidi hızlanmış**, **hipotiroidi 
 | **Kalp** | Taşikardi | Bradikardi |
 | **Bağırsak** | İshal | Kabızlık |
 | **Kas** | Zayıflık, ellerde tremor | Güçsüzlük |
-| **Sinir sistemi** | Uyarılabilirlik artışı, sinirlilik, uykusuzluk | Zihinsel yavaşlık, yorgunluk, uyku hâli |
+| **Sinir sistemi** | Uyarılabilirlik artışı, sinirlilik, aşırı yorgunluk, uykusuzluk | Zihinsel yavaşlık, yorgunluk, uyku hâli |
 | **Tipik bulgu** | **Egzoftalmus** (gözlerin öne çıkması) | **Miksödem**; deride pullanma ve kalınlaşma, kalın ve kaba ses, saç uzamasında yavaşlama |
 | **Tanı** | Plazma T₃, T₄, TSH, bazal metabolizma hızı | Aynıları ve **TRH yükleme testi** |
 | **Tedavi** | Kısmi cerrahi çıkarım, radyoaktif iyot | **Tiroksin** |

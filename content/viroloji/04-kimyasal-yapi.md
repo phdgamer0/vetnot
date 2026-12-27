@@ -29,7 +29,7 @@ Genetik materyal dört biçimde karşımıza çıkar:
 
 ### Genomun formu: lineer mi, sirküler mi?
 
-Virüsların genomu **lineer (ışınsal)** ya da **sirküler (dairesel)** olabilir. İkisi birbirinden bağımsız iki ölçüttür: iplikçik sayısı ayrı, form ayrı.
+Virüslerin genomu **lineer (ışınsal)** ya da **sirküler (dairesel)** olabilir. İkisi birbirinden bağımsız iki ölçüttür: iplikçik sayısı ayrı, form ayrı.
 
 | Form | Örnek |
 |---|---|
@@ -55,7 +55,7 @@ gruplar:
 DNA taşıyan virüslerde durum RNA'ya göre daha düzenlidir:
 
 - Genom **tek bir molekülden** oluşmuştur.
-- **Parvoviridae ailesi hariç** tüm DNA virüs aileleri çift iplikçiklidir (ds).
+- DNA virüs ailelerinin çoğu çift iplikçiklidir (ds). Tek iplikçikli olanlar *Parvoviridae* ve *Circoviridae*'dir.
 - Viral genom olarak DNA **sirküler ya da lineer** olabilir. *Herpesviridae* üyeleri lineer, *Hepadnaviridae* ve *Papovaviridae* üyeleri sirkülerdir.
 
 | Grup | Aileler |
@@ -75,7 +75,7 @@ RNA taşıyan virüsler, DNA taşıyanlara göre **daha komplike** bir yapıya s
 - Tek iplikçikli RNA virüsleri **pozitif polariteli** ve **negatif polariteli** olmak üzere ikiye ayrılır.
 
 :::bilgi Nükleik asit miktarı
-Olgun bir virionda nükleik asit miktarı ağırlıkça **%20-50** oranında değişir. Geri kalanı esas olarak proteindir; zarflı virüslerde lipid de bu paya katılır.
+Olgun bir virionda nükleik asit miktarı ağırlıkça **%20-50** oranında değişir. Kapsidin tamamı proteindir; zarflı virüslerde ağırlığa lipit de katılır.
 :::
 
 ## Polarite: genom mRNA gibi davranabiliyor mu?
@@ -176,13 +176,14 @@ ciftler:
 - Zarflı virüslerde lipidin **%50-60'ı fosfolipittir**; kalan kısım kolesterolden oluşur.
 
 ```grafik
-tur: pasta
-baslik: Zarflı virüslerde zarf lipitlerinin bileşimi
+tur: cubuk
+baslik: Virionun ağırlık payları ve lipidin bileşimi
 birim: "%"
-x: [Fosfolipit, Kolesterol]
+x: [Virionda nükleik asit, Zarflı virüste lipit, Lipit içinde fosfolipit]
 seriler:
-  - { ad: Oran, veri: [55, 45] }
-not: Fosfolipit oranı %50-60 arasında değişir, kalan kısım kolesteroldür. Grafikte orta değer kullanılmıştır.
+  - { ad: En az, veri: [20, 30, 50] }
+  - { ad: En çok, veri: [50, 35, 60] }
+not: İlk iki değer virion ağırlığına, üçüncüsü zarf lipidine oranlanmıştır. Lipidin fosfolipit dışında kalan kısmı kolesteroldür.
 ```
 
 ## Enzimler
@@ -232,7 +233,7 @@ kartlar:
 
 :::ozet Bölümün özeti
 - Temel komponentler nükleik asit ve proteindir; zarflılarda lipid ve karbonhidrat eklenir.
-- DNA virüslerinde *Parvoviridae* dışındakiler çift iplikçiklidir; RNA virüsleri lineer, bazen segmentlidir.
+- DNA virüslerinde *Parvoviridae* ve *Circoviridae* dışındakiler çift iplikçiklidir; RNA virüsleri lineer, bazen segmentlidir.
 - Pozitif polariteli genom doğrudan mRNA gibi okunur, negatif polariteli genom önce mRNA sentezletmek zorundadır.
 - Yapısal proteinler kapsidi kurar, yapısal olmayanlar çoğalmayı düzenler; HA, F, NA, T ve M özel görevlidir.
 - Negatif polariteli RNA virüsleri RNA bağımlı RNA polimeraz, retrovirüsler revers transkriptaz taşır; sitoplazmada çoğalan DNA virüsleri kendi RNA polimerazını getirir.

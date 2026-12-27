@@ -69,7 +69,7 @@ export default function Konjugasyon() {
         ))}
       </div>
 
-      <svg viewBox="0 0 400 236" className="block h-auto w-full" role="img" aria-label={`${v} verici, alıcı ${aliciAd}. ${metin}`}>
+      <svg viewBox="0 0 400 236" className="mx-auto block h-auto w-full max-w-[520px]" role="img" aria-label={`${v} verici, alıcı ${aliciAd}. ${metin}`}>
         <rect x="8" y="34" width="150" height="166" rx="46" fill="var(--c2-soft)" stroke="var(--c2)" strokeWidth="2.5" />
         <rect x="242" y="34" width="150" height="166" rx="46" fill="var(--c5-soft)" stroke="var(--c5)" strokeWidth="2.5" />
         <motion.g initial={false} animate={{ opacity: adim >= 1 && adim < 4 ? 1 : 0.0 }} transition={t}>

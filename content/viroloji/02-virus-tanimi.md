@@ -12,7 +12,7 @@ hedefler:
   - Bakteri, mikoplazma, riketsiya, klamidya ve virüsü dokuz özellikte karşılaştırabilmek
 ---
 
-Latince *virus* "zehir" demek. Bugün bu sözcükle, hücrenin dışında hiçbir iş yapamayan, cansız kabul edilen bir yapıyı anlatıyoruz. Bu bölümde önce virüsü tanımlayacak, sonra boyunu ölçecek, şeklini tanıyacak ve en sık karıştırıldığı yapıdan, bakteriden nasıl ayrıldığını göreceğiz.
+Latince *virus* "zehir" demek. Bugün bu sözcükle, hücrenin dışında hiçbir iş yapamayan, cansız kabul edilen bir yapıyı anlatıyoruz. Bu bölümde önce virüsü tanımlayacak, sonra boyunu ölçecek, şeklini tanıyacak ve bakteriden nasıl ayrıldığını göreceğiz.
 
 ## Virüsün tanımı
 
@@ -38,8 +38,6 @@ Tanımın dört parçası da ayırt edicidir ve hepsi birbirine bağlıdır. **K
 :::onemli Tanımın özü
 "Tek tip nükleik asit taşıyan, protein ve enerji üretim mekanizması olmayan, zorunlu hücre içi parazit." Bu üç nitelik bir arada yalnız virüslerde bulunur.
 :::
-
-Bu dört madde aynı zamanda bir sıralama kurar: virüsün ne olmadığını (hücre değil), ne yapamadığını (protein ve enerji üretemez), ne yaptığını (replike olur) ve nerede yapabildiğini (yalnız canlı hücre içinde) söyler.
 
 ### Virüsler kimleri enfekte eder?
 
@@ -78,13 +76,43 @@ Virüs büyüklükleri **nanometre** (nm) ile ifade edilir:
 | **En küçük virüs** (*Parvovirus*) | 13-27 nm |
 | **En büyük virüs** (*Mimivirus*) | 750 nm |
 
-```widget
-ad: viroloji/BoyutCetveli
-```
-
 :::bilgi Ölçek neden önemli?
 Işık mikroskobu 300 nm ile birkaç milimetre arasındaki yapıları göstermeye uygundur. Virüslerin çoğu bu sınırın altında kaldığı için elektron mikroskobu gerekir. Tek istisna, 200 x 300 nm boyutundaki *Poxvirus*'tur. Aynı ölçek bilgisi filtrasyonun da temelidir: 220 nm gözenekli bir filtre bakterileri tutar, virüslerin çoğunu geçirir.
 :::
+
+### Ölçek üzerinde yerleri
+
+Bir hayvan hücresi 10⁻⁵ m, bir bakteri 10⁻⁶ m basamağındadır. Virüsler bakterilerin hemen altında, 10⁻⁷ m çevresinde başlar; *Poxvirus* tam bakteri ile virüs sınırında durur. Virüslerin altında proteinler (10⁻⁸-10⁻⁹ m), en altta atomlar (10⁻¹⁰ m) yer alır. Hangi aracın neyi gösterebildiği de bu cetvelden okunur.
+
+```svg
+baslik: Büyüklük cetveli ve görüntüleme yöntemleri
+aciklama: Hayvan hücresinden atoma doğru küçülen ölçek; altında ışık mikroskobu, elektron mikroskobu, X ışını ve NMR yöntemlerinin kapsadığı aralıklar.
+kod: |
+  <svg viewBox="0 0 520 400">
+    <line x1="30" y1="130" x2="490" y2="130" stroke="var(--ink-2)" stroke-width="2.5"/>
+    <g stroke="var(--ink-2)" stroke-width="2"><line x1="30" y1="123" x2="30" y2="137"/><line x1="87" y1="123" x2="87" y2="137"/><line x1="145" y1="123" x2="145" y2="137"/><line x1="202" y1="123" x2="202" y2="137"/><line x1="260" y1="123" x2="260" y2="137"/><line x1="317" y1="123" x2="317" y2="137"/><line x1="375" y1="123" x2="375" y2="137"/><line x1="432" y1="123" x2="432" y2="137"/><line x1="490" y1="123" x2="490" y2="137"/></g>
+    <g font-size="15" fill="var(--ink-2)" text-anchor="middle"><text x="34" y="158">1 cm</text><text x="87" y="158">1 mm</text><text x="260" y="158">1 µm</text><text x="432" y="158">1 nm</text></g>
+    <g fill="var(--c3)"><rect x="190" y="104" width="22" height="9" rx="4"/></g>
+    <g fill="var(--c5)"><rect x="243" y="104" width="32" height="9" rx="4"/></g>
+    <g fill="var(--c4)"><rect x="296" y="104" width="62" height="9" rx="4"/></g>
+    <g fill="var(--c2)"><rect x="372" y="104" width="56" height="9" rx="4"/></g>
+    <g fill="var(--c1)"><rect x="480" y="104" width="16" height="9" rx="4"/></g>
+    <g font-size="15" fill="var(--ink)" text-anchor="middle"><text x="188" y="72">Hayvan</text><text x="188" y="91">hücresi</text><text x="252" y="54">Bakteri</text><text x="326" y="91">Virüs</text><text x="400" y="91">Protein</text><text x="484" y="91">Atom</text><text x="318" y="28">Poxvirus</text></g>
+    <line x1="252" y1="60" x2="258" y2="100" stroke="var(--line)" stroke-width="2"/>
+    <path d="M300 34 L287 98" stroke="var(--c4)" stroke-width="2" fill="none"/>
+    <g font-size="15"><rect x="68" y="190" width="224" height="36" rx="7" fill="var(--c3-soft)" stroke="var(--c3)"/><text x="180" y="213" text-anchor="middle" fill="var(--ink)">Işık mikroskobu</text>
+    <rect x="130" y="238" width="276" height="36" rx="7" fill="var(--c4-soft)" stroke="var(--c4)"/><text x="268" y="261" text-anchor="middle" fill="var(--ink)">Elektron mikroskobu</text>
+    <rect x="305" y="286" width="185" height="36" rx="7" fill="var(--c2-soft)" stroke="var(--c2)"/><text x="397" y="309" text-anchor="middle" fill="var(--ink)">X ışını</text>
+    <rect x="368" y="334" width="122" height="36" rx="7" fill="var(--c1-soft)" stroke="var(--c1)"/><text x="429" y="357" text-anchor="middle" fill="var(--ink)">NMR</text></g>
+  </svg>
+```
+
+Aynı ölçekte bir bakteri (*Staphylococcus aureus*) ile yan yana konduğunda sıralama büyükten küçüğe şöyledir: *Staphylococcus aureus*, klamidya, poksvirüs, herpesvirüs, influenza virüsü ve pikornavirüs (polio).
+
+```sirala
+baslik: Büyükten küçüğe sırala
+ogeler: [Staphylococcus aureus, Klamidya, Poksvirüs, Herpesvirüs, İnfluenza virüsü, Pikornavirüs (polio)]
+```
 
 ## Virüslerin şekli
 

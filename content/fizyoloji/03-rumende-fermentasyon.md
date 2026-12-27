@@ -17,6 +17,13 @@ hedefler:
 
 Ruminantlar yemi seçerek yer. Gıda seçiciliği sıralaması **keçi, koyun, sığır** biçiminde verilir. Alınan yem dört bölmeli bir mideye gelir: **rumen, retikulum, omazum ve abomazum**. İlk üçü **ön midedir**, asıl bezli mide abomazumdur. Rumenin içinde gaz üstte, sıvı altta toplanır.
 
+Yem bu bölmelerden düz bir çizgide geçmez. Önce rumene ve retikuluma iner, buradan **geviş için ağza döner**, yeniden yutulur. Yeterince işlenen içerik omazuma, oradan abomazuma ve bağırsağa geçer.
+
+```sirala
+baslik: Yemin yolunu sırala
+ogeler: [Yutulan yem rumene gelir, Retikuluma geçer, Geviş için ağza döner, Yeniden yutulup omazuma geçer, Abomazuma ulaşır, Bağırsağa iner]
+```
+
 ```etiketli
 baslik: Ruminant midesinin bölmeleri
 svg: |
@@ -26,7 +33,7 @@ svg: |
     <path d="M42 135 Q200 118 349 130" stroke="var(--c3)" stroke-width="2" stroke-dasharray="8 6" fill="none"/>
     <path d="M352 120 C375 85 425 95 432 135 C440 185 395 205 362 190 C348 180 345 145 352 120Z" fill="var(--c5-soft)" stroke="var(--c5)" stroke-width="3"/>
     <circle cx="380" cy="235" r="42" fill="var(--c4-soft)" stroke="var(--c4)" stroke-width="3"/>
-    <path d="M352 265 C320 290 240 300 200 318 C180 328 180 335 215 335 C300 338 400 330 412 285" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="3"/>
+    <path d="M352 265 C320 290 240 300 200 318 C180 328 180 335 215 335 C300 338 400 330 412 285 C400 268 372 258 352 265Z" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="3"/>
     <path d="M478 20 C455 60 420 90 385 108" stroke="var(--ink-2)" stroke-width="14" fill="none" stroke-linecap="round"/>
     <path d="M472 28 C450 62 418 88 390 103" stroke="var(--surface)" stroke-width="4" stroke-dasharray="9 8" fill="none" class="anim-akis"/>
     <g font-size="16" fill="var(--ink)" text-anchor="middle">
@@ -64,7 +71,7 @@ ciftler:
 
 Yeryüzündeki karbonun yaklaşık **yarısı selüloz** hâlindedir. Ne var ki memelilerde selülozu parçalayan **selülaz** enzimi yoktur. Ruminant bu enzimi mikroorganizmalardan ödünç alır: selüloz rumende uçucu yağ asitlerine çevrilir.
 
-**Fermentasyon**, organik bileşiklerin oksijensiz ortamda daha basit bileşiklere indirgenmesidir. Sonunda enerji açığa çıkar. Bir hayvanda fermentasyonun değeri, **fermentasyon odasının büyüklüğüyle** doğru orantılıdır. Aşağıdaki tablo türlerin yatırımını hangi bölmeye yaptığını gösterir.
+**Fermentasyon**, organik bileşiklerin oksijensiz ortamda daha basit bileşiklere indirgenmesidir. Sonunda enerji açığa çıkar. Bir hayvanda fermentasyonun değeri, **fermentasyon odasının büyüklüğüyle** doğru orantılıdır. Aşağıdaki tablo her türün hacmini hangi bölmede topladığını gösterir.
 
 | Tür | Mide (%) | İnce bağırsak (%) | Kör bağırsak (%) | Kolon ve rektum (%) |
 |---|---|---|---|---|
@@ -88,6 +95,8 @@ seriler:
 not: Sığırın hacmi midede, atınki kolon ve kör bağırsakta toplanır.
 ```
 
+Sayıları okurken büyük bölmenin **nerede** olduğuna bak. Sığır, koyun ve keçide büyük oda bağırsaktan **öncedir** (mide %67-71). Atta ise bağırsaktan **sonradır**: kolon, rektum ve kör bağırsak birlikte %61 eder. Bu yerleşim, ilk bölümde gördüğün farkı da açıklar. Sığırda mikroorganizmalar ince bağırsaktan önce çoğalır ve orada sindirilir. Atta ince bağırsağı geçtikten sonra çoğaldıkları için proteinleri dışkıyla kaybolur. Köpek ve kedide de midenin payı yüksektir, ama onlar besini başlıca kendi enzimleriyle sindirir.
+
 ### Kazanç ve bedel
 
 ```karsilastir
@@ -100,7 +109,7 @@ satirlar:
   - { ozellik: Enerji, degerler: [UYA başlıca yakıttır, "UYA içinde yalnızca propiyonik asit glikoza çevrilebilir"] }
 ```
 
-Fermentasyon ayrıca **bol tükürük, ön midelerde karıştırma hareketleri ve gazın atılması** gibi karmaşık bir düzen ister. Propiyonik asit dışındaki UYA'lar glikoza çevrilemediği için **süt verimi döneminde ve gebeliğin sonunda** ruminant propiyonik aside daha çok ihtiyaç duyar.
+Fermentasyon ayrıca **bol tükürük, ön midelerde karıştırma hareketleri ve gazın atılması** gibi karmaşık bir düzen ister. Ruminantın bağırsağına çok az glikoz ulaşır, bu yüzden glikozu kendisi yapmak zorundadır. UYA içinde glikoza çevrilebilen tek madde propiyonik asittir. **Süt verimi döneminde ve gebeliğin sonunda** ona daha çok ihtiyaç duyulması buna bağlıdır.
 
 ## Rumen mikroorganizmaları
 
@@ -118,7 +127,7 @@ Bakteriler kullandıkları maddeye göre adlandırılır:
 - **Asit kullananlar:** laktik, süksinik ve malik asit
 - **Üretenler:** amonyak, vitamin ve metan sentezleyenler
 
-**Primer bakteriler** asıl sindirimi yapar: selülolitik ve amilolitik bakteriler. **Sekonder bakteriler** primerlerin ürünlerini kullanır: laktik asit bakterileri ve metanojenler.
+**Primer bakteriler** asıl sindirimi yapar: selülolitik ve amilolitik bakteriler. **Sekonder bakteriler** primerlerin ürünlerini kullanır: laktik asit bakterileri ve metanojenler. Bu iş bölümü rumeni dengede tutar. Primer bakterilerin yaptığı laktik asit sekonder bakterilerce tüketildiği sürece birikmez.
 
 Bakteriler bitki parçasına **tutunarak** çalışır. Böylece mikroorganizmanın enzimi ile substrat bir arada kalır ve bakterilerin protozoonlara yem olması zorlaşır.
 
@@ -208,7 +217,11 @@ kod: |
   </svg>
 ```
 
-Propiyonat iki yoldan oluşur: laktat ve akrilil-KoA üzerinden ya da oksaloasetat ve süksinat üzerinden.
+Pirüvattan sonraki ayrımı adım adım okuyalım:
+
+- **Asetat ve bütirat**, pirüvatın asetil-KoA'ya çevrilmesiyle oluşur.
+- **Propiyonat** iki yoldan oluşur: laktat ve akrilil-KoA üzerinden ya da oksaloasetat ve süksinat üzerinden.
+- **Metan**, fermentasyonda açığa çıkan H₂'nin CO₂ ile birleşmesiyle oluşur. Metan sentezleyen bakteriler böylece ortamdaki hidrojeni toplar.
 
 ### Rasyon ürünü değiştirir
 
@@ -224,7 +237,7 @@ seriler:
 not: "Asetat : propiyonat oranı kuru otta 3:1, tane yemde 1:1'dir. Tane yemdeki bütirat değeri yaklaşıktır."
 ```
 
-Kaba yem asetatı, tane yem propiyonatı öne çıkarır.
+Kaba yem asetatı, tane yem propiyonatı öne çıkarır. Dikkat: tane yemde de asetat ilk sıradadır (%40), ama propiyonat ona çok yaklaşır (%37). Propiyonat glikoza çevrilebildiği için bu değişim hayvanın glikoz kaynağını da artırır.
 
 ## Protein ve azot ekonomisi
 
@@ -284,17 +297,21 @@ Yemdeki proteinin, NPN'nin ve ürenin deaminasyonuyla oluşur. Fazlası rumenden
 
 Protozoonlar doymamış uzun zincirli yağ asitlerini, özellikle **PUFA**'ları (*polyunsaturated fatty acids*, çoklu doymamış yağ asitleri) kendi içlerine alır.
 
+Bakteriler için durum farklıdır. Yağı enerji kaynağı olarak kullanamazlar, üstelik yağ yem parçasını sararak tutunmalarını zorlaştırır. Yemde yağın yüksek olması bu yüzden fermentasyonu yavaşlatır.
+
 ## Fermentasyonun son ürünleri
 
-Son ürünler **UYA, gazlar, laktik asit, elektrolitler, su ve amonyaktır**. Bunlar vücutta farklı yerlere gider: UYA'lar karaciğere ve memeye ulaşır, propiyonik asitten glikoz yapılır, fazla amonyak üreye döner, bağırsaktan emilen amino asit, yağ asidi, mineral ve vitaminler süte katılır.
+Son ürünler **UYA, gazlar, laktik asit, elektrolitler, su ve amonyaktır**. Bunlar vücutta farklı yerlere gider: UYA'lar karaciğere ve memeye ulaşır, propiyonik asitten glikoz yapılır, fazla amonyak üreye döner. Bağırsaktan emilen amino asit, yağ asidi, mineral, vitamin ve su da memeye ulaşır. Rumende parçalanamayan protein mikrop proteiniyle birlikte bağırsağa geçer, sindirilemeyen kısmı dışkıyla atılır.
 
 ### Uçucu yağ asitleri
 
-UYA'lar ruminantın enerji ihtiyacının **%70'ini** karşılar. Neredeyse tamamı rumenden emilip portal dolaşımla karaciğere gider. Yarısı **pasif difüzyonla**, yarısı **bikarbonatla yer değiştirerek** (kolaylaştırılmış difüzyon) emilir.
+UYA'lar ruminantın enerji ihtiyacının **%70'ini** karşılar. Neredeyse tamamı rumenden emilip portal dolaşımla karaciğere gider. Yarısı **pasif difüzyonla**, yarısı **bikarbonatla yer değiştirerek** (kolaylaştırılmış difüzyon) emilir. İkinci yolun ek bir yararı vardır: rumenden bir asit alınırken karşılığında rumene bir tampon, yani bikarbonat verilir.
 
 ### Laktik asit
 
 Bazı amilolitik bakteriler nişastayı sindirirken UYA'nın yanında laktik asit de yapar. Normalde miktar azdır ve sekonder bakteriler bunu **propiyonata** çevirir. Nişastadan zengin yem verilince pH düşer. Propiyonat üreten bakteriler çalışamaz olur, amilolitikler sürdürür, laktik asit birikir ve pH daha da iner.
+
+Bu döngünün tehlikesi, düşen pH'nın önce tüketicileri etkisizleştirmesidir. Üretim sürerken tüketim durduğu için asit hızla birikir. Sonuçlarını bir sonraki bölümde ruminal asidoz başlığında göreceksin.
 
 ### Gazlar
 
@@ -302,8 +319,7 @@ Bazı amilolitik bakteriler nişastayı sindirirken UYA'nın yanında laktik asi
 |---|---|
 | CO₂ | %60 |
 | CH₄ | %30-40 |
-| N₂ | az |
-| H₂S, H₂, O₂ | çok az |
+| N₂, H₂S, H₂, O₂ | çok az |
 
 Slayta göre sığırda dakikada 12-30 litre gaz oluşur ve özefagusun dakikada 3-17 kez genişlemesiyle dışarı atılır. Bu olaya **erüktasyon** (geğirme) denir.
 

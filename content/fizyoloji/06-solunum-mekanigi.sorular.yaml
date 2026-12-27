@@ -29,8 +29,8 @@ test:
   - { s: "Torakal solunumda inspirasyona katılan kas hangisidir?", o: ["M. intercostalis externus", "M. masseter", "M. rectus abdominis", "M. gluteus", "M. detrusor"], c: 0, a: "M. intercostalis internus'un kıkırdaklar arasındaki bölümü de inspirasyona katılır." }
   - { s: "Bronşiyollere doğru ilerledikçe duvarda hangi değişim görülür?", o: ["Kıkırdak artar", "Titrek tüylü epitel kalınlaşır", "Düz kas tümüyle kaybolur", "Kıkırdak ve titrek tüylü epitel azalır", "Çizgili kas ortaya çıkar"], c: 3, a: "Terminal bronşiyolde düz kas bulunur ve hava akışını ayarlar." }
   - { s: "Dinlenme tidal volümü en büyük olan hangisidir?", o: ["Sığır", "İnsan", "At", "Keçi", "Köpek"], c: 2, a: "At 6000, sığır 3800, insan 500, keçi 350, köpek 200 mL'dir." }
-  - { s: "Visköz solunum dirençlerini hangi ikili oluşturur?", o: ["Yüzey gerilimi ve elastik yapılar", "Akım direnci ve doku direnci", "Akım direnci ve yüzey gerilimi", "Doku direnci ve sürfektan", "Pleura sıvısı ve elastik yapılar"], c: 1, a: "Elastik yapılar ile yüzey gerilimi elastik dirençlerdir." }
-  - { s: "Sürfektan eksikliğinde beklenen bulgu hangisidir?", o: ["Alveol duvarının çökmeye yatkın olması", "Kostaların kırılması", "Diyaframın kalınlaşması", "Trakeanın daralması", "Rezidüel volümün sınırsız artması"], c: 0, a: "Sürfektan kollapsı, plazma dolmasını ve alveol kararsızlığını engeller." }
+  - { s: "Visköz solunum dirençlerini hangi ikili oluşturur?", o: ["Yüzey gerilimi ve elastik yapılar", "Pleura sıvısı ve elastik yapılar", "Akım direnci ve yüzey gerilimi", "Doku direnci ve sürfektan", "Akım direnci ve doku direnci"], c: 4, a: "Elastik yapılar ile yüzey gerilimi elastik dirençlerdir." }
+  - { s: "Sürfektan eksikliğinde beklenen bulgu hangisidir?", o: ["Rezidüel volümün sınırsız artması", "Kostaların kırılması", "Diyaframın kalınlaşması", "Trakeanın daralması", "Alveol duvarının çökmeye yatkın olması"], c: 4, a: "Sürfektan kollapsı, plazma dolmasını ve alveol kararsızlığını engeller." }
 uzun:
   - s: "Bir inspirasyon ve ekspirasyon boyunca intrapleural ve intrapulmoner basınçların değişimini, havanın hareketiyle ilişkilendirerek anlat."
     c: |

@@ -12,13 +12,13 @@ hedefler:
   - Prionun fiziksel ve kimyasal dirençlerini ve prion hastalıklarını bulaşma yoluyla eşleştirebilmek
 ---
 
-RNA virüsleri DNA virüslerine göre daha kalabalık ve daha çeşitlidir. Bu bölümde önce pozitif polariteli, sonra negatif polariteli, ardından segmentli ve çift iplikçikli RNA ailelerini göreceğiz. Retrovirüslerden sonra da kapsid bile taşımayan subviral ajanlara geçeceğiz.
+Bu bölümde önce pozitif polariteli, sonra negatif polariteli, ardından segmentli ve çift iplikçikli RNA ailelerini göreceğiz. Retrovirüslerden sonra da kapsid bile taşımayan subviral ajanlara geçeceğiz.
 
 ```widget
 ad: viroloji/AileTablosu
 ```
 
-## ssRNA genomuna sahip pozitif polariteli viruslar
+## ssRNA genomuna sahip pozitif polariteli virüsler
 
 | Virüs ailesi | Simetri | Zarf | Virion büyüklüğü (nm) | NA formu | NA uzunluğu (kb) |
 |---|---|---|---|---|---|
@@ -126,7 +126,7 @@ gruplar:
   Coronaviridae: [Feline coronavirus, Avian coronavirus]
 ```
 
-## ssRNA genomuna sahip negatif polariteli viruslar
+## ssRNA genomuna sahip negatif polariteli virüsler
 
 | Virüs ailesi | Simetri | Zarf | Virion büyüklüğü (nm) | NA formu | NA uzunluğu (kb) |
 |---|---|---|---|---|---|
@@ -136,7 +136,7 @@ gruplar:
 | *Pneumoviridae* | Helikal | + | 150-200 | Lineer | 15 |
 | *Rhabdoviridae* | Helikal | + | 75 x 180 | Lineer | 12-16 |
 
-Bu grupta bütün aileler zarflıdır. *Filoviridae* ve *Rhabdoviridae* virionları iki boyutuyla verilir, çünkü biri ipliksi, diğeri mermi biçimlidir.
+Bu grupta bütün aileler zarflıdır. *Filoviridae* ve *Rhabdoviridae* virionları iki boyutuyla (en x boy) verilir.
 
 ### Filoviridae
 
@@ -158,7 +158,7 @@ Bu grupta bütün aileler zarflıdır. *Filoviridae* ve *Rhabdoviridae* virionla
 | *Rubulavirinae* | *Orthorubulavirus* | Kabakulak (mumps) virusu |
 
 :::onemli Morbillivirus cinsi
-Veteriner hekimlikte en çok adı geçen cinslerden biridir: sığır vebası, köpek gençlik hastalığı, küçük ruminantların vebası ve kızamık aynı cinste toplanır. Bu dört hastalığın etkeni akraba virüslerdir.
+Sığır vebası, köpek gençlik hastalığı (distemper), küçük ruminantların vebası (PPR) ve kızamık virüsleri aynı cinste toplanır: *Morbillivirus*.
 :::
 
 ### Rhabdoviridae
@@ -176,7 +176,7 @@ Veteriner hekimlikte en çok adı geçen cinslerden biridir: sığır vebası, k
 
 Tek cins verilir: ***Orthobornavirus***. Türleri: Mammalian 1 orthobornavirus, Mammalian 2 orthobornavirus, Elapid 1 orthobornavirus, Passeriform 1 orthobornavirus.
 
-## Zarflı ve segmentli negatif polariteli viruslar
+## Zarflı ve segmentli negatif polariteli virüsler
 
 | Virüs ailesi | Simetri | Zarf | Virion (nm) | NA formu | NA uzunluğu (kb) |
 |---|---|---|---|---|---|
@@ -198,7 +198,7 @@ Tek cins verilir: ***Orthobornavirus***. Türleri: Mammalian 1 orthobornavirus, 
 
 ### Arenaviridae
 
-Cins: ***Mamarenavirus***. İnsanlarda etkili olan Lassa virus ve Junin virus ile deneysel çalışmalarda kullanılan lenfositik koriomeningitis virusu önemlidir.
+Cins: ***Mamarenavirus*** (slaytta "24 cins içerir" notuyla). İnsanlarda etkili olan Lassa virus ve Junin virus ile deneysel çalışmalarda kullanılan lenfositik koriomeningitis virusu önemlidir.
 
 ### Elliovirales takımı (3 segmentli)
 
@@ -227,7 +227,7 @@ ciftler:
   - [Filoviridae, Marburg marburgvirus]
 ```
 
-## dsRNA genomuna sahip viruslar
+## dsRNA genomuna sahip virüsler
 
 | Virüs ailesi | Simetri | Zarf | Virion (nm) | NA formu | NA uzunluğu (kb) |
 |---|---|---|---|---|---|
@@ -235,17 +235,17 @@ ciftler:
 | *Birnaviridae* (2 segmentli) | Kübik | − | 60 | Lineer | 7 |
 | *Picobirnaviridae* (2 segmentli) | Kübik | − | 35-40 | Lineer | 4 |
 
-Üç aile de kübik simetrili ve zarfsızdır.
+Üçü de kübik simetrili ve zarfsızdır; genomları lineer ve segmentlidir.
 
 ### Reovirales
 
-| Alt familya | Cins | Segment | Virüsler |
+| Alt grup | Cins | Segment | Virüsler |
 |---|---|---|---|
 | *Sedoreoviridae* | *Orbivirus* | 10 | At vebası virusu, mavi dil virusu, Epizootic haemorrhagic fever virus |
 | *Sedoreoviridae* | *Rotavirus* | 11 | Buzağı rotavirusu, human rotavirus |
 | *Spinareoviridae* | *Aquareovirus* | 11 | - |
 | *Spinareoviridae* | *Coltivirus* | 12 | Colorado tick fever virus |
-| *Spinareoviridae* | *Orthoreovirus* | 10 | Memeli ve reptil reovirusları, piscine orthoreoviruslar |
+| *Spinareoviridae* | *Orthoreovirus* | 10 | Memeli ve reptil reovirüsleri, piscine orthoreovirüsler |
 
 ### Birnaviridae ve Picobirnaviridae
 
@@ -280,7 +280,7 @@ Retrovirüsler kendi başlarına ayrı bir yere sahiptir:
 
 ## Subviral ajanlar
 
-Virüsten de basit yapıda enfeksiyöz ajanlar vardır. Üç grupta incelenir.
+Subviral ajanlar üç grupta incelenir: viroidler, uydu enfeksiyöz ajanlar ve prionlar.
 
 ### Viroidler
 
@@ -288,7 +288,7 @@ Kapsid taşımayan, **çıplak RNA**'dan oluşan en küçük yapılı enfeksiyö
 
 ### Uydu enfeksiyöz ajanlar (satellite agents)
 
-Çoğalabilmeleri ve enfeksiyon oluşturabilmeleri için **yardımcı bir virusa** ihtiyaç duyarlar. Ortamda bulunan bu virusa **yardımcı virus** denir.
+Çoğalabilmeleri ve enfeksiyon oluşturabilmeleri için **yardımcı bir virüse** ihtiyaç duyarlar. Ortamda bulunan bu virüse **yardımcı virus** denir.
 
 İki tip uydu enfeksiyöz ajan vardır: **uydu nükleik asit** ve **uydu virus**. Uydu nükleik asit genomu ssRNA, dsRNA veya ssDNA olabilir. En fazla karşılaşılan tip ssRNA genomlu olanlardır ve bunlar **virusoid** olarak tanımlanır. En iyi örnek **Hepatitis D virus**'tur; bu virusoid, enfeksiyon oluşturmak için **Hepatitis B virusunu** yardımcı virus olarak kullanır.
 
@@ -313,8 +313,8 @@ Bugüne kadar tespit edilmiş iki tip prion proteini vardır:
 
 | Tip | Açılımı | Özelliği |
 |---|---|---|
-| **PrP^C^** | Cellular | Normal prion proteini formu. Özellikle sinir dokusunda ve lenforetiküler dokularda bulunur. Zararlı değildir. |
-| **PrP^SC^** | Scrapie | Anormal prion. |
+| **PrP<sup>C</sup>** | Cellular | Normal prion proteini formu. Özellikle sinir dokusunda ve lenforetiküler dokularda bulunur. Zararlı değildir. |
+| **PrP<sup>SC</sup>** | Scrapie | Anormal prion. |
 
 **Prionun özellikleri:**
 
@@ -350,9 +350,8 @@ sutunlar: [Viroid, Uydu ajan, Prion]
 satirlar:
   - { ozellik: Yapı, degerler: [Çıplak RNA, "Nükleik asit ya da virus", Protein] }
   - { ozellik: Nükleik asit, degerler: ["ssRNA, sirküler", "ssRNA, dsRNA veya ssDNA", Taşımadığı kabul edilir] }
-  - { ozellik: Kapsid, degerler: [Yok, Uydu virusta var, Yok] }
-  - { ozellik: Çoğalma, degerler: [Kendi başına, Yardımcı virus gerekir, "Protein yapısında, TSE oluşturur"] }
-  - { ozellik: Büyüklük ölçüsü, degerler: [250-400 nükleotid, Değişken, 208-254 aminoasit] }
+  - { ozellik: Ayırt edici yönü, degerler: [En küçük yapılı enfeksiyöz ajan, Yardımcı virus gerekir, TSE oluşturur] }
+  - { ozellik: Büyüklük ölçüsü, degerler: [250-400 nükleotid, Belirtilmemiş, 208-254 aminoasit] }
 ```
 
 ```gruplandir

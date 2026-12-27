@@ -9,12 +9,12 @@ dy:
   - { s: "Mycoplasma uygun koşullara dönünce hücre duvarını yeniden yapar.", c: false, a: "Bu özellik L-formlarına aittir; Mycoplasma hiçbir zaman duvar yapamaz." }
   - { s: "Beta-laktamlar transpeptidaza geri dönüşsüz bağlanır.", c: true, a: "Moleküler benzerlikle enzimin aktif bölgesine oturur ve sentezin son aşamasını durdururlar." }
 bosluk:
-  - { s: "NAMA ile NAGA arasındaki ___ glikozit bağı ___ enziminin hedefidir.", c: ["beta 1-4|β 1-4|beta-1,4|beta 1,4|β-1,4", "lizozim|muramidaz"], a: "Lizozimin öbür adı muramidazdır." }
-  - { s: "Tetrapeptidin üçüncü sırasında gram pozitiflerde ___, gram negatiflerde ___ bulunur.", c: ["lizin|L-lizin", "DAP|diaminopimelik asit"], a: "Öbür üç amino asit iki grupta da aynıdır." }
-  - { s: "Penisilin bağlayan proteinlerin kısaltması ___'dir.", c: ["PBP"], a: "Transpeptidaz, endopeptidaz ve karboksipeptidaz bu gruptadır." }
-  - { s: "Dış membrandaki ___ şeker, amino asit ve antibiyotiklerin girişine izin verir.", c: ["porinler|porin"], a: "Geçiş pasiftir." }
+  - { s: "NAMA ile NAGA arasındaki ___ glikozit bağı ___ enziminin hedefidir.", c: ["beta 1-4|β 1-4|beta-1,4|beta 1,4|β-1,4|beta 1→4|β 1→4|1-4|1,4", "lizozim|muramidaz|lizozim (muramidaz)"], a: "Lizozimin öbür adı muramidazdır." }
+  - { s: "Tetrapeptidin üçüncü sırasında gram pozitiflerde ___, gram negatiflerde ___ bulunur.", c: ["lizin|L-lizin", "DAP|diaminopimelik asit|diaminopimelik asit (DAP)"], a: "Öbür üç amino asit iki grupta da aynıdır." }
+  - { s: "Penisilin bağlayan proteinlerin kısaltması ___'dir.", c: ["PBP|PBP'ler|PBPs"], a: "Transpeptidaz, endopeptidaz ve karboksipeptidaz bu gruptadır." }
+  - { s: "Dış membrandaki ___ şeker, amino asit ve antibiyotiklerin girişine izin verir.", c: ["porinler|porin|porin proteinleri|porlar"], a: "Geçiş pasiftir." }
   - { s: "LPS'nin türe özgü bölümüne ___ antijeni ya da ___ antijen denir.", c: ["O", "somatik"], a: "Laboratuvar tanısında sık kullanılır." }
-  - { s: "Duvarını yitiren gram pozitif bakteriye ___, gram negatif bakteriye ___ denir.", c: ["protoplast", "sferoplast"], a: "Sferoplastta dış membran kalıntısı bulunur." }
+  - { s: "Duvarını yitiren gram pozitif bakteriye ___, gram negatif bakteriye ___ denir.", c: ["protoplast", "sferoplast|spheroplast"], a: "Sferoplastta dış membran kalıntısı bulunur." }
   - { s: "Gram boyamada renk giderme basamağında %___ alkol kullanılır.", c: ["95"], a: "Ardından sulu fuksinle 1 dakika boyanır." }
   - { s: "Aside dirençli bakterilerin duvarında ___ asit bulunur.", c: ["mikolik"], a: "Mycobacterium, Nocardia ve Corynebacterium cinslerinde görülür." }
   - { s: "Gram negatiflerde beta-laktamaz ___ aralıkta yoğunlaşır.", c: ["periplazmik"], a: "Bu yüzden doz artırmak enzimi tüketemez." }

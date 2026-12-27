@@ -1,0 +1,73 @@
+dy:
+  - { s: "DNA virüsleri RNA virüslerinden daha fazla gen taşır.", c: true, a: "Gen sayısı virüse göre değişir, DNA virüsleri daha fazla gen kapsar." }
+  - { s: "Urasil bir pürin bazıdır.", c: false, a: "Pürinler adenin ve guanindir. Sitozin, timin ve urasil pirimidindir." }
+  - { s: "Sirküler genom yapısı enfektivite için zorunludur.", c: false, a: "Enfektivite için gerekmez; konak genomuna entegrasyonu sağlar." }
+  - { s: "Çıplak viral nükleik asidin konakçı spektrumu, virioninkinden daha geniştir.", c: true, a: "Kapsidin reseptör seçiciliği ortadan kalktığı için genişler." }
+  - { s: "Çıplak nükleik asit, kapsid proteinlerine karşı oluşan antikorlarla nötralize edilir.", c: false, a: "Kapsid bulunmadığı için bu antikorlar etkisizdir." }
+  - { s: "Mutant terimi, varyanttan farklı olarak genotipik değişimi de kapsar.", c: true, a: "Pratikte iki terim eş anlamlı kullanılır." }
+  - { s: "Belirsiz (silent) mutasyonda kodon değişir ama amino asit değişmez.", c: true, a: "Bu yüzden proteinin dizisi aynı kalır." }
+  - { s: "Kalıp değiştirme mutasyonlarında geri dönüş sık görülür.", c: false, a: "Geri dönüş nokta mutasyonlarda mümkündür, çatısal mutasyonda yoktur." }
+  - { s: "UV ışını pirimidin bazları arasında kovalent bağ oluşturarak zincirin yamulmasına yol açabilir.", c: true, a: "Bu olaya dimerizasyon denir." }
+  - { s: "Attenüe virüs çoğalma yeteneğini de yitirmiştir.", c: false, a: "Yalnız virülansını yitirir; çoğalma ve immünojenik özelliklerini korur." }
+bosluk:
+  - { s: "Bir amino asidi şifreleyen, ardışık üç bazlık yapıya ___ denir.", c: ["kodon"], a: "Örnek: AGU." }
+  - { s: "Nükleotid; baz, ___ ve fosforik asitten oluşur.", c: ["şeker|seker"], a: "Nükleotidler birleşerek polinükleotidi kurar." }
+  - { s: "Pürin bazları ___ ve ___ bazlarıdır.", c: ["adenin|A|guanin|G", "guanin|G|adenin|A"], a: "Pirimidinler sitozin, timin ve urasildir." }
+  - { s: "Kapsidinde konak hücre DNA'sı taşıyan partiküle ___ denir.", c: ["pseudovirion|psödovirion"], a: "Papillomavirüsler örnektir." }
+  - { s: "Virüs popülasyonunun heterojen yapısını tanımlayan terim ___ sözcüğüdür.", c: ["quasispecies|kuazispecies|varsayılan tür"], a: "Türkçesi varsayılan tür olarak verilir." }
+  - { s: "Bir bölgeye özgü filogenetik hatta ___ denir.", c: ["topotip"], a: "Serotip serolojik, biyotip biyolojik özelliğe dayanır." }
+  - { s: "Kodonun stop kodonuna dönüştüğü nokta mutasyona ___ mutasyon denir.", c: ["anlamsız|nonsense"], a: "Polipeptid sentezi o noktada durur." }
+  - { s: "Popülasyonda mutasyon oranını artıran maddelere ___ denir.", c: ["mutajen|mutajenler"], a: "Bu yolla oluşan mutasyon indüktedir." }
+  - { s: "Proflavin ve akridin oranj, ___ yapan mutajenlerdir.", c: ["interkalasyon"], a: "Akridin boyaları grubundandır." }
+  - { s: "Adeno-associated virus ancak ___ varlığında çoğalabilir.", c: ["adenovirüs|adenovirus"], a: "Defektif interfere edici mutantlara örnek verilir." }
+test:
+  - { s: "Tek iplikçikli DNA taşıyan iki virüs grubu hangisidir?", o: ["Adenovirüs ve herpesvirüs", "Parvovirüs ve circovirüs", "Reovirüs ve birnavirüs", "Poksvirüs ve asfavirüs", "Papilloma ve polyomavirüs"], c: 1, a: "DNA virüslerinin geri kalanı çift iplikçiklidir." }
+  - { s: "Entegrasyondan önce sirküler hâle geçtiği gösterilen lineer genomlu virüsler hangileridir?", o: ["Parvovirüs ve reovirüs", "Birnavirüs ve arenavirüs", "Adenovirüs ve herpesvirüs", "Poksvirüs ve filovirüs", "Circovirüs ve hepadnavirüs"], c: 2, a: "Sirküler yapı konak genomuna entegrasyonu sağlar." }
+  - { s: "Çıplak RNA'sı enfektif olan aile hangisidir?", o: ["Rhabdoviridae", "Paramyxoviridae", "Filoviridae", "Orthomyxoviridae", "Picornaviridae"], c: 4, a: "Pozitif polariteli RNA doğrudan mRNA gibi çalışır. Negatif polaritelilerde viriona bağlı transkriptaz gerekir." }
+  - { s: "RNA virüslerinde mutasyon oranının DNA virüslerinden yüksek olmasının nedeni nedir?", o: ["RNA'nın daha çok gen taşıması", "Zarfın mutasyonu artırması", "RNA'nın yalnız sitoplazmada bulunması", "DNA polimerazın onarıcı görevinin olması", "RNA virüslerinin UV'den etkilenmemesi"], c: 3, a: "Proofreading DNA virüslerindeki hatayı azaltır." }
+  - { s: "UAU (tirozin) kodonu UAA'ya dönüştü. Bu hangi tür mutasyondur?", o: ["Belirsiz (silent)", "Yanlış anlamlı (missense)", "Anlamsız (nonsense)", "Kalıp değiştirme", "Dimerizasyon"], c: 2, a: "UAA stop kodonudur, protein sentezi durur." }
+  - { s: "Aşağıdakilerden hangisi nokta mutasyonun özelliği değildir?", o: ["Bir bazın yerini başka baz alır", "Moleküler ağırlık değişmez", "Geri dönüş olabilir", "En fazla bir amino asit değişir", "Okuma çerçevesi kayar"], c: 4, a: "Çerçevenin kayması inzersiyon ve delesyonun sonucudur." }
+  - { s: "Aşağıdaki mutajen eşleştirmelerinden hangisi doğrudur?", o: ["5-florourasil: alkilleyici", "Maleik anhidrit: asilleyici", "Akriflavin: baz analoğu", "Nitrozoguanidin: interkalasyon", "2-aminopürin: asilleyici"], c: 1, a: "5-florourasil ve 2-aminopürin baz analoğu, nitrozoguanidin alkilleyici, akriflavin interkalasyon yapan ajandır." }
+  - { s: "İyonize etmeyen mutajen ışın hangisidir?", o: ["Gama ışını", "X ışını", "Ultraviyole", "Gama ve X ışını", "Beta ışını"], c: 2, a: "Gama ve X ışınları iyonize edicidir." }
+  - { s: "Mutantların karşılaştırıldığı orijinal, genellikle laboratuvara adapte suşa ne ad verilir?", o: ["Varyant", "Topotip", "Quasispecies", "Doğal (vahşi) tip", "Genotip"], c: 3, a: "Varyant, doğal tipten fenotipik olarak farklı olandır." }
+  - { s: "TS (temperature sensitive) mutantlar hangi grupta yer alır?", o: ["Kondisyonel letal mutantlar", "Enzim kusurlu mutantlar", "Nodül tipi mutantlar", "Nötralizasyondan kaçan mutantlar", "Defektif interfere edici mutantlar"], c: 0, a: "Soğuğa adapte ve konağa bağlı mutantlar da bu gruptadır." }
+  - { s: "Bir virüs hastalık yapma gücünü yitirmiş, ama çoğalabiliyor ve bağışıklık uyandırıyor. Bu durum nedir?", o: ["Dimerizasyon", "Transformasyon", "Attenüasyon", "Segmentasyon", "Terminasyon"], c: 2, a: "Attenüasyon spontan mutasyonlar sonucunda oluşur." }
+  - { s: "Enzim kusurlu mutantlara örnek olarak hangisi verilir?", o: ["Retrovirüslerde revers transkriptaz", "Herpesvirüslerde timidin kinaz", "Poksvirüslerde RNA polimeraz", "İnfluenzada nöraminidaz", "Reovirüslerde transkriptaz"], c: 1, a: "Timidin kinaz, asikloviri etkin hâle getiren enzimdir." }
+uzun:
+  - s: "Çıplak viral nükleik asit hangi durumlarda enfektif olmaz? Virion ile çıplak nükleik asidi karşılaştırın."
+    c: |
+      **Enfektif olmama nedenleri**
+      1. DNA virüsü transkripsiyon için viral transkriptaza gerek duyuyorsa enfeksiyon yeteneği azalır.
+      2. Negatif polariteli RNA virüsünde mRNA sentezi viriona bağlı transkriptaza bağlıdır; çıplak RNA'da bu enzim yoktur.
+      3. Çıplak nükleik asidin enfektivitesi viriondan zayıftır.
+
+      **Karşılaştırma:** Çıplak nükleik asit hücre dışı sıvıdaki nükleazlarla ve hücre tarafından daha çabuk yıkılır. Kapsidin reseptör seçiciliği kalktığı için konakçı spektrumu genişler. Kapsid antikorlarıyla nötralize edilemez.
+    olcut: ["Transkriptaz gereksinimini açıklama", "Negatif polariteyi örnekleme", "Nükleaz duyarlılığı", "Spektrum ve nötralizasyon farkı"]
+  - s: "Nokta mutasyon ile kalıp değiştirme mutasyonunu oluşum, protein üzerindeki etki ve geri dönüş yönünden karşılaştırın."
+    c: |
+      **Nokta mutasyon:** Bir bazın yerini başka baz alır. Moleküler ağırlık değişmez, en fazla bir amino asit değişir, geri dönebilir. Missense (tek amino asit değişir), silent (amino asit değişmez) ve nonsense (stop kodonu oluşur) olarak ayrılır.
+
+      **Kalıp değiştirme:** Baz eklenmesi veya silinmesiyle okuma çerçevesi kayar. Protein sentezi durur ya da protein fonksiyonunu yitirir. Delesyonla defektif mutantlar oluşabilir; bunlar çoğalmak için başka virüse gerek duyar. Geri dönüşü yoktur.
+    olcut: ["Oluşum farkı", "Nokta mutasyonun üç alt türü", "Çerçeve kayması ve defektif mutant", "Geri dönüş farkı"]
+  - s: "Mutajenleri gruplandırıp her gruba örnek verin; UV'nin etkisini açıklayın."
+    c: |
+      - **Fiziksel:** UV (iyonize etmeyen), gama ve X ışını (iyonize eden), ısı, pH
+      - **Baz analogları:** 5-bromourasil, 5-florourasil, 2-aminopürin, 5-azasidin
+      - **Bazları değiştirenler:** Nitröz asidi, hidroksilamin
+      - **Alkilleyiciler:** Nitrozoguanidin, etil metil sülfonat, metil metan sülfonat, sülfür
+      - **Asilleyiciler:** Asetik anhidrit, maleik anhidrit, benzoil klorid
+      - **İnterkalasyon yapanlar:** Proflavin, akriflavin, akridin oranj
+
+      UV, pirimidin bazları arasında kovalent bağ kurar (dimerizasyon), zincir yamulur.
+    olcut: ["Altı grubu verme", "Her gruba örnek", "UV ve dimerizasyon ilişkisi"]
+  - s: "Viral mutant tiplerini sıralayın, örnek verilenleri belirtin."
+    c: |
+      1. Kondisyonel letal mutantlar: ısıya duyarlı (TS), soğuğa adapte, konağa bağlı
+      2. Isı mutantları
+      3. Plak morfoloji mutantları
+      4. Nodül tipi mutantlar
+      5. Antiviral ajanlara dirençli mutantlar: herpesvirüs, retrovirüs
+      6. Enzim kusurlu mutantlar: herpesvirüslerde timidin kinaz
+      7. Defektif interfere edici mutantlar: adenovirüs varlığında çoğalan *Adeno-associated virus*
+      8. Nötralizasyondan kaçan mutantlar
+    olcut: ["Sekiz tipi sayma", "Kondisyonel letal alt gruplarını verme", "Örnekleri doğru eşleştirme"]

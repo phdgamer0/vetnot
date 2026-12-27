@@ -1,0 +1,66 @@
+- no: 5
+  ad: Final provası
+  seviye: 5
+  sure: 60
+  aciklama: Sistemleri birleştiren senaryolar, hesaplar ve üç yazılı soru.
+  sorular:
+    - { t: test, s: "Pariyetal hücrelerin yoğun çalıştığı bir öğünden sonra kanın geçici olarak alkalileşmesini hangi olay açıklar?", o: ["Müsin salgısının kana karışması", "HCO₃⁻'ün Cl⁻ karşılığında doku sıvısına geçmesi", "Pankreas bikarbonatının bağırsaktan atılması", "Safra tuzlarının geri emilmesi", "H⁺'nin böbrekten geri emilmesi"], c: 1, a: "Lümene verilen her H⁺ için kana bir HCO₃⁻ geçer. Buna alkali dalga denir." }
+    - { t: test, s: "Ana pankreas kanalı tıkanan bir hayvanda aşağıdakilerden hangileri beklenir?\nI. Duodenumda asidin yeterince nötrlenememesi\nII. Yağ sindiriminin bozulması\nIII. İnsülinin kana ulaşamaması", o: ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Bikarbonat ve lipaz kanalla gelir. İnsülin ise doğrudan kana verilir, kanaldan etkilenmez." }
+    - { t: test, s: "Bir hayvanda karbonhidrat ve protein emilimi normal, yağ emilimi bozuktur. Bağırsak villuslarında özellikle hangi yapının tıkanması bu tabloyu açıklar?", o: ["Lakteal", "Portal vene giden kılcallar", "Goblet hücresi", "Fırça kenarındaki maltaz", "Na⁺-glikoz taşıyıcısı"], c: 0, a: "Şilomikronlar laktealden lenfe geçer. Şeker ve amino asitler kan kılcallarına gider." }
+    - { t: test, s: "Sindirim kanalına günde 8200 mL sıvı giriyor. İnce bağırsağın emilimi 6700'den 5200 mL'ye düşer ve kolon yine 1400 mL emerse dışkıyla kaç mL su atılır?", o: ["100", "1400", "1500", "1600", "3000"], c: 3, a: "8200 − 5200 − 1400 = 1600 mL. Normalde 100 mL'dir." }
+    - { t: test, s: "Bir sığır sürüsü, yağ oranı çok yüksek yeni bir yeme bir günde geçiriliyor. Fermentasyonun yavaşlamasını hangileri açıklar?\nI. Yağın yem parçalarını sarması\nII. Bakterilerin yağı enerji kaynağı olarak kullanamaması\nIII. Mikroorganizmaların 3-4 haftalık uyum süresinin tanınmaması", o: ["Yalnız II", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 4, a: "Hem yağ hem ani değişim mikroorganizmaların çalışmasını kısıtlar." }
+    - { t: test, s: "Baklagil yiyen bir sığırda rumen gerilmiş, motilite azalmıştır. Zincirin en olası sırası hangisidir?", o: ["Motilite artışı, erüktasyon, köpük", "Saponin, köpük, gazın atılamaması, gerilme, motilite azalması", "Laktik asit, köpük, motilite artışı", "Gerilme, saponin, laktobasil artışı", "Hipokalsemi, köpük, erüktasyon artışı"], c: 1, a: "Köpüklü timpanide köpük gazı tutar, aşırı gerilen rumende motilite düşer." }
+    - { t: test, s: "Aşağıdakilerden hangisi rumen protozoonlarının yavru ruminanta geçişini en çok engeller?", o: ["Buzağının su içmesi", "Buzağının tane yem alması", "Buzağının doğumdan sonra tüm yetişkinlerden ayrı tutulması", "Buzağının saman yemesi", "Buzağının süt içmesi"], c: 2, a: "Protozoonlar dış koşullara dayanıksızdır, yetişkinlerle temas gerekir." }
+    - { t: dy, s: "Ruminantta üre, idrarla atılmanın yanında tükürük ve kan yoluyla rumene dönüp yeniden mikrop proteinine katılabilir.", c: true, a: "Üreaz üreyi amonyağa çevirir, mikroorganizma onu proteinine katar." }
+    - { t: test, s: "Kursağı alınmış ama proventrikulusu ve taşlığı sağlam bir tavukta en doğrudan etkilenen iş hangisidir?", o: ["HCl salgısı", "Besinin depolanıp ıslatılması", "Besinin kum ve çakılla ezilmesi", "Pepsinojen yapımı", "Safra salgısı"], c: 1, a: "Asit ve pepsinojen proventrikulustan gelir, öğütme taşlıktadır." }
+    - { t: test, s: "Dakikada 12 kez soluyan atın tidal volümü 6 L'dir. Dakika akciğer volümü kaç litredir?", o: ["12", "45", "55", "60", "72"], c: 4, a: "6 × 12 = 72 L/dk." }
+    - { t: test, s: "Alveolleri sönmeye yatkın olan bir yavru düşün. Eksikliği en olası olan hücre ürünü hangisidir?", o: ["Tip II hücrelerin sürfektanı", "Tip I hücrelerin karbonik anhidrazı", "Goblet hücrelerinin müsini", "Eritrositlerin 2,3-BPG'si", "Pleuranın sıvısı"], c: 0, a: "Sürfektan yüzey gerilimini düşürür, alveolün çökmesini önler." }
+    - { t: test, s: "Egzersiz yapan bir atın kasında hangi değişimler oksijenin hemoglobinden ayrılmasını kolaylaştırır?\nI. Isı artışı\nII. pH'nın yükselmesi\nIII. PCO₂'nin artması", o: ["Yalnız I", "Yalnız II", "I ve II", "I ve III", "II ve III"], c: 3, a: "pH'nın yükselmesi değil düşmesi eğriyi sağa kaydırır." }
+    - { t: test, s: "Hemoglobin derişimi 150 g/L'den 75 g/L'ye düşen bir hayvanda, doygunluk %98 kalsa bile hemoglobine bağlı oksijen yaklaşık kaç mL/L olur?", o: ["200", "150", "100", "50", "3,7"], c: 2, a: "75 × 1,34 yaklaşık 100 mL/L eder. Doygunluk normal olsa da taşınan oksijen yarıya iner." }
+    - { t: test, s: "Önceki hayvanda tüm kan %60 doygunlukta kalsa redükte hemoglobin 100 mL kanda kaç gram olur? (Toplam Hb 7,5 g/100 mL)", o: ["1,5", "3", "4,5", "5,5", "6"], c: 1, a: "7,5 × 0,40 = 3 g. Siyanoz eşiği olan 5 g'ın altında kalır, ağır hipoksiye karşın siyanoz görülmeyebilir." }
+    - { t: test, s: "Hangi hayvanın solunum yanıtı en güçlü olur?", o: ["PaCO₂'si 40'tan 60 mmHg'ya çıkanın", "PaO₂'si 90'dan 70 mmHg'ya inenin", "pH'sı 7,40'tan 7,35'e inenin", "PaCO₂'si 40'tan 42 mmHg'ya çıkanın", "PaO₂'si 90'dan 80 mmHg'ya inenin"], c: 0, a: "CO₂ yanıtı diktir, 60 mmHg'da dakika hacmi 60 L'ye yaklaşır. O₂ düşüşüne yanıt ancak 50 mmHg dolayında belirginleşir." }
+    - { t: dy, s: "Dörtnal koşan köpekte gövde toplandığında ekspirasyon, uzayıp gerildiğinde inspirasyon olur.", c: true, a: "Toplanma göğüs basıncını artırır, uzama azaltır. Solunum adımla uyumlanır." }
+    - { t: test, s: "Kan basıncı 90 mmHg'dan 170 mmHg'ya çıkan sağlıklı bir hayvanda glomerüler filtrasyon hızı için ne beklenir?", o: ["Yaklaşık iki katına çıkar", "Sıfıra iner", "Yarıya iner", "Belirgin değişmez", "Yalnızca gece artar"], c: 3, a: "80-180 mmHg arasında otoregülasyon hızı sabit tutar." }
+    - { t: test, s: "Dakikada 125 mL süzülen filtratın %65'i proksimal tubulde, kalan bölümü sonraki bölümlerde azalıyor ve distal tubule 16 mL ulaşıyor. Henle kulpunda geri emilen yaklaşık miktar kaç mL'dir?", o: ["16", "28", "44", "81", "109"], c: 1, a: "125 × 0,35 yaklaşık 44 mL Henle'ye girer. 44 − 16 = 28 mL kulpta geri emilir." }
+    - { t: test, s: "ADH'nin V₂ reseptörleri çalışmayan ama V₁ reseptörleri sağlam olan bir hayvanda beklenen bulgu hangisidir?", o: ["Az ve yoğun idrar", "Damar yanıtının tümüyle kaybolması", "Bol ve seyreltik idrar", "Filtrasyonun durması", "Oksitosin eksikliği"], c: 2, a: "V₂ böbrekte su kanalı oluşturur. V₁ damar yanıtını yürütür ve korunur." }
+    - { t: test, s: "Hangi eşleştirme yanlıştır?", o: ["CRH: ACTH salınımı", "TRH: TSH ve prolaktin salınımı", "Dopamin: prolaktinin baskılanması", "GnRH: FSH ve LH salınımı", "Somatostatin: GH salınımının uyarılması"], c: 4, a: "Somatostatin (GHIH) GH salınımını baskılar." }
+    - { t: test, s: "Hipofiz sapı kesilen bir hayvanda hangi değişim en az beklenir?", o: ["TSH'nin azalması", "ACTH'nin azalması", "Gonadotropinlerin azalması", "Prolaktin üzerindeki dopamin baskısının artması", "ADH salınımının aksaması"], c: 3, a: "Salgılatıcı hormonlar ve aksonlar kesilir. Dopamin hipofize ulaşamayacağı için prolaktin üzerindeki baskı artmaz, azalır." }
+    - { t: test, s: "Uzun süreli yüksek kortizol alan bir hayvanda hangi bulgular beklenir?\nI. Kan glikozunda artış\nII. Kas kütlesinde azalma\nIII. Enfeksiyonlara yatkınlık", o: ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 4, a: "Kortizol glikoneogenezi artırır, kas proteinini yıkar, bağışıklığı baskılar." }
+    - { t: test, s: "Hipotiroidi tanısı alan köpekte T₃ ve T₄ düşük, TSH de düşüktür. TRH verilince TSH yükseliyor. Sorun büyük olasılıkla nerededir?", o: ["Hipotalamus", "Ön hipofiz", "Tiroit bezi", "Paratiroit", "Hedef doku reseptörü"], c: 0, a: "Hipofiz TRH'ye yanıt verebildiğine göre eksik olan hipotalamustan gelen TRH'dir. Sorun tiroitte olsaydı TSH yüksek olurdu." }
+    - { t: test, s: "Güneş görmeyen, D vitaminini besinle de alamayan bir hayvanda zincirleme hangi değişim beklenir?", o: ["Kan Ca artar, PTH azalır", "Kan Ca azalma eğilimine girer, PTH artar", "Kalsitonin artar, kemik yıkımı durur", "Kalbindin artar, emilim hızlanır", "PTH azalır, idrarla Ca kaybı durur"], c: 1, a: "Bağırsaktan emilim azalır, düşen kalsiyum PTH'yi uyarır." }
+    - { t: bosluk, s: "Tip II diyabetli hastanın hücreleri insüline az yanıt verdiği için plazma insülini ___ bulunur.", c: ["yüksek|artmış"], a: "Tip I'de ise çok az ya da yoktur." }
+    - { t: test, s: "İnsülin ve glukagonla ilgili öncüllerden hangileri doğrudur?\nI. Glikoz artışı insülini artırır.\nII. İnsülin glukagon salgısını baskılar.\nIII. Somatostatin yalnızca insülini baskılar.", o: ["I ve II", "Yalnız I", "Yalnız III", "II ve III", "I, II ve III"], c: 0, a: "Somatostatin iki hormonu da baskılar." }
+    - { t: test, s: "Katekolamin sentezinde dopamin β-hidroksilaz çalışmazsa hangi madde birikir?", o: ["Tirozin", "Epinefrin", "Dopamin", "Norepinefrin", "Kortizol"], c: 2, a: "Bu enzim dopamini norepinefrine çevirir." }
+    - t: uzun
+      s: "Bir besi sığırı kaba yemden bir günde konsantre yeme geçirilmiştir. İki gün sonra ishal, durgunluk ve sık soluma görülmektedir. Rumende, sindirim kanalında, kanda ve solunumda olanları neden sonuç zinciriyle açıkla. Nasıl önlenirdi?"
+      c: |
+        **Rumen:** Nişasta hızla fermente olur, laktik asit artar. pH 6,2'nin altında propiyonat bakterileri, 5,2'nin altında amilolitikler etkisizleşir. Laktobasiller pH'yı 4,6'ya indirir. Motilite azalır, ruminal stazis gelişir.
+
+        **Sindirim kanalı ve sıvı dengesi:** Büyük moleküller parçalanınca ozmotik basınç yükselir. Doku dehidrasyonu ve ishal gelişir.
+
+        **Kan:** Metabolik asidoz oluşur, pH düşer.
+
+        **Solunum:** Kan pH'sındaki düşüş kemoreseptörleri uyarır, dakika solunum hacmi artar. Sık soluma bununla açıklanır.
+
+        **Diğer sonuçlar:** Rumenitis, karaciğer apsesi, ölümcül toksemi.
+
+        **Önlem:** Dört haftadan uzun uyum süresi. Bu sürede laktat tüketen bakteriler de çoğalır.
+      olcut: ["pH eşikleri ve bakteri grupları doğru", "Dehidrasyon ve ishal açıklanmış", "Metabolik asidoz ile solunum artışı bağlanmış", "Uyum süresi önerilmiş"]
+    - t: uzun
+      s: "Şiddetli su kaybı yaşayan bir hayvanda kan hacmini ve basıncını korumak için devreye giren hormonları, uyaranlarını ve hedef organlarını birlikte anlat."
+      c: |
+        **ADH:** Ozmolalitenin artması, hacim ve basıncın düşmesiyle arka hipofizden salınır. V₂ ile toplayıcı kanallarda aquaporin oluşur, su geri emilir. V₁ ile damarlar daralır.
+
+        **Renin, anjiyotensin, aldosteron:** Kan hacmi azalınca jukstaglomerüler aygıttan renin salınır. Anjiyotensinojenden anjiyotensin I, ondan anjiyotensin II oluşur. Anjiyotensin II adrenal korteksten aldosteron salgılatır, ADH'yi de uyarır. Aldosteron Na⁺ ve suyu tutar, K⁺ attırır.
+
+        **Katekolaminler:** Norepinefrin damarları daraltır ve kan basıncını yükseltir.
+
+        Hacim ve basınç yükselince renin ve ADH azalır (negatif geri bildirim).
+      olcut: ["ADH uyaranı ve iki reseptör etkisi doğru", "Renin zinciri eksiksiz", "Aldosteronun iyon etkileri yazılmış", "Geri bildirimle kapanış belirtilmiş"]
+    - t: uzun
+      s: "Glikozun yemden kas hücresine kadar izlediği yolu at için anlat. Aynı yolun sığırda neden farklı olduğunu açıkla ve insülinin görevini belirt."
+      c: |
+        **At:** Nişasta ince bağırsakta sindirilir. Lümende maltoz, maltotrioz ve α-dekstrin oluşur, fırça kenar enzimleri bunları glikoza ayırır. Glikoz hücreye Na⁺ ile birlikte girer (sekonder aktif transport), bazal yüzden GLUT2 ile kana çıkar ve portal venle taşınır. Kan glikozu yükselince beta hücreleri insülin salgılar. İnsülin kasta GLUT4 veziküllerini zara kaydırır, glikoz hücreye girer ve glikojen olarak depolanır.
+
+        **Sığır:** Nişasta rumende mikroorganizmalarca uçucu yağ asitlerine çevrilir, bağırsağa az glikoz ulaşır. Glikoz karaciğerde başlıca propiyonik asitten yapılır, kan glikozu görece düşüktür. Kasa giriş yine insülin ve GLUT4 ile olur.
+      olcut: ["Atta sindirim ve emilim basamakları doğru", "GLUT2 ve GLUT4 yerinde kullanılmış", "Sığırda UYA ve propiyonik asit açıklanmış", "İnsülinin görevi belirtilmiş"]

@@ -76,7 +76,12 @@ export default function LabGramBoyama() {
       </p>
 
       <div className="rounded-xl border border-[var(--line)] bg-[var(--surface-2)] p-3">
-        <svg viewBox="0 0 300 150" className="w-full" role="img" aria-label={`${b.ad} sonrası preparat görüntüsü`}>
+        <svg
+          viewBox="0 0 300 150"
+          className="mx-auto w-full max-w-[460px]"
+          role="img"
+          aria-label={`${b.ad} sonrası preparat görüntüsü`}
+        >
           <rect x="4" y="4" width="142" height="142" rx="10" fill="var(--surface)" stroke="var(--line)" />
           <rect x="154" y="4" width="142" height="142" rx="10" fill="var(--surface)" stroke="var(--line)" />
           <text x="75" y="24" textAnchor="middle" fontSize="12" fill="var(--ink-2)">

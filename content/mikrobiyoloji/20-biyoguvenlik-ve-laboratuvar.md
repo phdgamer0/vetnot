@@ -94,26 +94,21 @@ Mikrobiyolojik risk grupları dikkate alınarak laboratuvarlar dört farklı gü
 
 ```svg
 baslik: Biyogüvenlik seviyeleri ve örnek etkenler
-aciklama: Dört basamaklı bir piramit; tabanda düşük riskli etkenler için BGS-1, tepede en tehlikeli etkenler için BGS-4 bulunur.
+aciklama: Dört biyogüvenlik seviyesi, laboratuvar adları ve her seviyeye örnek verilen etkenler; aşağıdan yukarıya doğru gereken koşullar ağırlaşır.
 kod: |
-  <svg viewBox="0 0 520 300">
-    <polygon points="260,20 316,86 204,86" fill="var(--c1-soft)" stroke="var(--line)"/>
-    <polygon points="204,90 316,90 358,156 162,156" fill="var(--c2-soft)" stroke="var(--line)"/>
-    <polygon points="162,160 358,160 400,226 120,226" fill="var(--c3-soft)" stroke="var(--line)"/>
-    <polygon points="120,230 400,230 442,290 78,290" fill="var(--c4-soft)" stroke="var(--line)"/>
-    <text x="260" y="72" text-anchor="middle" font-size="16" fill="var(--ink)">BGS-4</text>
-    <text x="260" y="128" text-anchor="middle" font-size="16" fill="var(--ink)">BGS-3</text>
-    <text x="260" y="198" text-anchor="middle" font-size="16" fill="var(--ink)">BGS-2</text>
-    <text x="260" y="266" text-anchor="middle" font-size="16" fill="var(--ink)">BGS-1</text>
-    <text x="452" y="72" font-size="15" fill="var(--ink-2)">Maksimum</text>
-    <text x="452" y="90" font-size="15" fill="var(--ink-2)">tecrit</text>
-    <text x="452" y="134" font-size="15" fill="var(--ink-2)">Tecrit</text>
-    <text x="452" y="204" font-size="15" fill="var(--ink-2)">Temel</text>
-    <text x="452" y="272" font-size="15" fill="var(--ink-2)">Temel</text>
-    <text x="14" y="72" font-size="15" fill="var(--ink-2)">Kırım-Kongo</text>
-    <text x="14" y="134" font-size="15" fill="var(--ink-2)">M. tuberculosis</text>
-    <text x="14" y="204" font-size="15" fill="var(--ink-2)">Salmonella spp.</text>
-    <text x="14" y="272" font-size="15" fill="var(--ink-2)">B. subtilis</text>
+  <svg viewBox="0 0 520 268">
+    <rect x="10" y="8" width="500" height="56" rx="10" fill="var(--c4-soft)" stroke="var(--line)"/>
+    <text x="26" y="32" font-size="16" fill="var(--ink)">BGS-4 · Maksimum tecrit laboratuvarı</text>
+    <text x="26" y="52" font-size="15" fill="var(--ink-2)">Örnek: Kırım-Kongo hemorajik ateşi</text>
+    <rect x="10" y="72" width="500" height="56" rx="10" fill="var(--c3-soft)" stroke="var(--line)"/>
+    <text x="26" y="96" font-size="16" fill="var(--ink)">BGS-3 · Tecrit laboratuvarı</text>
+    <text x="26" y="116" font-size="15" fill="var(--ink-2)">Örnek: Mycobacterium tuberculosis</text>
+    <rect x="10" y="136" width="500" height="56" rx="10" fill="var(--c2-soft)" stroke="var(--line)"/>
+    <text x="26" y="160" font-size="16" fill="var(--ink)">BGS-2 · Temel laboratuvar</text>
+    <text x="26" y="180" font-size="15" fill="var(--ink-2)">Örnek: Salmonella spp.</text>
+    <rect x="10" y="200" width="500" height="56" rx="10" fill="var(--c1-soft)" stroke="var(--line)"/>
+    <text x="26" y="224" font-size="16" fill="var(--ink)">BGS-1 · Temel laboratuvar</text>
+    <text x="26" y="244" font-size="15" fill="var(--ink-2)">Örnek: Bacillus subtilis</text>
   </svg>
 ```
 

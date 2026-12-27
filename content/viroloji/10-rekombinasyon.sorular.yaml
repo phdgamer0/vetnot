@@ -1,0 +1,65 @@
+dy:
+  - { s: "Reassortment, genomu segmentli virüslerde görülen parça değişimidir.", c: true, a: "En sık influenza virüslerinde rastlanır." }
+  - { s: "Multiplicity reaktivasyonda hücreye bir aktif, bir inaktif virüs girer.", c: false, a: "Multiplicity reaktivasyonda ikisi de inaktiftir. Bir aktif ve bir inaktif virüs çapraz reaktivasyondadır." }
+  - { s: "Komplementasyon sonunda oluşan yeni nesil virüsler defektif genlerini taşımayı sürdürür.", c: true, a: "Gen değişimi olmaz, yalnız gen ürünleri paylaşılır." }
+  - { s: "Aynı kapsid içinde aynı virüsün birden fazla genomunun bulunmasına heteroploidi denir.", c: false, a: "Bu poliploididir. Heteroploidide genomlar farklı virüslere aittir." }
+  - { s: "Antijen kayması yüzey glikoproteinlerindeki nokta mutasyonların birikmesiyle oluşur.", c: false, a: "Bu antijen sürüklenmesidir. Kaymada büyük bir değişim olur." }
+  - { s: "BVD virüsünün ncp biyotipi, hücresel gen girişiyle cp biyotipine dönüşebilir.", c: true, a: "Viral genomla hücre genomu arasındaki rekombinasyona örnektir." }
+  - { s: "Her reassortant virüs aşı suşu olarak kullanılabilir.", c: false, a: "Hepsi uygun değildir, çok iyi bir seçim gerekir." }
+  - { s: "1968 Hong Kong gribinin etkeni H3N2'dir.", c: true, a: "1957 Asya gribi H2N2, 1918 İspanyol gribi H1N1'dir." }
+  - { s: "Genetik olmayan etkileşimler virüsün fenotipini ve antijenitesini etkileyebilir.", c: true, a: "Virüsün genetiği ise değişmez." }
+bosluk:
+  - { s: "HSV-1 ve HSV-2'nin genetik materyalini birlikte taşıyan suşlara ___ rekombinant virüs denir.", c: ["intertipik"], a: "İki virüsün aynı hücreyi enfekte etmesiyle oluşur." }
+  - { s: "Bir bakteriye ait genlerin faj aracılığıyla başka bakteriye aktarılması ___ olarak adlandırılır.", c: ["transdüksiyon"], a: "Fajlar bu nedenle bakteri genetiğinde önemlidir." }
+  - { s: "Bir virüsün genomunun tümüyle başka virüsün kapsidine girmesine ___ denir.", c: ["transkapsidasyon"], a: "Fenotipik karışım başlığında ele alınır." }
+  - { s: "Her yıl görülen grip salgınlarının nedeni antijen ___ olayıdır.", c: ["sürüklenmesi|drift|sürüklenme"], a: "Antigenic drift." }
+  - { s: "İnfluenza A genomunun 4. segmenti ___, 6. segmenti ___ proteinini kodlar.", c: ["HA|hemaglutinin", "NA|nöraminidaz"], a: "İkisi de yüzey glikoproteinidir." }
+  - { s: "AAV'nin çoğalmasına yardım eden virüs ___ olarak verilir.", c: ["adenovirüs|adenovirus"], a: "Komplementasyon örneğidir." }
+  - { s: "1957 Asya gribinin alt tipi ___ şeklindedir.", c: ["H2N2"], a: "1918 virüsüne göre hem HA hem NA yenidir." }
+  - { s: "Kedi panlökopeni virüsündeki değişim sonucu ortaya çıkan köpek virüsü ___ olarak kısaltılır.", c: ["CPV-2|CPV2|CPV 2"], a: "Yeni virüs türlerinin çıkmasına örnektir." }
+test:
+  - { s: "İki inaktif virüsün aynı hücrede enfeksiyöz virüs oluşturabilmesi için hangisi gerekir?", o: ["Defektlerin aynı gende olması", "Virüslerin akraba olmaması", "Birinin zarflı olması", "Defektlerin farklı genlerde olması", "Hücrenin bölünmemesi"], c: 3, a: "Defektler farklı genlerde olmalı ve virüsler genetik olarak çok yakın olmalıdır." }
+  - { s: "Aşağıdakilerden hangisi genetik olmayan bir etkileşimdir?", o: ["Reassortment", "Transdüksiyon", "Çapraz reaktivasyon", "İntramoleküler rekombinasyon", "Komplementasyon"], c: 4, a: "Komplementasyonda yalnız gen ürünleri paylaşılır." }
+  - { s: "Yeni nesil bir virüsün genomunda, UV ile inaktive edilmiş başka bir virüse ait marker saptandı. Olay nedir?", o: ["Poliploidi", "Çapraz reaktivasyon", "Transkapsidasyon", "Antijen sürüklenmesi", "Komplementasyon"], c: 1, a: "İnaktif virüsün genomu aktif virüsünkine rekombine olmuştur." }
+  - { s: "Bir hücrede A virüsünün genomu, A ve B virüslerinin proteinlerinden oluşan bir kapsid içinde bulundu. Bu durum hangisidir?", o: ["Transkapsidasyon", "Heteroploidi", "Fenotipik karışım", "Reassortment", "Poliploidi"], c: 2, a: "Transkapsidasyonda kılıfın tamamı öbür virüse aittir." }
+  - { s: "Pandemi potansiyeli taşıyan virüs hangi değişimle ortaya çıkar?", o: ["Belirsiz mutasyon", "Antijen kayması", "Komplementasyon", "Dimerizasyon", "Poliploidi"], c: 1, a: "Yeni hemaglutinin ya da yeni hemaglutinin ve nöraminidaz taşır." }
+  - { s: "1957'den 1968'e geçişte influenza virüsünde hangi yüzey proteini değişmiştir?", o: ["Yalnız nöraminidaz", "Hemaglutinin ve nöraminidaz", "Yalnız M2", "Yalnız hemaglutinin", "Hiçbir yüzey proteini"], c: 3, a: "H2N2'den H3N2'ye geçilmiştir; N2 aynı kalmıştır." }
+  - { s: "İnfluenza A'da transkriptaz kompleksini oluşturan proteinler hangileridir?", o: ["PB1, PB2, PA", "HA, NA, M2", "NP, NS1, NS2", "M1, M2, NP", "HA, PB1, NS1"], c: 0, a: "İlk üç segment bu proteinleri kodlar." }
+  - { s: "Poliploidi daha çok hangi virüslerde görülür?", o: ["Lizisle çıkan virüslerde", "Tomurcuklanarak çıkan virüslerde", "Yalnız fajlarda", "Viroidlerde", "Yalnız DNA virüslerinde"], c: 1, a: "Paramyxovirüsler örnek verilir." }
+  - { s: "İki mutant virüs aynı ürünün geni için defektifse koenfeksiyonda ne olur?", o: ["İkisi de ürer", "Yalnız biri ürer", "Hibrid virüs oluşur", "İkisi de üreyemez", "Segment değiştirirler"], c: 3, a: "Eksik proteini sağlayacak virüs yoktur." }
+  - { s: "Köpek gençlik hastalığında yüzey glikoproteinlerinin değişmesi hangi etkinin örneğidir?", o: ["Aşılama üzerine etki", "İlaç direnci", "Yeni tür oluşumu", "Bulaşma yolunun değişmesi", "Virüsün eradikasyonu"], c: 0, a: "Yüzey glikoproteini değişince aşılama etkilenir." }
+  - { s: "Kedilerin enterik koronavirüsünden FIP'in ortaya çıkması neyi örnekler?", o: ["Reaktivasyonu", "Attenüasyonu", "Hastalık patogenezinin değişmesini", "Transdüksiyonu", "Fenotipik karışımı"], c: 2, a: "Genetik değişim hastalığın oluş biçimini değiştirmiştir." }
+uzun:
+  - s: "Rekombinasyonun üç biçimini tanımlayın ve örneklendirin."
+    c: |
+      - **İntramoleküler rekombinasyon:** Yakın iki virüsün koenfeksiyonunda nükleik asit sentezi sırasında gen alışverişi olur. HSV-1 ve HSV-2'den intertipik rekombinantlar oluşur. Hücre genomuyla da olabilir (influenza, retrovirüsler, BVDV'nin ncp-cp dönüşümü).
+      - **Reassortment:** Segmentli genomlu iki yakın virüs segment değiştirir. İnfluenzada sıktır; reassortantlar seçilerek aşı suşu yapılabilir.
+      - **Reaktivasyon:** İnaktif virüsten enfeksiyöz partikül oluşur. İki inaktif virüsle multiplicity, bir aktif ve bir inaktif virüsle çapraz reaktivasyon.
+    olcut: ["Üç biçimi tanımlama", "Örnek verme", "Reaktivasyonun iki türünü ayırma"]
+  - s: "Antijen sürüklenmesi ile antijen kaymasını karşılaştırın; 1918, 1957 ve 1968 pandemilerini alt tipleriyle yorumlayın."
+    c: |
+      **Drift:** Yüzey glikoproteinlerinde nokta mutasyon birikir. Benzer ama farklı suş çıkar, her yıl grip salgını olur.
+
+      **Shift:** Yüzey glikoproteinlerinde büyük değişim olur. HA ya da HA ve NA yenidir, virüs tümüyle yenidir ve pandemi potansiyeli taşır.
+
+      1918 H1N1; 1957 H2N2 (HA ve NA yeni); 1968 H3N2 (yalnız HA yeni). İkisi de kayma tanımına uyar.
+    olcut: ["Mekanizma farkı", "Sonuç farkı", "Alt tipleri doğru yazma", "HA ve NA değişimini yorumlama"]
+  - s: "Komplementasyon, fenotipik karışım, transkapsidasyon, poliploidi ve heteroploidiyi açıklayın. Bunlar neden genetik değişim sayılmaz?"
+    c: |
+      - **Komplementasyon:** Bir virüsün yapamadığı proteini öbürü sağlar; örnek adenovirüs ve AAV.
+      - **Fenotipik karışım:** Kılıf iki virüsün proteinlerinden oluşur.
+      - **Transkapsidasyon:** Genomun tümü öbür virüsün kılıfına girer.
+      - **Poliploidi:** Aynı kılıfta aynı virüsün birden çok genomu.
+      - **Heteroploidi:** Aynı kılıfta farklı virüslerin genomları.
+
+      Hiçbirinde genom değişmez. Translasyon sonrası gen ürünleri paylaşılır; fenotip ve antijenite etkilenir, yeni nesil defektif genlerini taşımayı sürdürür.
+    olcut: ["Beş kavramın tanımı", "AAV örneği", "Genomun değişmediğini gerekçelendirme"]
+  - s: "Genetik değişimlerin viral enfeksiyonlara altı etkisini örnekleriyle yazın."
+    c: |
+      1. Yeni virüs türü: FPV'den CPV-2
+      2. Patogenez: Kedi enterik koronavirüsünden FIP; HIV ve MVV
+      3. Epidemiyoloji: Mortalite, morbidite ve letalite değişir
+      4. Virülans değişikliği: Özellikle RNA virüslerinde
+      5. Aşılama: Köpek gençlik hastalığında yüzey glikoproteini değişimi
+      6. Antiviral ajanlara direnç
+    olcut: ["Altı etkiyi sayma", "En az üç örneği doğru eşleştirme"]

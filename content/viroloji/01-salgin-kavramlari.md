@@ -76,7 +76,7 @@ Her salgın pandemiye dönmez; çoğu bölgesel kalır ve söner. Dört koşulun
 3. **İnsandan insana** geçmeli ve bu geçiş hızlı olmalı.
 4. Birden fazla ülke ve kıtada görülmeli; kısacası hem Kuzey hem Güney Yarımküre'ye yayılmalı.
 
-Dört koşul birlikte aranır: biri eksikse salgın büyüse bile pandemi tanımına girmez.
+Son koşul, pandemiyi yerel ya da bölgesel kalan epidemiden ayıran coğrafi ölçüttür.
 
 ```esles
 baslik: Terimi tanımıyla eşleştir
@@ -134,7 +134,7 @@ Yüksek R₀ yalnızca hastalığın çok bulaşıcı olduğunu söyler. Pandemi
 
 **Eradikasyon**, bir hastalığın ortadan kaldırılması, yani enfeksiyonların tanımlanmış bir coğrafi alanda sıfıra indirilmesidir. Bu noktaya gelindiğinde iki şey birden doğrudur: hastalığa neden olan etken artık mevcut değildir ve müdahale önlemleri (aşılama, karantina, kesim) artık gerekli değildir. İkinci koşul birincisi kadar önemlidir; önlemler sürdüğü sürece hastalık baskılanmış sayılır, eradike edilmiş sayılmaz.
 
-Fikrin babası Edward Jenner'dir. İnsan çiçeğine karşı aşılamanın başarılı olduğunu görünce, 1801'de "Bu uygulama bu belayı yeryüzünden silecektir" demişti. Haklı çıktı, ama bunun için yaklaşık 180 yıl geçmesi gerekti.
+Fikrin babası Edward Jenner'dir. İnsan çiçeğine karşı aşılamanın başarılı olduğunu görünce, 1801'de "Bu uygulama bu belayı yeryüzünden silecektir" demişti. Çiçeğin eradike edildiği ise 1980'de ilan edildi.
 
 ```zaman
 baslik: Eradikasyonun kilometre taşları

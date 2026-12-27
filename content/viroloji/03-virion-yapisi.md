@@ -12,7 +12,7 @@ hedefler:
   - Dört yapı prensibini tanıyıp her birine örnek verebilmek
 ---
 
-Bir önceki bölümde virüsün ne olmadığını gördük. Şimdi ne olduğuna bakıyoruz: virüs partikülünün dışında ne var, içinde ne var, parçalar nasıl diziliyor? Bu bölümdeki kavramlar sınavda da, laboratuvarda da sürekli karşına çıkacak, çünkü bir virüsün dezenfektana dayanıklılığından bulaşma yoluna kadar pek çok özellik doğrudan bu yapıdan okunur.
+Bir önceki bölümde virüsün ne olmadığını gördük. Şimdi ne olduğuna bakıyoruz: virüs partikülünün dışında ne var, içinde ne var, parçalar nasıl diziliyor? Virüsün çevreye dayanıklılığından bulaşma yoluna kadar pek çok özelliği bu yapıya bağlıdır.
 
 ## Virion: enfektif partikül
 
@@ -90,9 +90,9 @@ kod: |
       <path d="M140 183 q11 -22 22 0 t22 0 t22 0" fill="none" stroke="var(--c5)" stroke-width="4"/>
     </g>
     <g font-size="16" fill="var(--ink)">
-      <line x1="340" y1="60" x2="268" y2="60" stroke="var(--line)" stroke-width="2"/>
+      <line x1="340" y1="60" x2="298" y2="53" stroke="var(--line)" stroke-width="2"/>
       <text x="346" y="65">Glikoprotein</text>
-      <line x1="340" y1="105" x2="250" y2="105" stroke="var(--line)" stroke-width="2"/>
+      <line x1="340" y1="105" x2="280" y2="105" stroke="var(--line)" stroke-width="2"/>
       <text x="346" y="110">Zarf</text>
       <line x1="340" y1="150" x2="245" y2="150" stroke="var(--line)" stroke-width="2"/>
       <text x="346" y="155">Kapsid</text>
@@ -144,6 +144,10 @@ Maddeler birbirine bağlıdır: asit ve deterjandan etkilenmeyen partikül asit 
 
 **Zarfsız virüs aileleri:** *Picornaviridae*, *Adenoviridae*, *Reoviridae*, *Birnaviridae*, *Astroviridae*, *Papillomaviridae*, *Polyomaviridae*, *Asfarviridae*.
 
+:::dikkat İki ailenin zarfı tablolarda farklı
+Bu listede yer alan *Astroviridae* ve *Asfarviridae*, sınıflandırma bölümündeki aile tablolarında zarflı (+) gösterilir. İki bilgi birbirini tutmuyor.
+:::
+
 ## Zarf (envelope) ve zarflı virüsler
 
 Virüs ailelerinin bazıları **zarf** içerir. Zarf genel olarak **lipid** içerir ve **çift tabaka (bilayer)** hâlinde bulunur. Bu virüslerde zarf üç şeyden sorumludur: **antijenite**, **direnç** ve **enfektivite**.
@@ -179,11 +183,11 @@ satirlar:
 ```gruplandir
 baslik: Zarfı var mı?
 gruplar:
-  Zarfsız: [Picornaviridae, Adenoviridae, Reoviridae, Papillomaviridae, Asfarviridae]
+  Zarfsız: [Picornaviridae, Adenoviridae, Reoviridae, Papillomaviridae, Birnaviridae]
   Zarflı: [Herpesviridae, Coronaviridae, Orthomyxoviridae, Rhabdoviridae, Retroviridae]
 ```
 
-:::klinik Dezenfeksiyonda pratik sonuç
+:::klinik Dayanıklılıktan bulaşma yoluna
 Zarflı virüsler yüksek ısı, deterjan ve asit karşısında tahrip olur. Zarfsız virüsler aynı koşullarda enfektif kalır, özellikle toprakta ve kuru çevrede dayanıklıdır. Bulaşma yolu da buna bağlıdır: zarfsızlarda fekal-oral yol, tozlar, araç ve gereç; zarflılarda kan, sekresyonlar ve organ transplantasyonu öne çıkar.
 :::
 
@@ -247,7 +251,7 @@ ogeler: [Protomer, Kapsomer, Kapsid, Nükleokapsid, Virion]
 ```
 
 :::onemli Sayılarla ikosahedron
-Her biri üçgen şeklinde 20 yüz, 12 köşe ve 30 kenar. Üç sayı birlikte sorulur, birlikte öğrenilmeli.
+Her biri üçgen şeklinde 20 yüz, 12 köşe ve 30 kenar. Üçü birlikte ikosahedronu tanımlar.
 :::
 
 :::ozet Bölümün özeti

@@ -14,7 +14,7 @@ bosluk:
   - { s: "Henüz aile düzeyinde sınıflandırılmamış cinslere ___ cins denir.", c: ["serbest|floating"], a: "Örnek: Deltavirus." }
   - { s: "Karakteristik özellikleri belirlenerek tiplendirilmiş izolatlara ___ adı verilir.", c: ["suş|sus|strain"], a: "Yoğun kullanılanlara referans suş denir." }
   - { s: "Bir virüs türünün farklı serolojik özelliklere sahip suşlarının oluşturduğu gruplara ___ denir.", c: ["serotip"], a: "Aynı serotip içindeki küçük farklar alt tiptir." }
-  - { s: "Mavi dil virüsü ile aynı serogrupta yer alan ve 10 serotipi bulunan virüs ___ virusudur.", c: ["Epizootic haemorrhagic disease|EHD|epizootic hemorrhagic disease"], a: "Serogrup, suşlar arasındaki serolojik benzerliği anlatır." }
+  - { s: "Mavi dil virüsü ile aynı serogrupta yer alan ve 10 serotipi bulunan virüs ___ virüsüdür.", c: ["Epizootic haemorrhagic disease|EHD|epizootic hemorrhagic disease"], a: "Serogrup, suşlar arasındaki serolojik benzerliği anlatır." }
   - { s: "Orthobunyavirus cinsinde ___ serogrup bulunur.", c: ["19|on dokuz"], a: "Büyük çoğunluğu Bunyamwera ve Simbu serogrubundadır." }
   - { s: "Genetik farklılaşma ile oluşan gruplara ___ denir.", c: ["genotip"], a: "Örnek: BVDV genotip 1 ve 2." }
   - { s: "İngilizcede at anlamına gelen ve virüs adlarında kullanılan sözcük ___ şeklindedir.", c: ["equine"], a: "Sığır bovine, köpek canine, kedi feline." }
@@ -56,7 +56,7 @@ uzun:
       - **İzolat:** Sahadan ya da belirli bir kaynaktan elde edilen örnek.
       - **Suş:** Serolojik, biyolojik ve genetik özellikleri belirlenerek tiplendirilmiş izolat.
       - **Referans suş:** Yoğun kullanılan, iyi tanımlanmış laboratuvar suşu. Örnek: BVDV NADL suşu, HSV KOS suşu.
-      - **Serotip:** Farklı serolojik özellik gösteren suş grupları. Şap virüsü 7, mavi dil virüsü 30 serotip.
+      - **Serotip:** Farklı serolojik özellik gösteren suş grupları. Şap virüsünün 7 serotipi vardır.
       - **Alt tip:** Aynı serotip içindeki küçük serolojik farklar. Şap virüsünde 50 alt tip.
       - **Serogrup:** Suşlar arasındaki serolojik benzerlik. Mavi dil virüsü ile EHD virüsü aynı serogrupta; *Orthobunyavirus* cinsinde 19 serogrup bulunur.
       - **Biyotip:** Biyolojik özellik farkı. BVDV'de cp ve ncp.

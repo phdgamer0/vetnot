@@ -30,7 +30,7 @@ ad: viroloji/AileTablosu
 | *Poxviridae* | Kompleks | + | 200 x 300 | Lineer | 170-250 |
 | *Hepadnaviridae* | Kübik | + | 42 | Sirküler | 3,2 |
 
-Tabloda tek kompleks simetrili aile *Poxviridae*'dir; aynı aile en büyük virion boyutuna ve kompleks yapıya sahiptir. En küçük genom *Hepadnaviridae*'de (3,2 kb), en büyük genom *Iridoviridae*'dedir (150-350 kb). Zarfsız üç aile *Adenoviridae*, *Papillomaviridae* ve *Polyomaviridae*'dir; sirküler genomlu aileler de bu üçünün ikisiyle birlikte *Hepadnaviridae*'dir.
+Tabloda tek kompleks simetrili aile *Poxviridae*'dir; diğerlerinin hepsi kübiktir. En küçük genom *Hepadnaviridae*'de (3,2 kb), en büyük genom *Iridoviridae*'dedir (150-350 kb). Zarfsız üç aile *Adenoviridae*, *Papillomaviridae* ve *Polyomaviridae*'dir; sirküler genomlu aileler de bu üçünün ikisiyle birlikte *Hepadnaviridae*'dir.
 
 ## Adenoviridae ailesi
 
@@ -48,8 +48,8 @@ Tabloda tek kompleks simetrili aile *Poxviridae*'dir; aynı aile en büyük viri
 Takım üç aileye ayrılır:
 
 - ***Orthoherpesviridae***
-- ***Alloherpesviridae*** (balık herpesviruslarını içerir)
-- ***Malacoherpesviridae*** (deniz kabuklularının herpesviruslarını içerir)
+- ***Alloherpesviridae*** (balık herpesvirüslerini içerir)
+- ***Malacoherpesviridae*** (deniz kabuklularının herpesvirüslerini içerir)
 
 *Orthoherpesviridae* ailesi üç alt aileden oluşur.
 
@@ -69,8 +69,8 @@ Takım üç aileye ayrılır:
 | *Gammaherpesvirinae* | *Rhadinovirus* | Saimiri herpesvirus 1 (maymun herpesvirusu) |
 | *Gammaherpesvirinae* | *Percavirus* | EHV-2 |
 
-:::onemli Alt aileyi cinsten tanımak
-Veteriner hekimlikte en çok karşılaşılan herpesvirusların büyük bölümü *Alphaherpesvirinae* alt ailesindedir: sığırın BoHV-1 ve BoHV-5'i, keçinin CpHV-1'i, atın EHV-1 ve EHV-4'ü, domuzun SuHV-1'i *Varicellovirus* cinsinde; kanatlıların GaHV-1, GaHV-2 ve GaHV-3 virusları *İltovirus* ve *Mardivirus* cinslerinde toplanır.
+:::onemli Aynı konak, farklı alt aile
+Konak adı aynı diye alt aile de aynı olmaz. Atın EHV-1 ve EHV-4'ü *Alphaherpesvirinae*'de (*Varicellovirus*), EHV-2'si *Gammaherpesvirinae*'dedir (*Percavirus*). Sığırın BoHV-2'si *Simplexvirus*, BoHV-1 ve BoHV-5'i *Varicellovirus* cinsindedir. CpHV-1 *Varicellovirus*, CpHV-2 ise *Macavirus* üyesidir.
 :::
 
 ```agac
@@ -87,9 +87,9 @@ kok:
         - ad: Gammaherpesvirinae
           not: "Lymphocryptovirus, Macavirus, Rhadinovirus, Percavirus"
     - ad: Alloherpesviridae
-      not: Balık herpesvirusları
+      not: Balık herpesvirüsleri
     - ad: Malacoherpesviridae
-      not: Deniz kabuklularının herpesvirusları
+      not: Deniz kabuklularının herpesvirüsleri
 ```
 
 ## Papillomaviridae ailesi
@@ -134,7 +134,7 @@ gruplar:
 
 ### Asfarviridae
 
-Tek cins: ***Asfivirus***. Türü *Asfivirus haemorrhagiae*, yani **Afrika domuz vebası virusudur**.
+Tek cins: ***Asfivirus***. Türü *Asfivirus haemorrhagiae*, yani **Afrika domuz vebası virüsüdür**.
 
 ### Polyomaviridae
 
@@ -147,7 +147,7 @@ Cinsleri: *Alphapolyomavirus*, *Betapolyomavirus*, *Deltapolyomavirus*, *Epsilon
 | *Parvoviridae* | Kübik | − | 18-25 | Lineer | 5 |
 | *Circoviridae* | Kübik | − | 17-23 | Sirküler | 1,7-2,3 |
 
-İki aile de kübik simetrili ve zarfsızdır; bütün virüsler içinde en küçük virionlar ve en kısa genomlar buradadır. İkisini ayıran ölçüt genomun formudur: *Parvoviridae* lineer, *Circoviridae* sirkülerdir.
+İki aile de kübik simetrili ve zarfsızdır; tablolardaki en küçük virionlar da buradadır. İkisini ayıran ölçüt genomun formudur: *Parvoviridae* lineer, *Circoviridae* sirkülerdir.
 
 ### Parvoviridae
 
@@ -163,8 +163,6 @@ Cinsleri: *Alphapolyomavirus*, *Betapolyomavirus*, *Deltapolyomavirus*, *Epsilon
 | *Protoparvovirus* | *Protoparvovirus carnivoran 1*, *Protoparvovirus ungulate 1* |
 | *Tetraparvovirus* | *Tetraparvovirus ungulate 1, 2* |
 | *Erythroparvovirus* | *Erythroparvovirus ungulate 1*, *Erythroparvovirus primate 1* |
-
-Tür adlarındaki ikinci kelime konak grubunu gösterir: *carnivore* ve *carnivoran* etçilleri, *ungulate* toynaklıları, *galliform* tavukgilleri, *anseriform* ördekgilleri, *primate* primatları anlatır. Bu ipucuyla cins listesini konakla birlikte aklında tutabilirsin.
 
 ```esles
 baslik: Aileyi ayırt edici özelliğiyle eşleştir
@@ -182,13 +180,13 @@ ogeler: [Hepadnaviridae, Polyomaviridae, Papillomaviridae, Adenoviridae, Herpesv
 ```
 
 :::dikkat Slaytta dikkat çeken iki nokta
-Birincisi, dsDNA tablosunda aile sütununda *Herpesviridae* yerine takım adı olan *Herpesvirales* yazılıdır. İkincisi, *Hepadnaviridae* ailesinin *Avihepadnavirus* cinsi altında Chicken anemia virus verilmiştir. Her iki bilgi de ders materyalinde bu şekilde geçmektedir.
+Birincisi, dsDNA tablosunda aile sütununda *Herpesviridae* yerine takım adı olan *Herpesvirales* yazılıdır. İkincisi, *Hepadnaviridae* ailesinin *Avihepadnavirus* cinsi altında Chicken anemia virus verilmiştir. İkisi de burada slaytta yazdığı gibi aktarıldı. *Asfarviridae* bu tabloda zarflıdır, zarfsız aileler listesinde de adı geçer.
 :::
 
 :::ozet Bölümün özeti
 - dsDNA aileleri: *Adenoviridae*, *Asfarviridae*, *Herpesvirales*, *Iridoviridae*, *Papillomaviridae*, *Polyomaviridae*, *Poxviridae*, *Hepadnaviridae*.
 - ssDNA aileleri: *Parvoviridae* (lineer) ve *Circoviridae* (sirküler).
-- *Herpesvirales* üç aile, *Orthoherpesviridae* üç alt aile içerir; veteriner hekimlikte önemli virusların çoğu *Alphaherpesvirinae*'dedir.
+- *Herpesvirales* üç aile, *Orthoherpesviridae* üç alt aile içerir: *Alphaherpesvirinae*, *Betaherpesvirinae*, *Gammaherpesvirinae*.
 - *Poxviridae* iki alt aileye, *Chordopoxvirinae* ise *Orthopoxvirus*, *Parapoxvirus* ve *Capripoxvirus* cinslerine ayrılır.
-- *Parvovirinae* cinslerinin tür adları konak grubunu (carnivoran, ungulate, galliform, anseriform, primate) gösterir.
+- *Parvoviridae*'nin alt aileleri *Parvovirinae* ve *Densovirinae*'dir; sekiz cinsin tümü *Parvovirinae* altında sayılır.
 :::

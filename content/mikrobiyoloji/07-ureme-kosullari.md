@@ -95,7 +95,7 @@ Enzimler tabloyu tamamlar. Süperoksit dismutaz yalnızca obligat anaeroblarda y
 
 Bir tüpe bakarak grubu bulmak için sırayla sor: Üreme yalnız dipte mi? Obligat anaerobdur. Yalnız yüzeyde mi? Obligat aerobdur. Yüzeyin hemen altında dar bir bant mı? Mikroaerofildir. Tüpün her yerinde mi? O zaman yoğunluğa bak: üstte belirgin artış varsa fakültatif anaerob, dağılım eşitse aerotoleranttır.
 
-Anaerop bakteriler havası uzaklaştırılmış kapalı kaplarda, **anaerobik jar** içinde üretilir.
+Anaerob bakteriler, oksijensiz ortam sağlayan kapalı bir kapta, **anaerobik jar** içinde üretilir.
 
 ```esles
 baslik: Grubu üreme yeriyle eşleştir

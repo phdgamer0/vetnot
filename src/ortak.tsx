@@ -2,8 +2,8 @@ import { useCallback, useEffect, useState, type ReactNode } from 'react'
 import type { DersKodu } from './tipler'
 
 export const DERSLER: Record<DersKodu, { ad: string; tanim: string }> = {
-  biyokimya: { ad: 'Biyokimya', tanim: 'Lipidlerden azotlu bileşiklere metabolizma yolları' },
-  fizyoloji: { ad: 'Fizyoloji', tanim: 'Sindirimden üremeye organ sistemlerinin işleyişi' },
+  biyokimya: { ad: 'Biyokimya', tanim: 'Lipid ve karbonhidrat metabolizması, vitaminler' },
+  fizyoloji: { ad: 'Fizyoloji', tanim: 'Sindirim, solunum, boşaltım ve hormonlar' },
   viroloji: { ad: 'Viroloji', tanim: 'Virüslerin yapısı, sınıflandırılması ve çoğalması' },
   mikrobiyoloji: { ad: 'Mikrobiyoloji', tanim: 'Bakteriler, genetik, virülans ve laboratuvar' },
 }

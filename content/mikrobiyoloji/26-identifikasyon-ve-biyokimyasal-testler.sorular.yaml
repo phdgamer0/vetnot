@@ -1,0 +1,134 @@
+dy:
+  - { s: "Enfeksiyöz hastalıkların tanısında patojenlerin izolasyonu ve tanımlanması altın standart kabul edilir.", c: true, a: "Kültür temelli tanı, identifikasyonun dayandığı ölçüttür." }
+  - { s: "Saf kültür, farklı genotipik özelliklere sahip birden çok organizmadan üretilen kültürdür.", c: false, a: "Saf kültür, aynı genotipik ve fenotipik özellikleri paylaşan bir organizmadan üretilen kültürdür." }
+  - { s: "MacConkey agarda laktozu fermente eden mikroorganizmalar pembe renkli koloni oluşturur.", c: true, a: "E. coli laktoz (+) olduğu için pembe, Salmonella laktoz (-) olduğu için pembe değildir." }
+  - { s: "EMB agarda Salmonella metalik röfleli koloniler oluşturur.", c: false, a: "Metalik röfle E. coli için tipiktir; Salmonella renksiz koloniler üretir." }
+  - { s: "Hareket muayenesinde bakteri hareketsizse üreme yalnız ekim çizgisi boyunca görülür.", c: true, a: "Hareketliyse tüm besiyerinde üreme izlenir." }
+  - { s: "Koagülaz enzimi fibrini fibrinojene dönüştürerek plazmayı sıvılaştırır.", c: false, a: "Koagülaz fibrinojeni fibrine dönüştürerek plazmayı pıhtılaştırır." }
+  - { s: "Katalaz testinde taze hazırlanmış hidrojen peroksit solüsyonu kültür süspansiyonunun üzerine damlatılır.", c: true, a: "Test, bakterinin katalaz enzimine sahip olup olmadığını gösterir." }
+  - { s: "Sitrat testinde besiyerinin yeşil renginin değişmemesi pozitif reaksiyonu gösterir.", c: false, a: "Yeşilin değişmemesi negatiftir; pozitif reaksiyonda Prusya mavisi oluşur." }
+  - { s: "Biyokimyasal testler için saf ve taze kültür kullanılması gerekir.", c: true, a: "Saf ve taze kültürler sabit ve güvenilebilir standart sonuçlar verir." }
+  - { s: "Eskülin ayrışması testi enterokok ve D grubu streptokokların ayrımında kullanılır.", c: true, a: "Ayrıca anaerob bakterilerin tanımlanmasında da kullanılır." }
+
+bosluk:
+  - { s: "İzolasyon için rutinde tek koloni düşürme, yani ___ tekniği kullanılır.", c: ["azaltma|çizgi kültür|azaltma (çizgi kültür)"], a: "Bu teknikte platin öze kullanılır." }
+  - { s: "Tüm özellikleri köken olarak tanımlanmış saf mikroorganizmalara ___ denir.", c: ["suş"], a: "Kültür, saf kültür ve suş birbirinden ayrı kavramlardır." }
+  - { s: "Bakteriyolojide en yaygın kullanılan boya ___ boyasıdır.", c: ["Gram|gram"], a: "Amacı hücre duvarı farklılıklarını belirlemektir." }
+  - { s: "Kanlı agarda kültür özelliği olarak ___ tipi değerlendirilir.", c: ["hemoliz"], a: "Beta, alfa ve gama hemoliz ayırt edilir." }
+  - { s: "Koloniler görünümlerine göre S, R ve ___ tipli olarak tanımlanır.", c: ["M|mukoid|M (mukoid)"], a: "S düzgün (smooth), R pürüzlü (rough), M mukoid tiptir." }
+  - { s: "IMVIC testleri indol, ___, Voges-Proskauer ve sitrat testlerinden oluşur.", c: ["metil kırmızısı|metil kirmizisi|MR"], a: "Enterobacteriaceae üyelerinin identifikasyonunda kullanılır." }
+  - { s: "İndol testinde triptofanı ayrıştıran enzim ___ enzimidir.", c: ["triptofanaz"], a: "Triptofan bir amino asittir." }
+  - { s: "Glukoz fermentasyonunda nötral son ürün olan ___ Voges-Proskauer testiyle saptanır.", c: ["asetoin"], a: "Organik asit oluşumu ise metil kırmızısı ile saptanır." }
+  - { s: "TSI agarda glukoz, laktoz ve ___ fermentasyonu ile H₂S ve gaz oluşumu belirlenir.", c: ["sükroz|sukroz"], a: "Üç şekerli demirli agar anlamına gelir." }
+  - { s: "Oksidaz testi, hücre içi ___ enziminin varlığını ortaya koyar.", c: ["oksidaz|sitokrom C oksidaz|sitokrom oksidaz"], a: "Reaksiyon aerobik bakterilerde sitokrom oksidaz sisteminin bulunduğunu gösterir." }
+
+test:
+  - s: "Bakterilerin izolasyon basamakları arasında aşağıdakilerden hangisi yer almaz?"
+    o: ["Hastalık hikâyesi", "Örneğin laboratuvara nakli", "Örneğin makroskopik ve mikroskopik incelenmesi", "Kültür", "Antibiyotik tedavisinin başlatılması"]
+    c: 4
+    a: "Tedavi klinisyenin işidir; izolasyon basamakları örnekten kültüre uzanan zinciri kapsar."
+  - s: "Bir katı örnekte kanlı ve mukuslu alanların görülmesi ne anlama gelir?"
+    o: ["Örnek bozulmuştur, atılmalıdır", "Materyalin enfektif olduğu görüşünü destekler", "Örnek formolle fikse edilmelidir", "Kültür yapılamaz", "Örnek steril kabul edilir"]
+    c: 1
+    a: "Bu alanlar işaretlenip kültür ve direkt bakı için oradan çalışılmalıdır."
+  - s: "MacConkey agarda Gram pozitif bakterilerin üremesini engelleyen içerikler hangileridir?"
+    o: ["Safra tuzları ve kristal viyole", "Eozin ve metilen mavisi", "Potasyum tellurit ve sodyum azid", "Fenol red ve üre", "Sitrat ve bromtimol mavisi"]
+    c: 0
+    a: "Bu nedenle MacConkey agar Gram negatiflerin laktoz ayrımında kullanılır."
+  - s: "EMB agarda metalik röfleli koloni gören bir öğrenci öncelikle hangi etkeni düşünmelidir?"
+    o: ["Salmonella", "Escherichia coli", "Mycobacterium tuberculosis", "Staphylococcus aureus", "Mycoplasma"]
+    c: 1
+    a: "E. coli laktoz (+)'dir ve EMB agarda metalik röfle verir."
+  - s: "Koloni tanımlanırken kullanılan ölçütler arasında aşağıdakilerden hangisi yoktur?"
+    o: ["Şekil ve büyüklük", "Sınırları", "Yüksekliği", "Rengi ve yapısı", "Antibiyotik duyarlılığı"]
+    c: 4
+    a: "Duyarlılık ayrı bir test grubudur; koloni morfolojisi şekil, sınır, yükseklik, renk ve yapı ile tanımlanır."
+  - s: "Yarı katı besiyerinde tüm besiyerine yayılan bulanık üreme gören bir öğrenci ne sonuca varır?"
+    o: ["Bakteri hareketsizdir", "Bakteri hareketlidir", "Besiyeri kontaminedir", "Bakteri spor oluşturmuştur", "Bakteri laktoz pozitiftir"]
+    c: 1
+    a: "Hareketli bakteride üreme ekim çizgisinin dışına taşar."
+  - s: "Gram boyama ile boyanmayan bakteriler için kullanılan özel boyama yöntemleri hangileridir?"
+    o: ["Gram ve Giemsa", "Ziehl-Neelsen ve floresan boyama", "Negatif boyama ve basit boyama", "Spor boyama ve Gram", "Metilen mavisi ve bazik fuksin"]
+    c: 1
+    a: "Mikobakteriler için Ziehl-Neelsen ve floresan boyama kullanılır."
+  - s: "Patojen stafilokokların ayrımında kullanılan, fibrinojeni fibrine çeviren enzimi arayan test hangisidir?"
+    o: ["Katalaz testi", "Oksidaz testi", "Koagülaz testi", "Üreaz testi", "Eskülin testi"]
+    c: 2
+    a: "Koagülaz testinde sulandırılmış plazma kullanılır; test tüpte ya da lamda yapılabilir."
+  - s: "Bir Gram negatif izolatın identifikasyonunda kullanılacak test grubu hangisidir?"
+    o: ["Katalaz, koagülaz, eskülin", "IMVIC testleri", "Spor ve kapsül boyama", "Hemoliz tipi ve koloni rengi", "Floresan boyama"]
+    c: 1
+    a: "IMVIC; indol, metil kırmızısı, Voges-Proskauer ve sitrat testlerinden oluşur."
+  - s: "Üreaz pozitif bir bakteride besiyerinde ne olur?"
+    o: ["pH düşer", "Amonyak oluşur ve pH yükselir", "Gaz oluşmaz", "Plazma pıhtılaşır", "Metalik röfle görülür"]
+    c: 1
+    a: "Üreaz enzimi üreyi hidrolize eder; oluşan amonyak pH'yı yükseltir."
+  - s: "TSI agarda belirlenen özellikler aşağıdakilerden hangisidir?"
+    o: ["Yalnız laktoz fermentasyonu", "Glukoz, laktoz ve sükroz fermentasyonu ile H₂S ve gaz oluşumu", "Hareket ve kapsül", "Katalaz ve oksidaz aktivitesi", "Hemoliz tipi"]
+    c: 1
+    a: "TSI üç şekerin fermentasyonunu ve H₂S ile gaz oluşumunu birlikte gösterir."
+  - s: "I. Saf kültür elde etme, II. Direkt preparat ve Gram boyama, III. Biyokimyasal testler, IV. Makroskopik inceleme. Doğru sıra hangisidir?"
+    o: ["I, II, III, IV", "IV, II, I, III", "II, IV, I, III", "IV, I, II, III", "III, II, I, IV"]
+    c: 1
+    a: "Önce gözle inceleme, sonra direkt bakı, ardından kültürle saf kültür ve en sonda biyokimyasal testler gelir."
+  - s: "Ticari mikroorganizma identifikasyon kitleri neyi belirleyerek tanımlama yapar?"
+    o: ["Koloni büyüklüğünü", "Bakterilerin enzimatik reaksiyonları sonucu oluşan ürünlerin verdiği reaksiyonları", "Hücre duvarı kalınlığını", "Hemoliz çapını", "Hareket hızını"]
+    c: 1
+    a: "API ID 32A ve API ID 32C örnek olarak verilir."
+  - s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?"
+    o: ["Kanlı agar, zengin besiyeri", "EMB, seçici besiyeri", "Loewenstein-Jensen, özgül besiyeri", "Peptonlu su, basit besiyeri", "Brain-heart infüzyon broth, ayıraçlı besiyeri"]
+    c: 4
+    a: "Brain-heart infüzyon broth zenginleştirici besiyerleri arasında verilir; ayıraçlı besiyerlerine sitrat ve üre örnek gösterilir."
+
+uzun:
+  - s: "Bir klinik örnekten bakteri izolasyonu ve identifikasyonunun basamaklarını baştan sona yazın; her basamakta hangi bilgiyi elde ettiğinizi belirtin."
+    c: |
+      **1. Hastalık hikâyesi:** Hangi etkenin aranacağına yön verir.
+
+      **2. Hastadan muayene materyalinin alınması:** Örnek hastalığın gelişimini yansıtan bölgeden alınır. Eküvyon çubuğu (deri ve mukoza), aspirasyon ya da biyopsi, idrar, dışkı, BOS, boğaz kültürü, balgam ve yara örnekleri kullanılır.
+
+      **3. Örneğin laboratuvara nakli.**
+
+      **4. Makroskopik inceleme:** Bütün örnekler önce gözle incelenir. Katı örneklerde kanlı ya da mukuslu alanların bulunması materyalin enfektif olduğu görüşünü destekler; bu alanlar işaretlenip oradan çalışılır. Sıvı örneklerde renk, bulanıklık ve koku not edilir.
+
+      **5. Mikroskopik inceleme:** Örnekten direkt preparat hazırlanır; bakteriyolojide boyalı preparatlar tercih edilir, spiroketler boyanmadan incelenir. Genel şekil (basil, kok, kokobasil), endosporun şekli ve pozisyonu ile kapsül değerlendirilir. En yaygın boya Gram boyasıdır ve hücre duvarı farklılıklarını gösterir. Gram ile boyanmayanlar için Ziehl-Neelsen ya da floresan boyama kullanılır.
+
+      **6. Kültür ve izolasyon:** Patojenin izolasyonu ve tanımlanması altın standarttır. Rutinde tek koloni düşürme, azaltma (çizgi kültür) tekniği ve platin öze kullanılarak saf kültür elde edilir. Katı besiyerinde koloni morfolojisi ve kanlı agarda hemoliz tipi değerlendirilir.
+
+      **7. İdentifikasyon:** Antijenik karakterler (virülans faktörleri), patojenik ve serolojik karakterler, biyokimyasal özellikler, antibiyotik duyarlılığı ve PCR gibi moleküler yöntemlerle cins ve tür ayırt edilir.
+    olcut: ["Yedi basamağı sırayla vermesi", "Makroskopik incelemenin katkısını açıklaması", "Saf kültür tekniğini adıyla yazması", "İdentifikasyonda kullanılan ölçütleri sayması"]
+  - s: "Koloni morfolojisinin değerlendirilmesini açıklayın: hangi ölçütlere bakılır, hangi koloni tipleri tanımlanır ve kanlı agarda ne görülür?"
+    c: |
+      Katı besiyerinde üretmenin amacı koloni morfolojisini görmektir. Değerlendirmede beş ölçüt kullanılır:
+
+      - **Şekil ve büyüklük:** yuvarlak, düzensiz, nokta şeklinde (ince).
+      - **Sınırları:** bütün (düzgün), dalgalı, loblu.
+      - **Yüksekliği:** konveks, düz, kabarık.
+      - **Rengi:** renk ya da pigment; opak veya saydam; parlak veya mat.
+      - **Yapısı:** nemli, mukoid, kuru.
+
+      Koloniler görünümlerine göre üç tipte tanımlanır: S (smooth, düzgün) tipli koloniler, R (rough, pürüzlü) tipli koloniler ve M (mukoid) tipli koloniler.
+
+      Kültür özelliklerine örnek olarak kanlı agarda hemoliz tipi verilir: beta, alfa ve gama hemoliz ayırt edilir. Böylece aynı plakta hem koloninin görünümü hem besiyerinde oluşturduğu değişiklik birlikte değerlendirilmiş olur.
+    olcut: ["Beş ölçütü değerleriyle vermesi", "S, R ve M tiplerini açıklaması", "Kanlı agarda hemoliz tiplerini saymasını", "Katı besiyerinde üretmenin amacını belirtmesi"]
+  - s: "IMVIC testlerini tek tek açıklayın: her test neyi arar ve pozitif sonuç neyi gösterir?"
+    c: |
+      IMVIC, indol, metil kırmızısı, Voges-Proskauer ve sitrat testlerinden oluşur ve Enterobacteriaceae ailesinde yer alan türlerin identifikasyonu için kullanılan birkaç farklı reaksiyonu bir araya getirir.
+
+      - **İndol testi:** Mikroorganizmaların bir amino asit olan triptofanı ayrıştırarak indol meydana getirebilme yeteneğini belirler. İş gören enzim triptofanazdır. Pozitiflik indol oluşumunu gösterir.
+      - **Metil kırmızısı (MR):** Glukoz fermentasyonu sonucu oluşan son ürünü saptar. Bazı mikroorganizmalar glukozu fermente ettiğinde organik asit oluşturur; MR bu son ürünü gösterir.
+      - **Voges-Proskauer (VP):** Yine glukoz fermentasyonunun son ürününü saptar. Bazı mikroorganizmalar nötral bir ürün olan asetoin oluşturur; VP bunu gösterir.
+      - **Sitrat kullanma deneyi:** Bazı bakteriler tek karbon kaynağı olarak sitratı kullanır. Sitratlı ortamda mavi renk (Prusya mavisi) oluşumu pozitif reaksiyonu; besiyerinin orijinal rengi olan yeşilin değişmemesi negatif reaksiyonu gösterir.
+
+      MR ve VP aynı olayın, yani glukoz fermentasyonunun iki farklı son ürününü hedeflediği için birlikte değerlendirilir.
+    olcut: ["IMVIC'in açılımını vermesi", "İndol testinde triptofan ve triptofanazı belirtmesi", "MR ve VP'nin son ürün farkını açıklaması", "Sitrat testinde renk değişimini doğru yazması"]
+  - s: "Gram pozitif bakterilerin ayrımında kullanılan testleri açıklayın ve bu testlerin güvenilir sonuç vermesi için gereken koşulu belirtin."
+    c: |
+      Gram pozitif bakterilerin ayrımında üç test kullanılır:
+
+      - **Katalaz testi:** Bakterinin hidrojen peroksiti (H₂O₂) su ve oksijene parçalayan katalaz enzimine sahip olup olmadığını saptar. Taze hazırlanmış hidrojen peroksit solüsyonları kültür süspansiyonunun üzerine damlatılır.
+      - **Koagülaz testi:** Koagülaz, özellikle patojen stafilokoklar tarafından üretilen ve fibrinojeni fibrine dönüştürerek plazmayı pıhtılaştıran enzimdir. Testte sulandırılmış plazma kullanılır ve test tüp içinde ya da lam üzerinde yapılabilir.
+      - **Eskülin ayrışması testi:** Enterokok ve D grubu streptokokların ayrımında, ayrıca anaerob bakterilerin tanımlanmasında kullanılır. Bir glikozid olan eskülin enzimlerle hidrolize edilerek ayrıştırılır; test eskülinli buyyon veya agarda uygulanır.
+
+      **Gereken koşul:** Bakteriler biyokimyasal aktivite yönünden farklıdır; aynı cinsteki türler ya da aynı türün farklı bireyleri arasında ayrılıklar olabilir ve bazı özellikler test koşullarında değişebilir. Bu nedenle testler saf ve taze kültürlerle çalışılmalıdır; saf ve taze kültürler sabit ve güvenilebilir standart sonuçlar verir, bu da tiplendirmede önemlidir.
+    olcut: ["Üç testi doğru adlandırması", "Her testin aradığı enzim ya da olayı açıklaması", "Koagülazın patojen stafilokoklarla ilişkisini belirtmesi", "Saf ve taze kültür koşulunu gerekçesiyle yazması"]

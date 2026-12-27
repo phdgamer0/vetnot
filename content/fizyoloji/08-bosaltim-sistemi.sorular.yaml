@@ -29,7 +29,7 @@ test:
   - { s: "Günde 80 mEq asidin serbest H⁺ olarak atılması için yaklaşık 2667 L idrar gerekmesi neyi gösterir?", o: ["Böbreğin asit atamadığını", "Tamponların zorunlu olduğunu", "İdrarın hep alkali olduğunu", "Akciğerin asit üretmediğini", "ADH'nin asidi parçaladığını"], c: 1, a: "pH 4,5'te serbest H⁺ yalnızca 0,03 mEq/L'dir. Asit fosfat ve amonyakla taşınır." }
   - { s: "İdrarda en çok tamponlama yapan ikili hangisidir?", o: ["Ürat ve sitrat", "Hemoglobin ve albümin", "Fosfat ve amonyak", "Bikarbonat ve laktat", "Glikoz ve üre"], c: 2, a: "Ürat ve sitrat daha az katkı yapar." }
   - { s: "Tubul lümeninde H₂CO₃'ü CO₂ ve suya ayıran enzim hangisidir?", o: ["Renin", "Na⁺-K⁺ ATPaz", "Üreaz", "Glutaminaz", "Karbonik anhidraz"], c: 4, a: "Oluşan CO₂ hücreye geçer ve orada yeniden bikarbonata çevrilir." }
-  - { s: "İdrarın üretere geri kaçmasını önleyen yapı hangisidir?", o: ["İç sfinkter", "Dış sfinkter", "Üreterin keseye girişindeki valvula", "Pelvis renalis", "Bowman kapsülü"], c: 2, a: "Bu valvula oldukça kuvvetlidir." }
+  - { s: "İdrarın üretere geri kaçmasını önleyen yapı hangisidir?", o: ["İç sfinkter", "Dış sfinkter", "Pelvis renalis", "Üreterin keseye girişindeki valvula", "Bowman kapsülü"], c: 3, a: "Bu valvula oldukça kuvvetlidir." }
   - { s: "Sempatik uyarımın idrar kesesine etkisi hangisidir?", o: ["Kese kası kasılır, iç sfinkter gevşer", "Kese kası gevşer, iç sfinkter kasılır", "İkisi de kasılır", "İkisi de gevşer", "Yalnızca dış sfinkter kasılır"], c: 1, a: "Sempatik etki parasempatiğin tersidir, idrar tutulur." }
 uzun:
   - s: "Kan basıncı değiştiği hâlde filtrasyon hızının sabit kalmasını sağlayan düzenekleri açıkla."

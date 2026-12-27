@@ -235,6 +235,10 @@ Aynı amino asidi kodlayan kodonların çoğunlukla yalnızca **üçüncü bazı
 | G | C, U |
 | C | G |
 
+:::dikkat Tablodaki A satırı
+Slaytta antikodondaki **A**'nın U, C ve A'yı tanıdığı yazılıdır. Burada A değil, **inozin (I)** kastedilmiş olabilir.
+:::
+
 :::onemli Wobble bakteriye ne kazandırır?
 **Ekonomi:** 61 yerine 32 tRNA ve enzim yeter. **Hız:** gevşek bağ tRNA'nın kolay ayrılmasını sağlar, protein sentezi hızlanır. **Güvenlik:** kodonun üçüncü bazındaki mutasyon çoğu kez daha kolay tanınıp onarılır, işlevi farklı mutant protein yapımı önlenir.
 :::

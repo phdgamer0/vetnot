@@ -10,13 +10,13 @@ dy:
   - { s: "Glikokaliks bakterinin plastik ve metal yüzeylere tutunmasını sağlar.", c: true, a: "Bu sayede biyofilm oluşur; koagülaz negatif stafilokoklarda belirgindir." }
 bosluk:
   - { s: "Kapsül, çini mürekkebi ya da nigrosinle yapılan ___ boyama ile gösterilir.", c: ["negatif"], a: "Zemin boyanır, kapsül açık bir halka gibi kalır." }
-  - { s: "Kapsüllü bakterilerin tiplendirilmesinde kullanılan kapsül şişme deneyine ___ denir.", c: ["Quellung|Quellung deneyi|Quellung reaksiyonu"], a: "Kapsül serolojik ayrımda kullanılır." }
-  - { s: "Flagella ___ adlı protein alt birimlerinden oluşur ve ___ yöntemiyle boyanır.", c: ["flagellin", "Leifson"], a: "Antijeni H antijenidir." }
-  - { s: "Tek kutbunda tek flagella taşıyan bakteriye ___, hiç flagella taşımayana ___ denir.", c: ["monotriş", "atriş"], a: "Her iki kutupta birer tane varsa amfitriştir." }
-  - { s: "Konjugasyonda gen aktarımını sağlayan uzantıya ___ denir.", c: ["seks pilusu|sex pilus|seks pilus"], a: "Yapısı fimbriayla aynıdır." }
-  - { s: "Sporun yeniden vejetatif hâle dönmesine ___ denir.", c: ["germinasyon"], a: "Uygun koşullar sağlanınca olur." }
+  - { s: "Kapsüllü bakterilerin tiplendirilmesinde kullanılan kapsül şişme deneyine ___ denir.", c: ["Quellung|Quellung testi|Quellung deneyi|Quellung reaksiyonu"], a: "Kapsül serolojik ayrımda kullanılır." }
+  - { s: "Flagella ___ adlı protein alt birimlerinden oluşur ve ___ yöntemiyle boyanır.", c: ["flagellin|flagelin|flajelin|flajellin", "Leifson"], a: "Antijeni H antijenidir." }
+  - { s: "Tek kutbunda tek flagella taşıyan bakteriye ___, hiç flagella taşımayana ___ denir.", c: ["monotriş|monotrik", "atriş|atrik"], a: "Her iki kutupta birer tane varsa amfitriştir." }
+  - { s: "Konjugasyonda gen aktarımını sağlayan uzantıya ___ denir.", c: ["seks pilusu|sex pilus|sex pilusu|seks pilus|pilus|seks pili"], a: "Yapısı fimbriayla aynıdır." }
+  - { s: "Sporun yeniden vejetatif hâle dönmesine ___ denir.", c: ["germinasyon|çimlenme"], a: "Uygun koşullar sağlanınca olur." }
   - { s: "Sporda bulunan ve kalsiyumu bağlayan maddenin adı ___ asittir.", c: ["dipikolinik"], a: "Metabolik yavaşlık ve direnç bu maddeyle ilgilidir." }
-  - { s: "Sporun uçta yerleşmesiyle \"davul tokmağı\" görünümü veren bakteri ___'dir.", c: ["Clostridium tetani|C. tetani"], a: "Yerleşim terminaldir." }
+  - { s: "Sporun uçta yerleşmesiyle \"davul tokmağı\" görünümü veren bakteri ___'dir.", c: ["Clostridium tetani|C. tetani|Cl. tetani"], a: "Yerleşim terminaldir." }
   - { s: "Salmonella Typhi'de O antijenini örterek aglütinasyonu engelleyen antijen ___ antijenidir.", c: ["Vi"], a: "Isı ile etkisizleştirilebilir." }
 test:
   - { s: "Kapsülün en belirgin koruyucu etkisi hangisidir?", o: ["Isıya direnç", "Fagositozu önleme", "Besin depolama", "Gen aktarma", "Hareket"], c: 1, a: "Isıya direnç sporun, gen aktarma seks pilusunun, hareket flagellanın özelliğidir." }

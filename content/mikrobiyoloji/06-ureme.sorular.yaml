@@ -9,19 +9,19 @@ dy:
   - { s: "Elektronik sayıcılar canlı ve ölü hücreleri birbirinden ayırır.", c: false, a: "Ayıramaz; prokaryotlar için de uygun değildir." }
   - { s: "Plak yönteminde hücreler küme hâlindeyse sayım yanlış çıkabilir.", c: true, a: "Bir küme tek koloni oluşturur." }
 bosluk:
-  - { s: "Fts proteinlerinin oluşturduğu hücre bölünme aygıtına ___ denir.", c: ["divizom"], a: "Yeni membran ve peptidoglikanı sentezlediği düşünülür." }
+  - { s: "Fts proteinlerinin oluşturduğu hücre bölünme aygıtına ___ denir.", c: ["divizom|divisom|divisome"], a: "Yeni membran ve peptidoglikanı sentezlediği düşünülür." }
   - { s: "Bakteri sayısının 1, 2, 4, 8 biçimindeki artışı ___ ifadesiyle gösterilir.", c: ["2n|2^n|2ⁿ|2 üzeri n"], a: "n, bölünme sayısıdır." }
-  - { s: "Üreme eğrisinin dört dönemi sırasıyla ___, logaritmik, ___ ve ölme dönemidir.", c: ["latent", "durma"], a: "Eğri canlı hücre sayısının logaritmasını gösterir." }
-  - { s: "Durma dönemi uzadığında ortaya çıkan biçim bozukluklarına ___ formları denir.", c: ["involüsyon|involusyon"], a: "Aynı dönemde R formları da artar." }
+  - { s: "Üreme eğrisinin dört dönemi sırasıyla ___, logaritmik, ___ ve ölme dönemidir.", c: ["latent|latent dönem|lag", "durma|durma dönemi|duraklama|stasyoner"], a: "Eğri canlı hücre sayısının logaritmasını gösterir." }
+  - { s: "Durma dönemi uzadığında ortaya çıkan biçim bozukluklarına ___ formları denir.", c: ["involüsyon|involusyon|envolüsyon"], a: "Aynı dönemde R formları da artar." }
   - { s: "10³ bakteriden 10⁹ bakteriye ulaşan bir kültürde jenerasyon sayısı ___'dir (log 2 = 0,3).", c: ["20"], a: "(9 - 3) / 0,3 = 20." }
-  - { s: "Bakterileri sürekli log fazında tutan devamlı kültür düzeneğine ___ denir.", c: ["kemostat"], a: "Besin eklenir, atık uzaklaştırılır." }
+  - { s: "Bakterileri sürekli log fazında tutan devamlı kültür düzeneğine ___ denir.", c: ["kemostat|chemostat"], a: "Besin eklenir, atık uzaklaştırılır." }
   - { s: "Senkron kültür için bakteriler ___ °C'de 15-20 dakika tutulup birden ___ °C'ye alınır.", c: ["15", "37"], a: "Böylece hücreler aynı anda bölünür." }
-  - { s: "Canlı sayımında sonuç \"koloni oluşturan birim\" olarak verilir; kısaltması ___'dur.", c: ["cfu|kob"], a: "İngilizce colony forming unit." }
+  - { s: "Canlı sayımında sonuç \"koloni oluşturan birim\" olarak verilir; kısaltması ___'dur.", c: ["cfu|kob|cfu (kob)|kob (cfu)"], a: "İngilizce colony forming unit." }
   - { s: "Metabolik aktivite ölçümünde kullanılan ___ mavisi indirgendiğinde renksizleşir.", c: ["metilen"], a: "İndirgenme hızı bakterilerin etkinliğini gösterir." }
 test:
   - { s: "Bölünme olaylarının doğru sırası hangisidir?", o: ["Septum oluşumu, kromozomların uzaklaşması, replikasyon, ayrılma", "Replikasyon, kromozomların uzaklaşması, Fts halkası ve septum, ayrılma", "Fts halkası, septum, replikasyon, ayrılma", "Kromozomların uzaklaşması, replikasyon, septum, Fts halkası", "Replikasyon, septum, kromozomların uzaklaşması, Fts halkası"], c: 1, a: "Önce genetik materyal kopyalanıp ayrılır, sonra ortada halka kurulur ve septum tamamlanır." }
   - { s: "Bir kültürde antibakteriyel etkenin en çok işe yarayacağı dönem hangisidir?", o: ["Latent", "Logaritmik", "Durma", "Ölme", "Hepsinde aynı"], c: 1, a: "Bakteriler logaritmik dönemde fiziksel ve kimyasal etkenlere çok duyarlıdır." }
-  - { s: "Üremeyi durma dönemine sokan nedenlerden biri değildir:", o: ["Besinin azalması", "Toksik madde birikimi", "Ozmotik basıncın değişmesi", "Yüzey geriliminin değişmesi", "Taze besiyeri eklenmesi"], c: 4, a: "Taze besiyeri kemostatta log fazını sürdürür." }
+  - { s: "Aşağıdakilerden hangisi üremeyi durma dönemine sokan nedenlerden biri değildir?", o: ["Besinin azalması", "Toksik madde birikimi", "Ozmotik basıncın değişmesi", "Yüzey geriliminin değişmesi", "Taze besiyeri eklenmesi"], c: 4, a: "Taze besiyeri kemostatta log fazını sürdürür." }
   - { s: "Bir kültür 10² bakteriden 10⁵ bakteriye 300 dakikada ulaşıyor. log 2 = 0,3 alınırsa jenerasyon süresi kaç dakikadır?", o: ["10", "20", "30", "60", "100"], c: 2, a: "N = (5 - 2) / 0,3 = 10; G = 300 / 10 = 30 dakika." }
   - { s: "Jenerasyon süresi 25 dakika olan bir bakteriden 100 hücreyle başlanırsa 100 dakika sonra kaç hücre olur? (Üreme logaritmik)", o: ["400", "800", "1.000", "1.600", "3.200"], c: 3, a: "100 / 25 = 4 jenerasyon; 100 × 2⁴ = 1.600." }
   - { s: "Tabloya göre jenerasyon süresi en uzun olan hangisidir?", o: ["Escherichia coli", "Mycobacterium tuberculosis", "Staphylococcus aureus", "Lactobacillus acidophilus", "Treponema pallidum"], c: 4, a: "T. pallidum tavşan testisinde 1.980 dakikada ikiye katlanır; M. tuberculosis 792-932 dakikadır." }

@@ -254,7 +254,7 @@ R plazmidi kendi replikasyonu için gen taşır ve direnç enzimlerini kodlar. B
 
 **Aminoglikozidlere** (streptomisin, kanamisin, gentamisin) direnci de plazmidlerin kodladığı enzimler sağlar. Enzimler ilacı asetilasyon, fosforilasyon veya nükleotidilasyonla değiştirir, ilaç ribozoma bağlanamaz. Beta-laktamazı hem plazmid hem kromozom kodlayabilir.
 
-**Sülfonamid direnci** biraz daha ayrıntı ister. Bakteri tetrahidrofolik asit (THFA) yapabilmek için p-aminobenzoik asit (**PABA**) kullanır. Yolun ilk enzimi **dihidropteroat sentetazdır**. Sülfonamid PABA'ya benzer, enzimin aktif bölgesine onun yerine bağlanır ve enzimi durdurur; yani bir **kompetitif inhibitördür**. Bazı Gram negatif bakterilerin plazmidi bu enzimin başka bir biçimini kodlar. Yeni enzim sülfonamide **1000 kat daha az duyarlıdır**, böylece folat yapımı sürer.
+**Sülfonamid direnci** biraz daha ayrıntı ister. Bakteri tetrahidrofolik asit (THFA) yapabilmek için p-aminobenzoik asit (**PABA**) kullanır. Bu yolda **dihidropteroat sentetaz** enzimi gereklidir. Sülfonamid PABA'ya benzer, enzimin aktif bölgesine onun yerine bağlanır ve enzimi durdurur; yani bir **kompetitif inhibitördür**. Bazı Gram negatif bakterilerin plazmidi bu enzimin başka bir biçimini kodlar. Yeni enzim sülfonamide **1000 kat daha az duyarlıdır**, böylece folat yapımı sürer.
 
 ```gruplandir
 baslik: Direnç hangi yolla?

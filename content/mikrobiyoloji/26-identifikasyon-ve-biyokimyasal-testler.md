@@ -55,6 +55,10 @@ Enfeksiyöz hastalıkların tanısı için patojenlerin izolasyonu ve tanımlanm
 
 ![Saf kültür elde edilmiş petriler](mikrobiyoloji/c-saf-kultur-petriler.webp)
 
+:::bilgi Üç kavram karışmasın
+**Kültür** bakteriyolojik ortamda üretilen mikroorganizmaların tümünü; **saf kültür** tek bir organizmadan üretilmiş, aynı genotipik ve fenotipik özellikleri taşıyan kültürü; **suş** ise tüm özellikleri köken olarak tanımlanmış saf mikroorganizmaları anlatır.
+:::
+
 ## Direkt mikroskopik muayene
 
 Örnekten direkt preparat hazırlanır. Bakteriyolojide boyalı preparatlar tercih edilir; spiroketler gibi bazı bakteriler ise boyanmadan incelenir. Preparatta mikroorganizmaların genel şekilleri (basil, kok, kokobasil) değerlendirilir. Işık mikroskopisi için boyama teknikleri hem doğrudan hasta örneğine hem de kültürde üretilmiş mikroorganizma kolonisine uygulanabilir.
@@ -164,6 +168,10 @@ satirlar:
   - { ozellik: "E. coli (laktoz +)", degerler: ["Pembe koloni", "Metalik röfleli koloni"] }
   - { ozellik: "Salmonella (laktoz -)", degerler: ["Pembe olmayan koloni", "Renksiz koloni"] }
 ```
+
+:::klinik Plakta görülen renk bir ipucudur
+MacConkey agarda pembe koloni ve EMB agarda metalik röfle, ikisi de aynı özelliği, laktoz fermentasyonunu gösterir. Bu nedenle bir bağırsak kökenli Gram negatif izolatta bu görüntüler *E. coli* yönünde; renksiz, laktoz negatif koloniler ise *Salmonella* yönünde düşündürür. Kesin tanı için biyokimyasal testlere geçilir.
+:::
 
 ## Hareket muayenesi
 

@@ -126,7 +126,7 @@ baslik: Kesintili konjugasyonda genlerin ortaya çıkışı
 birim: "%"
 x: ["0", "10", "20", "30", "40", "50", "60"]
 seriler:
-  - { ad: azi, veri: [0, 5, 90, 92, 92, 92, 92] }
+  - { ad: azi, veri: [0, 15, 90, 92, 92, 92, 92] }
   - { ad: ton, veri: [0, 0, 70, 79, 80, 80, 80] }
   - { ad: lac, veri: [0, 0, 12, 40, 43, 44, 44] }
   - { ad: gal, veri: [0, 0, 0, 8, 24, 30, 30] }

@@ -176,11 +176,11 @@ Mevalonat art arda üç ATP kullanılarak işlenir. İki kinaz tepkimesi pirofos
 
 ### 3. evre: squalen
 
-Bir dimetilallil pirofosfat ile bir izopentenil pirofosfat birleşip **geranil pirofosfat** verir. Buna bir izopentenil pirofosfat daha eklenince **farnesil pirofosfat** oluşur. Her birleşmede pirofosfat ayrılır. İki farnesil pirofosfat, NADPH gerektiren **squalen sentaz** ile birleşip **squalen** olur. Altı izopren × 5 karbon = 30 karbon.
+Bir dimetilallil pirofosfat ile bir izopentenil pirofosfat birleşip **geranil pirofosfat** verir. Buna bir izopentenil pirofosfat daha eklenince **farnesil pirofosfat** oluşur. Bu eklemeleri **izopentenil transferaz** yapar ve her birleşmede pirofosfat ayrılır. İki farnesil pirofosfat, NADPH gerektiren **squalen sentaz** ile birleşip **squalen** olur. Altı izopren × 5 karbon = 30 karbon.
 
 ### 4. evre: halkalar
 
-Squalenin ucuna moleküler oksijenden bir oksijen atomu eklenir. Bunu NADPH gerektiren **squalen monooksijenaz** yapar; ürün **squalen-2,3-epoksiddir**. Epoksid kendi üzerine katlanıp halkalaşır ve steroid çekirdeğinin dört halkasını taşıyan **lanosterolü** oluşturur. Lanosterolden kolesterole birçok basamak vardır; zimosterol ve desmosterol bu yoldaki ara ürünlerdir.
+Squalenin ucuna moleküler oksijenden bir oksijen atomu eklenir. Bunu NADPH gerektiren **squalen monooksijenaz** yapar; ürün **squalen-2,3-epoksiddir**. **Lanosterol sentaz** etkisiyle epoksid halkalaşır ve steroid çekirdeğinin dört halkasını taşıyan **lanosterolü** oluşturur. Lanosterolden kolesterole birçok basamak vardır; zimosterol ve desmosterol bu yoldaki ara ürünlerdir.
 
 ```sirala
 baslik: Kolesterol yolunun durakları
@@ -216,7 +216,7 @@ kod: |
 
 **Ürün baskısı.** Mevalonat ve henüz tanımlanmamış kolesterol türevleri enzimi allosterik olarak inhibe eder. Hücre içi kolesterol yükselince hem enzim baskılanır hem de yeni enzim moleküllerinin sentezi yavaşlar.
 
-**Hormonlar.** Enzim fosforlanınca durur, fosfatı alınınca çalışır. **Glukagon** fosforilasyonla inaktivasyonu uyarır; **insülin** defosforilasyonla aktivasyona yardım eder. Mantık yağ asidi sentezindekiyle aynıdır: tokluk yapımı, açlık tasarrufu destekler.
+**Hormonlar.** Enzim fosforlanınca durur, fosfatı alınınca çalışır. Fosfatı **redüktaz kinaz** takar, **fosfoprotein fosfataz** çıkarır. Redüktaz kinazın kendisi de fosforlanınca etkinleşir; yani denetim iki katlıdır. **Glukagon** fosforilasyonla inaktivasyonu uyarır; **insülin** defosforilasyonla aktivasyona yardım eder. Mantık yağ asidi sentezindekiyle aynıdır: tokluk yapımı, açlık tasarrufu destekler.
 
 **Fazlalık için depo.** Yüksek hücre içi kolesterol **ACAT**'yi (açil-KoA-kolesterol açil transferaz) etkinleştirir. Enzim kolesterolü esterleştirir ve depolanmasını sağlar. Aynı anda LDL alımı da azalır.
 
@@ -269,7 +269,7 @@ gruplar:
 
 **Sonraki basamaklar** da O₂, NADPH ve sitokrom P-450'li mikrozomal sistem gerektirir. Yan zincirden üç karbonlu **propiyonil-KoA** ayrılır; 27 karbonlu kolesterolün 24 karbonlu safra asidine inmesi böyle olur. Ürünler kolil-KoA ve kenodeoksikolil-KoA'dır.
 
-**Konjugasyonda** kolil-KoA bir amino asit türeviyle birleşir:
+Serbest kolik asit de KoA ile birleşip kolil-KoA olabilir; bu sırada ATP, AMP ve PPᵢ'ye ayrılır. **Konjugasyonda** kolil-KoA bir amino asit ya da türeviyle birleşir:
 
 - Glisinle → glikokolik asit
 - Sistein türevi olan **taurinle** → taurokolik asit
@@ -315,7 +315,7 @@ kod: |
   <text x="218" y="178" text-anchor="middle" font-size="18" fill="var(--ink)" font-weight="700"><tspan x="218" dy="0">günde</tspan><tspan x="218" dy="23">15-30 g</tspan><tspan x="218" dy="23">dolaşır</tspan></text></svg>
 ```
 
-Günde 15-30 g safra tuzu duodenuma salınır; %98-99'u geri döner. Kayıp günde yaklaşık 0,5 g'dır ve karaciğer bu kadarını yeniden sentezleyerek açığı kapatır. **Litokolik asit** çözünür olmadığından önemli miktarda geri emilmez.
+Günde 15-30 g safra tuzu duodenuma salınır; slaytlardan birine göre %98-99'u, bir başkasındaki şemaya göre yaklaşık %90'ı geri emilir. Kayıp günde yaklaşık 0,5 g'dır ve karaciğer bu kadarını yeniden sentezleyerek açığı kapatır. **Litokolik asit** çözünür olmadığından önemli miktarda geri emilmez.
 
 Emilemeyen safra asitleri ve türevleri dışkıyla atılır. Dışkıdaki başlıca nötr steroid **koprosterindir**.
 

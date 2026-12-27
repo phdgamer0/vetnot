@@ -9,7 +9,7 @@ dy:
   - { s: "Sitozinin dezaminasyonu DNA'da urasil oluşturur ve bu bir mutasyondur.", c: true, a: "Tamir enzimleri urasili tanır ve yeniden sitozine çevirir." }
   - { s: "Hücre, 61 kodon için 61 farklı tRNA üretmek zorundadır.", c: false, a: "Bazı tRNA'lar birden çok kodonu tanıdığından 32 tRNA yeterli olabilir." }
 bosluk:
-  - { s: "Nükleotid; fosforik asit, şeker ve ___ olmak üzere üç parçadan oluşur.", c: ["baz|azotlu baz"], a: "Baz şekerin 1' karbonuna, fosfat 5' karbonuna bağlıdır." }
+  - { s: "Nükleotid; fosforik asit, şeker ve ___ olmak üzere üç parçadan oluşur.", c: ["baz|azotlu baz|nitrojen bazı"], a: "Baz şekerin 1' karbonuna, fosfat 5' karbonuna bağlıdır." }
   - { s: "5'-TTGCATG-3' dizisinin karşısındaki iplikçik 3'-___-5' dizisidir.", c: ["AACGTAC"], a: "T karşısına A, G karşısına C gelir." }
   - { s: "DNA sarmalının bir dönüşü ___ nm uzunluğundadır ve ___ baz içerir.", c: ["3,4|3.4", "10|on"], a: "İki baz arası mesafe 0,34 nm'dir." }
   - { s: "Dört çeşit bazla ___ farklı kodon kurulabilir; bunların ___ tanesi amino asit kodlar.", c: ["64", "61"], a: "Kalan 3 kodon stop kodonudur." }

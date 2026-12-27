@@ -110,7 +110,7 @@ gruplar:
 
 ## Tutunma ve yayılma
 
-Çoğu etkenin hastalık yapabilmesi üç basamağa bağlıdır:
+Etkenin vücutta tutunup yayılması üç kavramla anlatılır:
 
 1. **Adhezyon:** Etken konak hücresine, özellikle mukozadaki epitel hücresine bağlanır.
 2. **Kolonizasyon:** Vücudun belli bir bölgesinde, çoğunlukla mukozada yerleşip çoğalır.

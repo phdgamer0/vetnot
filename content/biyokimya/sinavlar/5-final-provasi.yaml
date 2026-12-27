@@ -1,0 +1,69 @@
+- no: 5
+  ad: Final provası
+  seviye: 5
+  sure: 60
+  aciklama: Bütün konuları birbirine bağlayan, hesap ve yorum isteyen kapsamlı sınav.
+  sorular:
+    - { t: test, s: "Aşağıdaki öncüllerden hangileri uzun zincirli yağ asitlerinin emilimi için doğrudur? I. Karma miselle fırçamsı kenara gelirler. II. Enterositte açil-KoA'ya çevrilirler. III. Portal kana albüminle verilirler.", o: ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 1, a: "III. ifade kısa ve orta zincirli yağ asitlerine aittir; uzun zincirliler şilomikronla lenfe geçer." }
+    - { t: test, s: "Bir hayvanda karma misel oluşumu bozulmuştur. Hangi yağ asitlerinin emilimi en az etkilenir ve neden?", o: ["Kısa ve orta zincirliler, çünkü miselsiz emilirler", "Uzun zincirliler, çünkü lenfe doğrudan geçerler", "20 karbonlular, çünkü peroksizomda taşınırlar", "Doymamışlar, çünkü albüminle hücreye girerler", "Uzun zincirliler, çünkü mideden emilirler"], c: 0, a: "Kısa ve orta zincirli yağ asitleri misel gerektirmeden mukozadan geçer, portal kanla karaciğere gider." }
+    - { t: test, s: "Lipoproteinlerle ilgili doğru sıralama hangisidir?", o: ["Büyüklük: HDL > LDL > VLDL > şilomikron", "Elektroforezde göç: şilomikron < LDL < VLDL < HDL", "Trigliserid payı: LDL > VLDL > şilomikron", "Protein payı: şilomikron > VLDL > HDL", "Kolesterol taşıma yönü: LDL karaciğere, HDL dokuya"], c: 1, a: "HDL (α) en uzağa göç eder; şilomikron başlangıçta kalır." }
+    - { t: test, s: "Fosfatidat fosfataz engellenirse: I. 1,2-diaçilgliserol azalır. II. Fosfatidat birikir. III. Trigliserid yapımı azalır. Hangileri beklenir?", o: ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 4, a: "Fosfat ayrılmadan üçüncü yağ asidi bağlanamaz." }
+    - { t: test, s: "Radyoaktif karbonla işaretlenmiş HCO₃⁻ yağ asidi sentezi yapan bir hücreye verilirse palmitatın hangi karbonları işaretli olur?", o: ["Hepsi", "C-15 ve C-16", "Hiçbiri", "Yalnız C-1", "Tek sayılı karbonlar"], c: 2, a: "HCO₃⁻'tan gelen CO₂ malonil-KoA'ya eklenir ama kondenzasyonda geri çıkar; zincire kalıcı girmez." }
+    - { t: test, s: "Sitrat mekiğinin bir turunda sitozolde NADPH oluşmasını sağlayan tepkime ve NADH harcayan tepkime sırasıyla hangileridir?", o: ["Sitrat liyaz; sitrat sentaz", "Piruvat karboksilaz; malik enzim", "Malat dehidrojenaz; sitrat liyaz", "Malik enzim; malat dehidrojenaz", "Sitrat sentaz; piruvat karboksilaz"], c: 3, a: "Oksaloasetat NADH ile malata indirgenir; malat NADPH verip piruvat olur." }
+    - { t: test, s: "20 karbonlu doymuş bir yağ asidinin tam oksidasyonundan net kaç ATP elde edilir? (FADH₂ 2, NADH 3, asetil-KoA 12, etkinleştirme −2)", o: ["146", "163", "165", "129", "170"], c: 1, a: "9 tur: 18 + 27 = 45; 10 asetil-KoA: 120. 165 − 2 = 163." }
+    - { t: test, s: "Linoleoil-KoA'nın yıkımında oleoil-KoA'dan farklı olarak gereken nedir?", o: ["CPT-II", "Enoil-KoA izomeraz", "Biotinli karboksilaz", "Tiyolaz", "2,4-dienoil-KoA redüktaz ve NADPH"], c: 4, a: "İzomeraz ikisinde de gerekir; redüktaz ikinci çift bağ nedeniyle eklenir." }
+    - { t: test, s: "B₁₂ eksikliği olan bir hayvanda hangi maddenin birikmesi beklenir?", o: ["Metilmalonil-KoA", "Malonil-KoA", "Süksinil-KoA", "Asetoasetil-KoA", "Metiyonin"], c: 0, a: "Mutaz çalışamaz; metilmalonil-KoA süksinil-KoA'ya çevrilemez." }
+    - { t: test, s: "Şiddetli açlıkta karaciğer mitokondrisi için hangisi yanlıştır?", o: ["β-oksidasyon hızlanır", "Asetil-KoA'nın çoğu TCA döngüsüne girer", "Asetil-KoA artar", "Oksaloasetat azalır", "HMG-KoA liyaz etkinliği önem kazanır"], c: 1, a: "Oksaloasetat azaldığından çoğu keton cismine gider." }
+    - { t: test, s: "HMG-KoA redüktaz için: I. Düz ER'nin zar proteinidir. II. 2 NADPH kullanır. III. Glukagonla etkinleşir. Hangileri doğrudur?", o: ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 1, a: "Glukagon fosforilasyonla inaktivasyonu uyarır." }
+    - { t: test, s: "Bağırsak florası antibiyotikle yok edilen bir hayvanda aşağıdakilerden hangisi azalmaz?", o: ["Endojen K vitamini", "Sekonder safra asidi oluşumu", "Karaciğerde kolik asit yapımı", "Bağırsakta biyotin sentezi", "Bağırsakta kobalamin sentezi"], c: 2, a: "Kolik asit karaciğerde kolesterolden yapılır; diğerleri mikroorganizmalara bağlıdır." }
+    - { t: test, s: "Etil alkolün asetata oksitlenmesi sırasında 1 mol etanolden kaç mol NADH oluşur? (alkol ve aldehit dehidrojenaz yolu)", o: ["0", "1", "2", "3", "4"], c: 2, a: "İki basamakta birer NADH oluşur." }
+    - { t: test, s: "Kolaylaştırılmış difüzyonla glikoz taşıyan bir hücrede taşıyıcıların hepsi doluyken dış ortamdaki glikoz artırılırsa hız nasıl değişir?", o: ["Doğru orantılı artar", "İki katına çıkar", "Sıfıra iner", "Sabit kalır", "ATP harcanarak artar"], c: 3, a: "Protein sayısı sınırlıdır, doygunluğa ulaşılmıştır." }
+    - { t: test, s: "Açlık şekeri 118 mg/dl, yüklemeden 2 saat sonraki değeri 150 mg/dl olan yetişkin insan için doğru yorum hangisidir?", o: ["İki değer de normal", "Açlık normal, tokluk prediyabet", "Açlık prediyabet, tokluk diyabet", "İki değer de diyabet aralığında", "İki değer de prediyabet aralığında"], c: 4, a: "Açlık 100-125, tokluk 140-199 mg/dl prediyabettir." }
+    - { t: test, s: "Laktattan 1 glikoz yapan karaciğer hücresinde kullanılmayan enzim hangisidir?", o: ["Piruvat kinaz", "Piruvat karboksilaz", "PEP karboksikinaz", "Fruktoz-1,6-bisfosfataz", "Glikoz-6-fosfataz"], c: 0, a: "Piruvat kinaz glikolizin geri dönüşsüz enzimidir; glikoneojenez onu iki enzimle aşar." }
+    - { t: test, s: "Biyosentez için çok NADPH, az riboz-5-fosfat gereksinen bir yağ hücresinde pentoz fosfatların akıbeti ne olur?", o: ["Üreye çevrilir", "Transketolaz ve transaldolazla glikoz-6-fosfata döner", "Glikolizle piruvata, sonra laktata indirgenir", "Glukuronata oksitlenip C vitaminine çevrilir", "Keton cismine dönüşür"], c: 1, a: "Böylece oksidatif evre yeniden işleyip NADPH üretebilir." }
+    - { t: test, s: "Bir hücrede piruvat dehidrojenaz engellenirse glikozdan elde edilen ATP nasıl değişir? (piruvat laktata çevrilirse)", o: ["38'den 36'ya düşer", "38'den 32'ye düşer", "38'den 24'e düşer", "38'den 2'ye düşer", "Değişmez"], c: 3, a: "Piruvat asetil-KoA'ya geçemez; TCA'ya giriş olmaz, glikolizin NADH'si laktat oluşumunda harcanır. Net 2 ATP kalır." }
+    - { t: test, s: "TCA döngüsünün bir turu için: I. 3 NADH oluşur. II. 2 CO₂ ayrılır. III. Substrat düzeyinde fosforilasyonla 1 GTP oluşur. Hangileri doğrudur?", o: ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"], c: 4, a: "Ayrıca 1 FADH₂ oluşur; toplam 12 ATP eder." }
+    - { t: test, s: "Glioksalat döngüsünün karbon yitirmemesinin nedeni hangisidir?", o: ["Asetil-KoA yerine süksinat kullanması", "Sitozolde yürümesi", "TCA'nın CO₂ çıkan iki basamağını atlaması", "NADPH harcaması", "Oksaloasetata gereksinim duymaması"], c: 2, a: "İzositrat liyaz izositratı süksinat ve glioksalata ayırır." }
+    - { t: test, s: "Kalsitriol artışının PTH üzerindeki etkisi hangi düzenleme türüdür?", o: ["Öncül etkinleştirme", "Enzimin fosforillenmesi", "Substrat düzeyinde fosforilasyon", "Geri bildirimle baskılama", "Reseptör duyarsızlığı"], c: 3, a: "PTH kalsitriolü artırır, kalsitriol PTH sentez ve salgısını inhibe eder." }
+    - { t: test, s: "Piruvatın asetil-KoA'ya çevrilmesinde koenzimi görev alan vitaminler grubu hangisidir?", o: ["Biyotin, B₆, C", "B₁₂, folik asit, K", "A, D, E", "B₆, folik asit, biyotin", "Tiyamin, niasin, pantotenik asit"], c: 4, a: "TPP koenzimdir, NAD⁺ indirgenir, KoA asetil grubunu alır." }
+    - { t: test, s: "Aşağıdaki eksiklik-bulgu eşleştirmelerinden hangisi yanlıştır?", o: ["A vitamini: beyaz kas hastalığı", "Niasin: dermatit, diyare, demans", "K vitamini: pıhtılaşma süresinde uzama", "Folik asit: nöral tüp defekti", "C vitamini: diş eti kanaması"], c: 0, a: "Beyaz kas hastalığı E vitamini eksikliğindedir; A eksikliğinde gece körlüğü ve epitel keratinleşmesi görülür." }
+    - { t: dy, s: "Yağ asidi sentezinde harcanan NADPH'nin bir bölümü, asetil-KoA'yı sitozole taşıyan mekikten gelir.", c: true, a: "Malik enzim malatı piruvata çevirirken NADPH üretir." }
+    - { t: dy, s: "Glikoz-alanin döngüsünde azotun üreye çevrilmesi, döngünün enerji kazancını Cori döngüsünün üzerine çıkarır.", c: false, a: "Üre sentezi ATP harcar; kazanç daha düşüktür." }
+    - { t: bosluk, s: "Homosisteinin metiyonine dönüşmesinde metil grubunu ___ türevi olan 5-metil-THF verir, enzim ise ___ vitaminine bağlıdır.", c: ["folik asit|folat|B9|B₉", "B12|B₁₂|kobalamin"], a: "İki vitaminin metabolizmada buluştuğu tepkimedir." }
+    - { t: bosluk, s: "Lipolizde protein kinaz A'nın fosforladığı iki protein hormona duyarlı lipaz ve ___ olup yağ asitlerini kanda ___ taşır.", c: ["perilipin", "albümin|serum albümini|albumin"], a: "Perilipin fosforlanınca damla yüzeyi lipaza açılır." }
+    - t: uzun
+      s: "Bir yağ asidi molekülünün besinden kas hücresinde ATP'ye dönüşmesine kadar geçen bütün yolculuğunu, uzun zincirli bir yağ asidi için evre evre anlatın."
+      c: |
+        1. **Duodenum:** CCK safra ve lipazı, sekretin HCO₃⁻'ı salgılatır. Safra tuzu emülsifiye eder, kolipaz lipazı bağlar; TAG 2 yağ asidi + 2-MAG'ye ayrılır.
+        2. **Jejunum:** Karma misel hareketsiz su tabakasını geçer; yağ asidi enterosite difüzyonla girer.
+        3. **Enterosit:** Açil-KoA sentetaz (ATP) → TAG → apoB-48 ile şilomikron → ekzositozla lenf.
+        4. **Kan:** HDL'den apoC-II ve apoE alınır. ApoC-II, kas kapillerindeki LPL'yi etkinleştirir, yağ asidi kas hücresine girer.
+        5. **Kas sitozolü ve zarı:** Yağ açil-KoA sentetaz, CPT-I, translokaz, CPT-II ile matrikse geçiş.
+        6. **Matriks:** β-oksidasyon (FADH₂, NADH, asetil-KoA) → TCA döngüsü (NADH, FADH₂, GTP, CO₂).
+        7. **İç zar:** Elektron taşıma zinciri ve ATP sentazla ATP ve su oluşur.
+      olcut: ["Emülsifikasyon ve hidroliz", "Misel, enterosit ve şilomikron", "LPL ile dokuya geçiş", "Karnitin mekiği", "β-oksidasyon, TCA ve solunum zinciri"]
+    - t: uzun
+      s: "İnsülin ve glukagonun yağ asidi sentezi, lipoliz, kolesterol sentezi ve kan şekeri üzerindeki etkilerini karşılaştırın; ortak mantığı yorumlayın."
+      c: |
+        | Olay | İnsülin | Glukagon |
+        |---|---|---|
+        | Yağ asidi sentezi | Sitrat liyaz ve piruvat dehidrojenaz kompleksini uyarır; artar | Asetil-KoA karboksilazı fosforlayıp baskılar; azalır |
+        | Lipoliz | Baskılar | cAMP-PKA yoluyla uyarır |
+        | Kolesterol sentezi | HMG-KoA redüktazın defosforilasyonuna yardım eder; artar | Fosforilasyonla inaktifleştirir; azalır |
+        | Kan şekeri | Düşürür: glikoz girişi, glikoliz, glikojen sentezi | Yükseltir: glikojenoliz, glikoneojenez |
+
+        İnsülin tokluğu bildirir; yapım ve depolama yollarını açar. Glukagon açlığı bildirir; depoları yakıta çevirir, pahalı sentezleri durdurur. Fosforilasyon sentez enzimlerini kapatırken hormona duyarlı lipazı açar.
+      olcut: ["Dört olayın doğru yönü", "En az üç hedef enzim", "Tokluk-açlık mantığı", "Fosforilasyonun etkisi"]
+    - t: uzun
+      s: "Asetil-KoA'nın metabolizmadaki merkezî yerini kaynakları ve kullanıldığı yollarla açıklayın. Hangi koşulda hangi yolun ağır bastığını belirtin."
+      c: |
+        **Kaynakları:** piruvat (glikoz), yağ asitlerinin β-oksidasyonu, amino asitler, etil alkolden gelen asetat.
+
+        **Yolları:**
+        - **TCA döngüsü:** oksaloasetat yeterliyse; enerji için.
+        - **Yağ asidi sentezi:** toklukta; insülin ve sitrat asetil-KoA karboksilaz yolunu açar, NADPH gerekir.
+        - **Keton cisimleri:** açlıkta oksaloasetat azalınca ve tedavi edilmemiş diyabette yağ oksidasyonu artınca, mitokondride.
+        - **Kolesterol:** sitozolde HMG-KoA redüktaz etkinken; hücre kolesterolü yüksekse baskılanır.
+
+        Asetil-KoA zarı geçemediğinden sitozoldeki sentezler için sitrat mekiğiyle taşınır. Alkol alımında karaciğerde kalan asetil-KoA lipid ve steroid sentezine katılır.
+      olcut: ["En az üç kaynak", "Dört kullanım yolu", "Koşulların doğru eşlenmesi", "Sitrat mekiği"]

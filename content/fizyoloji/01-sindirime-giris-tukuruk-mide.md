@@ -17,6 +17,8 @@ hedefler:
 
 Besin ağza alındığı anda uzun bir yolculuk başlar. Bu yolculuğun basamakları sırasıyla **prehensiyon** (besinin ağza alınması), **mastikasyon** (çiğneme), **deglütisyon** (yutma), enzimlerle küçük moleküllere parçalanma ve **emilimdir**. Emilemeyen artık en sonda vücuttan atılır.
 
+Önce **mekanik sindirim** gelir: çiğneme besini küçük parçalara ayırır. Ardından **kimyasal sindirim** başlar: enzimler bu parçaları su katarak (hidroliz) moleküllere böler. Besin ancak bu küçük moleküllere indiğinde vücut hücrelerine girebilir.
+
 ```akis
 baslik: Besinin izlediği yol
 yon: yatay
@@ -43,6 +45,8 @@ Sindirim kanalının dört temel görevi vardır:
 | **Sentez** | Yeni madde yapar | Protein, yağ asidi, nişasta ve vitamin sentezi |
 | **Ekskresyon** | Atıkları vücuttan uzaklaştırır | Safrayla toksinler, rektumla Ca, Mg, P |
 
+Bu dört görevi birbirine karıştırmamak için yöne bak. Sindirimde madde **kanalın içinde** küçülür. Emilimde kanaldan **kana** geçer. Ekskresyonda ise ters yön söz konusudur: vücudun istemediği madde kanala verilir ve dışkıyla uzaklaşır. Emilimin bir bölümü enerji istemeyen pasif difüzyonla, bir bölümü enerji harcayan aktif transportla olur.
+
 ## Beslenme biçimleri: herbivor, omnivor, karnivor
 
 Hayvanları neyle beslendiklerine göre üçe ayırırız. **Herbivor** bitkiyle (*herb*: bitki), **omnivor** her şeyle (*omni*: her), **karnivor** etle (*carne*: et) beslenir.
@@ -55,6 +59,8 @@ Karnivorlar besini başlıca **kendi enzimleriyle** sindirir ve sindirim kanalla
 ### İki herbivor, iki ayrı strateji
 
 At da sığır da bitki yer, ama nişastayı farklı yerde sindirir. Sığırda nişasta rumende mikroorganizmalar tarafından parçalanır ve **uçucu yağ asitlerine (UYA)** dönüşür. Atta ise nişasta ince bağırsakta sindirilir ve glikoz açığa çıkar. Kan glikozunun ruminantta düşük, tek tırnaklıda görece yüksek olması buradan gelir.
+
+İkinci fark, mikroorganizmaların proteinindedir. Her iki hayvanın sindirim kanalında da mikroorganizmalar yaşar ve ölür. Ruminant bu ölü mikroorganizmaları ince bağırsağında sindirir, proteinlerini kendi hesabına kullanır. Tek tırnaklı ise bu proteini sindiremez, dışkıyla kaybeder.
 
 ```karsilastir
 baslik: Ruminant ve tek tırnaklı
@@ -92,7 +98,9 @@ ciftler:
 
 ## Yemek borusu ve düz kasın uyarılması
 
-Yemek borusunda birçok hayvanda boru boyunca **çizgili kas** iplikçikleri bulunur. Bunlar dairesel ya da uzunlamasına tabakalar oluşturur. Düz kastan oluşan bölümlerde **miyenterik sinir pleksusu** vardır. Lokma, ağızdan uzaklaşma yönünde ilerleyen **peristaltik hareketlerle** taşınır. Bu hareketler birincil ve ikincil peristalsis olarak ikiye ayrılır.
+Yemek borusunda birçok hayvanda boru boyunca **çizgili kas** iplikçikleri bulunur. Bunlar dairesel ya da uzunlamasına tabakalar oluşturur. Düz kastan oluşan bölümlerde **miyenterik sinir pleksusu** vardır. Lokma, ağızdan uzaklaşma yönünde ilerleyen **peristaltik hareketlerle** taşınır. Bu hareketler **birincil** ve **ikincil peristalsis** olarak ikiye ayrılır.
+
+İki kas tipini birbirinden ayırt et: çizgili kas iplikçikleri borunun duvarında iki tabaka hâlinde dizilir (halka biçiminde ve boyuna). Miyenterik pleksus ise yalnızca **düz kaslı** bölümler için söylenir.
 
 Sindirim kanalındaki düz kas hücrelerinin zarında yaklaşık **−50 mV** potansiyel farkı vardır. Bu fark iki biçimde değişir:
 
@@ -153,9 +161,13 @@ seriler:
 not: Köpekte tükürük en az düzeydedir, sayı verilmemiştir.
 ```
 
+Bezlerin salgısı kıvam bakımından bir dizi oluşturur. Bir uçta **parotisin** sulu salgısı, öteki uçta **dil altı bezinin** koyu ve müköz salgısı vardır. **Submandibular bez** ikisini birden yapar ve insanda toplamın büyük bölümünü tek başına üretir.
+
 ### Ruminant neden bu kadar çok tükürük salgılar?
 
 Rumendeki mikroorganizmalar çalışmak için **sulu bir ortam** ister. Oysa ön midelerde salgı bezi yoktur. Gereken sıvıyı tükürük sağlar. Tükürüğün ikinci görevi, mikrobiyal sindirimde ortaya çıkan bol miktardaki **asidi tamponlamaktır**. Bu işi tükürükteki **HCO₃⁻** ve **PO₄** yapar.
+
+İki görevi birleştirince tablo tamamlanır. Fermentasyon asit üretir, asit birikirse mikroorganizmalar zarar görür. Tükürük hem suyu hem tamponu aynı anda getirdiği için sığırın günde 130-180 litre salgılaması israf değil, fermentasyonun koşuludur. Uzun çiğneme de bu salgıyı artırır.
 
 :::onemli Ruminant tükürüğünün iki görevi
 1. Ön midelere sulu ortam sağlamak (ön midede salgı bezi yoktur).
@@ -164,10 +176,10 @@ Rumendeki mikroorganizmalar çalışmak için **sulu bir ortam** ister. Oysa ön
 
 ## Mide bezleri ve salgıları
 
-Mide; **H⁺ iyonu, pepsinojen, mukus, HCO₃⁻, intrinsik faktör ve su** salgılar. Mukozadaki bezler bulundukları bölgeye göre üç gruptur: kardiya, fundus ve pilorus bezleri. En karmaşığı fundus bezleridir.
+Mide; **H⁺ iyonu, pepsinojen, mukus, HCO₃⁻, intrinsik faktör ve su** salgılar. Mukozadaki bezler bulundukları bölgeye göre üç gruptur: kardiya, fundus ve pilorus bezleri. En karmaşığı fundus bezleridir: aynı bezin içinde mukus, enzim ve asit yapan hücreler yan yana dizilir. Kardiya bezleri yalnızca mukus salgılar. Pilorus bezleri mukusun yanında, asidi yöneten G ve D hücrelerini taşır.
 
 ```svg
-baslik: Fundus bezinin hücreleri
+baslik: Mide bezinin hücreleri
 aciklama: Bezin yüzeyinden dibine doğru yüzeysel müköz, kollum, pariyetal, principal ve enteroendokrin hücreler sıralanır.
 kod: |
   <svg viewBox="0 0 520 430">
@@ -193,7 +205,7 @@ kod: |
       <text x="228" y="130" font-weight="700">Kollum hücresi</text><text x="228" y="151" fill="var(--ink-2)">Müsin</text>
       <text x="228" y="208" font-weight="700">Pariyetal hücre</text><text x="228" y="229" fill="var(--ink-2)">HCl</text>
       <text x="228" y="286" font-weight="700">Principal hücre</text><text x="228" y="307" fill="var(--ink-2)">Pepsinojen, yavruda rennin</text>
-      <text x="228" y="364" font-weight="700">Enteroendokrin hücre</text><text x="228" y="385" fill="var(--ink-2)">Düzenleyici moleküller</text>
+      <text x="228" y="364" font-weight="700">Enteroendokrin hücre</text><text x="228" y="385" fill="var(--ink-2)">Gastrin (G hücresi)</text>
     </g>
   </svg>
 ```
@@ -223,7 +235,9 @@ gruplar:
 
 ## HCl nasıl yapılır ve denetlenir?
 
-Pariyetal hücre asidi CO₂ ve sudan yola çıkarak üretir. **Karbonik anhidraz**, CO₂ ile suyu karbonik aside (H₂CO₃) çevirir. Karbonik asit H⁺ ve HCO₃⁻ iyonlarına ayrılır. H⁺ **aktif taşımayla** bez lümenine atılır. HCO₃⁻ ise hücrenin öbür yüzünden doku sıvısına geçer ve karşılığında Cl⁻ hücreye girer. Cl⁻ de lümene geçince HCl tamamlanır. Kana karışan bikarbonatın yarattığı bu alkalileşmeye **alkali dalga** (*alkaline tide*) denir.
+Pariyetal hücre asidi hazır almaz, CO₂ ve sudan yola çıkarak kendisi üretir. **Karbonik anhidraz**, CO₂ ile suyu karbonik aside (H₂CO₃) çevirir. Karbonik asit H⁺ ve HCO₃⁻ iyonlarına ayrılır. H⁺ **aktif taşımayla** bez lümenine atılır. HCO₃⁻ ise hücrenin öbür yüzünden doku sıvısına geçer ve karşılığında Cl⁻ hücreye girer. Cl⁻ de lümene geçince HCl tamamlanır. Kana karışan bikarbonatın yarattığı bu alkalileşmeye **alkali dalga** (*alkaline tide*) denir.
+
+Sonuca dikkat et: hücre bir yüzünden **asit**, öbür yüzünden **baz** çıkarır. Mide lümenine verilen her H⁺ için kana bir HCO₃⁻ geçer. Enerji harcanan basamak H⁺'nin lümene pompalanmasıdır, Cl⁻ lümene difüzyonla geçer.
 
 ```adimlar
 baslik: Pariyetal hücrede HCl yapımı
@@ -245,6 +259,8 @@ Asit salgısının iki önemli düzenleyicisi mide kaynaklı peptitlerdir:
 - **Gastrin** HCl salgısını **artırır**. G hücrelerinden salınır. Asetilkolin ve histamin de aynı yöndeki uyaranlar olarak birlikte anılır.
 - **Somatostatin** hem gastrini hem HCl'yi **baskılar**. D hücrelerinden salınır. Mide pH'sı **2'nin altına** düştüğünde salınımı uyarılır. Böylece asit, kendi yapımını frenlemiş olur.
 
+İki peptidin yerini de hatırla: G hücreleri pilorus bezlerinde, D hücreleri hem pilorusta hem fundusta bulunur. Fundustaki enterokromafin benzeri hücreler ise uyaranlardan biri olan histamini salgılar.
+
 ```dongu
 baslik: Mide asidi kendini nasıl frenler?
 merkez: Mide pH'sı
@@ -259,11 +275,11 @@ dugumler:
 
 ### Müsin: midenin kalkanı
 
-Mide yüzeyini döşeyen prizmatik hücrelerin granüllerinden çıkan müsin, mide yüzeyini **tamamen örter**. Kardiya ve pilorus bezleri ile fundus bezlerinin kollum hücreleri de müsin salgılar. Müsin, mideyi kimyasal, mekanik ve ısısal etkilere karşı korur. En önemlisi, **HCl ile pepsinin birlikte oluşturduğu sindirici etkiye** karşı kalkan olmasıdır. Salgı alkalidir: **pH 6,8-9,2**.
+Mide yüzeyini döşeyen prizmatik hücrelerin granüllerinden çıkan müsin, mide yüzeyini **tamamen örter**. Kardiya ve pilorus bezleri ile fundus bezlerinin kollum hücreleri de müsin salgılar. Müsin, mideyi kimyasal, mekanik ve ısısal etkilere karşı korur. En önemlisi, **HCl ile pepsinin birlikte oluşturduğu sindirici etkiye** karşı kalkan olmasıdır. Salgı alkalidir: **pH 6,8-9,2**. Bu özellik ayrıca önemlidir, çünkü mide içindeki asit mukozaya ulaşmadan önce alkali bir tabakayla karşılaşır.
 
 ### Rennin: sütü midede tutan enzim
 
-Rennin principal hücrelerden **prorennin** olarak salgılanır. Genç ruminantların midesinde bulunur, hem sütü pıhtılaştırır hem de proteini parçalayabilir. Sütü pıhtılaştırmanın amacı, sütün mideden geçişini **yavaşlatıp pepsine zaman kazandırmaktır**.
+Rennin principal hücrelerden **prorennin** olarak salgılanır. Genç ruminantların midesinde bulunur, hem sütü pıhtılaştırır hem de proteini parçalayabilir. Sütü pıhtılaştırmanın amacı, sütün mideden geçişini **yavaşlatıp pepsine zaman kazandırmaktır**. Pıhtılaşma iki adımdır: rennin kazeini **suda eriyen** parakazeine çevirir, parakazein **kalsiyumla** birleşince **suda erimeyen** pıhtı oluşur. Pıhtıyı daha sonra pepsin parçalar ve ürünler yeniden suda erir hâle gelir.
 
 ```akis
 baslik: Sütün pıhtılaşması ve sindirimi

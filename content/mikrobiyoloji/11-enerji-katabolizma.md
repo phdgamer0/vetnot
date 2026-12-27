@@ -106,7 +106,7 @@ sutunlar: [Embden-Meyerhof, Entner-Doudoroff, Heterolaktik]
 satirlar:
   - { ozellik: Ayırt edici ara ürün, degerler: ["Fruktoz 1,6-difosfat", "6-fosfoglukonat", "Pentoz 5-fosfat (CO₂ çıkışıyla)"] }
   - { ozellik: Bölünme ürünleri, degerler: ["İki trioz fosfat", "Pirüvat + trioz fosfat", "Asetil fosfat + trioz fosfat"] }
-  - { ozellik: Son ürünler, degerler: ["2 pirüvat", "2 laktat", "Laktat + etanol"] }
+  - { ozellik: Son ürünler, degerler: ["2 pirüvat", "2 laktat", "Laktat + etanol + CO₂"] }
 ```
 
 ## Krebs döngüsü

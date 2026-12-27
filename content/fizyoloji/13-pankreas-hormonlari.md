@@ -71,33 +71,33 @@ kod: |
     <defs><marker id="p13a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--ink-2)"/></marker></defs>
     <rect x="0" y="66" width="520" height="22" fill="var(--c3-soft)" stroke="var(--c3)"/>
     <rect x="50" y="54" width="28" height="46" rx="8" fill="var(--c2)"/><rect x="196" y="54" width="28" height="46" rx="8" fill="var(--c2)"/>
-    <rect x="352" y="50" width="70" height="52" rx="10" fill="var(--c1)"/>
+    <rect x="340" y="50" width="94" height="52" rx="10" fill="var(--c1)"/>
     <g stroke-width="2">
       <rect x="290" y="130" width="200" height="40" rx="10" fill="var(--c1-soft)" stroke="var(--c1)"/>
       <rect x="290" y="200" width="200" height="40" rx="10" fill="var(--c1-soft)" stroke="var(--c1)"/>
       <rect x="290" y="270" width="200" height="40" rx="10" fill="var(--c1-soft)" stroke="var(--c1)"/>
       <rect x="290" y="340" width="200" height="58" rx="10" fill="var(--c1-soft)" stroke="var(--c1)"/>
       <rect x="290" y="432" width="200" height="58" rx="10" fill="var(--c5-soft)" stroke="var(--c5)"/>
-      <rect x="4" y="180" width="130" height="58" rx="10" fill="var(--c4-soft)" stroke="var(--c4)"/>
+      <rect x="36" y="180" width="130" height="58" rx="10" fill="var(--c4-soft)" stroke="var(--c4)"/>
     </g>
-    <circle cx="210" cy="440" r="34" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="3"/><circle cx="64" cy="350" r="34" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="3"/>
+    <circle cx="210" cy="440" r="34" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="3"/><circle cx="84" cy="350" r="34" fill="var(--c2-soft)" stroke="var(--c2)" stroke-width="3"/>
     <g fill="none" stroke="var(--ink-2)" stroke-width="2.5">
       <path d="M387 26 V44" marker-end="url(#p13a)"/><path d="M387 102 V124" marker-end="url(#p13a)"/><path d="M387 170 V194" marker-end="url(#p13a)"/><path d="M387 240 V264" marker-end="url(#p13a)"/><path d="M387 310 V334" marker-end="url(#p13a)"/><path d="M387 398 V426" marker-end="url(#p13a)"/>
-      <path d="M290 460 L252 450" marker-end="url(#p13a)"/><path d="M64 238 V308" marker-end="url(#p13a)"/>
-      <path d="M100 50 C118 110 100 140 82 172" marker-end="url(#p13a)" stroke="none"/>
+      <path d="M290 460 L252 450" marker-end="url(#p13a)"/><path d="M84 238 V308" marker-end="url(#p13a)"/>
+      <path d="M104 28 V172" marker-end="url(#p13a)"/>
     </g>
     <g fill="none" stroke="var(--c2)" stroke-width="3" stroke-dasharray="9 7" class="anim-akis">
-      <path d="M210 402 V108" marker-end="url(#p13a)"/><path d="M34 334 C-6 260 -2 150 50 106" marker-end="url(#p13a)"/>
+      <path d="M210 402 V108" marker-end="url(#p13a)"/><path d="M52 334 C6 290 6 180 44 108" marker-end="url(#p13a)"/>
     </g>
     <g font-size="15" fill="var(--ink)" text-anchor="middle">
-      <text x="387" y="20" font-weight="700" font-size="16">İnsülin</text><text x="64" y="20" font-weight="700" font-size="16">Egzersiz</text>
+      <text x="387" y="20" font-weight="700" font-size="16">İnsülin</text><text x="104" y="20" font-weight="700" font-size="16">Egzersiz</text>
       <text x="387" y="82" fill="var(--surface)" font-weight="700">reseptör</text>
-      <text x="136" y="44">GLUT4 zarda</text>
+      <text x="262" y="44">GLUT4 zarda</text>
       <text x="390" y="155">Tirozin fosforilasyonu</text><text x="390" y="225">İRS</text><text x="390" y="295">Fosfoinozitit 3-kinaz</text>
       <text x="390" y="364">Fosfoinozitite</text><text x="390" y="385">bağımlı kinazlar</text>
       <text x="390" y="456">Protein kinaz B ve</text><text x="390" y="477">atipik protein kinaz C</text>
-      <text x="69" y="204" font-weight="700">AMPK</text><text x="69" y="226">5-AMP kinazı</text>
-      <text x="210" y="445" font-weight="700">GLUT4</text><text x="64" y="355" font-weight="700">GLUT4</text>
+      <text x="101" y="204" font-weight="700">AMPK</text><text x="101" y="226">5-AMP kinazı</text>
+      <text x="210" y="445" font-weight="700">GLUT4</text><text x="84" y="355" font-weight="700">GLUT4</text>
       <text x="210" y="498">insüline duyarlı</text><text x="210" y="518">vezikül</text>
       <text x="70" y="408">egzersize duyarlı</text><text x="70" y="428">vezikül</text>
     </g>
@@ -221,7 +221,7 @@ Diyabette kan glikozu yüksektir, ama iki tip birbirinden kökten farklıdır. *
 | İnsüline duyarlılık | Var | Azalmış |
 | Tedavi | İnsülin | Kilo kaybı, tiyazolidinler, metformin, sülfonilüreler, insülin |
 
-Tedaviler de bu farkı izler. Tip I'de eksik olan yerine konur. Tip II'de önce duyarlılığı artırmak hedeflenir, **kilo kaybı** bu yüzden listenin başındadır. Sülfonilüreler beta hücresinden insülin salgısını artırır, bunun için çalışan beta hücresi gerekir.
+Tedaviler de bu farkı izler. Tip I'de eksik olan hormon, yani insülin yerine konur. Tip II'de kilo kaybı ile başka ilaçlar da listeye girer. Bunlardan sülfonilüreleri yukarıdaki tablodan tanıyorsun: insülin salgısını artırırlar.
 
 :::klinik Kan ve idrarda glikoz
 Kan glikozu yükselince böbreğin renal eşiği aşılabilir ve glikoz idrara geçer. Bu eşik insanda 180 mg/dL'dir (Boşaltım sistemi bölümü).

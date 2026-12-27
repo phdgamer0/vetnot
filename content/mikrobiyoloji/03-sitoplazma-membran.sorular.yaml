@@ -9,14 +9,14 @@ dy:
   - { s: "Gliserol, kolaylaştırılmış difüzyonla hücre içinde derişim farkına karşı biriktirilemez.", c: true, a: "Bu sistemde enerji harcanmaz, bu yüzden birikim olmaz." }
   - { s: "Gram negatif bakteriler penisilinazı periplazmik aralığa salar.", c: true, a: "Gram pozitifler ise çevreye salar." }
 bosluk:
-  - { s: "Corynebacterium cinsinde görülen polifosfat granüllerine ___ cisimcikleri denir ve ___ yöntemiyle boyanır.", c: ["Babes-Ernst|Babes Ernst", "Neisser"], a: "Volutin tanesi ve metakromatik cisim adları da kullanılır." }
+  - { s: "Corynebacterium cinsinde görülen polifosfat granüllerine ___ cisimcikleri denir ve ___ yöntemiyle boyanır.", c: ["Babes-Ernst|Babes Ernst|Babeş-Ernst|Babès-Ernst|metakromatik", "Neisser"], a: "Volutin tanesi ve metakromatik cisim adları da kullanılır." }
   - { s: "Bakteri ribozomu ___S'tir ve 30S ile ___S alt birimlerinden oluşur.", c: ["70", "50"], a: "Ökaryot ribozomu ise 80S'tir." }
-  - { s: "Nükleoid sitoplazmik membrana ___ denilen bölgelerden bağlanır.", c: ["mezozom|mezozomlar|mezozomlardan"], a: "Tutunma yeri septal mezozomdur." }
+  - { s: "Nükleoid sitoplazmik membrana ___ denilen bölgelerden bağlanır.", c: ["mezozom|mezozomlar|mezozomlardan|mesozom|mesosom|septal mezozom"], a: "Tutunma yeri septal mezozomdur." }
   - { s: "Hücre RNA'sının yaklaşık %___'i ribozomlarda bulunur.", c: ["80"], a: "RNA'nın büyük bölümü ribozomun yapısına katılır." }
-  - { s: "Polimiksinler sitoplazma zarındaki ___ tahrip ederek etkili olur.", c: ["fosfatidiletanolamini|fosfatidiletanolamin|fosfotidil etanolamini|fosfotidil etanolamin|fosfatidil etanolamin"], a: "Polimiksine örnek kolistindir." }
+  - { s: "Polimiksinler sitoplazma zarındaki ___ tahrip ederek etkili olur.", c: ["fosfatidiletanolamini|fosfatidiletanolamin|fosfatidil etanolamini|fosfotidil etanolamini|fosfotidil etanolamin|fosfatidil etanolamin"], a: "Polimiksine örnek kolistindir." }
   - { s: "Aktif taşımada görev alan taşıyıcı proteinlere ___ denir.", c: ["permeaz|permeazlar"], a: "Tek bir moleküle ya da bir molekül sınıfına özgü olabilirler." }
-  - { s: "İki maddenin zardan zıt yönlerde taşınmasına ___, aynı yönde taşınmasına ___ denir.", c: ["antiport", "simport|symport"], a: "Tek maddenin taşınması ise uniporttur." }
-  - { s: "Lipid yapısındaki granüllerin içeriği poli-beta-___ adlı maddedir.", c: ["hidroksibütirat|hidroksi bütirat"], a: "Polisakkarit granüllerinde ise nişasta ya da glikojen bulunur." }
+  - { s: "İki maddenin zardan zıt yönlerde taşınmasına ___, aynı yönde taşınmasına ___ denir.", c: ["antiport|antiporter", "simport|symport|sinport|simporter"], a: "Tek maddenin taşınması ise uniporttur." }
+  - { s: "Lipid yapısındaki granüllerin içeriği poli-beta-___ adlı maddedir.", c: ["hidroksibütirat|hidroksi bütirat|hidroksibutirat|hidroksibütirik asit"], a: "Polisakkarit granüllerinde ise nişasta ya da glikojen bulunur." }
   - { s: "Enerjisini proton itici gücünden alan aktif taşımaya ___ aktif taşıma denir.", c: ["sekonder|ikincil"], a: "Enerji doğrudan ATP'den geliyorsa primerdir." }
 test:
   - { s: "Aşağıdakilerden hangisi bakteri sitoplazmasında bulunabilir?", o: ["Golgi aygıtı", "Lizozom", "Endoplazmik retikulum", "Polifosfat granülü", "Çekirdekçik"], c: 3, a: "Öbürleri ökaryot hücre yapılarıdır." }

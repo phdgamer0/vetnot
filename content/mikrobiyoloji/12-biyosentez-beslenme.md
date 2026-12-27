@@ -38,7 +38,7 @@ kok:
         - { ad: Lizin, not: "Diaminopimelik asit üzerinden oluşur." }
 ```
 
-Aspartat yolunun bakteriye özgü iki durağı vardır. Aspartat semialdehit ile pirüvat birleşerek dihidropikolinik asidi oluşturur. Yol burada ikiye ayrılır: bir kol **dipikolinik asit** verir ve bu madde **sporlarda** bulunur. Öteki kol tetrahidropikolinik asit üzerinden **diaminopimelik aside** (DAP) ulaşır. DAP **hücre duvarında** kullanılır. DAP'tan bir CO₂ çıkarsa proteinlerin yapı taşı olan **lizin** oluşur. Tek bir yolun böylece üç farklı müşterisi olur: spor, hücre duvarı ve protein. Bir ara üründen hangi yöne gidileceğini hidrojen alışverişi belirler; dihidropikolinik asit hidrojen kaybederse dipikolinik aside, hidrojen alırsa DAP koluna gider.
+Aspartat yolunun bakteriye özgü iki durağı vardır. Aspartat semialdehit ile pirüvat birleşerek dihidropikolinik asidi oluşturur. Yol burada ikiye ayrılır: bir kol **dipikolinik asit** verir ve bu madde **sporlarda** bulunur. Öteki kol tetrahidropikolinik asit üzerinden **diaminopimelik aside** (DAP) ulaşır. DAP **hücre duvarında** kullanılır. DAP'tan bir CO₂ çıkarsa proteinlerin yapı taşı olan **lizin** oluşur. Böylece tek bir yol üç ayrı yapıya malzeme sağlar: spor, hücre duvarı ve protein. Bir ara üründen hangi yöne gidileceğini hidrojen alışverişi belirler; dihidropikolinik asit hidrojen kaybederse dipikolinik aside, hidrojen alırsa DAP koluna gider.
 
 ```akis
 baslik: Aspartattan hücre duvarına ve proteine

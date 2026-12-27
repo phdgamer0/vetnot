@@ -14,7 +14,7 @@ bosluk:
   - { s: "En küçük virüs olarak ___ verilir ve büyüklüğü 13-27 nm'dir.", c: ["Parvovirus|parvovirüs|parvovirus"], a: "En büyük virüs ise Mimivirus'tur." }
   - { s: "1 nm = 10 üzeri ___ metredir.", c: ["-9|eksi 9|−9"], a: "1 nm aynı zamanda 10⁻³ µm'dir." }
   - { s: "Virüslerin genel büyüklük aralığı ___ ile ___ nanometre arasındadır.", c: ["20|yirmi", "500|beş yüz"], a: "Bu aralığın dışında kalan örnekler Parvovirus ve Mimivirus'tur." }
-  - { s: "Mermi biçiminin İngilizcesi ___ şeklindedir.", c: ["bullet"], a: "Rhabdoviridae üyeleri mermi biçimlidir." }
+  - { s: "Mermi biçiminin İngilizcesi ___ şeklindedir.", c: ["bullet"], a: "Diğer şekiller: küresel, çubuk, briket, tatarcık, ipliksi." }
   - { s: "Viral enfeksiyonların tedavisinde antibiyotik yerine nükleosid analogları ve ___ tercih edilir.", c: ["interferon|interferonlar"], a: "İnterferonlar antiviral, antitümöral ve immünomodülatör etkilidir." }
   - { s: "İnterferonlar, ___ olarak bilinen glikoprotein ailesi içinde yer alır.", c: ["sitokin|sitokinler"], a: "Bağışıklık sistemi hücrelerince üretilirler." }
   - { s: "Beşli karşılaştırma tablosunda interferon duyarlılığı virüs dışında yalnız ___ için artıdır.", c: ["klamidya|klamidyada|Klamidya"], a: "Bakteri, mikoplazma ve riketsiya etkilenmez." }

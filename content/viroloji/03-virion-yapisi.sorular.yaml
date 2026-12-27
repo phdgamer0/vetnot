@@ -22,7 +22,7 @@ bosluk:
   - { s: "Kompleks simetrili DNA virüs ailesi olarak ___ verilir.", c: ["Poxviridae|poxviridae"], a: "Slaytta kompleks simetri örneği olarak gösterilir." }
 test:
   - { s: "Basit (simple) virion için aşağıdakilerden hangisi doğrudur?", o: ["Nükleik asit + kapsid + zarf", "Yalnız nükleik asit", "Nükleik asit + kapsid", "Kapsid + zarf", "Yalnız kapsid"], c: 2, a: "Basit virion genel olarak çıplak virüsler için geçerlidir." }
-  - { s: "Aşağıdakilerden hangisi zarfsız virüs ailelerinden biri değildir?", o: ["Picornaviridae", "Adenoviridae", "Reoviridae", "Coronaviridae", "Asfarviridae"], c: 3, a: "Coronaviridae zarflı virüs aileleri arasında sayılır." }
+  - { s: "Aşağıdakilerden hangisi zarfsız virüs ailelerinden biri değildir?", o: ["Picornaviridae", "Adenoviridae", "Reoviridae", "Coronaviridae", "Birnaviridae"], c: 3, a: "Coronaviridae zarflı virüs aileleri arasında sayılır." }
   - { s: "Aşağıdakilerden hangisi zarflı virüs ailelerinden biri değildir?", o: ["Herpesviridae", "Papillomaviridae", "Poxviridae", "Rhabdoviridae", "Retroviridae"], c: 1, a: "Papillomaviridae zarfsız aileler arasındadır." }
   - { s: "Bir virüs kuru çevrede uzun süre enfektif kalıyor, deterjandan etkilenmiyor ve fekal-oral yolla bulaşıyorsa bu virüs için ne söylenebilir?", o: ["Zarflıdır ve tomurcuklanır", "Zarfsızdır ve lizisle salınır", "Helikal simetrilidir ve RNA taşır", "Kombine simetrilidir", "Kompleks viriondur"], c: 1, a: "Dayanıklılık, deterjana direnç ve fekal-oral bulaşma zarfsız virüs özellikleridir." }
   - { s: "Kapsid birimlerinin küçükten büyüğe doğru sıralaması hangisidir?", o: ["Kapsomer, protomer, kapsid", "Protomer, kapsomer, kapsid", "Kapsid, kapsomer, protomer", "Protomer, kapsid, kapsomer", "Kapsomer, kapsid, protomer"], c: 1, a: "Protomerler kapsomeri, kapsomerler kapsidi oluşturur." }
@@ -45,7 +45,7 @@ uzun:
     olcut: ["Altı kavramın tanımı", "Küçükten büyüğe doğru ilişkilendirme", "Basit ve kompleks virion ayrımı"]
   - s: "Zarflı ve zarfsız virüsleri dayanıklılık, salınım, virülans, sindirim sistemi ve bulaşma yolu bakımından karşılaştırın; her gruba beşer aile örneği verin."
     c: |
-      **Zarfsız (çıplak):** Dış çevreye, özellikle toprakta ve kuru ortamda dayanıklıdır; asit, deterjan ve ısıdan tahrip olmaz. Hücreyi lize ederek çıkar, bu nedenle daha virülent kabul edilir. Asit ve safraya dayanıklı olduğu için sindirim sistemini enfekte edebilir. Fekal-oral yol, tozlar, araç ve gereç önemlidir; kontrolde lokal antikorlar da gerekir. Örnek: *Picornaviridae*, *Adenoviridae*, *Reoviridae*, *Papillomaviridae*, *Asfarviridae*.
+      **Zarfsız (çıplak):** Dış çevreye, özellikle toprakta ve kuru ortamda dayanıklıdır; asit, deterjan ve ısıdan tahrip olmaz. Hücreyi lize ederek çıkar, bu nedenle daha virülent kabul edilir. Asit ve safraya dayanıklı olduğu için sindirim sistemini enfekte edebilir. Fekal-oral yol, tozlar, araç ve gereç önemlidir; kontrolde lokal antikorlar da gerekir. Örnek: *Picornaviridae*, *Adenoviridae*, *Reoviridae*, *Papillomaviridae*, *Birnaviridae*.
 
       **Zarflı:** Dış çevreye dayanıksızdır; yüksek ısı, deterjan ve asitle tahrip olur. Çoğalma sırasında yeni hücre membranı ve montaj sonrası virüs spesifik proteinler edinir. Tomurcuklanmayla çıktığı için hücrede lizis oluşturmaz, görece daha az virülenttir. Sindirim sisteminde etkili olmayabilir. Kan, sekresyonlar ve organ transplantasyonu en önemli bulaş yollarıdır. Örnek: *Herpesviridae*, *Poxviridae*, *Coronaviridae*, *Orthomyxoviridae*, *Retroviridae*.
     olcut: ["Beş ölçütte karşılaştırma", "Lizis ve tomurcuklanma ayrımı", "Virülans farkını gerekçeyle verme", "Her gruba doğru aile örnekleri"]
@@ -56,11 +56,11 @@ uzun:
       3. **Kompleks yapı prensibi:** Kapsomerler birbirleriyle açı yaparak düzensiz dizilir. Örnek: *Poxviridae*.
       4. **Kombine yapı prensibi:** Bakteriyofajlarda görülür; baş ikosahedral, kuyruk helikal kılıftır, altta altı köşeli tutunma tabanı bulunur.
     olcut: ["Dört prensibin tanımı", "İkosahedron sayılarının doğruluğu", "Helikal simetri genellemesini verme", "Her prensibe örnek"]
-  - s: "Bir ahırda çıkan salgında etkenin zarfsız bir virüs olduğu belirlendi. Bu bilgi dezenfeksiyon, bulaşma yolu ve hücre hasarı konusunda neler söyler?"
+  - s: "Bir hastalığın etkeninin zarfsız bir virüs olduğu belirlendi. Bu bilgi etkenin dayanıklılığı, bulaşma yolu, hücre hasarı ve bağışıklık konusunda neler söyler?"
     c: |
-      **Dezenfeksiyon:** Zarfsız virüsler asit, deterjan ve ısıya dayanıklıdır, toprakta ve kuru çevrede enfektif kalır. Sabun ve basit deterjanlarla etkisizleştirmek güçtür; çevre, araç ve gereç dezenfeksiyonu titiz yapılmalıdır.
+      **Dayanıklılık:** Zarfsız virüsler asit, deterjan ve ısı karşısında tahrip olmaz; toprakta ve kuru çevrede enfektif kalır.
 
       **Bulaşma yolu:** Fekal-oral yol, tozlar ve kontamine araç gereç öne çıkar. Virüs asit ve safraya dayanıklı olduğu için sindirim sistemini enfekte edebilir.
 
       **Hücre hasarı ve bağışıklık:** Hücreden lizisle salınır, hücreyi parçalar; zarflılara göre daha virülent kabul edilir. Kontrolde sistemik antikorların yanı sıra lokal immüniteden sorumlu antikorlara da ihtiyaç vardır.
-    olcut: ["Dayanıklılığı dezenfeksiyon kararına bağlama", "Fekal-oral bulaşmayı gerekçelendirme", "Lizis ve virülans ilişkisini kurma", "Lokal bağışıklık gereksinimini belirtme"]
+    olcut: ["Dayanıklılığı doğru açıklama", "Fekal-oral bulaşmayı gerekçelendirme", "Lizis ve virülans ilişkisini kurma", "Lokal bağışıklık gereksinimini belirtme"]

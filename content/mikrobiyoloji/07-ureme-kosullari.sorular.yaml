@@ -9,15 +9,15 @@ dy:
   - { s: "UV ışını DNA'da adenin dimerleri oluşturur.", c: false, a: "Oluşan yapı timin dimeridir." }
   - { s: "Saprofitler besinini canlı konaktan alır.", c: false, a: "Saprofitler ölü organik madde üzerinde yaşar; canlı konaktan beslenenler parazittir." }
 bosluk:
-  - { s: "Optimum üreme ısısı 50-85 °C olan mikroorganizmalara ___ denir.", c: ["termofil|termofiller"], a: "Alt sınırları 45 °C'dir." }
+  - { s: "Optimum üreme ısısı 50-85 °C olan mikroorganizmalara ___ denir.", c: ["termofil|termofiller|termofilik"], a: "Alt sınırları 45 °C'dir." }
   - { s: "Mikroaerofiller %___ ile %___ arasındaki oksijende iyi ürer.", c: ["2", "10"], a: "Enerjilerini aerobik solunumdan alırlar." }
-  - { s: "Optimum pH'ı 8,5-11,5 olan mikroorganizmalara ___ denir.", c: ["alkalofil|alkalofiller"], a: "pH 0-5,5 arasında iyi üreyenler ise asidofildir." }
-  - { s: "Enerjisini ışıktan alanlara ___, karbonunu yalnızca karbondioksitten alanlara ___ denir.", c: ["fototrof|fototroflar", "ototrof|ototroflar"], a: "İkisi birden olursa fotoototroftur." }
-  - { s: "İz elementler enzim tepkimelerinde genellikle ___ olarak görev yapar.", c: ["kofaktör"], a: "Çinko, bakır, molibden, manganez ve kobalt bunlardandır." }
-  - { s: "Hücrenin kendi yapamadığı, üreme için gerekli organik bileşiklere ___ denir.", c: ["üreme faktörü|üreme faktörleri|büyüme faktörü"], a: "Amino asitler, pürinler, pirimidinler ve vitaminler bu gruptadır." }
+  - { s: "Optimum pH'ı 8,5-11,5 olan mikroorganizmalara ___ denir.", c: ["alkalofil|alkalofiller|alkalofilik|alkalifil|alkalifiller"], a: "pH 0-5,5 arasında iyi üreyenler ise asidofildir." }
+  - { s: "Enerjisini ışıktan alanlara ___, karbonunu yalnızca karbondioksitten alanlara ___ denir.", c: ["fototrof|fototroflar|fototrofik", "ototrof|ototroflar"], a: "İkisi birden olursa fotoototroftur." }
+  - { s: "İz elementler enzim tepkimelerinde genellikle ___ olarak görev yapar.", c: ["kofaktör|kofaktörler|ko-faktör"], a: "Çinko, bakır, molibden, manganez ve kobalt bunlardandır." }
+  - { s: "Hücrenin kendi yapamadığı, üreme için gerekli organik bileşiklere ___ denir.", c: ["üreme faktörü|üreme faktörleri|büyüme faktörü|büyüme faktörleri"], a: "Amino asitler, pürinler, pirimidinler ve vitaminler bu gruptadır." }
   - { s: "Timin dimerlerinin ışık varlığında ayrılarak onarılmasına ___ denir.", c: ["fotoreaktivasyon"], a: "Işık gerektirmeyen yol karanlık reaktivasyonudur." }
-  - { s: "Yüksek basınca gereksinim duyan organizmalara ___ denir.", c: ["barofilik|barofil"], a: "Okyanus, deniz ve göl diplerinde bulunurlar." }
-  - { s: "Yüksek tuz derişiminde (%10'un üzerinde) üreyebilen organizmalara ___ denir.", c: ["ozmotolerant|ozmotolerantlar"], a: "Tuza gereksinim duyanlar ise halofildir." }
+  - { s: "Yüksek basınca gereksinim duyan organizmalara ___ denir.", c: ["barofilik|barofil|barofiller|barofilikler"], a: "Okyanus, deniz ve göl diplerinde bulunurlar." }
+  - { s: "Yüksek tuz derişiminde (%10'un üzerinde) üreyebilen organizmalara ___ denir.", c: ["ozmotolerant|ozmotolerantlar|osmotolerant|osmotolerantlar"], a: "Tuza gereksinim duyanlar ise halofildir." }
 test:
   - { s: "Yalnızca tüpün dibinde üreyen, SOD ve katalazı olmayan bakteri hangi gruptadır?", o: ["Obligat aerob", "Aerotolerant", "Mikroaerofil", "Obligat anaerob", "Fakültatif anaerob"], c: 3, a: "Koruyucu enzimleri olmadığından oksijenin bulunduğu üst bölümde yaşayamaz." }
   - { s: "SOD pozitif, katalaz negatif ve tüpün her yerinde eşit üreyen bakteri hangisidir?", o: ["Obligat aerob", "Aerotolerant", "Fakültatif anaerob", "Obligat anaerob", "Mikroaerofil"], c: 1, a: "Fakültatif anaerobda katalaz vardır ve üreme üstte daha yoğundur." }

@@ -49,7 +49,7 @@
 
 @layer components {
   .font-baslik { letter-spacing: .006em; }
-  .dugme { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .5rem 1rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 550; line-height: 1.25; transition: background-color .15s, border-color .15s, transform .1s; }
+  .dugme { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; min-height: 44px; padding: .5rem 1rem; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 550; line-height: 1.25; transition: background-color .15s, border-color .15s, transform .18s, opacity .18s; }
   .dugme:hover:not(:disabled) { border-color: var(--ink-2); }
   .dugme:active:not(:disabled) { transform: scale(.98); }
   .dugme:disabled { opacity: .5; }

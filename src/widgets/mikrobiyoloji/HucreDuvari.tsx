@@ -79,7 +79,7 @@ export default function HucreDuvari() {
       </div>
 
       <div className="mt-4 overflow-hidden rounded-lg border border-[var(--line)] bg-[var(--bg)]">
-        <svg viewBox="0 0 520 330" className="block h-auto w-full" role="img" aria-label={`Gram ${tip} hücre duvarının katmanları`}>
+        <svg viewBox="0 0 520 330" className="mx-auto block h-auto w-full max-w-[560px]" role="img" aria-label={`Gram ${tip} hücre duvarının katmanları`}>
           <text x="10" y="26" fontSize="21" fill="var(--ink-2)">Dış ortam</text>
           <text x="10" y="318" fontSize="21" fill="var(--ink-2)">Sitoplazma</text>
           {poz ? (

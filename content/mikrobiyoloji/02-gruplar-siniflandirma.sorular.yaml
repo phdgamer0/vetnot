@@ -9,13 +9,13 @@ dy:
   - { s: "Bilimsel adda cins adı tür adından önce yazılır.", c: true, a: "Escherichia (cins) coli (tür) gibi." }
   - { s: "Kokobasiller çok kısa basillerdir.", c: true, a: "Çok kısa oldukları için kok ile basil arasında görünürler." }
 bosluk:
-  - { s: "Mikroorganizmaların büyüklüğü milimetrenin binde biri olan ___ ile ölçülür.", c: ["mikrometre|µm|mikron"], a: "1 µm = 1.000 nm." }
+  - { s: "Mikroorganizmaların büyüklüğü milimetrenin binde biri olan ___ ile ölçülür.", c: ["mikrometre|µm|μm|um|mikron"], a: "1 µm = 1.000 nm." }
   - { s: "En büyük basil ___'tir.", c: ["Bacillus anthracis|B. anthracis"], a: "Boyu 3-8 µm'dir." }
-  - { s: "Virgüle benzeyen, kıvrık ve sert gövdeli bakterilere ___ denir.", c: ["vibrio|vibriolar"], a: "Flagella ile hareket ederler." }
-  - { s: "Organizmalara uluslararası kurallara göre ad verilmesine ___ denir.", c: ["isimlendirme|nomenklatür|nomenkülatür|adlandırma"], a: "Taksonominin üç işinden biridir." }
-  - { s: "%G+C oranı hesaplanırken G ve C toplamı ___ toplamına bölünür.", c: ["tüm bazların|bütün bazların|A+T+G+C|dört bazın"], a: "Sonuç 100 ile çarpılır." }
+  - { s: "Virgüle benzeyen, kıvrık ve sert gövdeli bakterilere ___ denir.", c: ["vibrio|vibriolar|vibriyo|vibriyolar"], a: "Flagella ile hareket ederler." }
+  - { s: "Organizmalara uluslararası kurallara göre ad verilmesine ___ denir.", c: ["isimlendirme|nomenklatür|nomenkülatür|nomenklatur|adlandırma"], a: "Taksonominin üç işinden biridir." }
+  - { s: "%G+C oranı hesaplanırken G ve C toplamı ___ toplamına bölünür.", c: ["tüm bazların|tüm baz|bütün bazların|bütün baz|A+T+G+C|A+T+C+G|A, T, G ve C|dört bazın"], a: "Sonuç 100 ile çarpılır." }
   - { s: "DNA'nın ısıtılınca iki ipliğe ayrılmasına ___, soğuyunca yeniden birleşmesine ___ denir.", c: ["denatürasyon|denaturasyon", "renatürasyon|renaturasyon"], a: "Hibridizasyon testi bu iki olaya dayanır." }
-  - { s: "Tür adı olarak \"aureus\" ___, \"pyogenes\" ___ anlamına gelir.", c: ["altın sarısı|altın rengi|altın", "irin oluşturan|irin yapan"], a: "Tür adı çoğu zaman bir özelliği anlatır." }
+  - { s: "Tür adı olarak \"aureus\" ___, \"pyogenes\" ___ anlamına gelir.", c: ["altın sarısı|altın rengi|altın|sarı", "irin oluşturan|irin yapan|irin oluşturucu|irin"], a: "Tür adı çoğu zaman bir özelliği anlatır." }
   - { s: "Filogenetik ağaçta yaşamın üç alanı Bacteria, ___ ve Eukarya'dır.", c: ["Archaea|Arkea|Arke|Arkebakteriler|Archaebacteria"], a: "Ayrım rRNA dizilerine dayanır." }
   - { s: "Nümerikal taksonomide ölçü olarak ___ indeksi kullanılır.", c: ["benzerlik"], a: "Pozitifler / (pozitifler + değişkenler) × 100." }
 test:
@@ -24,7 +24,7 @@ test:
   - { s: "Büyükten küçüğe doğru sıralama hangisinde doğrudur?", o: ["E. coli, Rickettsia, poxvirüs, çocuk felci virüsü", "Rickettsia, E. coli, çocuk felci virüsü, poxvirüs", "Poxvirüs, E. coli, Rickettsia, çocuk felci virüsü", "E. coli, poxvirüs, Rickettsia, çocuk felci virüsü", "Rickettsia, poxvirüs, E. coli, çocuk felci virüsü"], c: 0, a: "Sırasıyla yaklaşık 4.000, 475, 320 ve 25-27 nm'dir." }
   - { s: "Taksonomik basamakların genişten dara doğru sırası hangisidir?", o: ["Şube, âlem, sınıf, familya, takım, cins, tür", "Âlem, sınıf, şube, takım, familya, cins, tür", "Âlem, şube, sınıf, takım, familya, cins, tür", "Âlem, şube, takım, sınıf, cins, familya, tür", "Sınıf, şube, âlem, takım, familya, tür, cins"], c: 2, a: "En sık kullanılanlar familya, cins ve türdür." }
   - { s: "Gram pozitif kok bir izolatta katalaz pozitif, koagülaz negatif bulundu. En uygun aday hangisidir?", o: ["Streptococcus pyogenes", "Staphylococcus aureus", "Staphylococcus epidermidis", "Streptococcus pneumoniae", "Neisseria gonorrhoeae"], c: 2, a: "Katalaz pozitifliği stafilokoku, koagülaz negatifliği S. epidermidis'i gösterir; S. aureus koagülaz pozitiftir." }
-  - { s: "Üreaz testi pozitif olan ikili hangisidir?", o: ["Proteus ve Helicobacter", "Staphylococcus ve Streptococcus", "Neisseria ve Brucella", "Escherichia ve Salmonella", "Bacillus ve Clostridium"], c: 0, a: "Öbür seçeneklerdeki cinslerin ayırt edici testleri katalaz, koagülaz ya da oksidazdır." }
+  - { s: "Üreaz testi pozitif olan ikili hangisidir?", o: ["Proteus ve Helicobacter", "Staphylococcus ve Streptococcus", "Neisseria ve Brucella", "Escherichia ve Salmonella", "Bacillus ve Clostridium"], c: 0, a: "Katalaz ve koagülaz stafilokokların ayrımında kullanılır, oksidaz ise Neisseria gonorrhoeae'de pozitiftir." }
   - { s: "\"Serotip\" terimi ne için kullanılır?", o: ["Farklı cinsleri birbirinden ayırmak", "Bir türün suşlarını alt gruplara ayırmak", "Ökaryot canlıları prokaryotlardan ayırmak", "Bakterinin şeklini belirtmek", "G+C oranını bildirmek"], c: 1, a: "\"Sero\" antikor kullanıldığını gösterir; LPS, flagella ve kapsül antijenlerine bakılır." }
   - { s: "Pasteurella multocida'nın ve S. pneumoniae'nin antijenik tiplere ayrılmasında temel alınan yapı hangisidir?", o: ["Flagella", "Ribozom", "Kapsül", "Teikoik asit", "Sitoplazmik membran"], c: 2, a: "İkisi de kapsül polisakkaritlerine göre tiplendirilir." }
   - { s: "100 bazlık bir DNA parçasında 28 G ve 28 C varsa %G+C kaçtır?", o: ["%28", "%44", "%50", "%56", "%72"], c: 3, a: "(28 + 28) / 100 × 100 = %56." }

@@ -12,7 +12,7 @@ const TUR = [
   { ad: 'Şilomikron', r: 100, v: { tg: 87, pl: 8, ce: 3, ch: 2 }, protein: '%1-2', kaynak: 'Bağırsak', apo: 'B-48, C, E, A', is: 'Besinle alınan trigliseridi bağırsaktan dokulara taşır.', goc: 'Elektroforezde başlangıç çizgisinde kalır.' },
   { ad: 'VLDL', r: 78, v: { tg: 57, pl: 20, ce: 15, ch: 8 }, protein: '%7-10', kaynak: 'Karaciğer', apo: 'B-100, C, E', is: 'Karaciğerde sentezlenen trigliseridi yağ dokusuna taşır.', goc: 'Pre-β lipoproteindir.' },
   { ad: 'LDL', r: 56, v: { tg: 14, pl: 28, ce: 48, ch: 10 }, protein: '%21', kaynak: 'Plazma (VLDL’den)', apo: 'B-100', is: 'Kolesterolü karaciğer dışındaki dokulara taşır.', goc: 'β lipoproteindir.' },
-  { ad: 'HDL', r: 40, v: { tg: 16, pl: 43, ce: 31, ch: 10 }, protein: 'yaklaşık yarısı', kaynak: 'Karaciğer, bağırsak', apo: 'A, C, E', is: 'Kolesterolü dokulardan karaciğere geri taşır.', goc: 'α lipoproteindir, en uzağa göç eder.' },
+  { ad: 'HDL', r: 40, v: { tg: 16, pl: 43, ce: 31, ch: 10 }, protein: '%45-55', kaynak: 'Karaciğer, bağırsak', apo: 'A, C, E', is: 'Kolesterolü dokulardan karaciğere geri taşır.', goc: 'α lipoproteindir, en uzağa göç eder.' },
 ] as const
 
 export default function LipoproteinBilesimi() {
@@ -20,7 +20,7 @@ export default function LipoproteinBilesimi() {
   const sakin = useReducedMotion()
   const t = TUR[i]
   const gecis = sakin ? { duration: 0 } : { type: 'spring' as const, stiffness: 140, damping: 20 }
-  const cevre = 2 * Math.PI * 50
+  const cevre = 2 * Math.PI * 76
   let once = 0
   return (
     <div className="text-[var(--ink)]">
@@ -42,7 +42,7 @@ export default function LipoproteinBilesimi() {
               const pay = (t.v[b.k] / 100) * cevre
               const bas = once
               once += pay
-              return <motion.circle key={b.k} cx="110" cy="110" r="50" fill="none" stroke={b.renk} strokeWidth="96" initial={false}
+              return <motion.circle key={b.k} cx="110" cy="110" r="76" fill="none" stroke={b.renk} strokeWidth="54" initial={false}
                 animate={{ strokeDasharray: `${pay} ${cevre - pay}`, strokeDashoffset: -bas }} transition={gecis} transform="rotate(-90 110 110)" />
             })}
           </motion.g>

@@ -6,7 +6,7 @@ dy:
   - { s: "Lizojenik bakteri aynı fajla genellikle ikinci kez enfekte olmaz.", c: true, a: "Hücredeki represör proteinler yeni giren aynı fajın çoğalmasını engeller." }
   - { s: "R formundaki *Brucella*'lar Tbilisi fajıyla lize olur.", c: false, a: "R formundaki *Brucella*'lar Tbilisi, Weybridge ve Berkeley fajlarıyla lize olmaz." }
   - { s: "Özel transdüksiyonda bakterinin herhangi bir geni aktarılabilir.", c: false, a: "Yalnızca profajın yanında bulunan genler aktarılır. Rastgele gen aktarımı generalize transdüksiyondadır." }
-  - { s: "Abortif transdüksiyonda aktarılan DNA alıcının kromozomuyla birleşmez.", c: true, a: "Parça ekzogenot olarak hücrede kalır ve bölünmede yalnızca bir kardeş hücreye geçer." }
+  - { s: "Nonlitik (persistent) enfeksiyonda konakçı bakterinin beslenmesi ve çoğalması bozulmaz.", c: true, a: "P1 fajı buna örnektir. Bakteri bölündükçe faj da kopyalanır ve kardeş hücreye geçer." }
   - { s: "Sıvı kültürde litik faj, plak oluşturur.", c: false, a: "Plak katı besiyerinde görülür. Sıvı kültür berraklaşır." }
 bosluk:
   - { s: "*B. anthracis* kolonilerini benzer basillerden ayırmada ___ fajı kullanılır.", c: ["gama|gamma"], a: "Kolonilerde erime ve plak oluşturur." }
@@ -14,10 +14,10 @@ bosluk:
   - { s: "Latent dönemin ilk yarısına ___ dönemi, ikinci yarısına olgunlaşma veya ___ dönemi denir.", c: ["eklips", "montaj"], a: "İlk yarıda parçalar yapılır, ikinci yarıda birleştirilir." }
   - { s: "T3, T4 ve T7 fajları bakterinin ___ molekülüne tutunur.", c: ["lipopolisakkarit|LPS|lipopolisakkaride"], a: "T2 ve T6 ise lipoproteine tutunur." }
   - { s: "Lizojeni durumunu ___ proteinler sürdürür.", c: ["represör|represor"], a: "UV veya mitomisin C ile represörler yıkılınca faj litik yola geçer." }
-  - { s: "Lambda fajı *E. coli* kromozomunda ___ ile ___ genleri arasına yerleşir.", c: ["gal|galaktoz", "bio|biyotin|biotin"], a: "Ayrılırken gal genini de alırsa gal⁻ hücreyi gal⁺ yapar." }
+  - { s: "Lambda fajı *E. coli* kromozomunda galaktoz (*gal*) geni ile ___ geni arasına yerleşir.", c: ["biyotin|bio|biotin"], a: "Ayrılırken gal genini de alırsa gal⁻ hücreyi gal⁺ yapar." }
   - { s: "*Salmonella*'da LPS'nin şeker bölümünü değiştiren faj ___ fajıdır.", c: ["epsilon"], a: "Bu olay antijenik (lizojenik) konversiyondur." }
   - { s: "Kapsidi bulunmayan, lipid zarflı fajları da içeren Bradley tipi Tip ___ olarak adlandırılır.", c: ["G"], a: "*Mycoplasma*'lardan izole edilen fajlar örnektir." }
-  - { s: "Profajın kromozomdan ayrılmasına ___ denir.", c: ["eksizyon"], a: "Ardından litik üreme başlar." }
+  - { s: "Profajın kromozomdan ayrılmasına ___ denir.", c: ["eksizyon|eksisyon"], a: "Ardından litik üreme başlar." }
 test:
   - { s: "RNA taşıyan ve seks pilusunun çevresine tutunan fajlar hangi tiptedir?", o: ["Tip G", "Tip D", "Tip E", "Tip C", "Tip A"], c: 2, a: "f2, R17, fr ve MS2 tek iplikçikli RNA taşır ve F pilusuna tutunur." }
   - { s: "T4 fajını T7 fajından ayıran özellik hangisidir?", o: ["Polihedral baş", "Çift iplikçikli DNA taşıması", "*E. coli*'yi enfekte etmesi", "LPS'ye tutunması", "Kontraktil kılıflı uzun kuyruk"], c: 4, a: "T7 Tip C'dir, kuyruğu çok kısa ve kasılmazdır. Diğer özellikler ikisinde de vardır." }
@@ -25,7 +25,7 @@ test:
   - { s: "UV ışınının lizojenik bakterideki etkisi hangisidir?", o: ["Seks pilusu oluşturur", "Profajı uyarıp litik üremeyi başlatır", "Fajı kalıcı olarak susturur", "Plazmidi çoğaltır", "Represör sentezini artırıp fajı susturur"], c: 1, a: "recA aracılığıyla represörler yıkılır, faj DNA'sı eksizyona uğrar." }
   - { s: "*Corynebacterium diphtheriae*'nin toksijenik hâle gelmesi neye örnektir?", o: ["Faz varyasyonu", "Transformasyon", "Süperenfeksiyon", "Lizojenik konversiyon", "Abortif transdüksiyon"], c: 3, a: "Özelliği, profaj hâlindeki beta fajı kazandırır." }
   - { s: "Generalize transdüksiyonda bakteri DNA'sı kapside nasıl girer?", o: ["Profaj ayrılırken bitişik gen olarak", "Transpozazla kesilip taşınarak", "Paketleme sırasında rastlantıyla", "Alıcının reseptörüne bağlanarak", "Seks pilusundan geçerek"], c: 2, a: "Parçalanan konakçı DNA'sından bir segment kapside tesadüfen girer." }
-  - { s: "Bir bakteri, fajla aldığı geni kromozomuna katmadan taşıyor ve gen her bölünmede tek bir kardeş hücrede kalıyor. Bu olay nedir?", o: ["Abortif transdüksiyon", "Konjugasyon", "Özel transdüksiyon", "Generalize transdüksiyon", "Antijenik konversiyon"], c: 0, a: "Birleşmeyen DNA ekzogenot olarak kalır." }
+  - { s: "Bir faj, kromozomda hep aynı genin yanına yerleşiyor, ayrılırken bu geni de koparıp başka bir bakteriye taşıyor. Bu olay nedir?", o: ["Özel transdüksiyon", "Konjugasyon", "Transformasyon", "Generalize transdüksiyon", "Süperenfeksiyon"], c: 0, a: "Aktarılan gen profajın komşusudur. Generalize transdüksiyonda ise kapside rastgele bir DNA parçası girer." }
   - { s: "Faj izolasyonunda süzüntünün bakteri kolonilerine damlatılmasıyla ne aranır?", o: ["Gaz kabarcığı", "Kapsül oluşumu", "Renk değişimi", "Erime alanı", "Spor"], c: 3, a: "Damlatılan yerdeki açılma fajın varlığını gösterir." }
   - { s: "Epsilon fajıyla enfekte *Salmonella*'nın başka fajlara direnç kazanmasının nedeni nedir?", o: ["Beta-laktamaz üretmesi", "Yüzey reseptörlerinin değişmesi", "Ribozomundaki rRNA'nın metillenmesi", "F⁺ hâle gelmesi", "Kapsülünün kaybolması"], c: 1, a: "LPS'nin şeker bölümü değişir, diğer fajlar tutunacak reseptörü bulamaz." }
   - { s: "İki akraba faj suşunun aynı bakteriyi birlikte enfekte etmesinin olası sonucu nedir?", o: ["Bakterinin spor yapması", "Fajların RNA'ya dönüşmesi", "Bakterinin F' olması", "Kapsid yapımının durması ve fajın kaybolması", "Rekombinasyonla yeni özellikte fajların doğması"], c: 4, a: "Buna faj rekombinasyonu denir ve genetik harita çıkarmada kullanılır." }

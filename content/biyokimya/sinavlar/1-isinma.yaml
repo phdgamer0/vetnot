@@ -1,0 +1,26 @@
+- no: 1
+  ad: Isınma
+  seviye: 1
+  sure: 20
+  aciklama: Bütün konulardan temel tanımlar ve kavramlar.
+  sorular:
+    - { t: test, s: "Metabolizmanın yapım yönüne ne ad verilir?", o: ["Katabolizma", "Lipoliz", "Anabolizma", "Oksidasyon", "Glikoliz"], c: 2, a: "Yıkım yönü katabolizmadır." }
+    - { t: test, s: "Memelilerde uzun süreli enerjinin depolandığı molekül hangisidir?", o: ["Trigliserid", "Glikojen", "Kolesterol", "Nişasta", "Fosfolipid"], c: 0, a: "Adipoz hücrelerin sitoplazmasında birikir." }
+    - { t: test, s: "Besinsel lipidlerin asıl sindirildiği yer neresidir?", o: ["Ağız", "Mide", "Kolon", "İleum", "Duodenum"], c: 4, a: "Safra ve pankreas salgısı burada etki eder." }
+    - { t: test, s: "Serbest yağ asitleri kanda hangi proteine bağlanarak taşınır?", o: ["Opsin", "Albümin", "Perilipin", "Haptokorrin", "ApoB-48"], c: 1, a: "Diğer lipidler lipoprotein hâlinde taşınır." }
+    - { t: test, s: "Kolesterolü dokulardan karaciğere taşıyan lipoprotein hangisidir?", o: ["Şilomikron", "VLDL", "LDL", "HDL", "IDL"], c: 3, a: "Bu yüzden antiaterojeniktir." }
+    - { t: test, s: "Hayvan hücresinde β-oksidasyon başlıca nerede gerçekleşir?", o: ["Mitokondri", "Sitozol", "Golgi", "Lizozom", "Çekirdek"], c: 0, a: "Enzimleri matrikstedir." }
+    - { t: test, s: "Aşağıdakilerden hangisi keton cismidir?", o: ["Asetil-KoA", "Asetaldehit", "Asetoasetat", "Mevalonat", "Laktat"], c: 2, a: "Diğer ikisi β-hidroksibütirat ve asetondur." }
+    - { t: test, s: "Hangisi disakkarittir?", o: ["Glikoz", "Mannoz", "Selüloz", "Rafinoz", "Maltoz"], c: 4, a: "İki glikozdan oluşur; arpa şekeridir." }
+    - { t: test, s: "Glikolizin son ürünü hangisidir?", o: ["Sitrat", "Piruvat", "Asetil-KoA", "Oksaloasetat", "Glikojen"], c: 1, a: "Bir glikozdan iki piruvat oluşur." }
+    - { t: test, s: "Hangisi yağda eriyen bir vitamindir?", o: ["Tiyamin", "Biyotin", "C vitamini", "E vitamini", "Folik asit"], c: 3, a: "A, D, E ve K yağda erir." }
+    - { t: test, s: "Suda eriyen vitaminlerin genel atılım yolu hangisidir?", o: ["Yalnız ter", "Yalnız dışkı", "İdrar ve dışkı", "Yalnız safra", "Solunum"], c: 2, a: "Yağda eriyen vitaminler dışkıyla atılır." }
+    - { t: dy, s: "Enerji alan tepkimelere endergonik tepkime denir.", c: true, a: "Enerji verenler eksergoniktir." }
+    - { t: dy, s: "Safra tuzları yağ damlacıklarının yüzey gerilimini artırır.", c: false, a: "Azaltır; büyük damlalar küçüklere ayrılır." }
+    - { t: dy, s: "Kolesterol hayvansal kökenli bir steroiddir.", c: true, a: "İnsan safrasında bol bulunur." }
+    - { t: dy, s: "İnsülin kan şekerini yükselten bir hormondur.", c: false, a: "Glikozun hücreye girişini kolaylaştırır, kan şekerini düşürür." }
+    - { t: dy, s: "Glikojen hem karaciğerde hem kasta depolanır.", c: true, a: "Karaciğer %8, kas %1 oranında glikojen içerir." }
+    - { t: bosluk, s: "Lipid ve proteinden oluşan taşıyıcı parçacıklara ___ denir.", c: ["lipoprotein|lipoproteinler"], a: "Protein kısmına apoprotein denir." }
+    - { t: bosluk, s: "Lipidlerin emilim bozukluğunda dışkının yağlı olmasına ___ adı verilir.", c: ["steatore"], a: "Safra asidi ya da pankreas enzimi yetmezliğinde görülür." }
+    - { t: bosluk, s: "D vitamini eksikliğinde çocuklarda görülen kemik hastalığı ___ olarak adlandırılır.", c: ["raşitizm"], a: "Yaşlıda osteomalasi görülür." }
+    - { t: bosluk, s: "Enerji alışverişinde ADP'ye bir fosfat bağlanınca ___ oluşur.", c: ["ATP"], a: "ATP enerji verince yeniden ADP'ye döner." }

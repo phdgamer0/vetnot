@@ -3,32 +3,32 @@ dy:
   - { s: "Papillomaviridae ailesinin genomu sirkülerdir ve virion zarf taşımaz.", c: true, a: "50-55 nm virion, 5-8 kb sirküler genom." }
   - { s: "Herpesvirales takımı yalnız Orthoherpesviridae ailesinden oluşur.", c: false, a: "Alloherpesviridae (balık) ve Malacoherpesviridae (deniz kabukluları) de takımda yer alır." }
   - { s: "BoHV-1 ve EHV-4 Varicellovirus cinsinde yer alır.", c: true, a: "Aynı cinste HHV-3, BoHV-5, CpHV-1, EHV-1 ve SuHV-1 de bulunur." }
-  - { s: "Orf virus Capripoxvirus cinsindedir.", c: false, a: "Orf virus Parapoxvirus cinsindedir; Capripoxvirus koyun-keçi çiçeği ve lumpy skin disease viruslarını içerir." }
+  - { s: "Orf virus Capripoxvirus cinsindedir.", c: false, a: "Orf virus Parapoxvirus cinsindedir; Capripoxvirus koyun-keçi çiçeği ve lumpy skin disease virüslerini içerir." }
   - { s: "Parvoviridae ailesinin genomu lineer, Circoviridae ailesinin genomu sirkülerdir.", c: true, a: "İkisi de tek iplikçikli DNA taşır ve zarfsızdır." }
-  - { s: "Asfarviridae ailesinde yer alan Asfivirus haemorrhagiae, Afrika domuz vebası virusudur.", c: true, a: "Aile tek cins içerir." }
+  - { s: "Asfarviridae ailesinde yer alan Asfivirus haemorrhagiae, Afrika domuz vebası virüsüdür.", c: true, a: "Aile tek cins içerir." }
   - { s: "Sığırlarda 14 papillomavirus cinsi tanımlanmıştır.", c: true, a: "BPV 1-14 olarak gösterilir." }
   - { s: "Iridoviridae ailesinin virionları zarfsızdır.", c: false, a: "Tabloda zarf durumu artı olarak verilir; 120-350 nm virion." }
   - { s: "Mardivirus cinsinde GaHV-2 ve GaHV-3 yer alır.", c: true, a: "GaHV-1 ise İltovirus cinsindedir." }
 bosluk:
-  - { s: "Adenoviridae ailesinde sığır adenoviruslarını içeren cins ___ cinsidir.", c: ["Mastadenovirus|mastadenovirus"], a: "Mastadenovirus bovidae bu cinstedir." }
+  - { s: "Adenoviridae ailesinde sığır adenovirüslerini içeren cins ___ cinsidir.", c: ["Mastadenovirus|mastadenovirus"], a: "Mastadenovirus bovidae bu cinstedir." }
   - { s: "Egg drop sendromu 76 etkeni ___ cinsinde yer alır.", c: ["Barthadenovirus|barthadenovirus"], a: "Barthadenovirus galloanserae." }
   - { s: "Orthoherpesviridae ailesi ___ alt aileden oluşur.", c: ["3|üç"], a: "Alphaherpesvirinae, Betaherpesvirinae, Gammaherpesvirinae." }
-  - { s: "Balık herpesviruslarını içeren aile ___ ailesidir.", c: ["Alloherpesviridae|alloherpesviridae"], a: "Deniz kabuklularınınki Malacoherpesviridae'dir." }
+  - { s: "Balık herpesvirüslerini içeren aile ___ ailesidir.", c: ["Alloherpesviridae|alloherpesviridae"], a: "Deniz kabuklularınınki Malacoherpesviridae'dir." }
   - { s: "Poxviridae ailesinin memelilerde bulunan alt ailesi ___, insektlerde bulunan alt ailesi ___ şeklindedir.", c: ["Chordopoxvirinae|chordopoxvirinae", "Entomopoxvirinae|entomopoxvirinae"], a: "Chordopoxvirinae üç önemli cins içerir." }
-  - { s: "Lumpy skin disease virus ___ cinsinde yer alır.", c: ["Capripoxvirus|capripoxvirus"], a: "Koyun ve keçi çiçeği virusları da aynı cinstedir." }
-  - { s: "Hepatitis B virus ___ cinsinde sınıflandırılır.", c: ["Orthohepadnavirus|orthohepadnavirus"], a: "Avihepadnavirus cinsinde Chicken anemia virus verilir." }
+  - { s: "Lumpy skin disease virus ___ cinsinde yer alır.", c: ["Capripoxvirus|capripoxvirus"], a: "Koyun ve keçi çiçeği virüsleri da aynı cinstedir." }
+  - { s: "Hepatitis B virus ___ cinsinde sınıflandırılır.", c: ["Orthohepadnavirus|orthohepadnavirus"], a: "Hepadnaviridae ailesinin iki cinsinden biridir; diğeri Avihepadnavirus." }
   - { s: "Parvoviridae ailesinin iki alt ailesi ___ ve ___ şeklindedir.", c: ["Parvovirinae|parvovirinae", "Densovirinae|densovirinae"], a: "Cinslerin tamamı Parvovirinae altında sayılır." }
   - { s: "Circoviridae virionunun büyüklüğü ___ nanometredir.", c: ["17-23"], a: "Parvoviridae 18-25 nm'dir." }
 test:
-  - { s: "dsDNA tablosuna göre en büyük virion boyutuna sahip aile hangisidir?", o: ["Adenoviridae", "Asfarviridae", "Poxviridae", "Iridoviridae", "Hepadnaviridae"], c: 2, a: "Poxviridae 200 x 300 nm'dir; Iridoviridae 120-350 nm aralığında verilir." }
-  - { s: "Aşağıdaki dsDNA ailelerinden hangisinin genomu sirküler değildir?", o: ["Papillomaviridae", "Polyomaviridae", "Hepadnaviridae", "Adenoviridae", "Hiçbiri"], c: 3, a: "Adenoviridae lineer genomludur." }
+  - { s: "dsDNA tablosuna göre genomu en kısa olan aile hangisidir?", o: ["Adenoviridae", "Polyomaviridae", "Hepadnaviridae", "Papillomaviridae", "Poxviridae"], c: 2, a: "Hepadnaviridae 3,2 kb; Polyomaviridae yaklaşık 5, Papillomaviridae 5-8 kb." }
+  - { s: "Aşağıdaki DNA virüs ailelerinden hangisinin genomu lineerdir?", o: ["Papillomaviridae", "Polyomaviridae", "Hepadnaviridae", "Adenoviridae", "Circoviridae"], c: 3, a: "Diğer dördünün genomu sirkülerdir." }
   - { s: "Infeksiyöz köpek hepatitisi etkeni hangi tür olarak verilir?", o: ["Mastadenovirus canidae", "Mastadenovirus bovidae", "Aviadenovirus gallinae", "Barthadenovirus galloanserae", "Mastadenovirus equi"], c: 0, a: "Mastadenovirus cinsindedir." }
   - { s: "Epstein-Barr virus hangi cinste yer alır?", o: ["Simplexvirus", "Varicellovirus", "Lymphocryptovirus", "Rhadinovirus", "Roseolovirus"], c: 2, a: "HHV-4; Gammaherpesvirinae alt ailesindedir." }
   - { s: "OvHV-2 ve AlHV-1 hangi cinste toplanır?", o: ["Macavirus", "Percavirus", "Mardivirus", "Muromegalovirus", "Proboscivirus"], c: 0, a: "Macavirus, Gammaherpesvirinae alt ailesindedir." }
   - { s: "Aşağıdakilerden hangisi Betaherpesvirinae alt ailesinde yer almaz?", o: ["Cytomegalovirus", "Muromegalovirus", "Proboscivirus", "Roseolovirus", "Percavirus"], c: 4, a: "Percavirus Gammaherpesvirinae alt ailesindedir (EHV-2)." }
-  - { s: "Pseudocowpox virus hangi cinste bulunur?", o: ["Orthopoxvirus", "Parapoxvirus", "Capripoxvirus", "Avipoxvirus", "Suipoxvirus"], c: 1, a: "Orf ve Bovine papular stomatitis virusları ile aynı cinstedir." }
+  - { s: "Pseudocowpox virus hangi cinste bulunur?", o: ["Orthopoxvirus", "Parapoxvirus", "Capripoxvirus", "Avipoxvirus", "Suipoxvirus"], c: 1, a: "Orf ve Bovine papular stomatitis virüsleri ile aynı cinstedir." }
   - { s: "ssDNA tablosuna göre Parvoviridae için doğru olan hangisidir?", o: ["Kompleks simetri, zarflı", "Kübik simetri, zarfsız, lineer genom", "Helikal simetri, zarflı", "Kübik simetri, sirküler genom", "Kompleks simetri, zarfsız"], c: 1, a: "18-25 nm virion, 5 kb lineer genom." }
-  - { s: "Protoparvovirus carnivoran 1 tür adındaki 'carnivoran' sözcüğü neyi gösterir?", o: ["Genom uzunluğunu", "Konak grubunu", "Virion büyüklüğünü", "Simetri tipini", "Zarf durumunu"], c: 1, a: "Tür adlarının ikinci kelimesi konak grubunu belirtir: ungulate toynaklılar, galliform tavukgiller." }
+  - { s: "Aşağıdaki herpesvirüslerden hangisi Gammaherpesvirinae alt ailesindedir?", o: ["EHV-1", "EHV-2", "EHV-4", "SuHV-1", "HHV-5"], c: 1, a: "EHV-2 Percavirus cinsindedir. EHV-1 ve EHV-4 Varicellovirus üyesidir." }
   - { s: "Aşağıdaki cinslerden hangisi Polyomaviridae ailesinde sayılmaz?", o: ["Alphapolyomavirus", "Betapolyomavirus", "Deltapolyomavirus", "Thetapolyomavirus", "Zetapolyomavirus"], c: 3, a: "Ailede alfa, beta, delta, epsilon, gama ve zeta cinsleri verilir." }
   - { s: "Bir virüs ailesi kübik simetrili, zarfsız, 70-90 nm virionlu ve 36-44 kb lineer dsDNA genomuna sahipse bu aile hangisidir?", o: ["Adenoviridae", "Papillomaviridae", "Polyomaviridae", "Herpesvirales", "Asfarviridae"], c: 0, a: "Tablo verileriyle yalnız Adenoviridae uyar." }
   - { s: "Iridoviridae ailesinin alt aileleri hangileridir?", o: ["Chordoiridovirinae ve Entomoiridovirinae", "Alphairidovirinae ve Betairidovirinae", "Firstiridovirinae ve Secondiridovirinae", "Orthoiridovirinae ve Alloiridovirinae", "Alphairidovirinae ve Gammairidovirinae"], c: 1, a: "Alphairidovirinae: Lymphocystivirus, Ranavirus, Megalocytivirus." }
@@ -48,7 +48,7 @@ uzun:
     olcut: ["Sekiz aileyi eksiksiz verme", "Simetri ve zarf sütunlarının doğruluğu", "Boyut ve genom değerlerinin doğruluğu"]
   - s: "Herpesvirales takımının yapısını aileler, alt aileler ve cinsler düzeyinde yazın; her cinse örnek virüs verin."
     c: |
-      **Takım:** *Herpesvirales*. Aileleri: *Orthoherpesviridae*, *Alloherpesviridae* (balık herpesvirusları), *Malacoherpesviridae* (deniz kabuklularının herpesvirusları).
+      **Takım:** *Herpesvirales*. Aileleri: *Orthoherpesviridae*, *Alloherpesviridae* (balık herpesvirüsleri), *Malacoherpesviridae* (deniz kabuklularının herpesvirüsleri).
 
       ***Orthoherpesviridae*** üç alt aileden oluşur:
 

@@ -56,7 +56,7 @@ export default function AtpBilancosu() {
         </div>
       </div>
       <p className="m-0 mt-3 rounded-xl bg-[var(--accent-soft)] p-3 text-sm">
-        {oksijen ? (tumu ? 'Üç evre birlikte 38 mol ATP verir. Kazancın çoğu NADH ve FADH₂ üzerinden, solunum zincirinden gelir.' : 'Kapalı evrelere dokunarak hesabı tamamla.') : 'Oksijensiz ortamda yalnız glikolizin 2 ATP’si kazanılır; glikozun enerjisinin çoğu laktatta kalır.'}
+        {oksijen ? (tumu ? 'Üç evre birlikte 38 mol ATP verir. Kazancın çoğu NADH ve FADH₂ üzerinden, solunum zincirinden gelir.' : 'Kapalı evrelere dokunarak hesabı tamamla.') : 'Oksijensiz ortamda yalnız glikolizin 2 ATP’si kazanılır; piruvat mitokondriye girmez, laktata çevrilir.'}
       </p>
     </div>
   )

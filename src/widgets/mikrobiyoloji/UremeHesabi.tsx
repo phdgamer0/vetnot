@@ -27,7 +27,7 @@ function Egri() {
   return (
     <div>
       <p className="text-sm text-[var(--ink-2)]">Zamanı kaydır ya da bir döneme dokun.</p>
-      <svg viewBox="0 0 520 300" className="mt-3 block h-auto w-full" role="img" aria-label="Sıvı besiyerinde bakteri üreme eğrisi">
+      <svg viewBox="0 0 520 300" className="mt-3 mx-auto block h-auto w-full max-w-[620px]" role="img" aria-label="Sıvı besiyerinde bakteri üreme eğrisi">
         {DONEM.map((x) => (
           <g key={x.ad} onClick={() => setT(Math.round((x.bas + x.son) / 2))} style={{ cursor: 'pointer' }}>
             <rect x={X(x.bas)} y="24" width={X(x.son) - X(x.bas)} height="208" fill={`var(--${x.renk}-soft)`} opacity={x === d ? 1 : 0.45} />

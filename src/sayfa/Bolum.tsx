@@ -25,11 +25,11 @@ export default function BolumSayfasi() {
 function Icerik({ b, ders, ad }: { b: Bolum; ders: DersKodu; ad: string }) {
   const L = dizin[ders].bolumler; const i = L.findIndex((x) => x.ad === ad); const once = L[i - 1], sonra = L[i + 1]
   const K = useMemo(() => [...b.kesitler.filter((x) => x.baslik).map((x) => ({ id: x.id, baslik: x.baslik })), { id: 'sorular', baslik: 'Bölüm soruları' }], [b])
-  const [aktif, setAktif] = useState(''); const [menu, setMenu] = useState(false); const [bitti, setBitti] = useState(() => oku<string[]>(`okunan-${ders}`, []).includes(ad))
+  const [aktif, setAktif] = useState(''); const [dugme, setDugme] = useState(true); const [menu, setMenu] = useState(false); const [bitti, setBitti] = useState(() => oku<string[]>(`okunan-${ders}`, []).includes(ad))
   const { scrollYProgress } = useScroll(); const x = useSpring(scrollYProgress, { stiffness: 260, damping: 40 })
   useEffect(() => {
-    let z = 0
-    const f = () => { cancelAnimationFrame(z); z = requestAnimationFrame(() => { let s = ''; for (const k of K) { const e = document.getElementById(k.id); if (e && e.getBoundingClientRect().top < 140) s = k.id } setAktif(s) }) }
+    let z = 0; let y0 = scrollY
+    const f = () => { cancelAnimationFrame(z); z = requestAnimationFrame(() => { let s = ''; for (const k of K) { const e = document.getElementById(k.id); if (e && e.getBoundingClientRect().top < 140) s = k.id } setAktif(s); if (Math.abs(scrollY - y0) > 12) { setDugme(scrollY < y0 || scrollY < 200); y0 = scrollY } }) }
     f(); addEventListener('scroll', f, { passive: true }); return () => { cancelAnimationFrame(z); removeEventListener('scroll', f) }
   }, [K])
   const isaretle = () => { const o = oku<string[]>(`okunan-${ders}`, []); yaz(`okunan-${ders}`, bitti ? o.filter((y) => y !== ad) : [...o, ad]); setBitti(!bitti) }
@@ -55,7 +55,7 @@ function Icerik({ b, ders, ad }: { b: Bolum; ders: DersKodu; ad: string }) {
         </article>
         <aside className="yazdirma hidden lg:block"><nav aria-label="Bu bölümde" className="sticky top-22 max-h-[calc(100dvh-7rem)] overflow-y-auto"><div className="mb-2 font-semibold">Bu bölümde</div><Liste /></nav></aside>
       </div>
-      <button onClick={() => setMenu(true)} className="yazdirma dugme fixed right-4 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-30 min-h-12 rounded-full px-5 shadow-lg lg:hidden"><List size={19} />İçindekiler</button>
+      <button onClick={() => setMenu(true)} className="yazdirma dugme fixed right-4 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-30 min-h-12 rounded-full px-5 shadow-lg lg:hidden" style={dugme ? undefined : { transform: 'translateY(6rem)', opacity: 0, pointerEvents: 'none' }} tabIndex={dugme ? 0 : -1}><List size={19} />İçindekiler</button>
       <Pencere acik={menu} kapat={() => setMenu(false)} baslik="Bu bölümde" tur="alt"><Liste sec={() => setMenu(false)} /></Pencere>
     </div>
   )

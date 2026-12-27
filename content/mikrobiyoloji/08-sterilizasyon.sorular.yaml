@@ -10,14 +10,14 @@ dy:
   - { s: "Ultraviyole ışını paketli gıdaların iç kısmını sterilize etmede kullanılır.", c: false, a: "UV derine ulaşamaz. Paketli gıdada X ve gama ışınları kullanılır." }
 bosluk:
   - { s: "Steril bir ortama mikroorganizma bulaşmasına ___ denir.", c: ["kontaminasyon"], a: "Uzaklaştırılmasına dekontaminasyon denir." }
-  - { s: "Kuru ısı ile sterilizasyonda kullanılan cihaz ___'dır.", c: ["pastör fırını"], a: "Cam ve metal malzeme için uygundur." }
-  - { s: "Yüksek ısı hücre ___ koagüle ederek mikroorganizmaları öldürür.", c: ["proteinlerini|proteinleri|protein"], a: "Koagülasyon pıhtılaşma demektir." }
+  - { s: "Kuru ısı ile sterilizasyonda kullanılan cihaz ___'dır.", c: ["pastör fırını|pastör fırın|Pasteur fırını|kuru hava fırını|kuru sıcak hava fırını"], a: "Cam ve metal malzeme için uygundur." }
+  - { s: "Yüksek ısı hücre ___ koagüle ederek mikroorganizmaları öldürür.", c: ["proteinlerini|proteinleri|protein|proteinini"], a: "Koagülasyon pıhtılaşma demektir." }
   - { s: "Otoklav ___ °C'de, ___ atmosfer basınç altında 15-45 dakika çalışır.", c: ["120", "1|bir"], a: "Basınçlı buhar kullanır." }
-  - { s: "Otoklavın biyolojik denetiminde Bacillus ___ kullanılır.", c: ["stearothermophilus"], a: "121 °C'de 12 dakikada ölür." }
-  - { s: "Basınçsız buharla sterilizasyon yapan cihaza ___ kazanı denir.", c: ["Koch"], a: "100 °C'de yarım saat uygulanır." }
+  - { s: "Otoklavın biyolojik denetiminde Bacillus ___ kullanılır.", c: ["stearothermophilus|B. stearothermophilus|Bacillus stearothermophilus"], a: "121 °C'de 12 dakikada ölür." }
+  - { s: "Basınçsız buharla sterilizasyon yapan cihaza ___ kazanı denir.", c: ["Koch|Koch'un"], a: "100 °C'de yarım saat uygulanır." }
   - { s: "Sıvıların sterilizasyonunda timol %___, kloroform %___ oranında eklenir.", c: ["1", "7,5|7.5"], a: "İkisinde de sıvı bir gece bekletilir." }
   - { s: "Tindalizasyon ___ gün üst üste, 56-100 °C'de uygulanır.", c: ["üç|3"], a: "Benmaride yapılır." }
-  - { s: "Çıplak gözle UV ışığına bakmak gözde ___ oluşturabilir.", c: ["keratit"], a: "Gerekirse UV süzen filtreli gözlük takılır." }
+  - { s: "Çıplak gözle UV ışığına bakmak gözde ___ oluşturabilir.", c: ["keratit|keratitis"], a: "Gerekirse UV süzen filtreli gözlük takılır." }
 test:
   - { s: "Cansız objelerdeki mikrop sayısını halk sağlığı standartlarının belirlediği düzeye indirmeye ne denir?", o: ["Asepsi", "Antisepsi", "Sterilizasyon", "Sanitasyon", "Medikasyon"], c: 3, a: "Sanitasyonda amaç sıfırlamak değil, standart düzeye indirmektir." }
   - { s: "Pastörizasyon hangi gruba girer?", o: ["Kimyasal sterilizasyon", "Fiziksel dezenfeksiyon", "Işınla sterilizasyon", "Antisepsi", "Süzme"], c: 1, a: "Isıyla yapılır ve patojenleri hedefler." }

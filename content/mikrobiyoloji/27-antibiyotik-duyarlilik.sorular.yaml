@@ -1,0 +1,133 @@
+dy:
+  - { s: "Antibiyotik duyarlılık testleri bir antimikrobiyalin in vitro etkinliğini saptar.", c: true, a: "Test, etkenin canlı hayvandaki değil, laboratuvar koşullarındaki yanıtını gösterir." }
+  - { s: "Disk difüzyon testi kantitatif bir ölçüm verir.", c: false, a: "Disk difüzyon kalitatif ölçümdür; kantitatif ölçüm E-test ve dilüsyon testleriyle elde edilir." }
+  - { s: "MİK, bir mikroorganizmanın üremesini önleyen en düşük ilaç konsantrasyonudur.", c: true, a: "E-test ve dilüsyon testleri bu değeri verir." }
+  - { s: "Disk difüzyon testinde inokulum 0,5 McFarland bulanıklığına ayarlanır.", c: true, a: "Standart bulanıklık olmadan sonuçlar karşılaştırılamaz." }
+  - { s: "Difüzyon testlerinde besiyeri olarak kanlı agar kullanılır.", c: false, a: "Mueller-Hinton agar kullanılır." }
+  - { s: "Agar dilüsyon yönteminde antibiyotik sulandırımları agarın içine konur.", c: true, a: "Böylece her plakta antibiyotiğin farklı bir konsantrasyonu bulunur." }
+  - { s: "Orta derecede duyarlı sonucu, antibiyotiğin hiçbir dozda etkili olmayacağını gösterir.", c: false, a: "Daha yüksek dozlarda verilmesi hâlinde sonuç alınabileceği anlamına gelir." }
+  - { s: "Mikrodilüsyonda U ya da V tabanlı mikroplateler kullanılır.", c: true, a: "Makrodilüsyonda ise test tüpleri kullanılır." }
+  - { s: "Tüp dilüsyonda besiyeri olarak katyon eklenmiş Mueller-Hinton buyyon kullanılır.", c: true, a: "Eklenen katyonlar kalsiyum ve magnezyumdur." }
+  - { s: "E-test sıvı besiyerinde uygulanan bir dilüsyon testidir.", c: false, a: "E-test katı besiyerinde uygulanan bir difüzyon testidir." }
+
+bosluk:
+  - { s: "Antibiyotik duyarlılık testlerinde başlıca ___ ve ___ olmak üzere iki metot kullanılır.", c: ["difüzyon", "dilüsyon"], a: "Difüzyon testleri disk difüzyon ve E-test; dilüsyon testleri tüp ve agar dilüsyondur." }
+  - { s: "Disk difüzyon testinin diğer adı ___ testidir.", c: ["Kirby-Bauer|Kirby Bauer|kirby-bauer"], a: "En sık kullanılan, ucuz ve uygulaması kolay testtir." }
+  - { s: "Disk difüzyon testinde mikroorganizma önce trypticase soy buyyonda ___ saat süreyle ___ °C'de inkübe edilir.", c: ["2|iki", "37"], a: "Sonra bulanıklık 0,5 McFarland'a ayarlanır." }
+  - { s: "Diskler yerleştirildikten sonra plaklar ___ saat süreyle ___ °C'de inkübe edilir.", c: ["18-24", "35-37"], a: "Süre sonunda inhibisyon zonları ölçülür." }
+  - { s: "Zon ölçümleri ___ ve ___ gibi uluslararası standart kılavuzlardaki sınırlara göre değerlendirilir.", c: ["CLSI|clsi", "EUCAST|eucast"], a: "Sonuç dirençli, duyarlı ya da orta derecede duyarlı olarak bildirilir." }
+  - { s: "MİK açılımı ___ konsantrasyondur.", c: ["minimum inhibitör|minimum inhibitor"], a: "Üremeyi önleyen en düşük ilaç konsantrasyonunu ifade eder." }
+  - { s: "Tüp dilüsyonda mikroorganizmanın standart inokulumu ___ KOB/mL olarak hazırlanır.", c: ["1x10^6|1 x 10^6|10^6|1x106|1 × 10⁶"], a: "Bu inokulum her tüpe eşit miktarda eklenir." }
+  - { s: "Agar dilüsyonda bakteri süspansiyonu 0,5 McFarland'a ayarlandıktan sonra ___ oranında sulandırılır.", c: ["1:10|1/10"], a: "Sonra 1-2 µL inoküle edilir." }
+  - { s: "Tüp dilüsyonda antibiyotiğin sıvı besiyerindeki sulandırımları ___ kat azalan biçimde hazırlanır.", c: ["iki|2"], a: "Her tüpte konsantrasyon yarıya iner." }
+
+test:
+  - s: "Antibiyotik duyarlılık testlerinin uygulanma nedenleri arasında aşağıdakilerden hangisi yoktur?"
+    o: ["Antimikrobiklerin etkinliklerinin belirlenmesi", "Vücut sıvılarındaki antimikrobik etkinliğinin ölçülmesi", "Sağaltım sırasında dozun ayarlanması", "Mikroorganizmaların direncinin saptanması", "Bakterinin Gram özelliğinin belirlenmesi"]
+    c: 4
+    a: "Gram özelliği boyama ile belirlenir; duyarlılık testlerinin amaçları arasında yer almaz."
+  - s: "Disk difüzyon testinin ilkesi aşağıdakilerden hangisidir?"
+    o: ["Antibiyotiğin agar içine karıştırılması", "Kâğıt disklere emdirilen antibiyotiğin besiyerine difüze olması", "Antibiyotiğin iki kat azalan sulandırımlarının hazırlanması", "Bakterinin bulanıklığının ölçülmesi", "Antibiyotik gradientli şerit kullanılması"]
+    c: 1
+    a: "Disk difüzyonda antibiyotik diskten besiyerine yayılır ve çevresinde inhibisyon zonu oluşur."
+  - s: "Bir izolat için zon çapı ölçülmüş ve kılavuz sınırlarına göre 'dirençli' bulunmuştur. Bu ne anlama gelir?"
+    o: ["Antibiyotik hiçbir bakteriye etki etmez", "Mikroorganizma, antibiyotiğin sağaltım dozlarıyla elde edilen kan ve doku konsantrasyonlarına karşı dirençlidir", "Antibiyotiğin dozu artırılırsa kesin sonuç alınır", "Test tekrarlanmalıdır", "Bakteri üremesi durmuştur"]
+    c: 1
+    a: "Dirençli sonucu kan ve doku konsantrasyonlarına karşı direnci anlatır."
+  - s: "E-test ile disk difüzyon testinin temel farkı nedir?"
+    o: ["E-test sıvı besiyerinde yapılır", "E-test kantitatif ölçüm verir ve MİK değerini saptar", "E-testte inkübasyon gerekmez", "E-testte McFarland standardı kullanılmaz", "E-test yalnız Gram pozitiflere uygulanır"]
+    c: 1
+    a: "İkisi de katı besiyerinde difüzyon testidir; E-test MİK değerini verir."
+  - s: "Tüp dilüsyonda besiyeri kontrolü olarak ne hazırlanır?"
+    o: ["En yüksek antibiyotik konsantrasyonunu içeren tüp", "Bakteri inoküle edilmemiş, yalnız besiyeri konmuş tüp veya çukur", "Antibiyotiksiz ama bakterili tüp", "İki kat yoğun inokulum içeren tüp", "Boş bir tüp"]
+    c: 1
+    a: "Bu tüp, bulanıklığın kaynağını ayırt etmek için karşılaştırma sağlar."
+  - s: "Agar dilüsyon yönteminin tüp dilüsyondan tek farkı aşağıdakilerden hangisidir?"
+    o: ["Farklı bakteri kullanılması", "Antibiyotik sulandırımlarının agar içine konup petri plaklarına dökülmesi", "İnkübasyon yapılmaması", "MİK yerine zon çapı ölçülmesi", "Mueller-Hinton kullanılmaması"]
+    c: 1
+    a: "Prensipler aynıdır; böylece her plakta antibiyotiğin farklı konsantrasyonu bulunur."
+  - s: "Tüp dilüsyon testinde sonuçlar nasıl okunur?"
+    o: ["Zon çapı milimetre olarak ölçülür", "Bir gecelik inkübasyondan sonra bakteri üremesini gösteren bulanıklık yönünden incelenir", "Koloni sayısı sayılır", "Renk değişimine bakılır", "Hemoliz tipine bakılır"]
+    c: 1
+    a: "Besiyerleri 35 °C'de bir gece inkübe edildikten sonra bulanıklığa bakılır."
+  - s: "İki kat azalan sulandırımlar hazırlanan bir dilüsyon serisinde 0,5; 1 ve 2 µg/mL'lik tüplerde üreme var, 4 µg/mL ve üzerinde üreme yoktur. MİK kaçtır?"
+    o: ["0,5 µg/mL", "2 µg/mL", "4 µg/mL", "8 µg/mL", "32 µg/mL"]
+    c: 2
+    a: "MİK, üremeyi önleyen en düşük konsantrasyondur; ilk berrak tüp 4 µg/mL'dir."
+  - s: "Disk difüzyon testinde inokulum hazırlama basamaklarının doğru sırası hangisidir?"
+    o: ["Mueller-Hinton agara ekim, buyyonda inkübasyon, McFarland ayarı", "Buyyonda 2 saat 37 °C inkübasyon, 0,5 McFarland ayarı, Mueller-Hinton agara inokülasyon", "0,5 McFarland ayarı, 18-24 saat inkübasyon, agara ekim", "Disklerin yerleştirilmesi, inokülasyon, inkübasyon", "Zon ölçümü, inokülasyon, inkübasyon"]
+    c: 1
+    a: "Önce ön inkübasyon, sonra standart bulanıklık, sonra inokülasyon yapılır."
+  - s: "Aşağıdakilerden hangisi dilüsyon testlerinin amacıdır?"
+    o: ["Bakterinin hareketini saptamak", "Üremeyi inhibe etmek veya öldürmek için gerekli minimum konsantrasyonu belirlemek", "Hücre duvarı farkını göstermek", "Koloni morfolojisini tanımlamak", "Laktoz fermentasyonunu göstermek"]
+    c: 1
+    a: "Dilüsyon testleri tam olarak bu amaçla uygulanır."
+  - s: "Agar dilüsyonda inoküle edilen hacim ve inkübasyon koşulu hangisidir?"
+    o: ["0,1 mL; 37 °C'de 2 saat", "1-2 µL; 35-37 °C'de 18-24 saat", "1 mL; 35 °C'de bir gece", "10 µL; 20-30 gün", "0,5 mL; 42 °C'de 24 saat"]
+    c: 1
+    a: "0,5 McFarland'ın 1:10 sulandırımından 1-2 µL inoküle edilir ve plaklar 35-37 °C'de 18-24 saat inkübe edilir."
+  - s: "Bir laboratuvar disk difüzyon testinde inokulumu standart bulanıklığa ayarlamadan çalışmıştır. Sonucun yorumlanmasındaki temel sorun nedir?"
+    o: ["Diskler agara yapışmaz", "Zon çapları kılavuzdaki sınırlarla karşılaştırılamaz", "Bakteri üremez", "İnkübasyon süresi uzar", "Mueller-Hinton agar bozulur"]
+    c: 1
+    a: "Standart koşullar (0,5 McFarland, Mueller-Hinton agar, 35-37 °C'de 18-24 saat) olmadan CLSI ve EUCAST sınırlarıyla değerlendirme yapılamaz."
+
+uzun:
+  - s: "Disk difüzyon (Kirby-Bauer) testini basamaklarıyla yazın ve sonucun nasıl değerlendirildiğini açıklayın."
+    c: |
+      **Testin özellikleri:** Katı besiyerinde yapılır, kalitatif ölçüm verir, en sık kullanılan testtir, ucuz ve uygulaması kolaydır. İlkesi, kâğıt disklere emdirilen antibiyotiğin, duyarlılığı araştırılan organizmanın inoküle edildiği besiyerine difüze olmasıdır.
+
+      **Basamaklar:**
+
+      1. İncelenecek mikroorganizma trypticase soy buyyonda 2 saat süreyle 37 °C'de inkübe edilir.
+      2. Bulanıklık oluştuktan sonra Mc Farland 0,5'e göre ayarlanarak standart bir bulanıklık oluşturulur.
+      3. Bu süspansiyondan steril bir eküvyon yardımıyla alınan örnek Mueller-Hinton agar yüzeyine inoküle edilir.
+      4. Diskler steril bir pens yardımıyla agar yüzeyine yerleştirilir.
+      5. Besiyerleri 18-24 saat süreyle 35-37 °C'de inkübe edilir.
+      6. Oluşan inhibisyon zonları ölçülür.
+
+      **Değerlendirme:** Milimetre olarak yapılan zon ölçümleri, uluslararası standart kılavuzlardaki (CLSI, EUCAST) sınırlar çerçevesinde incelenerek dirençli, duyarlı ve orta derecede duyarlı olarak değerlendirilir. Dirençli sonucu, mikroorganizmanın o antibiyotiğin sağaltımda kullanılan dozlarıyla elde edilen kan ve doku konsantrasyonlarına karşı dirençli olduğunu; duyarlı sonucu aynı konsantrasyonlara karşı duyarlı olduğunu; orta derecede duyarlı sonucu ise antibiyotiğin daha yüksek dozlarda verilmesi hâlinde sonuç alınabileceğini gösterir.
+    olcut: ["Altı basamağı süre ve sıcaklıklarıyla vermesi", "0,5 McFarland ve Mueller-Hinton agarı belirtmesi", "CLSI ve EUCAST kılavuzlarını anması", "Üç sonuç kategorisinin anlamını açıklaması"]
+  - s: "Difüzyon ve dilüsyon testlerini karşılaştırın; her gruba giren testleri ve verdikleri sonuç tipini açıklayın."
+    c: |
+      Antibiyotik duyarlılık testlerinde başlıca difüzyon ve dilüsyon olmak üzere iki metot kullanılır.
+
+      **Difüzyon testleri:**
+
+      - *Disk difüzyon testi (Kirby-Bauer):* katı besiyerinde, kalitatif ölçüm. Kâğıt disklere emdirilen antibiyotiğin besiyerine difüze olması temeline dayanır. Sonuç, milimetre cinsinden inhibisyon zon çapıdır ve kılavuz sınırlarına göre dirençli, duyarlı, orta derecede duyarlı diye yorumlanır.
+      - *E-test:* katı besiyerinde, kantitatif ölçüm. Difüzyon yoluyla MİK değerinin saptanması ilkesine dayanır. Bakteri 0,5 McFarland yoğunluğuna getirilip Mueller-Hinton agara yayılır, antibiyotik gradienti içeren şeritler yerleştirilir ve plaklar 18-24 saat 35-37 °C'de inkübe edilir.
+
+      **Dilüsyon testleri:** Bir antimikrobiyal ajanın mikroorganizmanın üremesini inhibe etmek veya öldürmek için gerekli minimum konsantrasyonunu belirlemek amacıyla uygulanır.
+
+      - *Tüp dilüsyon:* makro (test tüpleri) ve mikro (U ya da V tabanlı mikroplate) olarak yapılır. Katyon eklenmiş Mueller-Hinton buyyonda iki kat azalan sulandırımlar hazırlanır, 1 × 10⁶ KOB/mL inokulum eklenir, besiyeri kontrolü konur ve 35 °C'de bir gecelik inkübasyondan sonra bulanıklığa bakılır.
+      - *Agar dilüsyon:* prensipler aynıdır; fark, antibiyotik sulandırımlarının agar içine konup petri plaklarına dökülmesidir.
+
+      **Özet fark:** Difüzyonda antibiyotik besiyerine yayılır ve sonuç zon çapı ya da şerit üzerindeki değerle okunur; dilüsyonda antibiyotik baştan belli konsantrasyonlarda bulunur ve sonuç doğrudan MİK olarak elde edilir.
+    olcut: ["İki ana metodu ve alt testlerini sayması", "Kalitatif ve kantitatif ayrımını yapması", "Tüp ve agar dilüsyon farkını belirtmesi", "MİK'in hangi testlerle elde edildiğini açıklaması"]
+  - s: "MİK kavramını tanımlayın ve tüp dilüsyon serisinde nasıl okunduğunu bir örnekle anlatın."
+    c: |
+      **MİK (minimum inhibitör konsantrasyon)**, bir mikroorganizmanın üremesini önleyen en düşük ilaç konsantrasyonudur.
+
+      **Tüp dilüsyonda okunuşu:** Antibiyotikler önce özel çözücüleri içinde hazırlanır, sonra sıvı besiyerinde iki kat azalan sulandırımları yapılır. Mikroorganizmanın standart inokulumu (1 × 10⁶ KOB/mL) hazırlanıp her tüpe eşit miktarda eklenir. Ayrıca bakteri inoküle edilmemiş, yalnız besiyeri konmuş bir tüp ya da çukur besiyeri kontrolü olarak hazırlanır. Besiyeri olarak katyon (kalsiyum ve magnezyum) eklenmiş Mueller-Hinton buyyon kullanılır. Tüpler 35 °C'de bir gecelik inkübasyondan sonra bakteri üremesini gösteren bulanıklık yönünden incelenir.
+
+      **Örnek:** 0,5; 1; 2; 4; 8; 16; 32 µg/mL konsantrasyonlarını içeren bir seride 0,5; 1 ve 2 µg/mL'lik tüpler bulanık, 4 µg/mL ve üzerindeki tüpler berrak görülmüşse, üremenin engellendiği en düşük konsantrasyon 4 µg/mL'dir; yani MİK = 4 µg/mL. Okumadan önce besiyeri kontrolünün berrak olduğu doğrulanır.
+
+      Agar dilüsyonda da MİK, üremenin engellendiği en düşük antibiyotik konsantrasyonu olarak tanımlanır; E-testte ise MİK difüzyon yoluyla saptanır.
+    olcut: ["MİK tanımını doğru vermesi", "Tüp dilüsyonun koşullarını (iki kat sulandırım, inokulum, besiyeri, inkübasyon) yazması", "Besiyeri kontrolünü anması", "Örnek seride MİK'i doğru okuması"]
+  - s: "Bir klinik izolat için antibiyogram istenmiştir. İzolattan sonuç raporuna kadar izlenecek yolu ve dikkat edilecek standart koşulları yazın."
+    c: |
+      Antibiyotik duyarlılık testi, bir antimikrobiyal ajanın belli bir bakteri türüne karşı in vitro etkinliğini saptamak için uygulanır; amaç etkinliğin belirlenmesi, dozun ayarlanması ve direncin saptanmasıdır.
+
+      **İzlenecek yol (disk difüzyon ile):**
+
+      1. İncelenecek mikroorganizma trypticase soy buyyonda 2 saat süreyle 37 °C'de inkübe edilir.
+      2. Oluşan bulanıklık 0,5 McFarland standardına göre ayarlanır.
+      3. Süspansiyondan steril eküvyonla alınan örnek Mueller-Hinton agar yüzeyine inoküle edilir.
+      4. Antibiyotik diskleri steril pensle agar yüzeyine yerleştirilir.
+      5. Plaklar 18-24 saat süreyle 35-37 °C'de inkübe edilir.
+      6. İnhibisyon zonları milimetre olarak ölçülür.
+      7. Ölçümler CLSI ya da EUCAST sınırlarına göre dirençli, duyarlı veya orta derecede duyarlı olarak raporlanır.
+
+      **Standart koşullar:** inokulumun 0,5 McFarland bulanıklığında olması, besiyerinin Mueller-Hinton agar olması, inkübasyonun 35-37 °C'de 18-24 saat sürmesi. Bu koşullar sağlanmazsa zon çapları kılavuz sınırlarıyla karşılaştırılamaz.
+
+      **MİK gerekiyorsa:** E-test (katı besiyerinde, gradient şeritle, kantitatif) veya dilüsyon testleri uygulanır. Tüp dilüsyonda katyon eklenmiş Mueller-Hinton buyyonda iki kat azalan sulandırımlar ve 1 × 10⁶ KOB/mL inokulum kullanılır, besiyeri kontrolü konur, 35 °C'de bir gecelik inkübasyondan sonra bulanıklığa bakılır. Agar dilüsyonda antibiyotik agarın içindedir; 0,5 McFarland'ın 1:10 sulandırımından 1-2 µL inoküle edilir, plaklar 35-37 °C'de 18-24 saat inkübe edilir ve MİK üremenin engellendiği en düşük konsantrasyon olarak okunur.
+    olcut: ["Disk difüzyon basamaklarını sırayla vermesi", "Üç standart koşulu açıkça yazması", "Sonuç kategorilerini ve kılavuzları belirtmesi", "MİK gerektiğinde uygulanacak testleri koşullarıyla anlatması"]

@@ -1,6 +1,6 @@
 dy:
   - { s: "Olgun bir virionda nükleik asit miktarı ağırlıkça %20-50 arasında değişir.", c: true, a: "Geri kalanı esas olarak protein, zarflılarda ayrıca lipittir." }
-  - { s: "Parvoviridae dışındaki DNA virüs aileleri çift iplikçikli genom taşır.", c: true, a: "Tek iplikçikli DNA içeren aileler Parvoviridae ve Circoviridae'dir." }
+  - { s: "Parvoviridae ve Circoviridae dışındaki DNA virüs aileleri çift iplikçikli genom taşır.", c: true, a: "Tek iplikçikli DNA içeren yalnız bu iki aile verilir." }
   - { s: "RNA virüslerinin genomu hem lineer hem sirküler formda yaygın olarak bulunur.", c: false, a: "RNA virüsleri lineer formdadır; sirküler ssRNA örneği olarak yalnız hepatitis delta virus verilir." }
   - { s: "Pozitif polariteli RNA genomu doğrudan ribozomlara ulaşıp protein sentezini başlatabilir.", c: true, a: "Genom kendisi mRNA gibi davranır." }
   - { s: "Negatif polariteli RNA virüslerinin virionunda RNA bağımlı RNA polimeraz bulunur.", c: true, a: "Genom okunamadığı için önce mRNA sentezlenmesi gerekir." }
@@ -45,8 +45,8 @@ uzun:
 
       Form bakımından: ssDNA lineer *Parvoviridae*, ssDNA sirküler *Circoviridae*, dsDNA lineer *Poxviridae*, dsDNA sirküler *Papillomaviridae*, ssRNA lineer *Caliciviridae*, ssRNA sirküler hepatitis delta virus, dsRNA lineer *Birnaviridae* ve *Reoviridae*.
 
-      DNA virüslerinde genom tek moleküldür ve *Parvoviridae* dışındakiler çift iplikçiklidir. RNA virüsleri lineerdir, segmentli olabilir ve tek iplikçikliler polariteye göre ikiye ayrılır.
-    olcut: ["Dört genom tipini örneklerle verme", "Lineer ve sirküler örnekleri doğru eşleştirme", "Parvoviridae istisnasını belirtme"]
+      DNA virüslerinde genom tek moleküldür ve *Parvoviridae* ile *Circoviridae* dışındakiler çift iplikçiklidir. RNA virüsleri lineerdir, segmentli olabilir ve tek iplikçikliler polariteye göre ikiye ayrılır.
+    olcut: ["Dört genom tipini örneklerle verme", "Lineer ve sirküler örnekleri doğru eşleştirme", "Tek iplikçikli DNA ailelerini belirtme"]
   - s: "Polarite kavramını açıklayın ve polaritenin virionun taşıdığı enzimle ilişkisini kurun."
     c: |
       Protein sentezinde ribozomda okunan şifreyi mRNA taşır.

@@ -25,23 +25,25 @@ export default function LabMikroskop() {
   const yagEksik = yagGerekli && !yag
   const yagFazla = !yagGerekli && yag
 
+  // Büyütme arttıkça saha daralır: hücre sayısı azalır, hücreler büyür.
+  const kat = objektif / 10
   const hucreler = useMemo<Hucre[]>(() => {
-    // Sabit bir diziliş: her oynamada aynı saha görünsün.
+    const adet = Math.max(8, Math.round(30 / (objektif / 10)))
     const liste: Hucre[] = []
     let t = 7
-    for (let i = 0; i < 26; i++) {
+    for (let i = 0; i < adet; i++) {
       t = (t * 1103515245 + 12345) % 2147483648
-      const x = 20 + ((t >> 7) % 260)
+      const x = 40 + ((t >> 7) % 220)
       t = (t * 1103515245 + 12345) % 2147483648
-      const y = 20 + ((t >> 7) % 160)
+      const y = 30 + ((t >> 7) % 140)
       t = (t * 1103515245 + 12345) % 2147483648
-      liste.push({ x, y, r: 2 + ((t >> 9) % 3), a: ((t >> 5) % 180) })
+      liste.push({ x, y, r: 2 + ((t >> 9) % 3), a: (t >> 5) % 180 })
     }
     return liste
-  }, [])
+  }, [objektif])
 
   const bulanik = Math.min(6, Math.abs(netleme) / 2.2 + (yagEksik ? 3 : 0))
-  const olcek = objektif / 10
+  const boy = Math.min(2.6, 0.8 + kat * 0.3)
   const parlaklik = isik ? 1 : 0.25
   const net = bulanik < 0.6 && !yagEksik
 
@@ -173,20 +175,18 @@ export default function LabMikroskop() {
                   transition: azAnimasyon ? undefined : 'filter .25s ease, opacity .25s ease',
                 }}
               >
-                <g transform={`translate(150 100) scale(${olcek}) translate(-150 -100)`}>
-                  {hucreler.map((h, i) => (
-                    <ellipse
-                      key={i}
-                      cx={h.x}
-                      cy={h.y}
-                      rx={h.r * 1.6}
-                      ry={h.r}
-                      transform={`rotate(${h.a} ${h.x} ${h.y})`}
-                      fill="var(--c1)"
-                      opacity="0.85"
-                    />
-                  ))}
-                </g>
+                {hucreler.map((h, i) => (
+                  <ellipse
+                    key={i}
+                    cx={h.x}
+                    cy={h.y}
+                    rx={h.r * 1.6 * boy}
+                    ry={h.r * boy}
+                    transform={`rotate(${h.a} ${h.x} ${h.y})`}
+                    fill="var(--c1)"
+                    opacity="0.85"
+                  />
+                ))}
               </g>
               <circle cx="150" cy="100" r="92" fill="none" stroke="var(--line)" strokeWidth="2" />
             </svg>

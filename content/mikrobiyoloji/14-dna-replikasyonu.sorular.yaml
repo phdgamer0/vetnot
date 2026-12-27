@@ -8,7 +8,7 @@ dy:
   - { s: "Dönen çember replikasyonunda çentiği açan enzim ligazdır.", c: false, a: "Çentiği endonükleaz açar, ligaz ise sonunda kapatır." }
   - { s: "Dönen çember replikasyonunda açılan 3'-OH ucu primer görevi görür.", c: true, a: "Polimeraz III nükleotidleri bu uca ekler." }
 bosluk:
-  - { s: "Replikasyonun başladığı noktaya ___ denir.", c: ["orijin|replikasyon orijini"], a: "Bakteri genomu bu noktadan tutunur ve iplikçikler burada ayrılır." }
+  - { s: "Replikasyonun başladığı noktaya ___ denir.", c: ["orijin|replikasyon orijini|origin|ori"], a: "Bakteri genomu bu noktadan tutunur ve iplikçikler burada ayrılır." }
   - { s: "Süpersarmalı ters yönde açan enzim DNA ___ adını taşır.", c: ["giraz|topoizomeraz"], a: "Giraz bir topoizomerazdır." }
   - { s: "Kesintili sentezde oluşan 1000-2000 nükleotidlik parçalara ___ fragmentleri denir.", c: ["Okazaki"], a: "Polimeraz III bu parçaları primerden başlayarak yapar." }
   - { s: "DNA ligaz, 3'-hidroksil ile 5'-___ grupları arasında ___ bağı kurar.", c: ["fosfat", "fosfodiester|kovalent fosfodiester"], a: "Böylece DNA parçaları tek zincir hâline gelir." }
@@ -18,7 +18,7 @@ bosluk:
   - { s: "Sentezin orijinden iki yöne birden ilerlemesine ___ replikasyon denir.", c: ["bidireksiyonel|çift yönlü|iki yönlü|bidireksiyonal"], a: "İki yöndeki sentez bir noktada sona erer." }
 test:
   - { s: "Replikasyon çatalının ilerlemesini sağlayan enzim hangisidir?", o: ["Polimeraz I", "Ligaz", "Helikaz", "Endonükleaz", "Primaz"], c: 2, a: "Helikaz çift iplikçikteki açılmayı sürdürür." }
-  - { s: "İki iplikçikten birinin kesintili sentezlenmesinin nedeni nedir?", o: ["Magnezyumun sentez sırasında tükenmesi", "Primazın yalnızca bir iplikçiği tanıyabilmesi", "Girazın iplikçiklerden yalnız birini açması", "İplikçiklerin antiparalel, polimerazın tek yönlü olması", "Ligazın hücrede yetersiz miktarda bulunması"], c: 3, a: "Polimeraz III yalnızca 5' → 3' yönünde sentez yapar. Çatala ters düşen iplikçik parça parça yapılır." }
+  - { s: "İki iplikçikten birinin kesintili sentezlenmesinin nedeni nedir?", o: ["Magnezyumun sentez sırasında tükenmesi", "Primazın iki iplikçikten yalnızca birini tanıyıp ona bağlanması", "Girazın iplikçiklerden yalnız birini açması", "İplikçiklerin antiparalel, polimerazın tek yönlü olması", "Ligazın hücrede yetersiz miktarda bulunması"], c: 3, a: "Polimeraz III yalnızca 5' → 3' yönünde sentez yapar. Çatala ters düşen iplikçik parça parça yapılır." }
   - { s: "Kesintisiz sentezlenen yeni iplikçiğin kalıbı hangi yöndedir?", o: ["Her iki yönde", "5' → 3'", "Orijine göre değişir", "Yönü yoktur", "3' → 5'"], c: 4, a: "3' → 5' yönündeki kalıp, 5' → 3' yönünde kesintisiz sentezi sağlar." }
   - { s: "Polimeraz I'in 5' → 3' ekzonükleaz aktivitesi çalışmasaydı ne görülürdü?", o: ["RNA primerleri DNA'da kalırdı", "Çatal açılmazdı", "Primer yapılamazdı", "Okazaki fragmentleri hiç başlamazdı", "Süpersarmal çözülmezdi"], c: 0, a: "Primerleri bu aktivite uzaklaştırır." }
   - { s: "Aşağıdakilerden hangisi DNA polimerazın substratlarından biridir?", o: ["Amino açil-AMP", "dTTP", "UTP", "NADP", "UDP-NAG"], c: 1, a: "Substratlar dATP, dGTP, dCTP ve dTTP'dir." }

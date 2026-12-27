@@ -17,7 +17,7 @@ bosluk:
   - { s: "Represör, ___ ile birleşerek oluşturduğu kompleksle DNA'daki ___ bölgesine bağlanır.", c: ["korepresör|korepresörle", "operatör"], a: "Böylece mRNA sentezi baskılanır ve enzim üretilmez." }
   - { s: "Hücrede inaktif sentezlenen enzime preenzim veya ___ denir.", c: ["zimojen|zymogen"], a: "Kofaktör ya da aktivatör bunları etkinleştirir." }
   - { s: "Hücre içinde çalışan enzimlere ___, hücre dışında çalışanlara ___ denir.", c: ["endoenzim|endoenzimler", "ekzoenzim|ekzoenzimler"], a: "Endo iç, ekzo dış anlamına gelir." }
-  - { s: "Aktif bölgelerin tümünün dolduğu duruma ___ denir.", c: ["satürasyon|saturasyon|doygunluk"], a: "Bu noktada reaksiyon en yüksek hıza ulaşır." }
+  - { s: "Aktif bölgelerin tümünün dolduğu duruma ___ denir.", c: ["satürasyon|saturasyon|doygunluk|doyma"], a: "Bu noktada reaksiyon en yüksek hıza ulaşır." }
 test:
   - { s: "Aşağıdakilerden hangisi fokal metabolitlerden biri değildir?", o: ["Okzaloasetat", "Alfa-ketoglutarat", "Etanol", "Fosfoenolpiruvat", "Glikoz 6-fosfat"], c: 2, a: "Etanol bir fermantasyon ürünüdür, biyosentez kavşağı değildir." }
   - { s: "Peptid zincirinin kendi üzerine katlanma biçimi enzimin hangi yapı düzeyidir?", o: ["Sekonder", "Tersiyer", "Primer", "Holoenzim", "Aktif bölge"], c: 1, a: "Primer yapı diziliş, sekonder yapı helikal durum, tersiyer yapı katlanmadır." }

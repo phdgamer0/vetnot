@@ -16,7 +16,7 @@ const YONTEM: Record<Y, { ad: string; kosul: string }> = {
   gama: { ad: 'X ve gama ışınları', kosul: 'Derinlere ulaşan ışın, özel jeneratörle' },
 }
 const NESNE: { ad: string; ipucu: string; d: Y[]; n: string }[] = [
-  { ad: 'Boş cam balon ve metal pens', ipucu: 'Yüksek kuru ısıda bozulmaz', d: ['firin'], n: 'Cam ve metal kuru sıcak havaya dayanır.' },
+  { ad: 'Boş cam balon ve metal kap', ipucu: 'Yüksek kuru ısıda bozulmaz', d: ['firin'], n: 'Cam ve metal kuru sıcak havaya dayanır.' },
   { ad: 'Az önce ekim yaptığın öze', ipucu: 'Üzerinde kontamine materyal var', d: ['yakma'], n: 'Öze kızarana kadar yakılır. Doğrudan aleve daldırılırsa materyal sıçrar ve çevreyi kirletir.' },
   { ad: 'Sıvı besiyeri', ipucu: 'Kuru ısıyla steril edilemez, buhara dayanır', d: ['otoklav'], n: 'Besiyerleri ve sıvı maddeler basınçlı buharla steril edilir.' },
   { ad: 'Çöpe gidecek eski kültürler', ipucu: 'Atılmadan önce zararsız hâle gelmeli', d: ['otoklav'], n: 'Atılacak kültürler ve kontamine materyal otoklavdan geçirilir.' },

@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react'
 import { useReducedMotion } from 'motion/react'
 
+const say = (n: number, k = 1) => n.toLocaleString('tr-TR', { minimumFractionDigits: k, maximumFractionDigits: k })
+
 /** R₀ ve bağışık oranı ile etkin üreme sayısını ve beş kuşaklık zinciri gösterir (şematik). */
 export default function BulasmaZinciri() {
   const [r0, setR0] = useState(3)
@@ -28,7 +30,7 @@ export default function BulasmaZinciri() {
         <label className="block">
           <span className="flex justify-between text-sm font-[550]">
             <span>R₀ (temel üreme sayısı)</span>
-            <span className="tabular-nums">{r0.toFixed(1)}</span>
+            <span className="tabular-nums">{say(r0)}</span>
           </span>
           <input
             type="range" min={0.5} max={18} step={0.1} value={r0}
@@ -54,14 +56,14 @@ export default function BulasmaZinciri() {
       <div className="mt-3 flex flex-wrap gap-2">
         {[['Kızamık', 15], ['COVID-19', 3.5], ['Ebola', 1.75], ['Mevsimsel grip', 1.4]].map(([ad, v]) => (
           <button key={ad as string} type="button" onClick={() => setR0(v as number)}
-            className="dugme h-10 min-h-10 px-3 text-sm">{ad as string}</button>
+            className="dugme px-3 text-sm">{ad as string}</button>
         ))}
       </div>
 
       <div className="mt-4 rounded-[10px] border border-[var(--line)] bg-[var(--surface-2)] p-3">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <span className="text-sm text-[var(--ink-2)]">Etkin üreme sayısı</span>
-          <strong className="text-2xl tabular-nums" style={{ color: durum.renk }}>Rₑ = {re.toFixed(2)}</strong>
+          <strong className="text-2xl tabular-nums" style={{ color: durum.renk }}>Rₑ = {say(re, 2)}</strong>
           <span className="text-sm font-[550]" style={{ color: durum.renk }}>{durum.ad}</span>
         </div>
         <p className="mt-1 text-sm text-[var(--ink-2)]">
@@ -84,13 +86,13 @@ export default function BulasmaZinciri() {
               />
             </span>
             <span className="w-16 shrink-0 text-right text-sm tabular-nums">
-              {n < 10 ? n.toFixed(1) : Math.round(n).toLocaleString('tr-TR')}
+              {n < 10 ? say(n) : Math.round(n).toLocaleString('tr-TR')}
             </span>
           </li>
         ))}
       </ol>
       <p className="mt-3 text-xs text-[var(--ink-2)]">
-        Model şematiktir: her kuşakta vaka sayısı Rₑ ile çarpılır, duyarlı kişi tükenmesi hesaba katılmaz.
+        Hastalık düğmeleri derste verilen R₀ aralığının orta değerini seçer. Model şematiktir: her kuşakta vaka sayısı Rₑ ile çarpılır, duyarlı kişi tükenmesi hesaba katılmaz.
       </p>
     </div>
   )

@@ -24,9 +24,9 @@ test:
   - { s: "Hem metabolizmaya hem morfogeneze etkili hormonlar arasında sayılan hangisidir?", o: ["Sekretin", "GH", "Oksitosin", "Glukagon", "Progesteron"], c: 1, a: "GH iki grupta da yer alır." }
   - { s: "Sempatik uyarıyla adrenal medulladan katekolamin salınması hangi düzenlemeye örnektir?", o: ["Humoral", "Hormonal", "Nöral", "Otokrin", "Negatif geri bildirim"], c: 2, a: "Uyaran doğrudan sinirdir." }
   - { s: "Yemek sonrası endokrin refleksin efferent sinyali hangisidir?", o: ["Kan glikozu", "Gerilme reseptörü", "Merkezi sinir sistemi", "İnsülin", "Dokunun glikoz alması"], c: 3, a: "Endokrin reflekste efferent sinyal hormondur." }
-  - { s: "Büyüme hormonunun gün içindeki en yüksek tepeleri ne zaman görülür?", o: ["Sabah saatlerinde", "Öğlen", "Uyku sırasında", "Akşamüstü", "Gün boyu eşit yükseklikte"], c: 2, a: "Gündüz küçük atımlar, uykuda yüksek tepeler oluşur." }
+  - { s: "Büyüme hormonunun gün içindeki en yüksek tepeleri ne zaman görülür?", o: ["Sabah saatlerinde", "Öğlen", "Gün boyu eşit yükseklikte", "Akşamüstü", "Uyku sırasında"], c: 4, a: "Gündüz küçük atımlar, uykuda yüksek tepeler oluşur." }
   - { s: "Hedef hücre reseptörlerini azaltırsa aynı hormon düzeyinde ne beklenir?", o: ["Yanıtın zayıflaması", "Yanıtın güçlenmesi", "Hücrenin hormon üretmesi", "Hormonun yapısının değişmesi", "Kan düzeyinin sıfırlanması"], c: 0, a: "Down-regülasyonda hormonun bağlanabileceği reseptör azalır." }
-  - { s: "Karaciğerin hormonları uzaklaştırma hızı düşerse, salınım hızı değişmediği hâlde ne beklenir?", o: ["Reseptör sayısının artması", "Kandaki hormon düzeyinin yükselmesi", "Hormonun daha hızlı yapılması", "Kandaki hormon düzeyinin düşmesi", "Sinyalin elektriksele dönmesi"], c: 1, a: "Kandaki düzey salınım ile uzaklaştırma hızına bağlıdır." }
+  - { s: "Karaciğerin hormonları uzaklaştırma hızı düşerse, salınım hızı değişmediği hâlde ne beklenir?", o: ["Reseptör sayısının artması", "Sinyalin elektriksele dönmesi", "Hormonun daha hızlı yapılması", "Kandaki hormon düzeyinin düşmesi", "Kandaki hormon düzeyinin yükselmesi"], c: 4, a: "Kandaki düzey salınım ile uzaklaştırma hızına bağlıdır." }
 uzun:
   - s: "Sinir ve endokrin sistemlerini sinyal türü, taşıma yolu, hız, süre ve şiddet belirleyicileri açısından karşılaştır."
     c: |

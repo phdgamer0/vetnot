@@ -86,7 +86,7 @@ Kan yolu da akılda kalsın: **pulmoner arter** sağ ventrikülden **venöz kan�
 
 ## Pleura ve negatif basınç
 
-Göğüs boşluğunun içi **parietal pleurayla** döşelidir. Bu zar kıvrılıp akciğerin üzerini sarar, bu kez adı **viseral pleura** olur. İkisinin arasında **pleura boşluğu** kalır. Boşluk kılcal incelikte bir aralıktır, içinde ince bir sıvı tabakası ve **negatif basınç** vardır.
+Göğüs boşluğunun içi **parietal pleurayla** döşelidir. Bu yaprak göğüs duvarını, diyaframı ve iki akciğerin arasındaki mediastinumu kaplar. Bu zar kıvrılıp akciğerin üzerini sarar, bu kez adı **viseral pleura** olur. İkisinin arasında **pleura boşluğu** kalır. Boşluk kılcal incelikte bir aralıktır, içinde ince bir sıvı tabakası ve **negatif basınç** vardır.
 
 Negatif basınç akciğeri göğüs duvarına bağlı tutar. Göğüs genişlerse akciğer de genişlemek zorunda kalır. Akciğerin kendi kası olmadan havalanabilmesi bu bağa dayanır.
 

@@ -49,7 +49,7 @@ Bağlı miktar şöyle bulunur: litrede 150 g hemoglobin vardır ve 1 g hemoglob
 - **Arteriyel kanda** PO₂ 100 mmHg, doygunluk **%98**
 - **Venöz kanda** PO₂ 40 mmHg, doygunluk hâlâ **%75**
 
-Eğrinin S biçimi iki yarar sağlar. **Yüksek PO₂'de** eğri yataydır: PO₂ 100'den 80'e düşse bile doygunluk neredeyse değişmez. Yüksek bir yere çıkan canlı bu sayede akciğerde yeterince oksijen yükleyebilir. **Düşük PO₂'de** eğri diktir: dokuda küçük bir PO₂ düşüşü bol oksijen bıraktırır.
+Eğrinin S biçimi iki yarar sağlar. **Yüksek PO₂'de** eğri yataydır: PO₂ 100'den 80'e düşse bile doygunluk yalnızca %98'den %95'e iner. Yüksek bir yere çıkan canlı bu sayede akciğerde yeterince oksijen yükleyebilir. **Düşük PO₂'de** eğri diktir: dokuda küçük bir PO₂ düşüşü bol oksijen bıraktırır.
 
 ### Eğriyi kaydıran etkenler
 

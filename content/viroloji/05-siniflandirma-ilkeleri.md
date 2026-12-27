@@ -173,7 +173,7 @@ Aradaki fark aslında **bilgi düzeyidir**: izolat eldeki örnektir, suş tiplen
 
 ### Serotip, alt tip, serogrup
 
-- **Serotip:** Bir virüs türünün farklı serolojik özelliklere sahip suşlarının oluşturduğu gruplardır. Şap virüsünün **7 serotipi**, mavi dil virüsünün **30 serotipi** vardır.
+- **Serotip:** Bir virüs türünün farklı serolojik özelliklere sahip suşlarının oluşturduğu gruplardır. Şap virüsünün **7 serotipi**, mavi dil virüsünün de çok sayıda serotipi vardır (slaytta 30).
 - **Alt tip:** Aynı serotipteki suşlar arasında serolojik olarak küçük farklılıklar gösteren gruplardır. Şap virüsü 7 serotipi içinde **50 alt tipe** sahiptir.
 - **Serogrup:** Bir virüs türünün farklı suşları arasındaki serolojik benzerliklerdir. 29 serotipi olan mavi dil virüsü ile 10 serotipi olan *Epizootic haemorrhagic disease virus* aynı serogrup içinde yer alır. *Bunyaviridae* ailesindeki *Orthobunyavirus* cinsinde **19 serogrup** bulunur; bu grupların büyük çoğunluğu Bunyamwera ve Simbu serogrubundadır.
 

@@ -1,0 +1,31 @@
+- no: 2
+  ad: Temel
+  seviye: 2
+  sure: 25
+  aciklama: Hücre, hormon, enzim ve değer eşleştirmeleri.
+  sorular:
+    - { t: test, s: "Seröz (sulu) salgı yapan büyük tükürük bezi hangisidir?", o: ["Dil altı bezi", "Kardiya bezi", "Submandibular bez", "Parotis", "Pilorus bezi"], c: 3, a: "Submandibular bez karışık, dil altı bezi müköz salgı yapar." }
+    - { t: test, s: "Pilorus bezlerinde bulunup gastrin salgılayan hücre hangisidir?", o: ["G hücresi", "D hücresi", "Pariyetal hücre", "Principal hücre", "Kollum hücresi"], c: 0, a: "D hücreleri aynı bezlerde somatostatin salgılar." }
+    - { t: bosluk, s: "Koyunda günlük tükürük miktarı 3 ile ___ litre arasındadır.", c: ["10|on"], a: "Atta 10-12, sığırda 130-180 litredir." }
+    - { t: dy, s: "Pankreas proteazları hücrede zimojen granüller içinde inaktif biçimde depolanır.", c: true, a: "Böylece pankreas dokusu kendi enzimlerinden korunur." }
+    - { t: test, s: "Safra tuzları karaciğerde hangi maddeden sentezlenir?", o: ["Bilirubin", "Glikojen", "Albümin", "Üre", "Kolesterol"], c: 4, a: "Bilirubin ise hem yıkımından gelir ve safra pigmentidir." }
+    - { t: test, s: "Maltozu glikoza ayıran fırça kenar enzimi hangisidir?", o: ["Laktaz", "Maltaz", "Lipaz", "Sükraz", "Enterokinaz"], c: 1, a: "Laktaz laktozu, sükraz sükrozu parçalar." }
+    - { t: test, s: "Nişastayı sindiren rumen bakterilerine ne ad verilir?", o: ["Selülolitik", "Proteolitik", "Amilolitik", "Metanojen", "Hemiselülolitik"], c: 2, a: "Amilolitik bakteriler primer bakteriler arasındadır." }
+    - { t: bosluk, s: "Rumenin 1 mL'sinde yaklaşık 1 ___ protozoon bulunur.", c: ["milyon"], a: "Bakteri sayısı ise 10-50 milyar/mL'dir." }
+    - { t: test, s: "Uçucu yağ asitlerinden hangisi rumen papillalarının gelişimini uyarır?", o: ["Asetik asit", "Laktik asit", "Süksinik asit", "Bütirik asit", "Malik asit"], c: 3, a: "Bütirik asit konsantre yemden gelir." }
+    - { t: dy, s: "Güvercinde kursak sütü protein ve yağdan zengindir.", c: true, a: "Kalsiyum ise içermez." }
+    - { t: test, s: "Tavukta HCl ve pepsinojen salgılayan yapı hangisidir?", o: ["Proventrikulusun bileşik bezleri", "Taşlığın kas duvarı", "Kursağın epiteli", "Proventrikulusun basit bezleri", "Kör bağırsaklar"], c: 0, a: "Basit bezler mukus salgılar." }
+    - { t: test, s: "Dinlenirken 500 mL tidal volüm hangi canlıya aittir?", o: ["At", "Sığır", "Köpek", "Kedi", "İnsan"], c: 4, a: "At 6000, sığır 3800, köpek 200, kedi 30 mL'dir." }
+    - { t: bosluk, s: "En kuvvetli inspirasyondan sonra en kuvvetli ekspirasyonla çıkarılan havaya ___ kapasite denir.", c: ["vital"], a: "Rezidüel volüm eklenince total akciğer kapasitesi bulunur." }
+    - { t: test, s: "Karbonik anhidraz hangi hücrede CO₂'yi bikarbonata çevirerek kanda taşınmasını sağlar?", o: ["Trombosit", "Eritrosit", "Tip I alveol hücresi", "Lenfosit", "Endotel hücresi"], c: 1, a: "Plazmada bu enzim yoktur." }
+    - { t: test, s: "İnspirasyondan temel olarak sorumlu merkez hangisidir?", o: ["Ventral solunum grubu", "Pnömotaksik merkez", "Dorsal solunum grubu", "Suprakiyazmatik çekirdek", "Supraoptik çekirdek"], c: 2, a: "Ventral grup esas olarak ekspirasyondan sorumludur." }
+    - { t: dy, s: "Kuş akciğerinde alveol bulunmaz.", c: true, a: "Gaz değişimi parabronşlarda yapılır." }
+    - { t: test, s: "Suyun geri emilimini distal tubulde vücudun ihtiyacına göre ayarlayan hormon hangisidir?", o: ["Renin", "Oksitosin", "Kalsitonin", "ADH", "TSH"], c: 3, a: "ADH artarsa su tutulur, idrar azalır." }
+    - { t: bosluk, s: "Normalde filtrata geçen glikozun yüzde ___ kadarı geri emilir.", c: ["100|yüz"], a: "Renal eşik aşılırsa idrarda glikoz görülebilir." }
+    - { t: test, s: "Aşağıdaki hormonlardan hangisi steroit yapıdadır?", o: ["Kortizol", "İnsülin", "TSH", "Adrenalin", "Oksitosin"], c: 0, a: "Böbreküstü korteks ve cinsiyet hormonları steroittir." }
+    - { t: test, s: "Kortikotrop hücrelerin salgıladığı hormon hangisidir?", o: ["GH", "FSH", "TSH", "Prolaktin", "ACTH"], c: 4, a: "ACTH adrenal korteksi uyarır." }
+    - { t: dy, s: "T₄ molekülü üç, T₃ molekülü dört iyot taşır.", c: false, a: "Tam tersi: T₄ dört, T₃ üç iyot taşır." }
+    - { t: test, s: "Fazla glikokortikoit salgısıyla oluşan tablo hangisidir?", o: ["Addison hastalığı", "Graves hastalığı", "Cushing sendromu", "Akromegali", "Miksödem"], c: 2, a: "Addison korteks yetersizliğidir." }
+    - { t: bosluk, s: "Langerhans adacıklarının delta hücreleri ___ salgılar.", c: ["somatostatin"], a: "Bu hormon insülin ve glukagonu baskılar." }
+    - { t: test, s: "Kalsitoninin yapıldığı hücreler hangileridir?", o: ["Tiroit folikül hücreleri", "Tiroidin C hücreleri", "Paratiroit hücreleri", "Alfa hücreleri", "Tirotrop hücreler"], c: 1, a: "C hücrelerine parafoliküler hücre de denir." }
+    - { t: dy, s: "Oksitosin uterus kasılmalarını uyarır.", c: true, a: "Meme alveollerini de kasarak sütün çıkmasını sağlar." }

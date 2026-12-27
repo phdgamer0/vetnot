@@ -1,0 +1,61 @@
+dy:
+  - { s: "Tiyaminin etkin biçimi tiyamin pirofosfattır.", c: true, a: "Beyin ve karaciğerde tiyamin difosfokinazla oluşur." }
+  - { s: "Kart bitkiler tiyaminden körpe bitkilere göre daha zengindir.", c: false, a: "Körpe bitkide çok, kart bitkide azdır." }
+  - { s: "FAD ve FMN riboflavinden türer.", c: true, a: "İkisi de elektron taşıyan flavin koenzimleridir." }
+  - { s: "Niasin vücutta tirozinden sentezlenir.", c: false, a: "Triptofandan sentezlenir." }
+  - { s: "Pantotenik asit ısıya dirençlidir.", c: true, a: "β-alanin ve pantoik asitten oluşur, sarı renklidir." }
+  - { s: "Piridoksal fosfat glikojen fosforilazın kofaktörüdür.", c: true, a: "Ayrıca transaminasyon ve dekarboksilasyonda görev alır." }
+  - { s: "Biyotinin dışkıyla atılan miktarı diyetle alınandan azdır.", c: false, a: "Mikroflora biyotin sentezlediği için alınanın 3-6 katıdır." }
+  - { s: "Kobalaminin merkezinde demir iyonu bulunur.", c: false, a: "Merkezinde kobalt (Co) bulunur." }
+  - { s: "Kobaylar C vitaminini kendileri sentezleyemez.", c: true, a: "İnsan ve primatlar gibi gulonolakton oksidazdan yoksundurlar." }
+bosluk:
+  - { s: "Niasin eksikliğinde görülen hastalık ___ adını alır.", c: ["pellegra|pellagra"], a: "Dermatit, diyare ve demansla seyreder." }
+  - { s: "Koenzim A'nın yapısına giren vitamin ___ asittir.", c: ["pantotenik"], a: "KoA açil gruplarını taşır." }
+  - { s: "Folik asidi tetrahidrofolata indirgeyen enzim ___ redüktazdır.", c: ["dihidrofolat"], a: "THF tek karbonlu birimleri taşır." }
+  - { s: "Kobalamin bağırsakta emilebilmek için ___ faktörle birleşir.", c: ["intrinsik|intrensek|intrinsic"], a: "Öncesinde tükürükteki haptokorrine bağlıdır." }
+  - { s: "Karboksilaz enzimlerinin prostetik grubu olan vitamin ___ olarak bilinir.", c: ["biyotin|biotin|H vitamini|B7"], a: "Asetil-KoA, piruvat ve propiyonil-KoA karboksilaz örnektir." }
+  - { s: "C vitamini eksikliğinde ___ hastalığı gelişir.", c: ["skorbüt|iskorbüt"], a: "Diş eti kanaması ve yara iyileşmesinde gecikme tipiktir." }
+  - { s: "Kalp yetmezliği ve yaygın ödemle seyreden beriberi biçimi ___ beriberidir.", c: ["yaş"], a: "Kuru biçimde sinir sistemi tutulur." }
+  - { s: "Yüksek doz C vitamini, yıkım ürünü olan ___ asit oluşumunu hızlandırır.", c: ["okzalik|oksalik"], a: "Kalsiyum okzalat oluşumu da artar." }
+test:
+  - { s: "Tiyamin eksikliğinde etkinliği azalan enzim çifti hangisidir?", o: ["Piruvat karboksilaz ve asetil-KoA karboksilaz", "Piruvat dehidrojenaz ve α-ketoglutarat dehidrojenaz", "Süksinat dehidrojenaz ve malat dehidrojenaz", "Glikojen fosforilaz ve heksokinaz", "Metiyonin sentaz ve timidilat sentetaz"], c: 1, a: "İkisi de TPP gerektirir; ATP üretimi düşer." }
+  - { s: "Riboflavine bağlı olmayan enzim hangisidir?", o: ["Süksinat dehidrojenaz", "Ksantin oksidaz", "Yağ açil-KoA dehidrojenaz", "Piruvat karboksilaz", "Amino asit oksidaz"], c: 3, a: "Piruvat karboksilaz biyotine bağlıdır." }
+  - { s: "Mısır ağırlıklı beslenmenin pellegraya yol açmasının nedeni nedir?", o: ["Mısırın tiyamini parçalaması", "Mısırın niasin ve triptofandan fakir olması", "Mısırda intrinsik faktör bulunmaması", "Mısırın NAD⁺ sentezini durdurması", "Mısırın biyotini bağlaması"], c: 1, a: "Hem vitamin hem de öncülü eksik kalır." }
+  - { s: "Folik asit ile kobalaminin birlikte katıldığı tepkime hangisidir?", o: ["Piruvat → asetil-KoA", "Asetil-KoA → malonil-KoA", "Homosistein → metiyonin", "Süksinat → fumarat", "Glikojen → glikoz-1-fosfat"], c: 2, a: "Metil grubu 5-metil-THF'den gelir, enzim kobalamine bağlıdır." }
+  - { s: "Metilmalonil-KoA'yı süksinil-KoA'ya çeviren enzim hangi vitamini gerektirir?", o: ["B₁", "B₂", "B₆", "B₇", "B₁₂"], c: 4, a: "Tek karbon sayılı yağ asitlerinin yıkımında da bu basamak vardır." }
+  - { s: "Civcivde ağız kenarında ve parmak arasında kabuklu dermatit hangi vitaminin eksikliğini düşündürür?", o: ["Pantotenik asit", "Kobalamin", "Folik asit", "Tiyamin", "C vitamini"], c: 0, a: "Göz kapaklarında ödem ve yapışma da görülür." }
+  - { s: "Kobalamin emiliminin doğru sırası hangisidir?", o: ["İntrinsik faktör → haptokorrin → pankreas enzimleri → mukoza reseptörü", "Haptokorrin → pankreas enzimleri → intrinsik faktör → mukoza reseptörü", "Pankreas enzimleri → haptokorrin → lenf → karaciğer", "Mukoza reseptörü → intrinsik faktör → haptokorrin → pankreas enzimleri", "Haptokorrin → lenf → intrinsik faktör → böbrek"], c: 1, a: "Mukozadan sonra portal venle karaciğere gider." }
+  - { s: "C vitamininin kolajen sentezindeki görevi nedir?", o: ["Amino asitleri peptid bağıyla birleştirmek", "Kolajeni parçalamak", "Prolin ve lizinin hidroksilasyonuna katılmak", "Glisin sentezlemek", "Kalsiyumu bağ dokusu proteinine bağlamak"], c: 2, a: "Prokolajen hidroksilazın kofaktörüdür." }
+  - { s: "Pankreas enzimleri yetersiz bir hastada hangi vitaminin emilimi doğrudan aksar?", o: ["Tiyamin", "Riboflavin", "Niasin", "Kobalamin", "Pantotenik asit"], c: 3, a: "Kobalamini haptokorrinden pankreas enzimleri ayırır." }
+  - { s: "Hangisi THF'nin taşıdığı tek karbonlu birimlerden değildir?", o: ["Metil", "Formil", "Metenil", "Formimino", "Açil"], c: 4, a: "Açil gruplarını koenzim A taşır." }
+  - { s: "Tiyamin gereksinimini en çok artıran beslenme biçimi hangisidir?", o: ["Yağdan zengin", "Proteinden zengin", "Karbonhidrattan zengin", "Mineralden zengin", "Yağsız ve karbonhidratsız"], c: 2, a: "TPP karbonhidrat metabolizmasında kullanılır." }
+  - { s: "Işığın sütteki riboflavin üzerindeki etkisi nedir?", o: ["Miktarını artırır", "Oksitler", "FAD'ye çevirir", "Niasine dönüştürür", "Etkilemez"], c: 1, a: "Pastörizasyon, şişeleme ve D vitaminiyle zenginleştirme sırasında riboflavin okside olur." }
+uzun:
+  - s: "Tiyaminin koenzim olarak görevini açıklayın. Eksikliğinde neden özellikle sinir sistemi etkilenir?"
+    c: |
+      Etkin biçimi TPP'dir. α-keto asitlerin oksidatif dekarboksilasyonunda (piruvat dehidrojenaz, α-ketoglutarat dehidrojenaz, dallı amino asitlerin α-keto asitleri) ve transketolaz tepkimesinde koenzimdir.
+
+      Eksiklikte iki dehidrojenaz yavaşlar; piruvat asetil-KoA'ya, α-ketoglutarat süksinil-KoA'ya yeterince çevrilemez, ATP üretimi düşer. Sinir sisteminde enerji metabolizması tiyamine sıkı bağlı olduğundan nörit, paraliz ve kramp gelişir. Güvercin beyninde O₂ alımının düşmesi ve tiyaminle yükselmesi bunu gösterir. İnsandaki tablo beriberidir (kuru, yaş, çocuk).
+    olcut: ["TPP ve enzimler", "ATP azalması", "Sinir bulguları", "Beriberi"]
+  - s: "Beş B vitaminini koenzim biçimi ve glikozdan ATP'ye giden yoldaki yeriyle eşleştirin."
+    c: |
+      | Vitamin | Koenzim | Yer |
+      |---|---|---|
+      | Tiyamin | TPP | Piruvat DH, α-ketoglutarat DH |
+      | Riboflavin | FAD, FMN | Süksinat DH, solunum zinciri |
+      | Niasin | NAD⁺ | Glikoliz ve TCA dehidrojenazları |
+      | Pantotenik asit | KoA | Asetil-KoA ve süksinil-KoA |
+      | Biyotin | Prostetik grup | Piruvat karboksilaz (oksaloasetat) |
+    olcut: ["Koenzimlerin doğru olması", "En az bir enzim örneği", "Yolla bağlantı"]
+  - s: "Folik asit ve kobalamin eksikliğinin ikisinde de megaloblastik anemi görülür. Ortak ve farklı yönlerini açıklayın."
+    c: |
+      **Ortak:** Metiyonin sentaz tepkimesinde buluşurlar: 5-metil-THF metil grubunu verir, enzim kobalamine bağlıdır. İkisinin eksikliğinde megaloblastik anemi görülür. Folik asit DNA sentezi ve eritrosit yapımında gereklidir.
+
+      **Farklı:** Folik asit eksikliğinde fetusta nöral tüp defekti görülür. Kobalamin eksikliğinde duyu kaybı, güçsüzlük, paraliz gibi nörolojik bulgular vardır; nedeni intrinsik faktör eksikliği ya da malabsorpsiyondur. Kobalamin ayrıca metilmalonil-KoA dönüşümü için gereklidir.
+    olcut: ["Ortak tepkime", "Megaloblastik anemi", "Nörolojik farklar", "Kobalaminin emilim nedeni"]
+  - s: "Skorbüt bulgularını C vitamininin görevleriyle ilişkilendirin. Hayvanların çoğunda C vitamini diyetle alınmasa da skorbüt gelişmezken kobayda neden gelişir?"
+    c: |
+      C vitamini prolin ve lizinin hidroksilasyonunda indirgendir; eksikliğinde kolajen sentezi bozulur. Diş eti kanaması, deride morluk, yara iyileşmesinde gecikme, eklem ağrısı ve kemik bozukluğu bağ dokusunun zayıflamasıyla uyumludur.
+
+      Hayvanların çoğu C vitaminini glikozdan glukuronik asit üzerinden sentezler. Kobay, insan ve primatlar gulonolakton oksidazdan yoksundur; diyetle almazlarsa skorbüt gelişir.
+    olcut: ["Hidroksilasyon ve kolajen", "En az üç bulgu", "Gulonolakton oksidaz", "Tür farkı"]

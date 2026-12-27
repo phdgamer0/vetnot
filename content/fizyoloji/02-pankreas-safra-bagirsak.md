@@ -51,7 +51,7 @@ noktalar:
 
 ## Pankreasın iki salgısı
 
-Mideden gelen asidik karışım (**kimus**) duodenuma ulaştığında pankreas iki farklı salgı yapar.
+Mideden gelen asidik karışım (**kimus**) duodenuma ulaştığında pankreas iki farklı salgı yapar. Bunları ayrı hücreler üretir, ayrı duodenum hormonları başlatır. Her hormon kimusun farklı bir özelliğine yanıt verir: biri asidi giderecek salgıyı, öteki besini parçalayacak salgıyı getirir.
 
 ```karsilastir
 baslik: Sulu salgı ve enzim salgısı
@@ -76,6 +76,8 @@ Böylece hidrojen iyonları kimustan adım adım uzaklaştırılır, ortam nötr
 
 Asıl uyarı duodenumdaki **yağ ve proteindir**. Bunlar duodenumdan **CCK** salınmasına yol açar, CCK da asinus hücrelerinden enzim çıkışını uyarır. **Vagus** siniri uyarıldığında da enzim üretimi artar. Salgıda **proteaz, amilaz, lipaz ve nükleazlar** bulunur.
 
+Zincirin tamamı şöyle işler: kimus duodenuma girer, yağ ve proteini algılanır, CCK kana karışır, asinus hücresi zimojen granüllerini boşaltır, enzimler kanaldan duodenuma iner. Yolda onlara duktus hücrelerinin bikarbonatı eklenir. Enzimler bağırsağa vardığında çalışacakları alkali ortam da hazır olur.
+
 ```gruplandir
 baslik: Sekretin mi, CCK mı?
 gruplar:
@@ -87,7 +89,7 @@ gruplar:
 
 Tripsin gibi hücre zarına zarar verebilecek enzimler, **zimojen granüllerde inaktif biçimde** (tripsinojen) saklanır. Amilaz ve lipaz ise aktif hâlde depolanır. Bu önlem olmasa güçlü enzimler bağırsağa ulaşmadan pankreas dokusunu kısa sürede sindirirdi.
 
-Tripsinojen ince bağırsağa varınca, epitel hücrelerinin fırça kenarındaki **enterokinaz** (enteropeptidaz) tarafından **tripsine** çevrilir. Tripsin hem yeni tripsinojenleri hem de öteki proenzimleri etkinleştirir. Amilaz gibi bazı enzimlerin tripsine ihtiyacı yoktur.
+Tripsinojen ince bağırsağa varınca, epitel hücrelerinin fırça kenarındaki **enterokinaz** (enteropeptidaz) tarafından **tripsine** çevrilir. Tripsin çok çeşitli proteinleri hidrolize edebilen güçlü bir proteazdır. Hem yeni tripsinojenleri hem de öteki proenzimleri etkinleştirir. Bu yüzden başlangıçta az miktarda tripsin yeterlidir, zincir kendini büyütür. Amilaz gibi bazı enzimlerin tripsine ihtiyacı yoktur.
 
 ```svg
 baslik: Tripsin zinciri
@@ -144,7 +146,7 @@ kok:
 
 - **Safra asitlerini** oluşturanlar glikokolik asit, taurokolik asit ve fosfolipidler olarak sayılır. Safra tuzları, safra asitlerinin **sodyum ve potasyum tuzlarıdır**.
 - Kolik asit ve deoksikolik asit gibi safra tuzları karaciğer hücrelerinde **kolesterolden** sentezlenir. Karaciğer vücudun en önemli kolesterol üreticisidir. Slaytta, bu kolesterolün büyük kısmının yağ asitlerinin sentezinde kullanıldığı yazılıdır.
-- Safra yollarından **sekretin** etkisiyle ayrıca **HCO₃⁻** salınır.
+- Safra yollarından **sekretin** etkisiyle ayrıca **HCO₃⁻** salınır. Demek ki sekretin hem pankreasa hem safra yollarına aynı işi yaptırır: duodenuma bikarbonat göndermek.
 
 ### Bilirubin nereden gelir?
 
@@ -153,6 +155,8 @@ Yaşlanan alyuvarlar yıkılınca hemoglobindeki **hem** parçalanır ve **bilir
 ### Enterohepatik dolaşım
 
 Karaciğer günde yaklaşık **4 g safra tuzu** ve **1,5 g safra pigmenti** salgılar. Safra tuzlarının **%90'ı ileumdan geri emilir** ve kanla karaciğere döner. Pigmentlerin büyük bölümü dışkıyla, kalanı böbreklerle atılır. Dışkıya ve idrara tipik renklerini veren de bu pigmentlerdir.
+
+Burada iki bileşenin kaderi birbirinden ayrılır. **Safra tuzu** bir araçtır, işi bitince toplanıp yeniden kullanılır. **Safra pigmenti** ise bir atıktır, vücuttan çıkarılır.
 
 ```dongu
 baslik: Safra tuzlarının enterohepatik dolaşımı
@@ -166,11 +170,11 @@ dugumler:
 
 ## Bağırsağın yüzeyi ve hücreleri
 
-Emilim yüzeyle doğru orantılıdır. Bağırsak düz bir boru olsaydı iç yüzeyi yalnızca 3300 cm² olurdu. Kıvrımlar, villuslar ve mikrovilluslar bu alanı yaklaşık **600 katına** çıkarır.
+Emilimin gücü yüzey alanına dayanır. Bağırsak düz bir boru olsaydı iç yüzeyi yalnızca 3300 cm² olurdu. Kıvrımlar, villuslar ve mikrovilluslar bu alanı yaklaşık **600 katına** çıkarır.
 
 | Yapı | Artış | Toplam yüzey |
 |---|---|---|
-| Düz silindir | – | 3 300 cm² |
+| Düz silindir | – | 3300 cm² |
 | Kıvrımlar | 3 kat | 10 000 cm² |
 | Villuslar | 10 kat daha | 100 000 cm² |
 | Mikrovilluslar | 20 kat daha | 2 000 000 cm² |
@@ -178,7 +182,7 @@ Emilim yüzeyle doğru orantılıdır. Bağırsak düz bir boru olsaydı iç yü
 ![İnce bağırsak villuslarının taramalı elektron mikroskobu görüntüsü](fizyoloji/villus-sem-1.webp)
 ![Villusların yandan ve tepeden yakın görünümü](fizyoloji/villus-sem-2.webp)
 
-Her villusun ortasında bir **kılcal damar yatağı** ve bir **lenf kapileri** (*lakteal*) bulunur. Kılcallar portal venle karaciğere, lakteal ise lenf dolaşımına açılır. Epitelde şu hücreler yer alır:
+Her villusun ortasında bir **kılcal damar yatağı** ve bir **lenf kapileri** (*lakteal*) bulunur. Kılcallar portal venle karaciğere, lakteal ise lenf dolaşımına açılır. Bu iki yol besinleri paylaşır: birazdan göreceğin gibi şekerler portal vene, yağlar lenfe gider. Epitelde şu hücreler yer alır:
 
 - **Kolumnar hücreler:** emilimi yapar.
 - **Goblet hücreleri:** mukus salgılar.
@@ -215,7 +219,7 @@ Karbonhidratlar üç evreden geçer. **İntestinal evrede** lümende büyük mol
 | Sükroz | – | Sükraz | Glikoz + fruktoz |
 | Laktoz | – | Laktaz | Galaktoz + glikoz |
 
-Glikoz ince bağırsağın proksimal bölümünde iki kapıdan geçer. **Lümen yüzünde** Na⁺ ile birlikte taşınır: 2 Na⁺ yanında 1 glikoz içeri girer. Enerjiyi doğrudan ATP değil, Na⁺'un hücre dışındaki yüksek derişimi verir. Bu yüzden adı **sekonder aktif transporttur**. **Bazal yüzde** glikoz, **GLUT2** taşıyıcısıyla kolaylaştırılmış difüzyonla kana çıkar. Na⁺-K⁺ ATPaz, 3 Na⁺'u dışarı atıp 2 K⁺'u içeri alarak bu düzeni ayakta tutar.
+Glikoz ince bağırsağın proksimal bölümünde iki kapıdan geçer. **Lümen yüzünde** Na⁺ ile birlikte taşınır: 2 Na⁺ yanında 1 glikoz içeri girer. Enerjiyi doğrudan ATP değil, Na⁺'un hücre dışındaki yüksek derişimi verir. Bu yüzden adı **sekonder aktif transporttur**. Na⁺ kendi gradyentiyle içeri akarken glikozu da yanında sürükler. **Bazal yüzde** glikoz, **GLUT2** taşıyıcısıyla kolaylaştırılmış difüzyonla kana çıkar. Na⁺-K⁺ ATPaz, 3 Na⁺'u dışarı atıp 2 K⁺'u içeri alarak bu düzeni ayakta tutar. Pompa dursaydı hücre içinde Na⁺ birikir, gradyent kaybolur ve lümendeki glikoz içeri giremezdi. ATP'nin harcandığı yer taşıyıcının kendisi değil, bu pompadır.
 
 ```svg
 baslik: Glikozun bağırsak hücresinden kana geçişi
@@ -254,19 +258,21 @@ kod: |
 
 ## Protein sindirimi ve emilimi
 
-Proteinleri önce **proteazlar** peptitlere, sonra **peptidazlar** serbest amino asitlere ayırır. Emilim üç yoldan olur:
+Protein sindirimi, pankreastan gelen inaktif enzimlerin lümende etkinleşmesine bağlıdır (tripsin zinciri). Etkinleşen **proteazlar** proteini peptitlere, **peptidazlar** da peptitleri serbest amino asitlere ayırır. Karbonhidrattan farklı olarak protein tümüyle parçalanmadan da emilebilir. Emilim üç yoldan olur:
 
 1. **Amino asitler** glikoz gibi, Na⁺ ile birlikte taşınır (sekonder aktif transport). Bazal yüzden kolaylaştırılmış difüzyonla kana geçer.
-2. **Di- ve tripeptitler** H⁺ ile birlikte taşınır. Hücre içindeki peptidazlar bunları amino asitlere böler.
+2. **Di- ve tripeptitler** H⁺ ile birlikte taşınır. Hücre içindeki peptidazlar bir bölümünü amino asitlere böler, bir bölümü olduğu gibi kana geçer.
 3. **Küçük peptitler** nadiren hiç parçalanmadan, transsitozla hücreyi boydan boya geçer.
 
 :::dikkat Yenidoğanda durum farklı
-Yenidoğan, protein gibi **büyük molekülleri** bütün hâlde emebilir. Molekül lümenden hücreye **pinositozla** girer, öbür yüzden **ekzositozla** kana verilir. Erişkinde amino asit için geçerli olan Na⁺ bağımlı taşıma burada devrede değildir.
+Yenidoğan, protein gibi **büyük molekülleri** bütün hâlde emebilir. Molekül lümenden hücreye **pinositozla** girer, öbür yüzden **ekzositozla** kana verilir. Yani molekül hücreyi bir taşıyıcıyla değil, zardan oluşan bir kesecik içinde geçer. Bu yol, amino asitlerin Na⁺ bağımlı taşınmasından bütünüyle farklıdır.
 :::
 
 ## Yağ sindirimi ve emilimi
 
 Yağ suda çözünmediği için önce safra tuzları gerekir. Safra tuzları büyük yağ damlalarını küçültüp **emülsiyon** oluşturur. **Pankreatik lipaz** (kolipazla birlikte) trigliseridi bir **monogliserit** ve iki **serbest yağ asidine** ayırır. Bu ürünler safra tuzlarıyla **misel** yapar. Miselin suyu seven yüzü dışa, yağı seven yüzü içe bakar, böylece yağ sulu ortamda taşınır.
+
+Emülsiyon ile miseli karıştırma. **Emülsiyon**, lipazdan **önce** büyük yağ damlasının küçültülmesidir. **Misel**, lipazdan **sonra** ortaya çıkan ürünleri epitele taşıyan çok küçük kümedir. Safra tuzu iki aşamada da görev alır, sonunda geri kazanılır.
 
 ```adimlar
 baslik: Yağ damlasından lenfe
@@ -299,6 +305,8 @@ seriler:
 ```
 
 Toplam giriş **8200 mL**'dir. İnce bağırsaktan **6700 mL**, kolondan **1400 mL** emilir. Dışkıyla çıkan su yalnızca **100 mL** kalır.
+
+Hesap tutarlıdır: 8200 − 6700 − 1400 = 100. İçilen su toplamın yalnızca küçük bir parçasıdır (1200 mL), gerisini kanalın kendi salgıları oluşturur. Asıl geri kazanım ince bağırsaktadır. Kolon ise kalan suyu, Na⁺'un derişim farkına karşı bile taşınabilmesi sayesinde neredeyse bitirir. Emilim aksarsa bu büyük hacmin dışarı atılacağını düşünmek yeterlidir.
 
 :::ozet Bölümün özü
 Sekretin bikarbonatı, CCK enzimi getirir. Tripsin, enterokinazla uyanıp diğer proenzimleri uyandırır. Safra tuzlarının %90'ı ileumdan karaciğere döner. Glikoz ve amino asit Na⁺ ile girer, kolaylaştırılmış difüzyonla çıkar. Yağ, misel ve şilomikron üzerinden lenfe geçer.

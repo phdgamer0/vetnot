@@ -14,21 +14,20 @@ export default function GenomSinifi() {
 
   const rnaTek = asit === 'RNA' && iplik === 'ss'
 
+  const sito = iplik === 'ds' && yer === 'sitoplazma'
+
   let enzim: string, gerekce: string, aileler: string
   if (asit === 'DNA') {
-    enzim = yer === 'sitoplazma' ? 'Viral DNA bağımlı RNA polimeraz' : 'Virionda enzime gerek yok'
+    enzim = sito ? 'Viral DNA bağımlı RNA polimeraz' : 'Virionda enzime gerek yok'
     gerekce =
-      yer === 'sitoplazma'
-        ? 'Hücresel RNA polimeraz çekirdektedir; sitoplazmada çoğalan DNA virüsü ona ulaşamaz, kendi enzimini taşır.'
-        : 'Çekirdekte çoğalan DNA virüsleri hücresel RNA polimerazı kullanarak mRNA sentezleyebilir.'
-    aileler =
-      iplik === 'ds'
-        ? 'Poxviridae, Papillomaviridae, Polyomaviridae, Adenoviridae, Herpesviridae, Asfarviridae, Iridoviridae, Hepadnaviridae'
-        : 'Parvoviridae, Circoviridae'
+      sito
+        ? 'Sitoplazmada çoğalan dsDNA virüsleri mRNA sentezi için kendi yapılarındaki enzimi kullanır.'
+        : 'Çekirdekte çoğalan DNA virüsleri mRNA sentezi için hücresel RNA polimerazı kullanır.'
+    aileler = iplik === 'ss' ? 'Parvoviridae, Circoviridae' : sito ? 'Poxviridae, Asfarviridae' : 'Papillomaviridae, Polyomaviridae, Adenoviridae, Herpesviridae'
   } else if (iplik === 'ds') {
     enzim = 'Virionda transkriptaz bulunur'
     gerekce = 'Her segmentin (−) polariteli ipliğinden virionda bulunan transkriptazla (+) polariteli iplikçik yapılır.'
-    aileler = 'Reoviridae, Birnaviridae'
+    aileler = 'Reoviridae, Birnaviridae, Picobirnaviridae'
   } else if (retro) {
     enzim = 'RNA bağımlı DNA polimeraz (revers transkriptaz)'
     gerekce = 'Retrovirüslerde RNA genom dsDNA’ya çevrilir ve konak hücre DNA’sına entegre olur.'
@@ -72,7 +71,7 @@ export default function GenomSinifi() {
         {rnaTek && !retro && (
           <Grup baslik="Polarite" deger={pol} ayarla={(v) => setPol(v as Polarite)} secenekler={[['pozitif', 'Pozitif (+)'], ['negatif', 'Negatif (−)']]} />
         )}
-        {asit === 'DNA' && (
+        {asit === 'DNA' && iplik === 'ds' && (
           <Grup baslik="Çoğalma yeri" deger={yer} ayarla={(v) => setYer(v as 'cekirdek' | 'sitoplazma')} secenekler={[['cekirdek', 'Çekirdek'], ['sitoplazma', 'Sitoplazma']]} />
         )}
       </div>
@@ -94,7 +93,7 @@ export default function GenomSinifi() {
         </p>
       </div>
       <p className="mt-3 text-xs text-[var(--ink-2)]">
-        Polarite listeleri 225 ve 226. slaytlara göre verilmiştir.
+        Pozitif ve negatif polariteli aileler 225 ve 226. slaytlardaki listelere göredir.
       </p>
     </div>
   )

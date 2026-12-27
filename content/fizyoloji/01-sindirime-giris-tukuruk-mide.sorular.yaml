@@ -30,7 +30,7 @@ test:
   - { s: "HCl yapımı sırasında pariyetal hücreden doku sıvısına geçen ve alkali dalgayı oluşturan iyon hangisidir?", o: ["Cl⁻", "H⁺", "HCO₃⁻", "Na⁺", "PO₄"], c: 2, a: "HCO₃⁻ doku sıvısına çıkarken Cl⁻ hücreye girer." }
   - { s: "Sütün midede pıhtılaşmasının temel yararı nedir?", o: ["Pepsinin etki edebilmesi için süre kazandırması", "Kalsiyumun dışkıyla atılması", "Mide pH'sının yükselmesi", "Laktozun parçalanması", "Müsin salgısının azalması"], c: 0, a: "Pıhtı mideden yavaş geçer, pepsin proteinlere daha uzun süre etki eder." }
   - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["Kardiya bezi: mukus", "Pariyetal hücre: HCl", "Kollum hücresi: müsin", "D hücresi: gastrin", "Principal hücre: pepsinojen"], c: 3, a: "D hücresi somatostatin salgılar, gastrini G hücresi salgılar." }
-  - { s: "Müsinin en önemli koruyucu görevi hangisine karşıdır?", o: ["Tükürük amilazına", "Pankreas lipazına", "Safra tuzlarına", "HCl ile pepsinin ortak sindirici etkisine", "Rumen mikroorganizmalarına"], c: 3, a: "Müsin mide yüzeyini tümüyle örterek asit ve pepsinin mukozayı sindirmesini önler." }
+  - { s: "Müsinin en önemli koruyucu görevi hangisine karşıdır?", o: ["Tükürük amilazına", "Pankreas lipazına", "Safra tuzlarına", "Rumen mikroorganizmalarına", "HCl ile pepsinin ortak sindirici etkisine"], c: 4, a: "Müsin mide yüzeyini tümüyle örterek asit ve pepsinin mukozayı sindirmesini önler." }
 uzun:
   - s: "Ruminant ile tek tırnaklı herbivorların besinden yararlanma biçimini karbonhidrat, protein ve kan glikozu açısından karşılaştırın."
     c: |

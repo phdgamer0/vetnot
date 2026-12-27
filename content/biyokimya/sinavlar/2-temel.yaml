@@ -1,0 +1,31 @@
+- no: 2
+  ad: Temel
+  seviye: 2
+  sure: 25
+  aciklama: Enzimler, yerler ve görevler üzerine temel sorular.
+  sorular:
+    - { t: test, s: "Oddi sfinkterini gevşeten ve safra kesesini kasan hormon hangisidir?", o: ["Sekretin", "Glukagon", "Kolesistokinin", "Kalsitonin", "İnsülin"], c: 2, a: "CCK ayrıca pankreas enzim salgısını artırır." }
+    - { t: test, s: "Enterositten çıkan şilomikron ilk olarak nereye verilir?", o: ["Lenf kılcalına", "Portal vene", "Safra kanalına", "Pankreas kanalına", "Hepatik artere"], c: 0, a: "Ekzositozla lakteallere geçer, sonra genel dolaşıma katılır." }
+    - { t: test, s: "VLDL esas olarak nerede yapılır?", o: ["Bağırsak", "Yağ dokusu", "Plazma", "Böbrek", "Karaciğer"], c: 4, a: "Endojen trigliseridi taşır." }
+    - { t: test, s: "Uçucu yağ asitlerinden üç karbonlu olanı hangisidir?", o: ["Asetik asit", "Propiyonik asit", "Bütirik asit", "Valerik asit", "Formik asit"], c: 1, a: "Karaciğerde glikoza çevrilir." }
+    - { t: test, s: "Yağ asidi sentezinde büyüyen zinciri taşıyan protein hangisidir?", o: ["Karnitin", "Albümin", "Opsin", "ACP", "Perilipin"], c: 3, a: "Zincir fosfopantetein kolunda taşınır; oksidasyonda taşıyıcı KoA'dır." }
+    - { t: test, s: "Yağ asidi sentaz tarafından yapılan en uzun zincirli ürün hangisidir?", o: ["Stearat", "Palmitat", "Oleat", "Araşidonat", "Butirat"], c: 1, a: "16 karbonludur; daha uzunları başka tepkimelerle oluşur." }
+    - { t: test, s: "β-oksidasyonda FAD hangi basamakta kullanılır?", o: ["İlk oksidasyon", "Hidrasyon", "İkinci oksidasyon", "Tiyoliz", "Etkinleşme"], c: 0, a: "Açil-KoA dehidrojenaz FADH₂ oluşturur." }
+    - { t: test, s: "Asetoasetatın karboksil grubunu yitirmesiyle ne oluşur?", o: ["Laktat", "Asetaldehit", "β-hidroksibütirat", "HMG-KoA", "Aseton"], c: 4, a: "Aseton uçucudur ve nefesle atılır." }
+    - { t: test, s: "Safra asitleri kaç karbonludur?", o: ["18", "21", "24", "27", "30"], c: 2, a: "27 karbonlu kolesterolden yapılırlar." }
+    - { t: test, s: "Aşağıdakilerden hangisi homopolisakkarittir?", o: ["Heparin", "Hyalüronik asit", "Hemiselüloz", "Murein", "Kitin"], c: 4, a: "Diğerleri heteropolisakkarittir." }
+    - { t: test, s: "Tükürükte bulunan ve nişasta sindirimini başlatan enzim hangisidir?", o: ["Laktaz", "Ptiyalin", "Selülaz", "Sükraz", "Lipaz"], c: 1, a: "Tükürük amilazının diğer adıdır." }
+    - { t: test, s: "Glikojen sentezi için doğrudan enerji sağlayan nükleotid hangisidir?", o: ["GTP", "CTP", "UTP", "cAMP", "NADPH"], c: 2, a: "Glikoz-1-fosfatla birleşip UDP-glikozu oluşturur." }
+    - { t: test, s: "TCA döngüsünde asetil-KoA ile birleşen madde hangisidir?", o: ["Süksinat", "Malat", "Fumarat", "Oksaloasetat", "Piruvat"], c: 3, a: "Ürün sitrattır." }
+    - { t: test, s: "Pıhtılaşma faktörlerinin yapımı için gerekli vitamin hangisidir?", o: ["K", "A", "D", "B₂", "C"], c: 0, a: "Karboksilazın koenzimidir." }
+    - { t: dy, s: "Emülsifikasyon, trigliseridin ester bağlarının koparılmasıdır.", c: false, a: "Yağ damlalarının küçülmesidir; bağları lipaz koparır." }
+    - { t: dy, s: "Hormona duyarlı lipaz açlıkta etkinleşir.", c: true, a: "Glukagon ve adrenalin cAMP üzerinden etkinleştirir." }
+    - { t: dy, s: "Linoleat memeliler için esansiyel bir yağ asididir.", c: true, a: "Sentezlenemez, bitkisel gıdayla alınmalıdır." }
+    - { t: dy, s: "Asetaldehit, etil alkol yıkımının son ürünüdür.", c: false, a: "Aldehit dehidrojenazla asetik aside çevrilir." }
+    - { t: dy, s: "Aktif taşımada moleküller az yoğun ortamdan çok yoğun ortama geçer.", c: true, a: "Bunun için ATP harcanır." }
+    - { t: dy, s: "Pentoz fosfat yolu mitokondri matriksinde yürür.", c: false, a: "Sitozolde gerçekleşir." }
+    - { t: bosluk, s: "Glikozdan önce glikoz-6-fosfat oluşturan enzim kasta ___ olarak bilinir.", c: ["heksokinaz|hekzokinaz"], a: "Karaciğerde glukokinazdır." }
+    - { t: bosluk, s: "Kolesterol sentezinde HMG-KoA'dan ___ oluşur.", c: ["mevalonat"], a: "Bu basamak hız sınırlayıcıdır." }
+    - { t: bosluk, s: "Laktatın karaciğerde glikoza çevrilip kasa dönmesine ___ döngüsü denir.", c: ["Cori"], a: "Alaninle olan benzerine glikoz-alanin döngüsü denir." }
+    - { t: bosluk, s: "Riboflavinden türeyen iki koenzim FMN ve ___ olarak bilinir.", c: ["FAD"], a: "Elektron taşırlar." }
+    - { t: bosluk, s: "Karanlığa uyum bozukluğu olan gece körlüğü ___ vitamini eksikliğinde görülür.", c: ["A"], a: "Rodopsinin yeniden sentezi aksar." }

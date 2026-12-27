@@ -1,0 +1,78 @@
+dy:
+  - { s: "Pozitif polariteli ssRNA tablosunda helikal simetrili tek aile Coronaviridae'dir.", c: true, a: "Tablodaki diğer aileler kübik simetrilidir." }
+  - { s: "Şap virüsü Caliciviridae ailesindedir.", c: false, a: "Aphthovirus vesiculae, Picornaviridae ailesinin Aphthovirus cinsindedir." }
+  - { s: "Kuduz virüsü Lyssavirus cinsinde yer alır.", c: true, a: "Rhabdoviridae, Alpharhabdovirinae." }
+  - { s: "İnfluenza C ve D virüslerinin genomu 7 segmentlidir.", c: true, a: "İnfluenza A ve B 8 segmentlidir." }
+  - { s: "Retroviridae üyelerinin genomu negatif polaritelidir.", c: false, a: "Pozitif polariteli, diploid ve lineerdir." }
+  - { s: "Viroidler kapsid taşımaz, zarfları vardır.", c: false, a: "Viroidlerde ne kapsid ne zarf bulunur; çıplak, tek iplikçikli, sirküler RNA'dır." }
+  - { s: "Prionlar 1 M NaOH'tan etkilenir.", c: true, a: "Fenol ekstraksiyonundan da etkilenirler; UV, eter ve kloroforma dayanıklıdırlar." }
+  - { s: "Prion enfeksiyonunda belirgin yangı ve antikor yanıtı görülür.", c: false, a: "Yangısel reaksiyon oluşmaz, immünolojik yanıt yoktur." }
+  - { s: "Reovirales ve Birnaviridae üyeleri zarfsız ve kübik simetrilidir.", c: true, a: "dsRNA tablosundaki üç grup da böyledir." }
+  - { s: "Newcastle hastalığı virüsü Avulavirinae alt ailesindedir.", c: true, a: "Avian paramyxovirus 1 olarak da anılır." }
+bosluk:
+  - { s: "Sığır vebası, köpek gençlik hastalığı ve PPR virüsleri ___ cinsindedir.", c: ["Morbillivirus"], a: "Kızamık virüsü de aynı cinstedir." }
+  - { s: "Mavi dil ve at vebası virüslerinin cinsi ___ olup ___ segmentli genom taşır.", c: ["Orbivirus", "10|on"], a: "Rotavirus 11, Coltivirus 12 segmentlidir." }
+  - { s: "Bovine viral diarrhea virus ve klasik domuz vebası virüsü ___ cinsindedir.", c: ["Pestivirus"], a: "Border disease virus de bu cinstedir." }
+  - { s: "Kırım-Kongo kanamalı ateşi virüsünün ailesi ___ olarak verilir.", c: ["Nairoviridae"], a: "Cinsi Orthonairovirus'tur." }
+  - { s: "Akabane virüsünün cinsi ___ olarak verilir.", c: ["Orthobunyavirus"], a: "Ailesi Peribunyaviridae'dir." }
+  - { s: "Bovine leukemia virus ___ cinsinde yer alır.", c: ["Deltaretrovirus"], a: "Feline leukemia virus Gammaretrovirus cinsindedir." }
+  - { s: "Hepatitis D virüsü çoğalmak için ___ virüsünü yardımcı virüs olarak kullanır.", c: ["Hepatitis B|Hepatit B|HBV"], a: "Hepatitis D, ssRNA genomlu bir virusoid örneğidir." }
+  - { s: "Viroidler genel olarak ___ nükleotid içerir.", c: ["250-400"], a: "En küçük yapılı enfeksiyöz ajanlardır." }
+  - { s: "Prionlar ___ derecenin üstünde ve ___ dakikada inaktive olur.", c: ["130", "90"], a: "Normal otoklav şartlarına dayanıklıdırlar." }
+  - { s: "Prion proteininin normal, hücresel formu ___ olarak gösterilir.", c: ["PrPC|PrP C|PrPc"], a: "C harfi cellular sözcüğünden gelir. Anormal form PrPSC'dir." }
+test:
+  - { s: "Pozitif polariteli ssRNA aileleri içinde en uzun genom hangisindedir?", o: ["Togaviridae", "Picornaviridae", "Coronaviridae", "Arteriviridae", "Caliciviridae"], c: 2, a: "Coronaviridae 20-32 kb; Arteriviridae 15 kb." }
+  - { s: "Şap virüsünün takımdan cinse doğru sıralaması hangisidir?", o: ["Picornavirales, Picornaviridae, Caphthovirinae, Aphthovirus", "Picornavirales, Picornaviridae, Ensavirinae, Enterovirus", "Nidovirales, Coronaviridae, Letovirinae, Aphthovirus", "Picornavirales, Caliciviridae, Caphthovirinae, Vesivirus", "Mononegavirales, Picornaviridae, Paavivirinae, Cardiovirus"], c: 0, a: "Tür adı Aphthovirus vesiculae'dir." }
+  - { s: "Aşağıdakilerden hangisi Flaviviridae ailesinin cinslerinden biri değildir?", o: ["Pestivirus", "Hepacivirus", "Alphavirus", "Pegivirus", "Flavivirus"], c: 2, a: "Alphavirus, Togaviridae ailesinin cinsidir." }
+  - { s: "80 x 800 nm virion boyutu hangi aileye aittir?", o: ["Rhabdoviridae", "Pneumoviridae", "Bornaviridae", "Paramyxoviridae", "Filoviridae"], c: 4, a: "Rhabdoviridae 75 x 180 nm'dir." }
+  - { s: "Aşağıdaki virüs-cins eşleştirmelerinden hangisi yanlıştır?", o: ["Nipah virüsü: Henipavirus", "Kabakulak virüsü: Orthorubulavirus", "Sendai virüsü: Respirovirus", "Kızamık virüsü: Vesiculovirus", "Bovine ephemeral fever virüsü: Ephemerovirus"], c: 3, a: "Kızamık Morbillivirus cinsindedir. Vesiculovirus, Vesicular stomatitis virüsünün cinsidir." }
+  - { s: "İnfluenza A virüsünün cinsi ve segment sayısı hangisidir?", o: ["Alphainfluenzavirus, 7", "Alphainfluenzavirus, 8", "Betainfluenzavirus, 8", "Isovirus, 8", "Thogotovirus, 6"], c: 1, a: "Alpha ve Betainfluenzavirus 8, Gamma ve Deltainfluenzavirus 7 segmentlidir." }
+  - { s: "12 segmentli genom taşıyan ve Colorado tick fever virüsünü içeren cins hangisidir?", o: ["Orbivirus", "Rotavirus", "Coltivirus", "Orthoreovirus", "Aquareovirus"], c: 2, a: "Coltivirus Spinareoviridae grubundadır." }
+  - { s: "İnfeksiyöz bursal hastalık virüsü hangi cinstedir?", o: ["Aquabirnavirus", "Avibirnavirus", "Entomobirnavirus", "Blosnavirus", "Picobirnavirus"], c: 1, a: "Birnaviridae ailesindedir; genomu iki segmentlidir." }
+  - { s: "Aşağıdakilerden hangisi Lentivirus cinsinde yer almaz?", o: ["Visna Maedi virüsü", "Equine infectious anemia virus", "Caprine arthritis encephalitis virus", "Feline leukemia virus", "Bovine immunodeficiency virus"], c: 3, a: "Feline leukemia virus Gammaretrovirus cinsindedir. Kedinin lentivirüsü FIV'dir." }
+  - { s: "Viroid ile prion arasındaki temel yapısal fark nedir?", o: ["Viroid zarflı, prion zarfsızdır", "Viroid DNA, prion RNA taşır", "Viroid yalnız RNA'dan, prion yalnız proteinden oluşur", "Viroid ikosahedral, prion helikaldir", "Viroid yardımcı virüs ister, prion ribozom taşır"], c: 2, a: "Viroid çıplak, sirküler ssRNA'dır. Prionun nükleik asit taşımadığı kabul edilir." }
+  - { s: "Varyant Creutzfeldt-Jakob hastalığı insana nasıl geçer?", o: ["Kalıtsal yolla", "Kanibalizmle", "BSE prionlarının gıdayla alınmasıyla", "Kontamine merayla", "Sokucu sineklerle"], c: 2, a: "Kuru kanibalizmle geçer, fatal familial insomnia kalıtsaldır." }
+  - { s: "Prion bulaşık bir malzemede hangi işlem inaktivasyon sağlar?", o: ["UV ışını", "Eter ve kloroform", "Gama ışını", "Normal otoklav", "130 °C üstünde 90 dakika"], c: 4, a: "Diğer dört uygulamaya prionlar dayanıklıdır." }
+uzun:
+  - s: "Negatif polariteli, segmentsiz ssRNA virüs ailelerini tablo özellikleriyle yazın ve Paramyxoviridae ailesinin alt ailelerini açıklayın."
+    c: |
+      | Aile | Simetri | Virion (nm) | Genom (kb) |
+      |---|---|---|---|
+      | *Bornaviridae* | Kübik | 60 | 8,9 |
+      | *Filoviridae* | Helikal | 80 x 800 | 10-13,6 |
+      | *Paramyxoviridae* | Helikal | 150-300 | 15-16 |
+      | *Pneumoviridae* | Helikal | 150-200 | 15 |
+      | *Rhabdoviridae* | Helikal | 75 x 180 | 12-16 |
+
+      Hepsi zarflı, genomları lineerdir.
+
+      ***Paramyxoviridae* alt aileleri:** *Avulavirinae* (Newcastle hastalığı virüsü, avian paramyxovirus 2-9), *Orthoparamyxovirinae* (*Morbillivirus*, *Respirovirus*, *Aquaparamyxovirus*, *Henipavirus*), *Metaparamyxovirinae* (*Synodonvirus*), *Rubulavirinae* (*Orthorubulavirus*: kabakulak virüsü).
+    olcut: ["Beş aileyi sayma", "Boyut ve genom değerlerini doğru verme", "Dört alt aileyi cinsleriyle yazma"]
+  - s: "Segmentli RNA virüslerini aile ya da takım düzeyinde segment sayılarıyla sıralayın; Orthomyxoviridae cinslerini ayrıca yazın."
+    c: |
+      - *Reovirales*: 10-12 segment (*Orbivirus* 10, *Orthoreovirus* 10, *Rotavirus* 11, *Aquareovirus* 11, *Coltivirus* 12)
+      - *Orthomyxoviridae*: 6, 7 veya 8 segment
+      - *Elliovirales*: 3 segment
+      - *Birnaviridae* ve *Picobirnaviridae*: 2 segment
+      - *Arenaviridae*: tabloda 2-3 segment, ambisens polariteli
+
+      ***Orthomyxoviridae*:** *Alphainfluenzavirus* (8, influenza A), *Betainfluenzavirus* (8, influenza B), *Gammainfluenzavirus* (7, influenza C), *Deltainfluenzavirus* (7, influenza D), *Isovirus* (8, infectious salmon anemia virus), *Quaranjavirus* (6), *Thogotovirus* (6).
+    olcut: ["Grupları segment sayısıyla eşleştirme", "Yedi Orthomyxoviridae cinsini sayma", "İnfluenza A-D ayrımını doğru yapma"]
+  - s: "Retroviridae ailesinin virion ve genom özelliklerini, konak hücredeki akıbetini ve cinslerini örnekleriyle yazın."
+    c: |
+      Virion 80-100 nm, ikosahedral simetrili ve zarflıdır. Genom pozitif polariteli, lineer ve diploid RNA'dır.
+
+      Virionda bulunan RNA bağımlı DNA polimeraz (revers transkriptaz) RNA'yı dsDNA'ya çevirir; bu DNA konak hücre DNA'sına entegre olur.
+
+      Cinsler (*Orthoretrovirinae*): *Lentivirus* (BIV, CAEV, EIAV, FIV, HIV 1-2, SIV, Puma lentivirus, Visna Maedi), *Alpharetrovirus* (avian leukosis virus), *Betaretrovirus* (Jaagsiekte sheep retrovirus), *Deltaretrovirus* (bovine leukemia virus), *Gammaretrovirus* (feline leukemia virus), *Epsilonretrovirus*.
+    olcut: ["Virion ve genom özellikleri", "Revers transkripsiyon ve entegrasyon", "Cinsleri virüsle eşleştirme"]
+  - s: "Prionun yapısını, dirençli olduğu ve etkilendiği uygulamaları, enfeksiyonunun özelliklerini ve oluşturduğu hastalıkları yazın."
+    c: |
+      **Yapı:** 208-254 aminoasitlik proteindir, nükleik asit taşımadığı kabul edilir. PrP<sup>C</sup> normal, PrP<sup>SC</sup> anormal formdur.
+
+      **Dayanıklı olduğu etkenler:** UV ve gama ışını, eter, kloroform, dezenfektanlar, normal otoklav, endojen proteolitik enzimler. **Etkilendiği uygulamalar:** 130 °C üstünde 90 dakika, fenol ekstraksiyonu, 1 M NaOH.
+
+      **Enfeksiyon:** Nöronlarda plak ve skrapi ilişkili iplikçikler oluşur, inkübasyon uzundur, yangı ve immün yanıt yoktur.
+
+      **Hastalıklar:** İnsanda CJD, v-CJD, kuru, fatal familial insomnia; koyun ve keçide scrapie; sığırda BSE.
+    olcut: ["Protein yapısı ve iki form", "Direnç ve inaktivasyon koşulları", "Enfeksiyon özellikleri", "Hastalıkları türle eşleştirme"]

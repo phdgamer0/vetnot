@@ -12,7 +12,7 @@ bosluk:
   - { s: "Transkripsiyonun başlama sinyalini taşıyan DNA bölgesine ___ denir.", c: ["promotor"], a: "Prokaryotlarda yaklaşık 40 nükleotid uzunluğundadır." }
   - { s: "-10 dizisine ___ kutusu da denir.", c: ["Pribnow"], a: "DNA'nın açılma sinyalini taşır." }
   - { s: "DNA kalıbındaki 3'-TAC-5' dizisinden 5'-___-3' kodonu kopyalanır.", c: ["AUG"], a: "T karşısına A, A karşısına U, C karşısına G gelir." }
-  - { s: "RNA üzerinde özel bir yere bağlanıp transkripsiyonu sonlandıran proteine ___ faktörü denir.", c: ["rho|ro"], a: "Ribonükleotid trifosfatları difosfata hidrolize eder." }
+  - { s: "RNA üzerinde özel bir yere bağlanıp transkripsiyonu sonlandıran proteine ___ faktörü denir.", c: ["rho|ro|ρ|terminatör"], a: "Ribonükleotid trifosfatları difosfata hidrolize eder." }
   - { s: "Bakteride translasyonu başlatan amino asit ___ metiyonindir.", c: ["formil|N-formil|formillenmiş"], a: "NH₂ grubu formillenmiştir ve f-Met diye kısaltılır." }
   - { s: "Peptid bağını kuran enzime peptidil ___ denir.", c: ["transferaz"], a: "P bölgesindeki amino asidi A bölgesindekine bağlar." }
   - { s: "Ribozomda uzayan peptidi taşıyan tRNA ___ bölgesinde, yeni gelen tRNA ___ bölgesinde bulunur.", c: ["P|peptidil", "A|aminoaçil"], a: "P peptidil, A aminoaçil sözcüğünün baş harfidir." }
@@ -20,7 +20,7 @@ bosluk:
   - { s: "Ribozomun mRNA üzerinde bir kodon kaymasına ___ denir ve bunu ___ faktörü sağlar.", c: ["translokasyon", "EF-G|EFG"], a: "EF-Tu ise aminoaçil-tRNA'yı A bölgesine getirir." }
 test:
   - { s: "RNA polimerazın promotoru tanımasını sağlayan alt birim hangisidir?", o: ["ρ", "β''", "α", "σ", "β'"], c: 3, a: "Sigma (σ) promotoru tanır. Rho (ρ) polimerazın alt birimi değil, sonlanma faktörüdür." }
-  - { s: "-35 dizisinin görevi nedir?", o: ["Tokanın oluşması", "Ribozomun bağlanması", "RNA polimerazın bölgeyi tanıması", "DNA'nın açılması", "Amino asidin aktive edilmesi"], c: 2, a: "Açılma sinyali -10 dizisindedir." }
+  - { s: "-35 dizisinin görevi nedir?", o: ["Tokanın oluşması", "mRNA'nın 30S alt birimine bağlanması", "RNA polimerazın bölgeyi tanıması", "DNA'nın açılması", "Amino asidin aktive edilmesi"], c: 2, a: "Açılma sinyali -10 dizisindedir." }
   - { s: "Kodlayan iplikçik 5'-ATGAAG-3' ise mRNA hangisidir?", o: ["3'-AUGAAG-5'", "5'-AUGAAG-3'", "5'-UACUUC-3'", "5'-CUUCAU-3'", "5'-ATGAAG-3'"], c: 1, a: "mRNA kodlayan iplikçikle aynı yönde ve aynı dizidedir, yalnızca T yerine U gelir." }
   - { s: "RNA sentezinde nükleotidlerin trifosfat biçiminde olması neden gereklidir?", o: ["Ester bağının enerjisini karşılamak için", "Kalıbı tanıyabilmek için", "Sigma faktörünü promotora bağlayabilmek için", "Ribozoma tutunmak için", "Stop kodonunu okumak için"], c: 0, a: "Trifosfatlar hem monofosfat nükleotidi verir hem bağ enerjisini sağlar." }
   - { s: "Toka oluşumuna yol açan DNA bölgesi hangisidir?", o: ["-35 dizisi", "Shine-Dalgarno dizisi", "AT bölgesi", "Pribnow kutusu", "Eksik simetri bölgesi"], c: 4, a: "İki simetrik dizi mRNA'da birbirine eşleşir. AT bölgesi ise polimerazın ayrılmasını kolaylaştırır." }

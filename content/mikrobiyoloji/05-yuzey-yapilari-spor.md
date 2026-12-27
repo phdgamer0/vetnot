@@ -135,7 +135,7 @@ kod: |
 | Peritriş | Bakterinin tüm çevresinde flagella |
 
 Kok biçimli bakterilerde genellikle flagella bulunmaz.
-Bu nedenle hareketli bir bakteri gördüğünde önce basil ya da spiral biçimli bir bakteri düşünmek yerinde olur. Diziliş türe özgü bir özellik olduğu için bakterilerin doğal sınıflandırılmasında da kullanılır.
+Bu nedenle hareketli bir bakteri gördüğünde önce basil ya da spiral biçimli bir bakteri düşünmek yerinde olur. Flagella düzeni, bakterilerin doğal sınıflandırılmasında bakılan morfolojik özelliklerden biridir.
 
 ### Hareket nasıl araştırılır?
 

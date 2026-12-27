@@ -47,7 +47,7 @@ export default function LitikLizojenik() {
         <h4 className="text-lg font-semibold">Litik mi, lizojenik mi?</h4>
         <p className="mt-1 text-sm text-[var(--ink-2)]">Fajın yolunu sen seç. Her seçim hücrenin kaderini değiştirir. Şematiktir.</p>
       </div>
-      <svg viewBox="0 0 400 220" className="block h-auto w-full" role="img" aria-label={`${s.ad}. ${s.metin}`}>
+      <svg viewBox="0 0 400 220" className="mx-auto block h-auto w-full max-w-[440px]" role="img" aria-label={`${s.ad}. ${s.metin}`}>
         <motion.g key={d} initial={az ? false : { opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.35 }} style={{ transformOrigin: '200px 110px' }}>
           {d === 'bolunme' ? (
             <>

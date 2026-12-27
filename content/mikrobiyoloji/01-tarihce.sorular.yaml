@@ -9,15 +9,15 @@ dy:
   - { s: "1886'da Pasteur'ün yanına gönderilen heyetin başkanı Hüseyin Remzi Bey'dir.", c: false, a: "Heyetin başkanı Dr. Aleksander Zoeros Paşa'dır." }
   - { s: "Bakteriyoloji dersi veteriner mekteplerinde tıp mekteplerinden daha önce okutulmaya başlanmıştır.", c: false, a: "Tıp mekteplerinde 1891'de, veteriner mekteplerinde 1893'ten sonra başladı." }
 bosluk:
-  - { s: "Mikrobiyoloji sözcüğündeki \"mikros\" ___, \"bios\" ___ demektir.", c: ["küçük", "yaşam|hayat|canlı"], a: "Logos ise bilim anlamına gelir." }
+  - { s: "Mikrobiyoloji sözcüğündeki \"mikros\" ___, \"bios\" ___ demektir.", c: ["küçük", "yaşam|hayat|canlı|canlılık"], a: "Logos ise bilim anlamına gelir." }
   - { s: "Canlıların çürüyen organik maddeden kendiliğinden oluştuğu görüşüne ___ denir.", c: ["spontan jenerasyon|spontan generasyon|birdenbire var olma|birdenbire varolma"], a: "Bu görüşü Pasteur çürüttü." }
-  - { s: "Lister ameliyatlarda ___ emdirilmiş sargılar kullanarak enfeksiyonu önlemiştir.", c: ["asit fenik|fenol|fenik asit"], a: "Asit fenik dezenfektan bir maddedir." }
-  - { s: "Koch, veremin teşhisinde yararlanılan ___ adlı biyolojik maddeyi hazırlamıştır.", c: ["tüberkülin"], a: "1882'de etkeni izole eden de Koch'tur." }
+  - { s: "Lister ameliyatlarda ___ emdirilmiş sargılar kullanarak enfeksiyonu önlemiştir.", c: ["asit fenik|fenol|fenik asit|asit fenikle|fenolle"], a: "Asit fenik dezenfektan bir maddedir." }
+  - { s: "Koch, veremin teşhisinde yararlanılan ___ adlı biyolojik maddeyi hazırlamıştır.", c: ["tüberkülin|tuberkulin|tüberkülin'i|tüberkülini"], a: "1882'de etkeni izole eden de Koch'tur." }
   - { s: "Pasteur, ___ °C'de 30 dakika ısıtmanın hastalık yapan mikroorganizmaları öldürdüğünü göstermiştir.", c: ["62,8|62.8"], a: "Pastörizasyonun temeli budur." }
   - { s: "Ehrlich'in konağa zarar vermeden patojeni yok eden ilaç düşüncesine ___ denir.", c: ["sihirli mermi|seçici toksisite"], a: "Ehrlich modern kemoterapinin babası sayılır." }
-  - { s: "Agar, kırmızı ___ elde edilir.", c: ["deniz yosunundan|deniz yosunu|yosundan"], a: "Besiyerini katılaştırmak için kullanılır." }
-  - { s: "İstanbul'daki laboratuvarın müdürlüğüne getirilen Fransız bilim insanı ___'dür.", c: ["Nicolle|Maurice Nicolle|M. Nicolle"], a: "Laboratuvar sonradan Bakteriyolojihane-i Osmani adını aldı." }
-  - { s: "Behring ve Kitasato, ___ toksinine karşı antikor elde ederek pasif immünizasyonu geliştirmiştir.", c: ["difteri"], a: "Toksini tavşana enjekte ettiler." }
+  - { s: "Agar, kırmızı ___ elde edilir.", c: ["deniz yosunundan|deniz yosunu|yosundan|yosun|deniz yosunlarından|yosunlardan"], a: "Besiyerini katılaştırmak için kullanılır." }
+  - { s: "Chantemesse'in önerisiyle İstanbul'a gelen ve bakteriyoloji laboratuvarının müdürü olan kişi Dr. ___'dür.", c: ["Nicolle|Maurice Nicolle|M. Nicolle|Dr. Nicolle|Dr. Maurice Nicolle|Nicole"], a: "Laboratuvar sonradan Bakteriyolojihane-i Osmani adını aldı." }
+  - { s: "Behring ve Kitasato, ___ toksinine karşı antikor elde ederek pasif immünizasyonu geliştirmiştir.", c: ["difteri|inaktif difteri"], a: "Toksini tavşana enjekte ettiler." }
 test:
   - { s: "Aşağıdakilerden hangisi Hipokrat'ın katkılarından biridir?", o: ["Miasma teorisini çürütmek", "Hastalıkları akut, kronik, epidemik, endemik diye ayırmak", "İlk hastaneyi kurmak", "Bulaşmada jermlerin rolünü öne sürmek", "Basit büyüteçlerle alyuvarları ve bakterileri incelemek"], c: 1, a: "Hipokrat ayrıca hastalıkları vücudun yaşamsal sıvılarındaki bozukluğa bağladı." }
   - { s: "Joblot'un saman suyuyla yaptığı deneyde açık kapta üreme olup kapalı kapta olmaması neyi gösterir?", o: ["Saman suyunun besleyici olmadığını", "Kaynatmanın mikropları öldürmediğini", "Mikropların kendiliğinden oluştuğunu", "Havada mikropların bulunduğunu", "Üreme için ışık gerektiğini"], c: 3, a: "İki kaptaki sıvı aynıdır; tek fark havayla temastır." }

@@ -1,0 +1,68 @@
+dy:
+  - { s: "Langerhans adacıkları ürünlerini pankreas kanalına boşaltır.", c: false, a: "Adacıklar endokrindir, hormonlarını kana verir. Kanala açılan asinuslardır." }
+  - { s: "GLUT4 iskelet kası, kalp kası ve yağ hücresinde bulunan insüline duyarlı taşıyıcıdır.", c: true, a: "İnsülin gelince veziküllerden zara kayar." }
+  - { s: "Egzersiz yapan kas, insülin olmadan da glikoz alabilir.", c: true, a: "Egzersiz AMPK üzerinden ayrı bir vezikül havuzunu zara taşır." }
+  - { s: "İnsülin hormona duyarlı lipazı etkinleştirerek lipolizi artırır.", c: false, a: "Hormona duyarlı lipazı baskılar. Etkinleştirdiği enzim lipoprotein lipazdır." }
+  - { s: "Kan amino asitlerinin artması hem insülin hem glukagon salgısını uyarır.", c: true, a: "Glikoz artışı ise insülini artırır, glikoz azalması glukagonu artırır." }
+  - { s: "Somatostatin insülin salgısını artırır, glukagon salgısını azaltır.", c: false, a: "İkisini de lokal etkiyle baskılar." }
+  - { s: "Tip II diyabette plazma insülini çok az ya da yoktur.", c: false, a: "Bu, tip I'in özelliğidir. Tip II'de insülin yüksek, duyarlılık azalmıştır." }
+  - { s: "Glukagonun ana hedefi karaciğerdir.", c: true, a: "Glikojenolizi ve glikoneogenezi uyararak kana glikoz verdirir." }
+bosluk:
+  - { s: "Adacıkların beta hücreleri ___, alfa hücreleri ___ salgılar.", c: ["insülin", "glukagon"], a: "Delta hücreleri ise somatostatin salgılar." }
+  - { s: "İnsülini başlıca karaciğerde yıkan enzim ___ adını taşır.", c: ["insülinaz"], a: "Böbrek, kas ve diğer dokularda da daha az ölçüde yıkım olur." }
+  - { s: "Fruktozu taşıyan glikoz taşıyıcısı ailesi üyesi ___ taşıyıcısıdır.", c: ["GLUT5|GLUT 5|GLUT-5"], a: "Glikoza affinitesi düşüktür, ince bağırsakta bulunur." }
+  - { s: "İnsülin sentezi endoplazmik retikulumda ___ ile başlar.", c: ["preproinsülin"], a: "Molekül Golgi'de ileri parçalanır ve paketlenir." }
+  - { s: "Glukagon derişimi, kan glikozu ___ mg/dL'nin altına inince birkaç kat artar.", c: ["90|doksan"], a: "Güçlü bir hiperglisemik etkendir." }
+  - { s: "Somatostatinin kandaki yarı ömrü ___ dakikadır.", c: ["3|üç"], a: "Besin alımıyla ilgili etkenler salınımını uyarır." }
+  - { s: "İnsülin hipotalamusta nöropeptit ___ sentezini azaltarak besin alımını düşürür.", c: ["Y"], a: "İnsülin ayrıca yağ dokusunda leptin yapımını uyarır." }
+  - { s: "Glikojenin glikoza yıkılması olayına ___ denir.", c: ["glikojenoliz"], a: "Glukagon bu olayı uyarır." }
+test:
+  - { s: "Pankreas beta hücresinin glikozu algılamasında rol alan düşük affiniteli taşıyıcı hangisidir?", o: ["GLUT1", "GLUT2", "GLUT3", "GLUT4", "GLUT5"], c: 1, a: "GLUT2 karaciğer, böbrek ve ince bağırsakta da bulunur." }
+  - { s: "İnsülin reseptöründen sonraki olayların doğru sırası hangisidir?", o: ["İRS, tirozin fosforilasyonu, PKB, fosfoinozitit 3-kinaz", "Tirozin fosforilasyonu, İRS, fosfoinozitit 3-kinaz, PKB", "PKB, İRS, tirozin fosforilasyonu, GLUT4", "AMPK, İRS, PKB, GLUT4", "Fosfoinozitit 3-kinaz, AMPK, İRS, PKB"], c: 1, a: "Zincirin sonunda GLUT4 taşıyan vezikül zara kayar. AMPK egzersizin yoludur." }
+  - { s: "İnsülinsizlikte glikoz alımı en çok hangi dokularda aksar?", o: ["Nöron ve eritrosit", "Karaciğer ve böbrek", "İskelet kası ve yağ dokusu", "Plasenta ve endotel", "İnce bağırsak ve sperm"], c: 2, a: "GLUT4 bu dokulardadır ve insüline duyarlıdır." }
+  - { s: "İnsülin salgısının ilk 15 dakikasındaki hızlı artış neye bağlıdır?", o: ["Yeni insülin sentezine", "Glukagonun azalmasına", "Hazır insülinin salınmasına", "Somatostatinin artmasına", "İnsülinazın durmasına"], c: 2, a: "15 dakikadan sonraki ikinci aşamada sentez artar." }
+  - { s: "Aşağıdakilerden hangisi insülin salgısını azaltır?", o: ["GIP", "Asetilkolin", "Amino asit artışı", "Katekolaminler", "Sülfonilüre"], c: 3, a: "Açlık, somatostatin ve α agonistler de insülini azaltır." }
+  - { s: "Glukagon için hangisi doğrudur?", o: ["Glikojen sentezini uyarır", "İnsülin tarafından uyarılır", "Delta hücrelerinden salınır", "Yağ dokusunda lipazı artırır", "Kan glikozunu düşürür"], c: 3, a: "Alfa hücresinden salınır, insülin onu baskılar, kan glikozunu yükseltir." }
+  - { s: "Tokluk durumunda beklenen metabolik tablo hangisidir?", o: ["Glikojenoliz ve ketojenez artar", "Glikoneogenez artar, yağ sentezi azalır", "Glukagon baskındır", "Protein yıkımı artar", "Glikojen, yağ ve protein sentezi artar"], c: 4, a: "Toklukta insülin baskındır ve depolama öne geçer." }
+  - { s: "Plazma glikozu ve insülini birlikte yüksek, obez bir erişkinde en olası durum hangisidir?", o: ["Tip I diyabet", "Glukagon eksikliği", "İnsülinaz fazlalığı", "Beta hücrelerinin tümüyle yok olması", "Tip II diyabet"], c: 4, a: "İnsülin yüksek olduğu hâlde glikoz düşmüyorsa duyarlılık azalmıştır." }
+  - { s: "Somatostatinin sindirim kanalına etkisi hangisidir?", o: ["Motiliteyi ve emilimi azaltır", "Safra kesesini kasar", "Mide salgısını artırır", "Emilimi hızlandırır", "Duodenum hareketlerini artırır"], c: 0, a: "Etkisi genel olarak baskılayıcıdır." }
+  - { s: "İnsülinin elektrolitler üzerindeki etkisi hangisidir?", o: ["K⁺ ve fosfatın hücreye girişini artırır", "Fosfatın idrarla kaybını artırır", "K⁺'un hücreden çıkmasını sağlar", "Na⁺-K⁺ ATPazı durdurur", "Mg²⁺'nin hücreye girişini engeller"], c: 0, a: "Bu iyonlar glikozla birlikte hücreye girer, K⁺ ve fosfatın idrarla kaybı azalır." }
+uzun:
+  - s: "İnsülinin kas ve yağ hücresinde glikoz girişini nasıl artırdığını basamaklarıyla anlat. Egzersizin yolu bundan nasıl ayrılır?"
+    c: |
+      GLUT4 dinlenirken hücre içi veziküllerdedir.
+
+      1. İnsülin reseptörüne bağlanır, tirozin fosforilasyonu olur.
+      2. İRS etkinleşir.
+      3. Fosfoinozitit 3-kinaz ve fosfoinozitite bağımlı kinazlar çalışır.
+      4. Protein kinaz B ve atipik protein kinaz C, insüline duyarlı vezikülü zara kaydırır.
+      5. GLUT4 zara yerleşir, glikoz girer.
+
+      **Egzersiz:** 5-AMP ile etkinleşen kinaz (AMPK) ayrı bir vezikül havuzunu zara taşır. İnsülin gerekmez.
+    olcut: ["Sinyal sırası doğru", "Vezikül kayması açıklanmış", "AMPK yolu ayrılmış"]
+  - s: "İnsülin ile glukagonu salgılandıkları hücre, uyaran ve metabolik etki bakımından karşılaştır."
+    c: |
+      **İnsülin:** Beta hücresinden salınır. Glikoz, amino asit ve yağ asidi artışı, sindirim hormonları ve parasempatik uyarı artırır. Glikoz oksidasyonu, glikojen, yağ ve protein sentezini artırır, kan glikozunu düşürür.
+
+      **Glukagon:** Alfa hücresinden salınır. Glikozun 90 mg/dL altına inmesi, amino asit artışı ve egzersiz artırır. Karaciğerde glikojenoliz ve glikoneogenezi, ayrıca ketojenezi artırır, kan glikozunu yükseltir.
+
+      Ortak nokta: amino asitler ikisini de uyarır, somatostatin ikisini de baskılar.
+    olcut: ["Hücreler doğru", "Uyaranlar karşılaştırılmış", "Metabolik etkiler zıt yönde verilmiş"]
+  - s: "Tip I ve tip II diyabeti temel sorun, plazma insülini, glukagon, duyarlılık ve tedavi bakımından karşılaştır."
+    c: |
+      **Tip I:** Juvenildir (20 yaş altı). Beta hücre hasarı vardır. İnsülin çok az ya da yoktur, glukagon yüksektir ama baskılanabilir. İnsüline duyarlılık vardır. Tedavi insülindir. Vücut kitlesi düşüktür.
+
+      **Tip II:** Erişkinde görülür (40 yaş üstü), hasta obezdir. Sorun insüline duyarlılığın azalmasıdır. İnsülin yüksektir, glukagon yüksek ve baskılanmaya dirençlidir. Tedavide kilo kaybı, tiyazolidinler, metformin, sülfonilüreler ve insülin kullanılır.
+
+      İkisinde de plazma glikozu yüksektir.
+    olcut: ["Temel sorunlar ayrılmış", "İnsülin ve glukagon düzeyleri doğru", "Tedaviler doğru eşleştirilmiş"]
+  - s: "İnsülin neden 'depolama hormonu' olarak görülebilir? Kas, yağ ve protein metabolizmasından örneklerle açıkla."
+    c: |
+      Yemekten sonra yükselen yakıtı hücreye sokar ve saklatır.
+
+      - **Kas:** GLUT4 sentezini, glikoz girişini ve glikojen depolanmasını artırır.
+      - **Yağ:** Yağ asidi sentezini ve lipoprotein lipazı artırır, hormona duyarlı lipazı baskılayıp yıkımı durdurur.
+      - **Protein:** Amino asit girişini, translasyon ve transkripsiyonu artırır, yıkımı ve karaciğerde glikoneogenezi baskılar.
+
+      Yani hem yapımı hızlandırır hem depoların yıkımını engeller.
+    olcut: ["Üç alanın her birinden örnek var", "Yıkımın baskılandığı belirtilmiş"]

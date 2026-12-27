@@ -27,9 +27,9 @@ test:
   - { s: "Safra asidi yapımında propiyonil-KoA'nın ayrılması neyi açıklar?", o: ["Halkanın açılmasını", "27 karbondan 24 karbona inilmesini", "Taurinle birleşmeyi", "7. karbona hidroksil eklenmesini", "Sodyum tuzu oluşmasını"], c: 1, a: "Propiyonil üç karbonludur: 27 - 3 = 24." }
   - { s: "Litokolik asidin hidroksil grubu hangi karbonlardadır?", o: ["3, 7, 12", "3, 7", "3, 12", "Yalnız 3", "7, 12"], c: 3, a: "Kenodeoksikolik asitten 7-OH'nin kaybıyla oluşur." }
   - { s: "Primer safra asitlerini sekonder safra asitlerine çeviren nedir?", o: ["Bağırsak bakterileri", "Safra kesesi epiteli", "Pankreas esterazı", "Karaciğer mikrozomları", "Adrenal korteks"], c: 0, a: "Dönüşüm ileumda gerçekleşir." }
-  - { s: "7α-hidroksilasyonu azaltan etken hangisidir?", o: ["Kolesterolle beslenme", "NADPH bolluğu", "Oksijen", "Sitokrom P-450", "Safra asitlerinin karaciğere dönmesi"], c: 4, a: "Safra asitleri geri bildirimle inhibe eder." }
+  - { s: "7α-hidroksilasyonu azaltan etken hangisidir?", o: ["Kolesterolle beslenmenin sürmesi", "Hücrede NADPH ve oksijen bolluğu", "Oksijen", "Sitokrom P-450", "Safra asitlerinin karaciğere dönmesi"], c: 4, a: "Safra asitleri geri bildirimle inhibe eder." }
   - { s: "İleumu cerrahi olarak çıkarılan bir hayvanda ilk beklenen nedir?", o: ["Kolik asidin primer yapısını yitirmesi", "Safra asidi kaybının artması", "Kolesterol sentezinin durması", "Safranın taurinsiz kalması", "Kolemi gelişmesi"], c: 1, a: "Safra asitlerinin emilim yeri ileumdur; geri dönüş azalır, dışkıyla kayıp artar." }
-  - { s: "Koledok taşı olan hastadaki kaşıntının nedeni hangisidir?", o: ["Kanda kolesterol azalması", "Laktat birikmesi", "Safra asitlerinin kanda artması", "Koprosterin atılımı", "Aseton artışı"], c: 2, a: "Kolemi kaşıntıya yol açar." }
+  - { s: "Koledok taşı olan hastadaki kaşıntının nedeni hangisidir?", o: ["Kanda kolesterolün azalması", "Laktat birikmesi", "Safra asitlerinin kanda artması", "Dışkıyla koprosterin atılması", "Aseton artışı"], c: 2, a: "Kolemi kaşıntıya yol açar." }
   - { s: "Squalenin epoksitlenmesi için gerekenler hangileridir?", o: ["ATP ve biotin", "NAD⁺ ve KoA", "NADPH ve O₂", "FAD ve su", "GTP ve CO₂"], c: 2, a: "Squalen monooksijenaz moleküler oksijenden bir atomu squalene ekler." }
   - { s: "İzopentenil pirofosfattan türemeyen madde hangisidir?", o: ["Karotenoidler", "Ubikinon", "K vitamini", "C vitamini", "Dolikol"], c: 3, a: "C vitamini glikozdan, glukuronik asit üzerinden yapılır." }
 uzun:
@@ -50,7 +50,7 @@ uzun:
     c: |
       Kolesterol mikrozomda 7α-hidroksilasyona uğrar (O₂, NADPH, sitokrom P-450; hız sınırlayıcı). Çok basamakla propiyonil-KoA ayrılır; kolil-KoA ve kenodeoksikolil-KoA oluşur. Glisin ya da taurinle konjuge edilir, sodyum tuzu hâlinde safra kesesinde toplanır.
 
-      Yemekten sonra duodenuma dökülür, lipidleri emülsifiye eder. İleumda bakteriler bir kısmını deoksikolik ve litokolik aside çevirir. Safra asitlerinin %98-99'u ileumdan emilir, portal venle karaciğere döner. Günde 15-30 g dolaşır, yaklaşık 0,5 g dışkıyla atılır ve karaciğerce yerine konur.
+      Yemekten sonra duodenuma dökülür, lipidleri emülsifiye eder. İleumda bakteriler bir kısmını deoksikolik ve litokolik aside çevirir. Safra asitlerinin büyük çoğunluğu ileumdan emilir, portal venle karaciğere döner. Günde 15-30 g dolaşır, yaklaşık 0,5 g dışkıyla atılır ve karaciğerce yerine konur.
     olcut: ["7α-hidroksilasyon", "Konjugasyon", "İleumdan emilim ve portal ven", "Günlük miktarlar"]
   - s: "Vücut kolesterolü yakamadığına göre fazlasından nasıl kurtulur? Atılım aksarsa hangi sonuçlar doğar?"
     c: |

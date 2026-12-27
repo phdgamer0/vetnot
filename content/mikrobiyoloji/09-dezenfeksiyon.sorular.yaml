@@ -10,9 +10,9 @@ dy:
   - { s: "Düşük düzey dezenfeksiyon Mycobacterium tuberculosis'e etkisizdir.", c: true, a: "Yüksek ve orta düzey etkilidir." }
 bosluk:
   - { s: "Pastörizasyonda süt 60-65 °C'de ___ dakika ya da 72-75 °C'de ___ saniye tutulur.", c: ["30|otuz", "15-20|15-20 saniye"], a: "İkisinde de sonunda aniden soğutulur." }
-  - { s: "Sütün pastörizasyonunda özellikle tüberküloz ve ___ bakterilerinin öldürülmesi hedeflenir.", c: ["bruselloz|brusella|Brucella"], a: "Hastalık yapmayan bazı mikroplar ise canlı kalabilir." }
-  - { s: "Bakteri sporlarını öldüren maddeye ___, mantarları öldürene ___ denir.", c: ["sporosid|sporisid", "fungusid|fungisid"], a: "\"-sid\" eki öldürmeyi anlatır." }
-  - { s: "Asitler ve alkaliler hücre ___ denatüre ederek etki eder.", c: ["proteinlerini|proteinleri|protein"], a: "Fenoller ve organik çözücüler ise zarı bozar." }
+  - { s: "Sütün pastörizasyonunda özellikle tüberküloz ve ___ bakterilerinin öldürülmesi hedeflenir.", c: ["bruselloz|brusella|Brucella|brusellozis"], a: "Hastalık yapmayan bazı mikroplar ise canlı kalabilir." }
+  - { s: "Bakteri sporlarını öldüren maddeye ___, mantarları öldürene ___ denir.", c: ["sporosid|sporisid|sporosit|sporisit", "fungusid|fungisid|fungusit|fungisit"], a: "\"-sid\" eki öldürmeyi anlatır." }
+  - { s: "Asitler ve alkaliler hücre ___ denatüre ederek etki eder.", c: ["proteinlerini|proteinleri|protein|proteinini"], a: "Fenoller ve organik çözücüler ise zarı bozar." }
   - { s: "Cerrahi aletler ___ malzeme grubuna girer.", c: ["kritik"], a: "Normalde steril dokulara temas eder." }
   - { s: "Formaldehit, gluteraldehit ve etilen oksit ___ maddeler grubundandır.", c: ["alkilen|alkilleyici"], a: "Organik bileşiklerin bir alt grubudur; enzim etkinliğini bozarlar." }
   - { s: "Hastane çalışanlarının ellerini sabunla ___ dakika yıkaması önerilir.", c: ["2-3|2 3"], a: "Tırnaklar da kısa olmalıdır." }

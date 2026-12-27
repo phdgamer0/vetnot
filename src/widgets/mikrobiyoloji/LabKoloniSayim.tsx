@@ -3,12 +3,21 @@ import { AlertTriangle, CheckCircle2, RotateCcw } from 'lucide-react'
 
 const DILUSYONLAR = [2, 3, 4, 5, 6]
 
+const USTLER = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹']
+function ust(n: number): string {
+  return String(n)
+    .split('')
+    .map((k) => USTLER[Number(k)] ?? k)
+    .join('')
+}
+
 function bilimsel(n: number): string {
   if (!isFinite(n) || n <= 0) return '0'
   const us = Math.floor(Math.log10(n))
   const kat = n / Math.pow(10, us)
-  const katMetin = Number.isInteger(kat) ? String(kat) : kat.toFixed(2)
-  return `${katMetin} × 10^${us}`
+  const yuvarlak = Math.round(kat * 100) / 100
+  const katMetin = String(yuvarlak).replace('.', ',')
+  return `${katMetin} × 10${ust(us)}`
 }
 
 export default function LabKoloniSayim() {

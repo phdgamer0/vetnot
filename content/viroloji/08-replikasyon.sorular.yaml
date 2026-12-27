@@ -1,0 +1,70 @@
+dy:
+  - { s: "Orthomyxovirüsler, RNA virüsü olmalarına karşın sitoplazmada çoğalma kuralının dışında kalır.", c: true, a: "Kuralın RNA virüslerindeki istisnaları orthomyxovirüsler ve retrovirüslerdir." }
+  - { s: "Virüsün hücre reseptörüne tutunması geri dönüşümsüz bir olaydır.", c: false, a: "Tutunma geri dönüşümlüdür; antikorlar da bağlanmayı engelleyebilir." }
+  - { s: "Eklips döneminde enfekte hücrede virüs gösterilemez.", c: true, a: "Bu dönem ilk yeni nesil virüs ortaya çıkana kadar sürer." }
+  - { s: "Transkripsiyonun ürünü, yeni virionlara konacak genom kopyasıdır.", c: false, a: "Genom kopyası replikasyonun ürünüdür. Transkripsiyon protein sentezi için mRNA yapar." }
+  - { s: "Coronaviridae üyeleri 5' ucu farklı, 3' ucu aynı mRNA'lar sentezler.", c: true, a: "Buna nested set mRNA denir; Arteriviridae'de de görülür." }
+  - { s: "dsRNA virüslerinde yeni yapılan (+) iplikçik yalnız mRNA olarak kullanılır.", c: false, a: "Aynı iplikçik yeni virionlara girecek dsRNA'nın yapımına da katılır." }
+  - { s: "Provirus, konak genomuna entegre olmuş retroviral DNA'dır.", c: true, a: "Enfeksiyon bu yolla persiste hâle geçer." }
+  - { s: "Tomurcuklanan virüsün zarfı yalnız plazma membranından köken alabilir.", c: false, a: "Çekirdek zarı, endoplazmik retikulum ve Golgi de kaynak olabilir." }
+  - { s: "Asikloviri etkin hâle getiren enzim viral timidin kinazdır.", c: true, a: "Asiklovir bu yüzden bir ön ilaçtır (pro-drug)." }
+  - { s: "IFN-gama, antiviral etkisi en güçlü interferondur.", c: false, a: "İmmünomodülatör etkisi daha fazladır; antiviral etkisi alfa ve betadan azdır." }
+bosluk:
+  - { s: "Bir hücrenin ikinci bir virüsle enfekte olmasının engellenmesine ___ denir.", c: ["interferens"], a: "İkinci virüsle enfeksiyona süperenfeksiyon denir." }
+  - { s: "Newcastle hastalığı virüsü ve influenza A, hücre yüzeyindeki ___ yapısına tutunur.", c: ["siyalik asit|sialik asit"], a: "HIV CD4+ T yardımcı hücresine tutunur." }
+  - { s: "Tutunma için gereken iyon olarak ___ verilir.", c: ["Mg|magnezyum|Mg+2|Mg2+"], a: "Ayrıca spesifik reseptör, uygun ısı ve pH gerekir." }
+  - { s: "Penetrasyonun üç yolu translokasyon, pinositoz ve ___ olarak sayılır.", c: ["füzyon|fuzyon"], a: "Füzyonda viral zarf hücre membranıyla birleşir." }
+  - { s: "mRNA'daki bilginin ribozomlarda proteine çevrilmesine ___ denir.", c: ["translasyon"], a: "Genomdan mRNA yapımı transkripsiyondur." }
+  - { s: "Çekirdekte çoğalan dsDNA virüsleri mRNA için hücresel DNA bağımlı ___ enzimini kullanır.", c: ["RNA polimeraz II|RNA polimeraz 2|RNA polimeraz"], a: "Önce polisistronik transkriptler, sonra monosistronik RNA oluşur." }
+  - { s: "Kısmi çift iplikçikli DNA genomuyla 7. grupta yer alan aile ___ ailesidir.", c: ["Hepadnaviridae"], a: "Çoğalırken RNA ara ürününden revers transkriptazla DNA yapar." }
+  - { s: "Zarfsız virüsler hücreden çoğunlukla hücre ___ ile çıkar.", c: ["lizisi|lizis"], a: "Zarflı virüsler tomurcuklanır." }
+  - { s: "Amantadin, endozom pH'ını ___ kılıftan sıyrılmayı engeller.", c: ["yükselterek|artırarak|yükseltip"], a: "Nükleik asidin serbest kalması için kesecik içinin asitleşmesi gerekir." }
+  - { s: "IFN-tau ___ tarafından salgılanır.", c: ["trofoblastlar|trofoblast|trofoblastlar tarafından"], a: "IFN-beta fibroblastlardan salgılanır." }
+test:
+  - { s: "Replikasyon basamaklarının doğru sırası hangisidir?", o: ["Tutunma, sıyrılma, penetrasyon, sentez, dökülme, olgunlaşma", "Penetrasyon, tutunma, sentez, sıyrılma, olgunlaşma, dökülme", "Tutunma, penetrasyon, sıyrılma, sentez, olgunlaşma, dökülme", "Tutunma, penetrasyon, sentez, sıyrılma, olgunlaşma, dökülme", "Penetrasyon, sıyrılma, tutunma, sentez, dökülme, olgunlaşma"], c: 2, a: "Sentez aşamasının öbür adı eklipstir." }
+  - { s: "Aşağıdaki DNA virüslerinden hangisi sitoplazmada çoğalır?", o: ["Herpesvirüs", "Asfavirüs", "Adenovirüs", "Parvovirüs", "Papillomavirüs"], c: 1, a: "Poks, irido ve asfavirüsler sitoplazmada çoğalan DNA virüsleridir." }
+  - { s: "Aşağıdakilerden hangisi mRNA'ya ulaşmadan önce dsDNA basamağından geçmez?", o: ["Parvoviridae", "Retroviridae", "Hepadnaviridae", "Circoviridae", "Reoviridae"], c: 4, a: "Reoviridae'nin dsRNA'sından doğrudan (+) iplikçik yapılır." }
+  - { s: "Poxviridae'nin çekirdekteki enzimlere gerek duymamasının nedeni nedir?", o: ["Genomunun mRNA gibi okunması", "Yapısında DNA bağımlı RNA polimeraz taşıması", "Revers transkriptaz taşıması", "Konak genomuna entegre olması", "Protein sentezlememesi"], c: 1, a: "Sitoplazmada çoğalan dsDNA virüsleri kendi yapılarındaki enzimi kullanır." }
+  - { s: "Aşağıdakilerden hangisi geç dönem proteinlerinin görevidir?", o: ["Viral protein sentezini yönetmek", "Viral nükleik asit sentezini yönetmek", "Konak hücre fonksiyonlarını bozmak", "Virüsün yüzey glikoproteinlerini oluşturmak", "Provirusu konak genomuna yerleştirmek"], c: 3, a: "İlk üç şık erken dönem proteinlerinin görevidir." }
+  - { s: "Endozom içindeki H⁺ artışı neye yol açar?", o: ["Virüsün reseptörden kopmasına", "mRNA'nın parçalanmasına", "Kapsid proteinlerinin sentezine", "Provirus oluşumuna", "Nükleik asidin sitoplazmaya bırakılmasına"], c: 4, a: "Kılıftan sıyrılma bu asitleşmeye bağlıdır." }
+  - { s: "Polisistronik RNA'sından çıkan ürünü translasyon sonrası kesimle bölen aile hangisidir?", o: ["Coronaviridae", "Rhabdoviridae", "Togaviridae", "Reoviridae", "Arteriviridae"], c: 2, a: "Bu alt grupta Picornavirales, Caliciviridae, Astroviridae, Togaviridae ve Flaviviridae sayılır." }
+  - { s: "Aşağıdaki virüslerden hangisinin olgunlaşması çekirdekte gerçekleşir?", o: ["Picornaviridae", "Parvoviridae", "Poxviridae", "Reoviridae", "Asfarviridae"], c: 1, a: "Adenoviridae ve Papovaviridae de çekirdekte olgunlaşır." }
+  - { s: "Zanamivir hangi molekülü hedef alır?", o: ["Hemaglutinin", "M2 kanalı", "Nöraminidaz", "Revers transkriptaz", "Timidin kinaz"], c: 2, a: "Nöraminidaz inhibe olunca virionların hücreden ayrılması azalır." }
+  - { s: "HIV'in CD4⁺ hücreye bağlanmasını ve girişini engelleyen ilaç hangisidir?", o: ["Zidovudin", "Fostemsavir", "Favipiravir", "Gansiklovir", "Oseltamivir"], c: 1, a: "Enfuvirtid ise zarf ile membranın füzyonunu engeller." }
+  - { s: "Aşağıdakilerden hangisi iyi bir antiviral ilaçta aranan özelliklerden değildir?", o: ["Geniş etki spektrumu", "Uzun plazma yarı ömrü", "Mutasyonu az tetiklemesi", "Bağışıklık sistemini baskılaması", "Hücre fonksiyonunu etkilememesi"], c: 3, a: "İlaç bağışıklık sistemini baskılamamalıdır." }
+  - { s: "İnterferonların antiproliferatif etkisi için hangisi doğrudur?", o: ["Neoplazik hücrede geri dönüşümsüz sitostaz yapar", "Normal hücreyi öldürür", "NK hücrelerini baskılar", "Yalnız bakterilerde görülür", "Onkojen virüslerin etkisini artırır"], c: 0, a: "Normal hücredeki sitostaz geri dönüşümlüdür." }
+uzun:
+  - s: "Virüsün hücreye tutunmasından nükleik asidinin serbest kalmasına kadar geçen basamakları açıklayın."
+    c: |
+      **Tutunma:** Virüs spesifik reseptöre bağlanır. Uygun ısı, pH ve Mg<sup>+2</sup> gerekir. Geri dönüşümlüdür, antikorlar engelleyebilir. Örnek: influenza A ve Newcastle virüsü siyalik asite, HIV CD4<sup>+</sup> T yardımcı hücresine tutunur.
+
+      **Penetrasyon:** Üç yolla olur.
+      1. Translokasyon: partikül reseptörle zarı geçer.
+      2. Pinositoz (reseptör aracılı endositoz): virüs kesecik içinde alınır.
+      3. Füzyon: viral zarf hücre zarıyla birleşir.
+
+      **Kılıftan sıyrılma:** Füzyon proteini olan virüslerde nükleokapsid sitoplazmaya salınır. Endozomda H<sup>+</sup> artışı ve asitleşme nükleik asidi serbest bırakır. Zarfsız virüslerde nükleokapsid enzimlerle parçalanır.
+    olcut: ["Tutunma koşulları ve reseptör örneği", "Penetrasyonun üç yolu", "Asitleşmenin rolü", "Zarfsız virüslerdeki yol"]
+  - s: "Pozitif ve negatif polariteli ssRNA virüslerinin mRNA ve protein sentezini karşılaştırın."
+    c: |
+      **Pozitif polariteli (grup 4):** Genom doğrudan mRNA'dır, ribozomda translasyona girer. Virionda RNA polimeraz yoktur. Bir grupta (*Picornavirales*, *Caliciviridae*, *Astroviridae*, *Togaviridae*, *Flaviviridae*) polisistronik RNA'nın ürünü sonradan kesilir. *Coronaviridae* ve *Arteriviridae* nested set mRNA yapar.
+
+      **Negatif polariteli (grup 5):** Genom okunamaz. Virionda taşınan RNA bağımlı RNA polimeraz RNA'yı eşler ve mRNA'yı yapar. Erken dönemde daha çok NS, geç dönemde daha çok S proteinleri sentezlenir.
+    olcut: ["Genomun mRNA görevini ayırma", "Virion enzimi farkı", "Pozitif polaritelilerin iki alt grubu", "Erken ve geç protein ayrımı"]
+  - s: "Retrovirüs ve hepadnavirüsün çoğalmasında revers transkriptazın yerini karşılaştırın."
+    c: |
+      **Retrovirüs:** Genom RNA'dır. Revers transkriptaz RNA'dan cDNA'yı, sonra dsDNA'yı yapar. dsDNA konak genomuna entegre olur (provirus). Hücresel RNA polimeraz II mRNA'yı sentezler, translasyon gerçekleşir.
+
+      **Hepadnavirüs:** Genom kısmi dsDNA'dır, tam dsDNA'ya tamamlanır. Hücresel RNA polimeraz II bundan RNA yapar. Revers transkriptaz bu RNA'dan cDNA'yı ve yeni iplikçiği oluşturur.
+
+      Birincisi RNA'dan başlayıp DNA'dan geçer, ikincisi DNA'dan başlayıp RNA'dan geçer.
+    olcut: ["Retrovirüs basamakları", "Provirus kavramı", "Hepadnavirüs basamakları", "Yön farkını kurma"]
+  - s: "Antiviral ilaçları etkiledikleri replikasyon basamağına göre sınıflandırın ve asiklovirin etki mekanizmasını açıklayın."
+    c: |
+      - **Tutunma ve giriş:** Dekstran sülfat, süramin sodyum; fostemsavir (bağlanma), enfuvirtid (füzyon)
+      - **Kılıftan sıyrılma:** Amantadin, rimantadin
+      - **Eklips (sentez):** Asiklovir, gansiklovir, vidarabin, remdesivir, favipiravir, ribavirin, AZT, interferon
+      - **Çıkış:** Oseltamivir, zanamivir
+
+      **Asiklovir:** Guanozin benzeri nükleosid analoğu ve ön ilaçtır. Enfekte hücredeki viral timidin kinaz ilacı etkinleştirir; monofosfat, trifosfata kadar fosforile olur. Viral DNA polimerazı inhibe eder ve DNA zincirini sonlandırır. Herpesvirüs enfeksiyonlarında kullanılır.
+    olcut: ["İlaçları doğru basamağa yerleştirme", "Pro-drug ve timidin kinaz ilişkisi", "DNA polimeraz inhibisyonu", "Endikasyonu belirtme"]
