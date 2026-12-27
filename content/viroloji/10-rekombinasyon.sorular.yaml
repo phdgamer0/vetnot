@@ -25,10 +25,10 @@ test:
   - { s: "Pandemi potansiyeli taşıyan virüs hangi değişimle ortaya çıkar?", o: ["Belirsiz mutasyon", "Antijen kayması", "Komplementasyon", "Dimerizasyon", "Poliploidi"], c: 1, a: "Yeni hemaglutinin ya da yeni hemaglutinin ve nöraminidaz taşır." }
   - { s: "1957'den 1968'e geçişte influenza virüsünde hangi yüzey proteini değişmiştir?", o: ["Yalnız nöraminidaz", "Hemaglutinin ve nöraminidaz", "Yalnız M2", "Yalnız hemaglutinin", "Hiçbir yüzey proteini"], c: 3, a: "H2N2'den H3N2'ye geçilmiştir; N2 aynı kalmıştır." }
   - { s: "İnfluenza A'da transkriptaz kompleksini oluşturan proteinler hangileridir?", o: ["PB1, PB2, PA", "HA, NA, M2", "NP, NS1, NS2", "M1, M2, NP", "HA, PB1, NS1"], c: 0, a: "İlk üç segment bu proteinleri kodlar." }
-  - { s: "Poliploidi daha çok hangi virüslerde görülür?", o: ["Lizisle çıkan virüslerde", "Tomurcuklanarak çıkan virüslerde", "Yalnız fajlarda", "Viroidlerde", "Yalnız DNA virüslerinde"], c: 1, a: "Paramyxovirüsler örnek verilir." }
+  - { s: "Poliploidi daha çok hangi virüslerde görülür?", o: ["Hücre lizisiyle çıkan virüslerde", "Tomurcuklanarak çıkan virüslerde", "Yalnız bakteriyofajlarda", "Kapsid taşımayan viroidlerde", "Yalnız çıplak DNA virüslerinde"], c: 1, a: "Paramyxovirüsler örnek verilir." }
   - { s: "İki mutant virüs aynı ürünün geni için defektifse koenfeksiyonda ne olur?", o: ["İkisi de ürer", "Yalnız biri ürer", "Hibrid virüs oluşur", "İkisi de üreyemez", "Segment değiştirirler"], c: 3, a: "Eksik proteini sağlayacak virüs yoktur." }
   - { s: "Köpek gençlik hastalığında yüzey glikoproteinlerinin değişmesi hangi etkinin örneğidir?", o: ["Aşılama üzerine etki", "İlaç direnci", "Yeni tür oluşumu", "Bulaşma yolunun değişmesi", "Virüsün eradikasyonu"], c: 0, a: "Yüzey glikoproteini değişince aşılama etkilenir." }
-  - { s: "Kedilerin enterik koronavirüsünden FIP'in ortaya çıkması neyi örnekler?", o: ["Reaktivasyonu", "Attenüasyonu", "Hastalık patogenezinin değişmesini", "Transdüksiyonu", "Fenotipik karışımı"], c: 2, a: "Genetik değişim hastalığın oluş biçimini değiştirmiştir." }
+  - { s: "Kedilerin enterik koronavirüsünden FIP'in ortaya çıkması neyi örnekler?", o: ["İnaktif virüsün reaktivasyonunu", "Virülansın attenüasyonla kaybını", "Hastalık patogenezinin değişmesini", "Bakteriyel genin transdüksiyonunu", "Kapsidde fenotipik karışımı"], c: 2, a: "Genetik değişim hastalığın oluş biçimini değiştirmiştir." }
 uzun:
   - s: "Rekombinasyonun üç biçimini tanımla ve örneklendir."
     c: |

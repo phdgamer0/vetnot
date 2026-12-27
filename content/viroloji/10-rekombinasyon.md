@@ -42,7 +42,7 @@ Bir hücre genetik olarak birbirine yakın iki virüsle **aynı anda** (koenfeks
 Rekombinasyon viral genomla **hücre genomu** arasında da olabilir; influenza ve retrovirüsler örnek verilir. BVD virüsünün **ncp biyotipinin cp biyotipine dönüşümünde** hücresel bir genin viral genoma girmesi de böyle bir olaydır.
 
 :::dikkat Hangi virüslerde görülür?
-Slaytlarda iki farklı bilgi var: 257. slaytta rekombinasyonun genellikle çift iplikçikli **RNA**, 259. slaytta ise genellikle çift iplikçikli **DNA** virüslerinde görüldüğü yazar.
+257. slaytta rekombinasyon için "genellikle çift iplikçikli **RNA** virüslerinde gözlenir" yazıyor. 259. slayttaki gibi çift iplikçikli **DNA** olması beklenir; hocana sor.
 :::
 
 ### Reassortment: segment değişimi

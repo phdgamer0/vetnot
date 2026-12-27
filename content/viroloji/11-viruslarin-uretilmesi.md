@@ -148,7 +148,7 @@ noktalar:
 
 İnokülasyon yerindeki CAM dikkatlice yumurtadan çıkarılıp bir petri kabına alınır; fizyolojik tamponlu sıvıyla (PBS, FTS) birkaç kez yıkanarak allantois sıvısından ve kan hücrelerinden temizlenir. Sonra koyu bir zemin üzerine konarak **virüs inoküle edilmemiş kontrol yumurtanın CAM'ıyla** karşılaştırılır.
 
-![İnoküle edilmiş koryoallantoik membranda oluşan lezyonlar](viroloji/cam-lezyon.webp)
+![Koyu zemin üzerinde incelenen koryoallantoik membran](viroloji/cam-lezyon.webp)
 
 ```esles
 baslik: İnokülasyon yerini içeriğiyle eşleştir
@@ -218,9 +218,9 @@ Aşağıdaki fotoğraf kültüre edilmiş MDBK hücrelerine aittir.
 baslik: Hücre kültürü tipleri
 sutunlar: [Primer, Permanent, Diploid]
 satirlar:
-  - { ozellik: Kaynağı, degerler: [Doku ya da organdan ilk adaptasyon, Sınırsız çoğalan kültür, Primer kültürün subkültürleri] }
-  - { ozellik: Çoğalma sınırı, degerler: [Genellikle ölümlü, Sınırsız, Subkültürle elde edilir] }
-  - { ozellik: Karyotip, degerler: [Orijin dokuya benzer, Tamamen farklılaşmış, "%20-30 farklı"] }
+  - { ozellik: Kaynağı, degerler: [Doku ya da organdan ilk adaptasyon, Belirtilmemiş, Primer kültürün subkültürleri] }
+  - { ozellik: Çoğalma sınırı, degerler: [Genellikle ölümlü, Sınırsız, Belirtilmemiş] }
+  - { ozellik: Orijin dokudan karyotip farkı, degerler: [Belirtilmemiş, Tamamen farklılaşmış, "%20-30"] }
 ```
 
 ### Kültür ortamları

@@ -5,7 +5,7 @@ grup: Epidemiyoloji ve patogenez
 sure: 45
 slaytlar: "352-390"
 hedefler:
-  - Morbidite, mortalite, letalite, insidens ve prevalans kavramlarını ayırt edebilmek
+  - Temel epidemiyolojik kavramları sayabilmek, insidensi tanımlayıp prevalansın nasıl saptandığını söyleyebilmek
   - Sörvey, screening, monitöring ve sörvelansı karşılaştırabilmek
   - Hastalık belirleyicilerini virüs, konakçı, çevre ve ekoloji başlıklarında sayabilmek
   - Horizontal ve vertikal bulaşma yollarını örneklendirebilmek
@@ -13,7 +13,7 @@ hedefler:
   - Akut ve persiste enfeksiyon modellerini, virüs-tümör ilişkisini ve teratogenezisi anlatabilmek
 ---
 
-Bu bölüm iki soruyu birlikte yanıtlıyor: bir viral hastalık popülasyonda nasıl davranır (epidemiyoloji) ve tek bir hayvanın vücudunda neler olur (patogenez)? İkisi aynı madalyonun iki yüzüdür: bir virüsün nasıl bulaştığı, vücutta nereye yerleştiğine bağlıdır.
+Bu bölüm iki soruyu birlikte yanıtlıyor: bir viral hastalık popülasyonda nasıl davranır (epidemiyoloji) ve tek bir hayvanın vücudunda neler olur (patogenez)? İki soruyu giriş yolu birbirine bağlar: virüsün vücuda nereden girdiği, ilk nerede çoğalacağını ve çoğu zaman hedef dokusunu belirler.
 
 ## Temel epidemiyolojik kavramlar
 
@@ -22,10 +22,10 @@ Epidemiyolojide sık geçen terimler şunlardır: enfeksiyöz hastalıklar, **ko
 | Kavram | Anlamı |
 |---|---|
 | **İnsidens (atak oranı)** | Sağlık konumundan hastalık konumuna geçiş |
-| **Prevalans** | Bir noktadaki toplam hasta durumu |
+| **Prevalans** | Slaytta tanımı verilmez, yalnız nasıl saptandığı yazar |
 | **Bulaştırma oranı (transmissibility ratio)** | R₀ |
 
-Tanıya nasıl varıldığı hastalığın seyrine bağlıdır: **akut vakalarda klinik gözlem**, **subakut ve latent enfeksiyonlarda laboratuvar tanısı** gerekir.
+Hastaların nasıl saptandığı hastalığın seyrine bağlıdır: **akut vakalarda klinik gözlem**, **subakut ve latent enfeksiyonlarda laboratuvar tanısı** gerekir.
 
 Yayılım açısından hastalıklar **sporadik**, **endemik**, **epidemik** ve **pandemik** olarak ayrılır.
 
@@ -37,15 +37,15 @@ sutunlar: [Tanımı, Amacı]
 satirlar:
   - { ozellik: Sörvey, degerler: ["Sınırlı popülasyonda, belli bir zaman diliminde gözleme dayalı çalışma", Prevalansın saptanması] }
   - { ozellik: Screening, degerler: [Diagnostik sörvey, "Gözlem veya klinikle saptanamayan hastalıkların laboratuvar tanısıyla prevalansının belirlenmesi"] }
-  - { ozellik: Monitöring, degerler: ["Sağlık, verim, çevre gibi parametrelerin kayıt altına alınması", Sürekli izleme] }
-  - { ozellik: Sörvelans, degerler: [Detaylı monitöring, Ayrıntılı ve sürekli izleme] }
+  - { ozellik: Monitöring, degerler: ["Sağlık, verim, çevre gibi parametrelerin kayıt altına alınması", Parametreleri izlemek] }
+  - { ozellik: Sörvelans, degerler: [Detaylı monitöring, Parametreleri ayrıntılı izlemek] }
 ```
 
 Ayrıca **seroepidemiyoloji** ve **moleküler epidemiyoloji** çalışma alanları vardır.
 
 ### İhbarı mecburi hastalıklar
 
-Ders notlarında ihbarı mecburi hastalıklar, bazılarının yanında ihbar süresiyle birlikte verilir:
+Slaytta ihbarı mecburi hastalıkların bazılarının yanında bir süre de verilir; sürenin neyi gösterdiği yazmıyor, hocana sor:
 
 | Hastalık | Süre | Hastalık | Süre |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Ders notlarında ihbarı mecburi hastalıklar, bazılarının yanında ihbar sü
 | PPR | 30 gün | SVCV | - |
 | Mavi dil (BT) | 40 gün | VHS | - |
 | Veziküler stomatitis | - | Afrika domuz vebası | - |
-| Bulaşıcı beyin iltihabı (EE) | - | Klasik domuz vebası | - |
+| Equine encephalitis (EE) | - | Klasik domuz vebası | - |
 | At vebası | - | Domuzların veziküler hastalığı | - |
 | Equine infeksiyöz anemi (EİA) | - | Rift Valley fever | - |
 | EHD | - | Enzootik bovine löykozis (EBL) | - |
@@ -290,12 +290,12 @@ Saçılım sekiz yolla olur: **gaita**, **öksürük**, **burun akıntısı**, *
 
 **Persiste seyirli enfeksiyonlar:** Virüs elimine edilmez; viral yük başlangıçtaki tepeden sonra düşer, ama haftalar, aylar ve yıllar boyunca dalgalanarak sürer. Dört alt tipi vardır:
 
-| Tip | Örnek |
+| Tip | Slaytta verilen örnek |
 |---|---|
 | **Latent persiste** | - |
-| **Kronik persiste** | Şap hastalığının kronik formu |
-| **Slow (yavaş) persiste** | Yaşlı köpek ensefaliti |
-| **İmmünotolere persiste** | Lenfositik koriomeningitis |
+| **Kronik persiste** | Şap hastalığının kronik formu, yaşlı köpek ensefaliti, lenfositik koriomeningitis |
+| **Slow (yavaş) persiste** | - |
+| **İmmünotolere persiste** | - |
 
 ```grafik
 tur: cizgi
@@ -345,7 +345,6 @@ Tümör oluşturan virüsler, in vitro şartlarda kültüre edilen hücrelerde *
 baslik: Tümör oluşturma mekanizmaları
 sutunlar: [Retrovirüsler, DNA virüsleri]
 satirlar:
-  - { ozellik: Temel yol, degerler: ["Genoma entegrasyon ve onkojen etkisi", Protein sentezi üzerinden hücre kontrolünü ele geçirme] }
   - { ozellik: Örnek mekanizma, degerler: ["v-onc taşıma, c-onc yakınına entegrasyon, düzenleyici protein", "Transforme edici protein, X proteini, tümör baskılayıcı inaktivasyonu"] }
   - { ozellik: Hücre üzerindeki sonuç, degerler: [Hücresel regülasyonun bozulması, Hücrelerin ölümsüzleştirilmesi] }
 ```
@@ -381,12 +380,12 @@ gruplar:
   DNA virüsü: [Feline panlökopeni, Herpes simplex virus]
 ```
 
-:::onemli Vertikal bulaşma, teratogenezis ve persiste enfeksiyon
-Üçü de aynı virüslerde buluşur: BVD, Border, mavi dil ve Akabane hem transplasental geçer, hem teratojeniktir, hem de persiste enfekte hayvan bırakabilir.
+:::onemli Vertikal bulaşma ve teratogenezis
+BVD, Border, mavi dil ve Akabane iki listede birden yer alır: hem kongenital yolla bulaşırlar hem de teratojeniktirler.
 :::
 
 :::ozet Bölümün özeti
-- İnsidens sağlıktan hastalığa geçişi, prevalans o andaki durumu gösterir; sörvelans detaylı monitöringdir.
+- İnsidens sağlıktan hastalığa geçişi gösterir, sörvey prevalansı saptamaya yöneliktir, sörvelans detaylı monitöringdir.
 - Hastalık belirleyiciler virüs, konakçı, çevre ve ekoloji başlıklarında toplanır.
 - Horizontal bulaşma altı, vertikal bulaşma herediter ve kongenital yollarla olur.
 - 500 arbovirüsten 100'ü insanlarda, 40'ı hayvanlarda hastalık yapar.

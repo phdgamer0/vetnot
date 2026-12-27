@@ -130,7 +130,7 @@ Virüsler genetik varyasyona öbür mikroorganizmalardan daha açıktır. Çok s
 | **DNA virüsleri** | 10<sup>-8</sup> - 10<sup>-11</sup> | DNA polimeraz onarıcı görev de yapar (*proofreading*) |
 | **RNA virüsleri** | 10<sup>-3</sup> - 10<sup>-4</sup> | Bu onarım yoktur |
 
-Aradaki fark 1 milyon kata ulaşabilir. RNA virüslerinin sürekli yeni tiplerle karşımıza çıkmasının temelinde bu fark yatar.
+Aradaki fark 1 milyon kat olarak verilir.
 
 ### Terimleri ayıralım
 
@@ -243,7 +243,7 @@ Fenotipi etkileyen mutasyonlar sekiz mutant tipinde toplanır:
 7. **Defektif interfere edici mutantlar:** *Adeno-associated virus* (*Parvoviridae*, *Dependovirus*) ancak adenovirüs varlığında çoğalır.
 8. **Nötralizasyondan kaçan mutantlar**
 
-![Altı gözlü kültür kabında virüs plakları; plak morfoloji mutantları bu görüntüden ayırt edilir](viroloji/plak-testi.webp)
+![Altı gözlü kültür kabında virüs plakları](viroloji/plak-testi.webp)
 
 :::klinik Timidin kinaz ve asiklovir
 Asikloviri etkin hâle getiren enzim viral timidin kinazdır. Enzim kusurlu mutantların timidin kinaz örneğiyle, ilaca dirençli mutantların da herpesvirüs örneğiyle verildiğine dikkat et.

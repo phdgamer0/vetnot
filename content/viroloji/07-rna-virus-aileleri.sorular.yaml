@@ -32,7 +32,7 @@ test:
   - { s: "Aşağıdakilerden hangisi Lentivirus cinsinde yer almaz?", o: ["Visna Maedi virüsü", "Equine infectious anemia virus", "Caprine arthritis encephalitis virus", "Feline leukemia virus", "Bovine immunodeficiency virus"], c: 3, a: "Feline leukemia virus Gammaretrovirus cinsindedir. Kedinin lentivirüsü FIV'dir." }
   - { s: "Viroid ile prion arasındaki temel yapısal fark nedir?", o: ["Viroid zarflı, prion zarfsızdır", "Viroid DNA, prion RNA taşır", "Viroid yalnız RNA'dan, prion yalnız proteinden oluşur", "Viroid ikosahedral, prion helikaldir", "Viroid yardımcı virüs ister, prion ribozom taşır"], c: 2, a: "Viroid çıplak, sirküler ssRNA'dır. Prionun nükleik asit taşımadığı kabul edilir." }
   - { s: "Varyant Creutzfeldt-Jakob hastalığı insana nasıl geçer?", o: ["Kalıtsal olarak ebeveynden çocuğa", "İnsan dokusunun yendiği kanibalizmle", "BSE prionlarının gıdayla alınmasıyla", "Kontamine mera ve yemlerle temasla", "Sokucu sineklerin kan emmesiyle"], c: 2, a: "Kuru kanibalizmle geçer, fatal familial insomnia kalıtsaldır." }
-  - { s: "Prionla bulaşık bir malzemede hangi işlem inaktivasyon sağlar?", o: ["UV ışını", "Eter ve kloroform", "Gama ışını", "Normal otoklav", "130 °C üstünde 90 dakika"], c: 4, a: "Diğer dört uygulamaya prionlar dayanıklıdır." }
+  - { s: "Prionla bulaşık bir malzemede hangi işlem inaktivasyon sağlar?", o: ["UV ışınıyla ışınlama", "Eter ve kloroform", "Gama ışınıyla ışınlama", "Normal otoklav şartları", "130 °C üstünde 90 dakika"], c: 4, a: "Diğer dört uygulamaya prionlar dayanıklıdır." }
 uzun:
   - s: "Negatif polariteli, segmentsiz ssRNA virüs ailelerini virion büyüklüğü ve genom uzunluğuyla yaz ve Paramyxoviridae ailesinin alt ailelerini açıkla."
     c: |

@@ -10,14 +10,14 @@ dy:
   - { s: "Püstül, içi sıvı dolu keselerle karakterizedir.", c: false, a: "İçi sıvı dolu keseler veziküldür; püstülde irin vardır." }
   - { s: "Teratojenik etki riski, organogenezis döneminde en yüksektir.", c: true, a: "Fötal gelişim bozuklukları bu dönemde şekillenir." }
 bosluk:
-  - { s: "Bir noktadaki toplam hasta durumunu gösteren kavram ___ olarak adlandırılır.", c: ["prevalans"], a: "Sağlıktan hastalığa geçiş insidenstir." }
+  - { s: "Sınırlı popülasyonda gözleme dayalı yapılan sörvey, ___ saptanmasına yöneliktir.", c: ["prevalans|prevalansın|prevalansı"], a: "Screening de laboratuvar tanısıyla prevalans belirler." }
   - { s: "Gözlem veya klinikle saptanamayan hastalıkların laboratuvar tanısıyla prevalansının belirlenmesine ___ denir.", c: ["screening|tarama"], a: "Diagnostik sörvey olarak tanımlanır." }
   - { s: "Patojenitenin derecesine, hastalığın şiddetinin ölçüsüne ___ denir.", c: ["virülans|virulens|virulans"], a: "Hastalık oluşturmayan suşlar apatojen ya da avirulenttir." }
   - { s: "Etkenin yabancı olarak tanınmaması ve bağışık yanıt gelişmemesi durumuna ___ denir.", c: ["immünotolerans|immunotolerans"], a: "Yanıt oluşturabilme yeteneği immünokompetenstir." }
   - { s: "Papillomatozis ___ enfeksiyonlara örnek verilir.", c: ["lokal"], a: "Virüs giriş kapısındaki dokuda çoğalır, kana geçmez." }
   - { s: "Virüsün birçok farklı dokuda çoğalabilmesine ___ denir.", c: ["pantropizm"], a: "Belirli dokuda çoğalma eğilimi tropizmdir." }
-  - { s: "Şap hastalığının kronik formu ___ persiste enfeksiyona örnektir.", c: ["kronik"], a: "Yaşlı köpek ensefaliti slow persiste örneğidir." }
-  - { s: "Lenfositik koriomeningitis ___ persiste enfeksiyon örneği olarak verilir.", c: ["immünotolere|immunotolere"], a: "Dört persiste tipten biridir." }
+  - { s: "Yaşlı köpek ensefaliti ve lenfositik koriomeningitis ___ persiste enfeksiyona örnek verilir.", c: ["kronik"], a: "Şap hastalığının kronik formu da aynı örnekler arasındadır." }
+  - { s: "Persiste enfeksiyonun dört tipi latent, kronik, slow (yavaş) ve ___ persiste enfeksiyondur.", c: ["immünotolere|immunotolere|immuntolere|immün tolere"], a: "Persiste enfeksiyonda virüs elimine edilmez." }
   - { s: "Fötal gelişim sırasında ortaya çıkan gelişim bozukluklarına ___ denir.", c: ["teratogenezis|teratogenez"], a: "Buna neden olan etkenlere teratojen denir." }
 test:
   - { s: "Sınırlı bir popülasyonda belli zaman diliminde gözleme dayalı yapılan ve prevalans saptamaya yönelik çalışma hangisidir?", o: ["Screening", "Sörvey", "Monitöring", "Sörvelans", "İnsidens"], c: 1, a: "Screening diagnostik sörveydir." }
@@ -30,7 +30,7 @@ test:
   - { s: "Bovine herpesvirus-1 ve BVD virüsü için verilen giriş yolu hangisidir?", o: ["Solunum kanalı", "Sindirim kanalı", "Deri", "Genital kanal", "Konjunktiva"], c: 3, a: "Konjunktiva yolunda alfaherpesvirüsler ve enterovirüsler verilir." }
   - { s: "Doku hasarı olmadan şekillenen fonksiyon bozukluğu hangi başlıkta incelenir?", o: ["Direkt doku hasarı", "Kronik doku hasarı", "Pato-fizyolojik değişiklikler", "Sekonder enfeksiyonların teşviki", "İmmünopatolojik değişiklikler"], c: 2, a: "İmmünopatolojik değişiklik bağışık yanıtın yol açtığı hasardır." }
   - { s: "Enterik viral enfeksiyonlarda ishale giden süreçte aşağıdakilerden hangisi görülmez?", o: ["Villus epitelinde dökülme", "Enzimatik aktivitede azalma", "Laktoz birikimi", "Na-K pompasının çökmesi", "Kan-beyin bariyerinin aşılması"], c: 4, a: "Kan-beyin bariyeri MSS enfeksiyonlarının patogenezindedir." }
-  - { s: "Viral onkojen taşımayan retrovirüsler tümörü hangi yolla oluşturur?", o: ["Hücresel kromozoma v-onc eklemekle", "c-onc genine yakın bölgeden entegre olup regülasyonu ele geçirmekle", "X proteini sentezlemekle", "Tümör baskılayıcılarını inaktive etmekle", "Hücresel DNA tamirini engellemekle"], c: 1, a: "Son üç şık DNA virüslerinin mekanizmalarıdır." }
+  - { s: "Viral onkojen taşımayan retrovirüsler tümörü hangi yolla oluşturur?", o: ["Hücresel kromozoma viral onkojen (v-onc) ekleyerek", "c-onc yakınına entegre olup regülasyonunu ele geçirerek", "X proteini ve transforme edici proteinler sentezleyerek", "Tümör baskılayıcı genleri inaktive ederek", "Hücresel DNA tamirini engelleyerek"], c: 1, a: "Son üç şık DNA virüslerinin mekanizmalarıdır." }
   - { s: "Teratojenik etkili DNA virüsleri hangi ailelerde verilir?", o: ["Parvoviridae ve Herpesviridae", "Poxviridae ve Adenoviridae", "Papillomaviridae ve Polyomaviridae", "Asfarviridae ve Iridoviridae", "Circoviridae ve Hepadnaviridae"], c: 0, a: "Feline panlökopeni ve herpes simplex virus örnek verilir." }
 uzun:
   - s: "Viral enfeksiyonlarda hastalık belirleyicileri dört başlık altında yaz."

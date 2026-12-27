@@ -30,7 +30,7 @@ test:
   - { s: "5794 vakanın görüldüğü bir salgında 2786 kişi ölmüştür. Bu veriyle doğrudan hesaplanan değer hangisidir?", o: ["R₀", "Rₑ", "CFR", "Prevalans", "Sürü bağışıklığı eşiği"], c: 2, a: "2786 ÷ 5794 yaklaşık %48,1 vaka-ölüm oranını verir." }
   - { s: "Aşağıdaki eşleştirmelerden hangisi yanlıştır?", o: ["Asya gribi: 1957-1958", "Hong Kong gribi: 1968-1970", "Domuz gribi: 2009-2010", "COVID-19: 2020-2023", "HIV/AIDS: 1957-1981"], c: 4, a: "HIV/AIDS pandemisi 1981'de başladı ve sürüyor." }
   - { s: "Rₑ değerini aşağıdakilerden hangisi değiştirmez?", o: ["Temas sıklığı", "İzolasyon", "Etkenin adlandırılma biçimi", "Mevsimsellik", "Toplumun bağışıklık düzeyi"], c: 2, a: "Temas, bağışıklık, izolasyon ve mevsim Rₑ'yi değiştiren etkenlerdir." }
-  - { s: "İspanyol gribi dönemine ait influenza afişi hastalığın hangi yolla yayıldığını vurgular?", o: ["Kirli suyla", "Sinek ısırığıyla", "Burun ve boğazdan çıkan damlacıklarla", "Kan nakliyle", "Pişmemiş etle"], c: 2, a: "Afişin başlığı gribin damlacıklarla yayıldığını söyler." }
+  - { s: "İspanyol gribi dönemine ait influenza afişi hastalığın hangi yolla yayıldığını vurgular?", o: ["Kirli içme suyuyla ve besinlerle", "Sokucu sineklerin ısırığıyla", "Burun ve boğazdan çıkan damlacıklarla", "Kan ve kan ürünlerinin nakliyle", "İyi pişmemiş etin yenmesiyle"], c: 2, a: "Afişin başlığı gribin damlacıklarla yayıldığını söyler." }
 uzun:
   - s: "Endemi, epidemi ve pandemiyi yayılım alanı, seyir ve örnekler üzerinden karşılaştır."
     c: |

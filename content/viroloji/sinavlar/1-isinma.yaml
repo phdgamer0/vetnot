@@ -10,7 +10,7 @@
     - { t: test, s: "Nükleokapsid hangi iki yapıdan oluşur?", o: ["Zarf ve kapsid", "Nükleik asit ve kapsid", "Nükleik asit ve zarf", "Kapsid ve peplomer", "Özyapı ve zarf"], c: 1, a: "Zarf bu yapının dışındadır." }
     - { t: test, s: "Aşağıdaki virüs ailelerinden hangisi zarfsızdır?", o: ["Herpesviridae", "Coronaviridae", "Adenoviridae", "Rhabdoviridae", "Retroviridae"], c: 2, a: "Adenoviridae zarfsız aileler arasında sayılır." }
     - { t: test, s: "Virüsleri sınıflandıran uluslararası komitenin kısaltması nedir?", o: ["WHO", "WOAH", "ICTV", "FAO", "CDC"], c: 2, a: "International Committee on Taxonomy of Viruses." }
-    - { t: test, s: "Aile adları hangi ekle biter?", o: ["-virales", "-viridae", "-virinae", "-virus", "-virinae ayrı yazılır"], c: 1, a: "Takım -virales, alt aile -virinae, cins -virus ekini alır." }
+    - { t: test, s: "Aile adları hangi ekle biter?", o: ["-virales", "-viridae", "-virinae", "-virus", "-virion"], c: 1, a: "Takım -virales, alt aile -virinae, cins -virus ekini alır." }
     - { t: test, s: "Kuduz virüsü hangi cinste yer alır?", o: ["Vesiculovirus", "Lyssavirus", "Ephemerovirus", "Morbillivirus", "Novirhabdovirus"], c: 1, a: "Rhabdoviridae ailesi, Alpharhabdovirinae alt ailesi." }
     - { t: test, s: "Şap virüsü hangi ailededir?", o: ["Caliciviridae", "Picornaviridae", "Togaviridae", "Reoviridae", "Astroviridae"], c: 1, a: "Aphthovirus cinsindedir." }
     - { t: test, s: "Virüs üretiminde kullanılan in vitro sistem hangisidir?", o: ["Deney hayvanı", "Embriyolu tavuk yumurtası", "Hücre kültürü", "Kuluçka makinesi", "Kan agar"], c: 2, a: "İlk ikisi in vivo sistemlerdir." }

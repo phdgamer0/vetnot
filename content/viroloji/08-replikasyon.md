@@ -27,9 +27,9 @@ Genel kural kolaydır: **RNA virüsleri sitoplazmada, DNA virüsleri çekirdekte
 | RNA | Sitoplazma | Orthomyxovirüsler ve retrovirüsler |
 | DNA | Çekirdek | Poksvirüsler, iridovirüsler ve asfavirüsler |
 
-Enfekte hücrede virüsün çoğaldığı yerde **inklüzyon cisimcikleri** görülebilir. Aşağıda koyun çiçeği lezyonunun histolojik kesiti ve bir sinir hücresinin sitoplazmasındaki inklüzyon cisimciği var.
+Enfekte hücrede virüsün çoğaldığı yerde **inklüzyon cisimcikleri** görülebilir. Aşağıda bir deri lezyonunun histolojik kesiti ve bir sinir hücresinin sitoplazmasındaki inklüzyon cisimciği var.
 
-![Koyun çiçeği lezyonunun histolojik kesiti](viroloji/koyun-cicegi-deri.webp)
+![Deri lezyonunun histolojik kesiti](viroloji/koyun-cicegi-deri.webp)
 ![Sinir hücresinin sitoplazmasında inklüzyon cisimciği](viroloji/negri-cisimcigi.webp)
 
 ### Tropizm ve interferens
@@ -315,7 +315,7 @@ Replikasyon iki dönemde hedef alınır: **adsorbsiyon ve penetrasyon** sırası
 
 Tutunma iki yolla engellenebilir. Birincisinde virüsün tutunma proteinini (**VAP**, *virus attachment protein*) **taklit eden** ajan hücre reseptörünü kapatır. İkincisinde **hücre reseptörünü taklit eden** bir madde VAP ile birleşir, virüs hücreye bağlanamaz. Sentetik peptitler, dekstran sülfat ve süramin sodyum bu gruptandır; endikasyonları HIV'dir.
 
-Penetrasyonu engelleyen ilaçlar hücre membranındaki **iyon kanallarını** bloke eder, endozomun **pH'ını yükseltir**. Asitleşme olmayınca virüs içeri geçemez. Amantadin ve tromantidin örnektir.
+Penetrasyonu engelleyen ilaçlar hücre membranındaki **iyon kanallarını** bloke eder, endozomun **pH'ını yükseltir**. Asitleşme olmayınca virüs içeri geçemez. Amantadin, somantidin ve tromantidin örnektir.
 
 ### Eklips döneminde etkileyenler
 
@@ -373,7 +373,7 @@ kok:
 | Fostemsavir | HIV | HIV'in CD4<sup>+</sup> hücrelere bağlanmasını ve girişini engeller |
 
 :::dikkat Amantadinin etki alanı
-Slaytlarda penetrasyonu engelleyen ilaçlar grubunun endikasyonları arasında influenza A ve B, RSV ve herpes simplex enfeksiyonları sayılır. Amantadinin kendi anlatımında ve ilaç tablosunda ise yalnız **influenza A** yazar.
+Slaytlarda penetrasyonu engelleyen ilaçlar grubunun endikasyonları arasında influenza A ve B, RSV ve herpes simplex enfeksiyonları sayılır. Amantadinin kendi anlatımında ve ilaç tablosunda ise yalnız **influenza A** yazar; hangisini esas alacağını hocana sor.
 :::
 
 ```gruplandir

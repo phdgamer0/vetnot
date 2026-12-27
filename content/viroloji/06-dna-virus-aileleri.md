@@ -106,7 +106,6 @@ kok:
 | *Parapoxvirus* | Orf virus, Bovine papular stomatitis virus, Pseudocowpox virus |
 | *Capripoxvirus* | Koyun çiçeği virusu, Keçi çiçeği virusu, Lumpy skin disease virus |
 
-![Koyun çiçeğinde deri lezyonunun histolojik görünümü](viroloji/koyun-cicegi-deri.webp)
 
 ```gruplandir
 baslik: Poksvirusu cinsine yerleştir

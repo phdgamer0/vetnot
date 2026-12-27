@@ -77,7 +77,7 @@ Patogenez **süreci**, virülans bu süreci yürütme **gücünü**, tropizm ise
 
 **3. Hücre sitoplazmasında oluşan değişiklikler**
 
-Sitoskeleton defektlerine neden olur: köpek gençlik hastalığı virüsünde aktin filamenti, enterovirüs.
+Sitoskeleton defektleri oluşur. Örnekleri köpek gençlik hastalığı virüsü (aktin filamenti) ve enterovirüstür.
 
 - Hücrelerin **erimesi**
 - Hücre **yuvarlaklaşması** ve agregasyon
@@ -158,11 +158,9 @@ Apoptotik hücrenin görünümü:
 baslik: Apoptozis ve nekroz
 sutunlar: [Apoptozis, Nekroz]
 satirlar:
-  - { ozellik: Tanım, degerler: [Programlı ve kontrollü hücre ölümü, Kontrolsüz hücre ölümü] }
-  - { ozellik: Hücrenin görünümü, degerler: [Küçülmüş ve büzüşmüş, En önemli belirti mitokondrial yıkım] }
-  - { ozellik: Hücre membranı, degerler: ["Bütünlüğünü korur, cepler oluşur", "-"] }
-  - { ozellik: Çekirdek, degerler: [Kromatin agregasyonu ve kondenzasyonu, "-"] }
-  - { ozellik: Yangı, degerler: [Oluşmaz, Oluşur] }
+  - { ozellik: Tanım, degerler: [Programlı ve kontrollü hücre ölümü, Apoptozisten farklı bir hücre ölümü] }
+  - { ozellik: Öne çıkan belirti, degerler: ["Küçülme, büzüşme, kromatin kondenzasyonu, apoptotik cisimcikler", Mitokondrial yıkım] }
+  - { ozellik: Yangı, degerler: [Oluşmaz, Belirtilmemiş] }
 ```
 
 Apoptozisle ilişkili virüs aileleri: adenovirüsler, *Herpesviridae*, *Hepadnaviridae*, *Papillomaviridae*, *Asfarviridae*, circovirüsler, *Poxviridae*, *Flaviviridae*, *Arteriviridae*, *Coronaviridae*, *Orthomyxoviridae*, *Paramyxoviridae*, *Retroviridae*, *Rhabdoviridae*.
@@ -194,7 +192,7 @@ Organizma düzeyinde ise **lokal enfeksiyonlar** hücreden hücreye yayılır; *
 
 Tomurcuklanma **bazal** ya da **apikal** yüzeyden olur. **Apikal yüz lümene**, **bazal yüz hücreye veya kan dolaşımına** açılır.
 
-Aşağıdaki tabloda zarflı virüslerin zarfı nereden aldığı ve olgunlaşmanın sitoplazmada (S) mı çekirdekte (N) mi olduğu verilmiştir.
+Aşağıdaki tabloda zarflı virüslerin zarfı nereden aldığı verilmiştir. Ailelerin yanındaki S ve N harfleri slaytta açıklanmıyor; sitoplazma ve çekirdek (nükleus) diye okunduğunda replikasyon bölümündeki çoğalma yerleriyle uyuşur.
 
 | Aile | Zarfın kökeni | S / N |
 |---|---|---|

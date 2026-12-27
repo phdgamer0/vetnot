@@ -144,7 +144,14 @@ export function soruDenetle(q, t, hata) {
   else hata(`${k}: bilinmeyen tür`)
   if (t !== 'uzun' && !q.a) hata(`${k}: açıklama (a) yok`)
 }
-const soruDuzelt = (q, t) => ({ ...q, t, s: String(q.s), ...(q.a != null && { a: String(q.a) }), ...(t === 'test' && { o: (q.o ?? []).map(String) }), ...(t === 'bosluk' && { c: (q.c ?? []).map(String) }), ...(t === 'uzun' && { c: md(q.c), olcut: (q.olcut ?? []).map(String) }) })
+/** Doğru cevap aynı harfte yığılmasın: şıkları soru metnine göre sabit biçimde karıştırır. Sıralı şıklara dokunmaz. */
+function siklariDagit(q) {
+  const o = (q.o ?? []).map(String); if (o.length < 3 || !Number.isInteger(q.c) || o.some((x) => /^\s*[-+%<>~]?\d|^(Yalnız|I|II|III|IV|V)\b|hepsi|hiçbiri|yukarıdaki/i.test(x))) return { o, c: q.c }
+  let h = 2166136261; for (const k of String(q.s)) h = Math.imul(h ^ k.codePointAt(0), 16777619)
+  const d = o.map((x, i) => [x, i]); for (let i = d.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) + i; const j = (h >>> 0) % (i + 1); [d[i], d[j]] = [d[j], d[i]] }
+  return { o: d.map((x) => x[0]), c: d.findIndex((x) => x[1] === q.c) }
+}
+const soruDuzelt = (q, t) => ({ ...q, t, s: String(q.s), ...(q.a != null && { a: String(q.a) }), ...(t === 'test' && siklariDagit(q)), ...(t === 'bosluk' && { c: (q.c ?? []).map(String) }), ...(t === 'uzun' && { c: md(q.c), olcut: (q.olcut ?? []).map(String) }) })
 
 export function sorularCoz(ham, hata = () => {}) {
   let d; try { d = YAML.parse(ham) ?? {} } catch (e) { hata('YAML: ' + e.message.split('\n')[0]); return { dy: [], bosluk: [], test: [], uzun: [] } }
