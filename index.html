@@ -4,18 +4,18 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Vetnot: veteriner ders notları</title>
-    <meta name="description" content="Biyokimya, fizyoloji, viroloji ve mikrobiyoloji için etkileşimli ders notları, sorular ve süreli sınavlar." />
+    <meta name="description" content="Anatomi, biyokimya, fizyoloji, viroloji ve mikrobiyoloji için etkileşimli ders notları, sorular ve süreli sınavlar." />
     <meta name="theme-color" content="#f1f3f7" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <script>
-      try {
-        var t = localStorage.getItem('vn-tema')
-        if (t !== 'acik' && t !== 'koyu') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'koyu' : 'acik'
-        document.documentElement.dataset.tema = t
-      } catch (e) { document.documentElement.dataset.tema = 'acik' }
+      var t
+      try { t = localStorage.getItem('vn-tema') } catch (e) { /* bellek kapalı */ }
+      if (t !== 'acik' && t !== 'koyu') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'koyu' : 'acik'
+      document.documentElement.dataset.tema = t
     </script>
-    <script type="module" crossorigin src="./assets/index-CCJ43FcM.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DI3ia5yg.css">
+    <script type="module" crossorigin src="./assets/index-CX-sG9Qd.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-DmAZMm1s.css">
   </head>
   <body>
     <div id="root"></div>
