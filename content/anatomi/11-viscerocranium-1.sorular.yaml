@@ -1,0 +1,76 @@
+dy:
+  - { s: "Os nasale ile os incisivum arasında incisura nasoincisiva adlı bir çentik kalır.", c: true, a: "Çentiğin alt kenarını os incisivum'un processus nasalis'i yapar." }
+  - { s: "Koyunun processus septalis'i sığırınkine benzer, uçları girintilidir.", c: false, a: "Koyun at ve domuzla aynı gruptadır, tek sivri ucu vardır. Sığıra benzeyen keçidir." }
+  - { s: "Fossa sacci lacrimalis domuzda bulunmaz.", c: true, a: "Domuzda ayrıca tek delik yerine foramina lacrimalia vardır." }
+  - { s: "Os zygomaticum, arcus zygomaticus'a processus frontalis'iyle katılır.", c: false, a: "Kemere processus temporalis katılır. Processus frontalis ruminantta os frontale'ye uzanır." }
+  - { s: "Foramen infraorbitale'den geçen sinir üst dudak ve burun bölgesinin duyusunu sağlar.", c: true, a: "N. infraorbitalis damarlarla birlikte geçer." }
+  - { s: "Foramen palatinum aborale burun boşluğuna açılır.", c: false, a: "Damağa açılır. Burun boşluğuna açılan foramen sphenopalatinum'dur." }
+  - { s: "Sinus lacrimalis yalnız Equidae'de bulunur.", c: false, a: "Ruminant ve domuzda bulunur." }
+  - { s: "Ruminantın os incisivum'unda processus alveolaris yoktur.", c: true, a: "Üst kesici diş olmadığı için dişin yerleşeceği çıkıntı da yoktur." }
+  - { s: "İşaretli yapı koyunu öteki ruminantlardan ayırmaya yarar.", c: true, a: "Fossa lacrimalis externa'dır, orbitanın hemen önünde durur.", g: anatomi/os-lacrimale-krum-yakin.webp, n: [50, 46.5] }
+bosluk:
+  - { s: "Os nasale'nin facies interna'sındaki çıkıntı crista ___ adını taşır.", c: ["ethmoidalis"], a: "Os ethmoidale ile eklemleşir, adı da oradan gelir." }
+  - { s: "Gözyaşı kesesi fossa ___ lacrimalis'e oturur.", c: ["sacci"], a: "Gözyaşı burada toplanır, foramen lacrimale'ye geçer." }
+  - { s: "Domuzda gözyaşı kanalları birkaç küçük delikten geçer, bunlara ___ lacrimalia denir.", c: ["foramina"], a: "Öteki türlerde tek bir foramen lacrimale vardır." }
+  - { s: "Arcus zygomaticus'un arka parçasını veren kemik os ___ adını taşır.", c: ["temporale"], a: "Bu kemiğin processus zygomaticus'u, os zygomaticum'un processus temporalis'i ile birleşir." }
+  - { s: "Üst çene kemiğinin içinde, burun boşluğuna açılan büyük hava boşluğu sinus ___ adını taşır.", c: ["maxillaris"], a: "Burun boşluğunun havalanmasını sağlar." }
+  - { s: "Fossa pterygopalatina'dan burun boşluğuna foramen ___ açılır.", c: ["sphenopalatinum|sphenopalatina"], a: "Çukurdaki öteki iki delik foramen maxillare ve foramen palatinum aborale'dir." }
+  - { s: "Domuzda maxilla'nın yüze bakan yüzündeki belirgin çukura fossa ___ denir.", c: ["canina"], a: "Yüz kasları buraya tutunur." }
+  - { s: "İki os incisivum orta hatta sutura ___ ile birleşir.", c: ["interincisiva|incisiva"], a: "Slaytlarda iki yazım da geçer." }
+  - { s: "Büyük ruminantta işaretli delik foramen ___ adını taşır.", c: ["infraorbitale"], a: "N. infraorbitalis ve damarlar geçer.", g: anatomi/maxilla-brum-lateral.webp, n: [86.4, 23.4] }
+test:
+  - { s: "Hangi ikisinin processus septalis'i aynı biçimdedir?", o: ["Sığır ve koyun", "Sığır ve keçi", "Keçi ve koyun", "Köpek ve at", "Domuz ve sığır"], c: 1, a: "İkisinde de her kemik iki uçla biter. Koyun, at ve domuzla aynı gruptadır." }
+  - { s: "Equidae'yi büyük ruminanttan ayıran os lacrimale yapısı hangisidir?", o: ["Processus lacrimalis caudalis", "Foramen lacrimale", "Processus lacrimalis rostralis", "Margo orbitalis", "Facies orbitalis"], c: 2, a: "Processus lacrimalis caudalis ikisinde de vardır, rostralis yalnız attadır." }
+  - { s: "Gözyaşı burun boşluğuna hangi sırayla ulaşır?", o: ["Foramen lacrimale, canalis lacrimalis, fossa sacci lacrimalis", "Canalis lacrimalis, foramen lacrimale, fossa sacci lacrimalis", "Fossa sacci lacrimalis, canalis lacrimalis, foramen lacrimale", "Fossa sacci lacrimalis, foramen lacrimale, canalis lacrimalis", "Foramen lacrimale, fossa sacci lacrimalis, canalis lacrimalis"], c: 3, a: "Kesede toplanır, delikten kanala girer, kanalla burna akar." }
+  - { s: "Ruminantta os zygomaticum'u os frontale'ye bağlayan çıkıntı hangisidir?", o: ["Processus temporalis", "Processus nasalis", "Processus alveolaris", "Processus septalis", "Processus frontalis"], c: 4, a: "Orbitanın tamamlanmasını sağlar." }
+  - { s: "Attaki uzun crista facialis'in yerine ruminantta hangi yapı işaretlenir?", o: ["Tuber maxillae", "Crista conchalis", "Tuber faciale", "Fossa canina", "Processus palatinus"], c: 2, a: "Tuber faciale yüzdeki küçük çıkıntıdır. Tuber maxillae ise kemiğin arka ucundadır." }
+  - { s: "Juga alveolaria neyin kemikte bıraktığı izdir?", o: ["Diş köklerinin", "Çiğneme kaslarının", "Gözyaşı kanalının", "Konkaların", "N. infraorbitalis'in"], c: 0, a: "En çok azı dişlerinin bulunduğu bölgede görülür." }
+  - { s: "Hangisi maxilla'nın facies nasalis'indedir?", o: ["Tuber faciale", "Foramen infraorbitale", "Tuber maxillae", "Hiatus maxillaris", "Fossa canina"], c: 3, a: "Hiatus maxillaris burun boşluğunun yan duvarındaki açıklıktır." }
+  - { s: "Damak sinirleri fossa pterygopalatina'yı hangi delikten terk eder?", o: ["Foramen maxillare", "Foramen palatinum aborale", "Foramen infraorbitale", "Foramen sphenopalatinum", "Foramen lacrimale"], c: 1, a: "Öteki adı foramen palatinum caudale'dir." }
+  - { s: "Os incisivum'un processus palatinus'undaki sulcus septi nasi'den ne geçer?", o: ["N. infraorbitalis", "Gözyaşı kanalı", "Burun bölmesi", "Kesici diş kökü", "Damak sinirleri"], c: 2, a: "Septum nasi bu oluğa yerleşir." }
+  - { s: "Sığırda zapt-ı rapt yönteminin attan farklı olması os incisivum'un hangi özelliğine bağlanır?", o: ["Canalis incisivus'un geniş olmasına", "Processus nasalis'in kısa olmasına", "Fissura palatina'nın bulunmamasına", "Üst kesici dişlerin bulunmamasına", "İki kemiğin kaynaşmamasına"], c: 3, a: "Aynı özellik beslenme biçimini de değiştirir." }
+  - { s: "İşaretli çıkıntı hangisidir? (At, yakından)", o: ["Processus lacrimalis caudalis", "Crista facialis", "Tuber faciale", "Processus frontalis", "Processus lacrimalis rostralis"], c: 4, a: "Orbitanın önünde, yüzdeki küçük kabartıdır. Yalnız Equidae'de bulunur.", g: anatomi/os-lacrimale-eq-yakin.webp, n: [56.3, 35] }
+  - { s: "Fossa pterygopalatina'da A ile gösterilen delik hangisidir? (Büyük ruminant)", o: ["Foramen maxillare", "Foramen infraorbitale", "Foramen palatinum aborale", "Foramen sphenopalatinum", "Foramen ovale"], c: 3, a: "Çukurun en büyük deliğidir, burun boşluğuna açılır.", g: anatomi/fossa-pterygopalatina-brum.webp, n: [[42, 37, A]] }
+  - { s: "Orta hatta işaretli açıklık hangisidir? (At, alttan)", o: ["Canalis incisivus", "Fissura palatina", "Foramen palatinum majus", "Foramen infraorbitale", "Choana"], c: 0, a: "Damar ve sinirler geçer. Fissura palatina daha arkada, orta hattın yanındadır.", g: anatomi/os-incisivum-eq-ventral.webp, n: [51.6, 57.4] }
+  - { s: "Fotoğraftaki kafatası, os nasale'nin ucuna bakılırsa hangi hayvana aittir?", o: ["At", "Sığır", "Köpek", "Domuz", "Koyun"], c: 2, a: "Orta hattı içe oyuk olan uç köpeğe aittir.", g: anatomi/os-nasale-canis-dorsal.webp }
+uzun:
+  - s: "Os lacrimale'nin üç yüzünü yaz. Türleri ayırmada kullanılan yapıları karşılaştır."
+    c: |
+      Facies facialis yüze, facies orbitalis orbitaya, facies nasalis burun boşluğuna bakar.
+
+      - **Equidae:** processus lacrimalis rostralis ve caudalis birlikte bulunur.
+      - **Büyük ruminant:** yalnız processus lacrimalis caudalis vardır.
+      - **Koyun:** fossa lacrimalis externa bulunur, öteki ruminantlardan ayırmada en önemli yapıdır.
+      - **Domuz:** fossa lacrimalis externa vardır, fossa sacci lacrimalis yoktur, tek delik yerine foramina lacrimalia görülür.
+      - Sinus lacrimalis ruminant ve domuzda bulunur.
+    olcut: ["Üç yüz adıyla verilmiş", "At ile sığır farkı doğru", "Koyunun ayırt edici yapısı yazılmış", "Domuza özgü en az bir özellik var"]
+  - s: "Os zygomaticum'un yüzlerini ve çıkıntılarını yaz, arcus zygomaticus'un nasıl oluştuğunu açıkla."
+    c: |
+      Facies lateralis dışa, facies orbitalis orbitaya bakar. Üzerindeki crista facialis'e yüz kasları bağlanır.
+
+      Processus temporalis arkaya uzanır. Processus frontalis ruminantta bulunur, os frontale ile birleşip orbitayı tamamlar.
+
+      Arcus zygomaticus, os zygomaticum'un **processus temporalis**'i ile os temporale'nin **processus zygomaticus**'unun birleşmesiyle oluşur. Çiğneme kasları tutunur.
+    olcut: ["İki yüz yazılmış", "Processus frontalis'in ruminanta ait olduğu belirtilmiş", "Kemeri kuran iki çıkıntı kemikleriyle doğru"]
+  - s: "Maxilla'nın üç yüzünü ve her yüzdeki yapıları görevleriyle yaz."
+    c: |
+      **Facies facialis:** crista facialis ve tuber faciale (yüz kasları), foramen infraorbitale ve canalis infraorbitalis (n. infraorbitalis, damarlar), domuzda fossa canina, diş köklerinin izi olan juga alveolaria.
+
+      **Facies pterygopalatina:** tuber maxillae, fossa pterygopalatina, foramen maxillare, foramen sphenopalatinum, foramen palatinum aborale.
+
+      **Facies nasalis:** hiatus maxillaris, sinus maxillaris, gözyaşını taşıyan canalis lacrimalis, konkanın tutunduğu crista conchalis.
+    olcut: ["Üç yüz adıyla verilmiş", "Her yüzde en az iki yapı doğru", "Foramen infraorbitale'den geçen sinir yazılmış"]
+  - s: "Fossa pterygopalatina'nın yerini ve buradaki üç deliğin nereye açıldığını anlat."
+    c: |
+      Maxilla'nın arka yüzünde, maxilla ile komşu kemiklerin arasında kalan çukurdur. Damar ve sinirler geçer. Yanında tuber maxillae bulunur.
+
+      - **Foramen maxillare:** maxilla'nın içine açılır, sinir ve damarlar geçer.
+      - **Foramen sphenopalatinum:** burun boşluğuna açılır.
+      - **Foramen palatinum aborale (caudale):** damağa açılır, damak sinirleri geçer.
+    olcut: ["Çukurun yeri doğru", "Üç delik adıyla sayılmış", "Hedefler doğru eşleştirilmiş"]
+  - s: "Os incisivum'un parçalarını yaz, at, büyük ruminant ve karnivorda farklı olan yapıları belirt."
+    c: |
+      Corpus ossis incisivi gövdedir. Facies labialis dudağa, facies palatina ağız boşluğuna bakar. Processus alveolaris kesici dişleri taşır, processus nasalis burun yapısına, processus palatinus sert damağa katılır. Canalis incisivus'tan damar ve sinirler geçer, fissura palatina sert damağın önündeki yarıktır.
+
+      At ve karnivorda kesici diş ile processus alveolaris vardır, canalis incisivus ve orta hattaki sutura işaretlenir. Büyük ruminantta kesici diş ve processus alveolaris bulunmaz. Fissura palatina üçünde de vardır.
+    olcut: ["En az dört yapı görevleriyle yazılmış", "Ruminantta diş ve processus alveolaris olmadığı belirtilmiş", "Üç türde ortak bir yapı verilmiş"]

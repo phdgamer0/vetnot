@@ -1,0 +1,74 @@
+dy:
+  - { s: "Tuberculum intercondylare laterale ile mediale, eminentia intercondylaris'in iki tepesidir.", c: true, a: "Eminentia, tibia'nın iki condylus'u arasında yükselir." }
+  - { s: "Incisura poplitea, tibia'nın proximal ucunda önde bulunan çentiktir.", c: false, a: "Arkada, iki condylus arasındadır. Öndeki çentik sulcus extensorius'tur." }
+  - { s: "Sulcus tuberositatis tibiae ruminantta bulunur, Equidae'de bulunmaz.", c: false, a: "Tersi doğrudur. Bu oluk Equidae'ye özgüdür." }
+  - { s: "Karnivorda fibula tibia'nın distal kısmına kadar uzanır.", c: true, a: "Ruminantta ise fibula kalıntı hâlindedir." }
+  - { s: "Ruminantta cochlea tibiae'nin orta çıkıntısı vücut eksenine verevdir.", c: false, a: "Ruminantta düzdür. Verev olan Equidae ve karnivordakidir." }
+  - { s: "Sustentaculum tali, adına rağmen talus'un değil calcaneus'un çıkıntısıdır.", c: true, a: "Calcaneus'un medialinde raf gibi durur." }
+  - { s: "Ruminantta os tarsale quartum, os tarsi centrale ile kaynaşmıştır.", c: true, a: "Aynı ayakta os tarsale secundum ile tertium da kaynaşıktır." }
+  - { s: "Equidae'de os metatarsale primum ve os metatarsale quintum bulunmaz.", c: true, a: "III tam gelişmiş, II ve IV talidir." }
+  - { s: "M. flexor digitorum profundus phalanx media'ya tutunur.", c: false, a: "Phalanx distalis'in facies flexoria'sına tutunur. Phalanx media'ya m. flexor digitorum superficialis tutunur." }
+  - { s: "İşaretli oluk yalnız ruminantta görülür.", c: true, g: anatomi/metapodium-rum-dorsal.webp, n: [48.1, 67.3], a: "Sulcus longitudinalis dorsalis, üçüncü ve dördüncü kemiğin birleşme yeridir." }
+bosluk:
+  - { s: "Tibia'nın iki condylus'u arasında yükselen yapı ___ intercondylaris'tir.", c: ["eminentia"], a: "Laterale ve mediale olmak üzere iki tuberculum taşır." }
+  - { s: "Tibia'nın distal ucundaki oluklu eklem yüzüne ___ tibiae denir.", c: ["cochlea"], a: "Orta çıkıntısının yönü türü ayırmaya yarar." }
+  - { s: "Ruminantta cochlea tibiae'nin yanında os ___ için ayrı bir eklem yüzü bulunur.", c: ["malleolare"], a: "Equidae'de bu yüz yoktur." }
+  - { s: "Ossa tarsi'nin üst sırasını talus ve ___ oluşturur.", c: ["calcaneus"], a: "Orta sırada os tarsi centrale tek başınadır." }
+  - { s: "Talus'un makara biçimli eklem yüzü ___ tali adını taşır.", c: ["trochlea"], a: "Alt ucundaki baş ise caput tali'dir." }
+  - { s: "Equidae'de os tarsale primum ile os tarsale ___ kaynaşmıştır.", c: ["secundum|II|2"], a: "Ruminantta ise secundum ile tertium kaynaşır." }
+  - { s: "Ruminantın arka bacağında tali olarak bulunan kemik os metatarsale ___'dur.", c: ["secundum|II|2"], a: "Ön bacakta tali kemik beşincidir. Ruminant bu yönüyle öteki türlerden ayrılır." }
+  - { s: "Ruminantta phalanx distalis'in öteki parmağa bakan yüzüne facies ___ denir.", c: ["axialis"], a: "Dışa bakan yüz facies abaxialis'tir." }
+  - { s: "İşaretli çıkıntının adı tuber ___'dir.", g: anatomi/talus-calcaneus-dorsal.webp, n: [52.9, 14.8], c: ["calcanei"], a: "Calcaneus'un serbest ucudur." }
+  - { s: "İşaretli delik foramen ___'dir.", g: anatomi/phalanx-distalis-rum-axial.webp, n: [57.1, 46.9], c: ["soleare"], a: "Ruminantta da Equidae'de de phalanx distalis'te bulunur." }
+test:
+  - { s: "Sulcus extensorius tibia'nın neresindedir?", o: ["Distal uçta, arkada", "Gövdenin medial kenarında", "Proximal uçta, arkada ve ortada", "Proximal uçta, önde ve lateralde", "Cochlea tibiae'nin ortasında"], c: 3, a: "Condylus lateralis ile tuberositas tibiae arasında kalır." }
+  - { s: "Cochlea tibiae'sinin orta çıkıntısı verev, fibula'sı tibia'nın distaline kadar uzanan bacak kime aittir?", o: ["Köpeğe", "Koyuna", "Sığıra", "Ata", "Keçiye"], c: 0, a: "Atta da çıkıntı verevdir ama fibula distal uca ulaşmaz. Ruminantlarda çıkıntı düzdür." }
+  - { s: "Ossa tarsi'nin orta sırasında hangi kemik bulunur?", o: ["Talus", "Os tarsale tertium", "Calcaneus", "Os malleolare", "Os tarsi centrale"], c: 4, a: "Üst sırada talus ve calcaneus, alt sırada os tarsale primum'dan quartum'a kadar dört kemik yer alır." }
+  - { s: "Ruminantın tarsus'unda kaynaşan kemik çiftleri hangileridir?", o: ["Primum ile secundum, tertium ile quartum", "Secundum ile tertium, quartum ile os tarsi centrale", "Talus ile calcaneus, primum ile secundum", "Primum ile os tarsi centrale, secundum ile tertium", "Tertium ile quartum, talus ile os tarsi centrale"], c: 1, a: "Primum ile secundum'un kaynaşması Equidae'ye özgüdür." }
+  - { s: "Ruminantta kaynaşmalardan sonra toplam kaç tarsus kemiği kalır?", o: ["3", "4", "5", "6", "7"], c: 2, a: "Talus, calcaneus, centrale + IV, I ve II + III: toplam beş." }
+  - { s: "Metatarsal kemiklerinden yalnız üçüncüsü tam gelişmiş olan hayvan hangisidir?", o: ["At", "Sığır", "Koyun", "Keçi", "Köpek"], c: 0, a: "Ruminantlarda III ve IV birlikte gelişmiştir." }
+  - { s: "Ruminantta metacarpus ile metatarsus'un tali kemikleri için hangisi doğrudur?", o: ["İkisinde de II", "İkisinde de V", "Metacarpus'ta II, metatarsus'ta V", "Metacarpus'ta I, metatarsus'ta V", "Metacarpus'ta V, metatarsus'ta II"], c: 4, a: "Ön ve arka bacağı bu yönden farklı olan tek grup ruminanttır." }
+  - { s: "M. flexor digitorum superficialis hangi yapıya tutunur?", o: ["Facies flexoria", "Proc. extensorius", "Tuberositas flexoria", "Trigonum phalangis proximalis", "Margo solearis"], c: 2, a: "Tuberositas flexoria phalanx media'nın arka yüzündedir." }
+  - { s: "Aşağıdakilerden hangisi phalanx distalis üzerinde bulunmaz?", o: ["Tuberositas flexoria", "Linea semilunaris", "Margo coronalis", "Facies parietalis", "Planum cutaneum"], c: 0, a: "Tuberositas flexoria phalanx media'ya aittir." }
+  - { s: "Susam kemiklerinin görevi hangisidir?", o: ["Kemik iliği üretmek", "Eklem yüzünü tamamlamak ve kirişin kaymasını kolaylaştırmak", "Fibula'yı tibia'ya bağlamak", "Phalanx distalis'i toynağa tutturmak", "Metatarsal kemikleri birbirine kaynaştırıp ayağı sağlamlaştırmak"], c: 1, a: "Ait oldukları parmak ekleminin arkasında dururlar." }
+  - { s: "A, B ve C ile gösterilen yapılar sırasıyla hangileridir?", g: anatomi/tibia-eq-proximal.webp, n: [[26.7, 33.8, A], [50.5, 26, B], [72.4, 73.8, C]], o: ["Condylus medialis, incisura poplitea, condylus lateralis", "Condylus lateralis, incisura poplitea, condylus medialis", "Condylus lateralis, sulcus extensorius, condylus medialis", "Condylus medialis, sulcus extensorius, condylus lateralis", "Tuberositas tibiae, sulcus extensorius, condylus medialis"], c: 2, a: "Sulcus extensorius lateral condylus'un hemen yanındaki öndeki çentiktir." }
+  - { s: "Fotoğraftaki cochlea tibiae hangi hayvana aittir? İşaretli yapı ipucundur.", g: anatomi/cochlea-tibiae-brum.webp, n: [76.8, 40], o: ["At", "Köpek", "Eşek", "Sığır", "Kedi"], c: 3, a: "İşaretli yüz os malleolare içindir. Orta çıkıntı da düzdür. İkisi de ruminant özelliğidir." }
+  - { s: "İşaretli çizginin adı nedir?", g: anatomi/phalanx-distalis-eq-taban.webp, n: [54.3, 58.7], o: ["Margo solearis", "Margo coronalis", "Linea semilunaris", "Sulcus parietalis lateralis", "Trigonum phalangis proximalis"], c: 2, a: "Facies flexoria'yı planum cutaneum'dan ayırır." }
+  - { s: "Fotoğraf bir ruminant kemiğinin proximal eklem yüzünü gösteriyor. Hangi kemiktir?", g: anatomi/metatarsus-rum-proximal.webp, o: ["Ossa metacarpalia", "Phalanx proximalis", "Tibia", "Talus", "Ossa metatarsalia"], c: 4, a: "Eklem yüzü yuvarlağa yakındır. Ossa metacarpalia'da yarım ay biçiminde olurdu." }
+uzun:
+  - s: "Skeleton cruris'e bakarak Equidae'yi, ruminantı ve karnivoru nasıl ayırırsın?"
+    c: |
+      | Yapı | Equidae | Ruminant | Karnivor |
+      |---|---|---|---|
+      | Fibula | Vardır, tibia'nın distal ucuna ulaşmaz | Kalıntı hâlinde | Tibia'nın distal kısmına kadar uzanır |
+      | Cochlea tibiae'nin orta çıkıntısı | Verev | Düz | Verev |
+      | Sulcus tuberositatis tibiae | Vardır | Yoktur | |
+      | Os malleolare için yüzey | Yoktur | Vardır | |
+
+      Pratikte önce orta çıkıntıya bakarım: düzse ruminanttır. Verevse fibula'ya bakarım: distale kadar uzanıyorsa karnivor, kısalmışsa Equidae'dir. Sulcus tuberositatis tibiae Equidae'yi doğrular.
+    olcut: ["Fibula'nın üç gruptaki durumu doğru", "Orta çıkıntının yönü doğru", "Sulcus tuberositatis tibiae ve os malleolare yüzeyi yazılmış", "Mantıklı bir ayırma sırası kurulmuş"]
+  - s: "Ossa tarsi'nin sıralarını yaz, Equidae ve ruminantta hangi kemiklerin kaynaştığını açıkla."
+    c: |
+      **Üst sıra:** talus ve calcaneus. **Orta sıra:** os tarsi centrale. **Alt sıra:** os tarsale primum, secundum, tertium ve quartum. Toplam yedi kemiktir.
+
+      **Equidae:** Alt sırada os tarsale primum ile secundum kaynaşır.
+
+      **Ruminant:** Os tarsale secundum ile tertium kaynaşır. Os tarsale quartum da os tarsi centrale ile kaynaşır. Geriye beş kemik kalır.
+    olcut: ["Üç sıra ve kemikleri doğru", "Equidae'deki kaynaşma doğru", "Ruminanttaki iki kaynaşma doğru", "Ruminantta toplam beş kemik belirtilmiş"]
+  - s: "Equidae ve ruminantta ossa metatarsalia'nın durumunu yaz. Ruminantta ön bacakla arka bacak arasındaki fark nedir?"
+    c: |
+      **Equidae:** Os metatarsale tertium tam gelişmiştir. Secundum ve quartum talidir. Primum ve quintum yoktur.
+
+      **Ruminant:** Tertium ve quartum tam gelişmiştir. Secundum talidir. Primum ve quintum yoktur.
+
+      **Fark:** Ruminantın ön bacağında tali kemik beşinci metacarpal'dir ve ikincisi yoktur. Arka bacakta tali kemik ikinci metatarsal'dir ve beşincisi yoktur. Ön ve arka bacağı bu bakımdan ayrılan tek grup ruminanttır.
+    olcut: ["Equidae'de beş kemiğin durumu doğru", "Ruminantta beş kemiğin durumu doğru", "Ön ve arka bacaktaki tali kemikler ayrılmış"]
+  - s: "Parmak kemiklerini sırayla yaz. İki flexor kasın tutunma yerini ve susam kemiklerinin görevini açıkla."
+    c: |
+      Proximalden distale: **phalanx proximalis, phalanx media, phalanx distalis**.
+
+      - **M. flexor digitorum superficialis** phalanx media'nın arka yüzündeki tuberositas flexoria'ya tutunur.
+      - **M. flexor digitorum profundus** daha aşağı iner, phalanx distalis'in facies flexoria'sına tutunur.
+
+      **Ossa sesamoidea** ait oldukları parmak ekleminin arkasında durur. Eklem yüzünü tamamlar ve üzerlerinden geçen kirişlerin kolayca kaymasını sağlar. Phalanx proximalis'e ait olanlar iki, phalanx distalis'e ait olan bir tanedir.
+    olcut: ["Üç phalanx sırayla yazılmış", "İki kasın tutunma yeri doğru", "Susam kemiklerinin iki görevi belirtilmiş", "Susam kemiklerinin sayısı doğru"]

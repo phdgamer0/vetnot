@@ -1,0 +1,75 @@
+dy:
+  - { s: "Equidae'de ulna, el bileğine kadar iner.", c: false, a: "Radius'un üst üçte birinde biter. Distale kadar inen ulna ruminantındır." }
+  - { s: "Ruminantta processus styloideus lateralis'i ulna oluşturur.", c: true, a: "Equidae'de ulna alt uca ulaşmadığı için bu çıkıntıyı radius yapar." }
+  - { s: "Karnivorda radius ve ulna birbirinden ayrı iki kemiktir.", c: true, a: "Küçük ruminantta ise birleşip tek kemik oluştururlar." }
+  - { s: "Equidae ön kolunda iki ayrı spatium interosseum antebrachii bulunur.", c: false, a: "Equidae'de yalnız üstteki (proximale) açıklık vardır, ikisi birden ruminantta görülür." }
+  - { s: "Fovea capitis radii üzerindeki geniş eklem yüzü medialdedir.", c: true, a: "Tuber olecrani'nin caudalde olduğu bilgisiyle birlikte kemiğin tarafını verir." }
+  - { s: "Ruminantta toplam yedi carpus kemiği vardır.", c: false, a: "Altı kemik vardır: üst sırada 4, alt sırada 2." }
+  - { s: "Equidae'de yalnız os metacarpale tertium tam gelişmiştir.", c: true, a: "Secundum ve quartum talidir, primum ve quintum bulunmaz." }
+  - { s: "Ruminant phalanx distalis'inin dışa bakan yüzü facies axialis'tir.", c: false, a: "Dışa bakan yüz facies abaxialis'tir. Facies axialis öteki parmağa bakar." }
+  - { s: "Phalanx proximalis'e ait iki susam kemiği art. metacarpophalangea'nın gerisinde yer alır.", c: true, a: "Phalanx distalis'in tek susam kemiği ise art. interphalangea distalis'tedir." }
+bosluk:
+  - { s: "Olecranon'un tepesindeki kabartıya tuber ___ denir.", c: ["olecrani"], a: "Çıkıntı sayısı türe göre değişir." }
+  - { s: "Olecranon'un öne bakan sivri çıkıntısı processus ___ adını alır.", c: ["anconeus"], a: "Hemen altında incisura trochlearis bulunur." }
+  - { s: "Radius ile ulna arasındaki açıklığa spatium ___ antebrachii denir.", c: ["interosseum"], a: "Equidae'de bir, ruminantta iki tanedir." }
+  - { s: "Karnivorda os carpi radiale ile os carpi ___ birleşmiştir.", c: ["intermedium"], a: "Bu yüzden üst sırada dört yerine üç kemik vardır." }
+  - { s: "Ruminantta os carpale secundum ile os carpale ___ birleşmiştir.", c: ["tertium"], a: "Os carpale primum da bulunmadığı için alt sırada iki kemik kalır." }
+  - { s: "Karnivorda ___, domuzda ___ parmak bulunur.", c: ["5|beş", "4|dört"], a: "Ruminantta 2, Equidae'de 1 parmak vardır." }
+  - { s: "M. flexor digitorum superficialis, phalanx media üzerindeki tuberositas ___ adlı kabartıya tutunur.", c: ["flexoria"], a: "Bu kabartıya torus palmaris de denir." }
+  - { s: "Phalanx distalis'in yere bakan yüzü facies ___ adını alır.", c: ["solearis|solaris|soleare"], a: "Dış sınırı margo solearis'tir." }
+  - { s: "İşaretli çentiğin adı incisura ___ biçimindedir.", g: anatomi/metacarpus-rum-dorsal.webp, n: [42.2, 90], c: ["intertrochlearis"], a: "Ruminantta alt uçtaki iki makarayı birbirinden ayırır." }
+  - { s: "İşaretli çıkıntı processus ___ adını alır.", g: anatomi/phalanx-distalis-eq-dorsal.webp, n: [50, 46.4], c: ["extensorius"], a: "M. extensor digitorum communis buraya tutunur." }
+test:
+  - { s: "Tuber olecrani'si üç çıkıntılı olan hayvan hangisidir?", o: ["At", "Sığır", "Köpek", "Koyun", "Merkep"], c: 2, a: "Equidae'de tek, büyük ruminantta iki çıkıntı vardır. Küçük ruminantınki tek kabul edilir." }
+  - { s: "Equidae'de processus styloideus lateralis'in radius'a ait olmasının nedeni nedir?", o: ["Ulna'nın yukarıda bitmesi", "Radius'un ulna'dan ayrı olması", "Tuber olecrani'nin tek çıkıntılı olması", "Carpale primum'un bulunmaması", "Radius'un ulna'dan kısa olması"], c: 0, a: "Ulna radius'un üst üçte birinde bittiği için alt uçtaki çıkıntıyı oluşturamaz." }
+  - { s: "Caudalden bakılan bir ön kol kemiğinde tuber olecrani sola eğimlidir. Bu kemik için ne söylenir?", o: ["Sağ ön kola aittir", "Yalnız Equidae'ye aittir", "Tarafı belirlenemez", "Sol ön kola aittir", "Arka bacağa aittir"], c: 3, a: "Caudalden bakınca tuber olecrani hangi yöne eğimliyse kemik o yöne aittir." }
+  - { s: "Üst sırada dört, alt sırada üç carpus kemiği bulunan hayvan hangisidir?", o: ["Köpek", "At", "Sığır", "Koyun", "Kedi"], c: 1, a: "Equidae'de yalnız os carpale primum eksiktir. Karnivorda düzen 3 + 4, ruminantta 4 + 2'dir." }
+  - { s: "Os carpale primum aşağıdaki hayvanların hangisinde bulunur?", o: ["At", "Sığır", "Merkep", "Koyun", "Köpek"], c: 4, a: "Equidae ve ruminantta bu kemik yoktur." }
+  - { s: "I ve II. metacarpal kemikleri bulunmayan, V. kemiği tali olan hayvan hangisidir?", o: ["Sığır", "At", "Köpek", "Kedi", "Merkep"], c: 0, a: "Ruminantta III ve IV tam gelişmiştir. Equidae'de I ve V bulunmaz." }
+  - { s: "Hangisi ruminant metacarpus'una özgü bir yapıdır?", o: ["Tuberositas ossis metacarpalis III", "Trochlea", "Sulcus longitudinalis dorsalis", "Verticillus", "Facies articularis"], c: 2, a: "Incisura intertrochlearis gibi, III ve IV. kemiğin yan yana oluşunun izidir." }
+  - { s: "Bir tarak kemiğinin üst eklem yüzü yarım ay biçiminde, alt ucunda iki makara var. Bu kemik hangisidir?", o: ["At metacarpus'u", "At metatarsus'u", "Köpek metatarsus'u", "Sığır metacarpus'u", "Sığır metatarsus'u"], c: 3, a: "Yarım ay biçimi metacarpus'u, incisura intertrochlearis ile ayrılmış iki makara ruminantı gösterir." }
+  - { s: "Facies flexoria ile planum cutaneum'u birbirinden ayıran yapı hangisidir?", o: ["Margo coronalis", "Linea semilunaris", "Sulcus parietalis lateralis", "Margo solearis", "Processus extensorius"], c: 1, a: "Phalanx distalis'in taban tarafındaki yay biçimli çizgidir." }
+  - { s: "Kas ile tutunduğu yapı hangi seçenekte doğru eşleşmiştir?", o: ["M. flexor digitorum profundus: tuberositas flexoria", "M. flexor digitorum superficialis: facies flexoria", "M. extensor digitorum communis: margo solearis", "M. flexor digitorum superficialis: processus extensorius", "M. flexor digitorum profundus: facies flexoria"], c: 4, a: "Yüzeyel bükücü phalanx media'daki tuberositas flexoria'ya, ortak ekstensor processus extensorius'a tutunur." }
+  - { s: "Susam kemiklerinin görevi hangisidir?", o: ["Kirişlerin kaymasını kolaylaştırmak", "Kemik iliği üretmek", "Metacarpal kemikleri kaynaştırmak", "Ulna'yı radius'a bağlamak", "Parmak sayısını artırmak"], c: 0, a: "Parmak eklemlerinin gerisinde durur, eklem yüzünü de tamamlarlar." }
+  - { s: "Fotoğraftaki ön kol, işaretli yer göz önüne alınırsa hangi hayvanındır?", g: anatomi/on-kol-eq-lateral.webp, n: [43.5, 41], o: ["Sığır", "Köpek", "At", "Koyun", "Kedi"], c: 2, a: "Ulna radius'un üst üçte birinde bitip onunla kaynaşır, bu Equidae'ye özgüdür." }
+  - { s: "A ve B ile gösterilen yapılar sırasıyla hangisidir?", g: anatomi/phalanx-distalis-eq-taban.webp, n: [[59.4, 53, A], [74.4, 82, B]], o: ["Margo coronalis, margo solearis", "Linea semilunaris, margo coronalis", "Sulcus parietalis, facies parietalis", "Linea semilunaris, margo solearis", "Planum cutaneum, processus palmaris"], c: 3, a: "Kemiğe tabandan bakılıyor. Çizgi facies flexoria'nın sınırı, dış kenar margo solearis'tir." }
+  - { s: "Fotoğraftaki olecranon hangi hayvanındır?", g: anatomi/olecranon-car.webp, n: [[51.5, 33.5], [44.5, 39.5], [74, 36]], o: ["At", "Köpek", "Sığır", "Merkep", "Koyun"], c: 1, a: "Tuber olecrani'nin işaretli üç çıkıntısı karnivoru gösterir." }
+uzun:
+  - s: "Ön kol iskeletini Equidae, ruminant ve karnivorda karşılaştır."
+    c: |
+      | Özellik | Equidae | Büyük ruminant | Karnivor |
+      |---|---|---|---|
+      | Ulna | Radius'un üst üçte birinde biter | Distale kadar iner | Radius'tan ayrı kemiktir |
+      | Processus styloideus lateralis | Radius'a ait | Ulna'ya ait | |
+      | Spatium interosseum antebrachii | Bir (proximale) | İki (proximale, distale) | |
+      | Tuber olecrani | Tek çıkıntı | İki çıkıntı | Üç çıkıntı |
+
+      Küçük ruminantta radius ve ulna birleşir. Tuber olecrani iki çıkıntılı görünse de tek kabul edilir.
+    olcut: ["Ulna'nın uzunluğu üç grupta doğru", "Processus styloideus farkı ulna'nın uzunluğuna bağlanmış", "Tuber olecrani çıkıntı sayıları doğru"]
+  - s: "Bir ön kol kemiğinin sağ mı sol mu olduğunu bulmak için kullanılan iki yöntemi anlat."
+    c: |
+      **1. Üstten bakmak:** Fovea capitis radii üzerindeki iki eklem yüzünden geniş olanı medialdedir. Tuber olecrani caudalde durur. Bu iki yön birlikte kemiğin tarafını verir.
+
+      **2. Arkadan bakmak:** Kemiğe caudalden bakılır. Tuber olecrani hangi yöne eğimliyse kemik o yöne aittir.
+    olcut: ["Geniş yüzün medialde olduğu yazılmış", "Tuber olecrani'nin caudalde olduğu belirtilmiş", "İkinci yöntemde bakış yönü doğru"]
+  - s: "Carpus kemiklerinin temel düzenini ve türlere göre değişimini açıkla."
+    c: |
+      Temel düzende iki sırada sekiz kemik vardır. Medialden laterale:
+
+      - Üst sıra: os carpi radiale, intermedium, ulnare, accessorium
+      - Alt sıra: os carpale primum, secundum, tertium, quartum
+
+      **Karnivor (3 + 4 = 7):** Radiale ile intermedium birleşmiştir.
+
+      **Equidae (4 + 3 = 7):** Carpale primum yoktur.
+
+      **Ruminant (4 + 2 = 6):** Carpale primum yoktur, secundum ile tertium birleşmiştir.
+    olcut: ["Sekiz kemik doğru sırayla sayılmış", "Üç türün toplamı doğru", "Birleşen ve bulunmayan kemikler doğru"]
+  - s: "Phalanx distalis'in yüzlerini ve kenarlarını, kirişlerin tutunduğu yerlerle birlikte anlat."
+    c: |
+      - **Facies parietalis:** Öne ve yana bakar. Üst sınırı margo coronalis'tir. Önde processus extensorius bulunur, m. extensor digitorum communis tutunur. Yanlarda sulcus parietalis lateralis ve medialis vardır.
+      - **Facies solearis:** Yere bakar. Dış sınırı margo solearis'tir.
+      - **Facies flexoria:** Arkadadır, m. flexor digitorum profundus tutunur. Linea semilunaris onu planum cutaneum'dan ayırır. Bu bölgede foramen soleare laterale ve mediale bulunur.
+
+      Equidae'de arkaya doğru processus palmaris lateralis ve medialis uzanır. Ruminantta yan yüzler facies axialis ve abaxialis adını alır.
+    olcut: ["Üç yüz yönleriyle yazılmış", "Margo coronalis ve margo solearis ayrılmış", "İki kirişin tutunma yeri doğru"]

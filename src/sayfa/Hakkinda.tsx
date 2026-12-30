@@ -1,4 +1,4 @@
-import { kunye } from 'virtual:dizin'
+import { dizin, foto, kunye } from 'virtual:dizin'
 import { gorselYolu, useBaslik } from '../ortak'
 export default function Hakkinda() {
   useBaslik('Kaynaklar | Vetnot')
@@ -7,6 +7,7 @@ export default function Hakkinda() {
       <h1 className="text-4xl">Kaynaklar</h1>
       <div className="metin mt-5">
         <p>Ders içeriği yalnızca veteriner fakültesi ders slaytlarından derlendi. Şemalar bu site için yeniden çizildi; fotoğraflar ve mikroskop görüntüleri ders slaytlarından alındı, hakları sahiplerine aittir.</p>
+        {dizin.anatomi.bolumler.length > 0 && <p>Anatomi dersinin kaynağı <a href="https://www.veterinaryanatomyacademy.com" target="_blank" rel="noreferrer">Veterinary Anatomy Academy</a> ders notlarıdır; konular burada yeniden yazıldı, şemalar yeniden çizildi. {foto && (import.meta.env.VITE_ONIZLEME ? 'Kemik ve iskelet fotoğrafları Veterinary Anatomy Academy\'ye aittir; bu özel kopya yalnızca kişisel çalışma içindir.' : 'Kemik ve iskelet fotoğrafları Veterinary Anatomy Academy\'ye aittir ve izinle kullanılmıştır.')}</p>}
         <p>Notlar ders çalışmaya yardımcı olmak içindir, dersin kendisinin ve hocalarının verdiği kaynakların yerini tutmaz. Bir çelişki görürsen slaytı ve hocanı esas al.</p>
         <p>Okuma ilerlemen ve sınav puanların yalnızca bu tarayıcıda saklanır, hiçbir yere gönderilmez.</p>
       </div>

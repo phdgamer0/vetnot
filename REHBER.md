@@ -1,6 +1,6 @@
 # İçerik yazım rehberi (tüm ders yazarları için)
 
-Site: veteriner öğrencileri için Türkçe, etkileşimli ders notları. Dersler: `biyokimya`, `fizyoloji`, `viroloji`, `mikrobiyoloji`.
+Site: veteriner öğrencileri için Türkçe, etkileşimli ders notları. Dersler: `anatomi`, `biyokimya`, `fizyoloji`, `viroloji`, `mikrobiyoloji`.
 
 ## 0. Değişmez kurallar
 1. **Yalnızca slaytlardaki bilgi.** Slaytta olmayan hiçbir olgu, sayı, örnek, ilaç, tür ekleme. Bağlayıcı cümle kurmak, sırayı düzeltmek, slayttaki bilgiyi daha açık anlatmak serbest. Slayttaki bir şekilde görünen bilgi de slayt bilgisidir (İngilizceyse Türkçeleştir).
@@ -132,7 +132,23 @@ noktalar:                             # x,y yüzde; tıklayınca açıklama
 ```widget
 ad: fizyoloji/Nefron        # src/widgets/fizyoloji/Nefron.tsx
 ```
+```farklar
+baslik: "Scapula: Equidae ile büyük ruminant"
+turler: [Equidae, Büyük ruminant]        # 2-4 tür
+farklar:
+  - ad: Tuber spinae scapulae            # sekme adı, kısa
+    metin: isteğe bağlı ortak açıklama
+    degerler: [Belirgindir, Belirgin değildir]              # tür sırasıyla
+    gorseller: [anatomi/a.webp, anatomi/b.webp]             # isteğe bağlı, tür sırasıyla
+    cerceve: [[51.1, 23.8, 24, 23.7], null]                 # isteğe bağlı: [x, y, en, boy] yüzde; birden çoksa [[..],[..]]
+```
+```kaslar
+baslik: Omuz ve kol kasları
+kaslar:
+  - { ad: M. brachialis, origo: "...", insertio: "...", fonksiyon: "...", innervasyon: "...", not: "tür farkı ya da özellik" }
+```
 ~~~
+`etiketli` bloğunda okur "Kendini sına" ile adı söylenen yapıyı fotoğrafta bulur (aynı adlı noktalar tek soru sayılır), görseli büyütebilir. `farklar` bloğunda "Türü tanı" oyunu, `kaslar` bloğunda bilgileri gizleme vardır; bunlar kendiliğinden gelir.
 Resim: `![Alt yazı](fizyoloji/dosya.webp)` tek başına satırda. Yan yana 2-4 resim: art arda satırlar, arada boş satır yok.
 
 Her bölümde en az: 2-3 şema (akis/dongu/agac/svg/etiketli), 1 tablo veya karsilastir, 2 etkileşimli blok (esles/sirala/gruplandir/kartlar/adimlar/widget), uygun yerde grafik ve 2-6 görsel. YAML'da iki nokta, tırnak, # içeren metni çift tırnağa al.
@@ -165,6 +181,7 @@ uzun:          # 4-6
       Markdown örnek cevap, tam ve düzenli.
     olcut: ["Değerlendirme ölçütü 1", "ölçüt 2"]
 ```
+Her türden soruya görsel eklenebilir: `g: anatomi/femur-eq.webp` ve işaret `n: [60.7, 12.3]` (yüzde) ya da harfli `n: [[38, 44.8, A], [33, 48.9, B]]`. Soru metni "İşaretli yapı…" ya da "A ile gösterilen…" diye başlar.
 Kaliteli soru: ezber + anlama + yorum karışık; doğru şık yerleri dağılsın; doğru şık en uzun olan olmasın; "hepsi/hiçbiri" nadiren; şıklar aynı türden; ipucu vermesin; her sorunun `a` açıklaması olsun. Boşluk cevabı 1-3 kelime olsun, hem yalın hem olası yazımları `|` ile ekle.
 
 ## 4. Sınavlar: `content/<ders>/sinavlar/*.yaml`

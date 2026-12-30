@@ -1,0 +1,61 @@
+- no: 1
+  sorular:
+    - { t: test, s: "Diz kapağı kemiğinin Latince adı nedir?", o: ["Talus", "Fibula", "Patella", "Calcaneus", "Os malleolare"], c: 2, a: "Femur'un trochlea'sı üzerinde kayan kemiktir. Talus ve calcaneus tarsus kemikleridir." }
+    - { t: dy, s: "Tibia ile fibula'ya birlikte ossa cruris denir.", c: true, a: "Diz ile tarsus arasındaki bölümün kemikleridir." }
+    - { t: bosluk, s: "Kalça ekleminin os coxae üzerindeki çukuruna ___ denir.", c: ["acetabulum|asetabulum"], a: "Femur'un caput'u ile eklemleşir." }
+    - { t: test, s: "Kaburgalarla sternum arasındaki eklemlere ne ad verilir?", o: ["Articulationes sternocostales", "Articulationes costovertebrales", "Synchondroses sternales", "Articulationes costochondrales", "Articulationes columnae vertebralis"], c: 0, a: "Costovertebrales kaburga ile omur, costochondrales kaburga kemiği ile kendi kıkırdağı arasındadır." }
+- no: 2
+  sorular:
+    - { t: test, s: "Linea glutea hangi kemiğin üzerindedir?", o: ["Femur", "Os pubis", "Sacrum", "Os ischii", "Os ilium"], c: 4, a: "Ala ossis ilii'nin facies glutea'sından geçer. Türlere göre yeri değişir." }
+    - { t: test, s: "Talus ve calcaneus hangi kemik grubundandır?", o: ["Ossa cruris", "Ossa tarsi", "Ossa metatarsalia", "Ossa sesamoidea", "Ossa digitorum pedis"], c: 1, a: "Tarsus'un üst sırasını oluştururlar." }
+    - { t: test, s: "Promontorium hangi kemikte bulunur?", o: ["Os ilium", "Os pubis", "Os ischii", "Sacrum", "Femur"], c: 3, a: "Diameter conjugata, symphysis pelvina'nın ön ucundan sacrum'daki bu noktaya çizilir." }
+    - { t: dy, s: "Meniscus articularis, diz ekleminde bulunan yarımay biçimli fibro-kıkırdaktır.", c: true, a: "Tam uymayan eklem yüzlerinin uyumunu artırır." }
+    - { t: bosluk, s: "İki omur gövdesinin disk aracılığıyla kurduğu yarı hareketli eklem symphysis ___'tir.", c: ["intervertebralis"], a: "Arada fibro-kıkırdaktan discus intervertebralis bulunur." }
+- no: 3
+  sorular:
+    - { t: test, s: "Equidae ve büyük ruminant femur'unu 'var ya da yok' biçiminde ayıran yapı hangisidir?", o: ["Fovea capitis", "Fossa trochanterica", "Condylus medialis", "Fossa supracondylaris", "Trochanter tertius"], c: 4, a: "Fovea ve fossa'lar iki türde de vardır, yalnız derinlikleri değişir. Trochanter tertius ruminantta hiç bulunmaz." }
+    - { t: test, s: "Hangi tür ve özellik eşleştirmesi doğrudur?", o: ["Equidae: fibula kalıntı hâlinde", "Karnivor: cochlea tibiae'nin orta çıkıntısı düz", "Küçük ruminant: tuber ischiadicum üç çıkıntılı", "Büyük ruminant: trochanter major iki parçalı", "Equidae: linea glutea laterale yakın"], c: 2, a: "Fibula ruminantta kalıntıdır, karnivorda çıkıntı verevdir, iki parçalı trochanter major Equidae'dedir, linea glutea büyük ruminantta laterale yakındır." }
+    - { t: test, s: "Synchondrosis ile symphysis arasındaki temel fark nedir?", o: ["Birinde hyalin, ötekinde fibro-kıkırdak bulunması", "Birinin yalnız kafatasında bulunması", "Birinin kapsülünün iki, ötekinin tek tabakalı olması", "Birinin yalnız ruminantta görülmesi", "Birinde synovia bulunması"], c: 0, a: "Synchondrosis'te hyalin kıkırdak vardır ve yaşla kemikleşebilir. Symphysis'te fibro-kıkırdak hafif harekete izin verir." }
+    - { t: dy, s: "Ruminantta ikinci metatarsal kemik tali olarak bulunur, ikinci metacarpal kemik ise bulunmaz.", c: true, a: "Ön bacakta tali olan beşinci metacarpal'dir. Ruminantın ön ve arka bacağı bu yönden farklıdır." }
+    - { t: bosluk, s: "Yüzleri birbirine tam uyan menteşe eklemin (congruent ginglymus) örneği articulatio ___'dir.", c: ["cubiti"], a: "Yüzleri tam uymayan menteşe ekleme örnek ise articulatio femorotibialis'tir." }
+- no: 4
+  sorular:
+    - { t: test, s: "Bir arka bacakta üç bulgu var. I. Cochlea tibiae'nin orta çıkıntısı verev. II. Tuberositas tibiae üzerinde oluk var. III. Trochanter major iki parçalı. Hangileri hayvanın Equidae olduğunu tek başına gösterir?", o: ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"], c: 3, a: "Verev çıkıntı karnivorda da görülür. Sulcus tuberositatis tibiae ve incisura trochanterica ile bölünmüş trochanter major Equidae'ye özgüdür." }
+    - { t: test, s: "Uç noktalarının hepsi os ilium üzerinde olan iki pelvis çapı hangileridir?", o: ["Girişin dorsal çapı ile boşluğun arka çapı", "Diameter conjugata ile diameter verticalis", "Girişin orta çapı ile boşluğun ön çapı", "Girişin ventral çapı ile boşluğun orta çapı", "Girişin dorsal çapı ile diameter conjugata"], c: 2, a: "Giriş orta çapı linea arcuata'daki tuberculum m. psoas minoris'ler, boşluğun ön çapı incisura ischiadica major'lar arasındadır. İkisi de os ilium'dadır." }
+    - { t: test, s: "Bir eklemde yüzler tam uymuyor, araya yarımay biçimli kıkırdaklar girmiş, kapsülün içinde çapraz bağlar var. Eklem hangisidir?", o: ["Articulatio coxae", "Articulatio cubiti", "Articulatio temporomandibularis", "Articulatio humeri", "Articulatio femorotibialis"], c: 4, a: "Meniscus'lar ve ligamenta cruciata diz eklemini tanıtır. Çenede discus, omuz ve kalçada labrum bulunur." }
+    - { t: dy, s: "Laminae nuchae'si bulunmayan hayvanda dens'i lig. longitudinale dentis tutar.", c: false, a: "Laminae nuchae karnivorda yoktur. Karnivorda dens'i lig. transversum atlantis, lig. apicis dentis ve ligg. alaria tutar, lig. longitudinale dentis Equidae ve ruminanttadır." }
+    - { t: bosluk, s: "Parmağın arka yüzünde phalanx media'ya tutunan kiriş kopmuş, phalanx distalis'e giden sağlam kalmış. Kopan kiriş m. flexor digitorum ___ kasınındır.", c: ["superficialis"], a: "Bu kas phalanx media'daki tuberositas flexoria'ya tutunur. M. flexor digitorum profundus bir kemik daha aşağı iner, phalanx distalis'in facies flexoria'sına tutunur." }
+    - t: uzun
+      s: "Arazide büyük boy bir hayvana ait üç kemik bulunuyor. Os coxae: incisura acetabuli dar, tuber ischiadicum üç çıkıntılı, spina ischiadica yüksek ve keskin. Femur: trochanter tertius yok, trochanter major tek parça. Tibia: cochlea'nın orta çıkıntısı düz. Hayvan hangi gruptandır? Kanıtlarını kemik kemik açıkla ve hayvan Equidae olsaydı ne göreceğini yaz."
+      c: |
+        Kemikler **büyük ruminanta** (sığır) aittir.
+
+        | Kemik | Görülen | Equidae olsaydı |
+        |---|---|---|
+        | Os coxae | Incisura acetabuli dar | Derin çentik |
+        | | Tuber ischiadicum üç çıkıntılı | İki parçalı |
+        | | Spina ischiadica yüksek ve keskin | Alçak ve küt |
+        | Femur | Trochanter tertius yok | Trochanter tertius var |
+        | | Trochanter major tek parça | Incisura trochanterica ile pars cranialis ve pars caudalis'e ayrılmış |
+        | Tibia | Cochlea'nın orta çıkıntısı düz | Vücut eksenine verev |
+
+        Tibia'da ayrıca os malleolare için bir eklem yüzü ve kalıntı hâlinde fibula beklenir. Equidae'de tuberositas tibiae üzerinde sulcus tuberositatis tibiae bulunurdu.
+      olcut: ["Büyük ruminant sonucuna varılmış", "Os coxae'deki üç kanıt Equidae ile karşılaştırılmış", "Femur'daki iki kanıt karşılaştırılmış", "Tibia'daki kanıt karşılaştırılmış"]
+- no: 5
+  sorular:
+    - { t: test, s: "I. Incisura acetabuli derin çentik. II. Tuber ischiadicum iki parçalı. III. Linea glutea laterale yakın. IV. Tuber coxae ortadan basık. Aynı os coxae'de birlikte görülebilenler hangileridir?", o: ["I ve III", "II ve III", "I, II ve III", "I, II ve IV", "II, III ve IV"], c: 3, a: "I, II ve IV Equidae özelliğidir. Laterale yakın linea glutea büyük ruminanttadır." }
+    - { t: test, s: "Arka ayağında iki tam gelişmiş metatarsal ve yalnız medialde bir tali kemik bulunan hayvanın tarsus'unda ne beklersin?", o: ["Yedi ayrı kemik", "Yalnız os tarsale primum ile secundum kaynaşması", "Secundum ile tertium ve quartum ile centrale kaynaşması", "Talus ile calcaneus kaynaşması", "Primum ile secundum ve tertium ile quartum kaynaşması"], c: 2, a: "III ve IV gelişmiş, II tali ise hayvan ruminanttır. Primum ile secundum kaynaşması Equidae'ye özgüdür." }
+    - { t: test, s: "Hangi sıralamada birleşmeleri kuran doku sırasıyla bağ dokusu, hyalin kıkırdak, fibro-kıkırdak ve kastır?", o: ["Sutura, symphysis pelvina, sternebra'lar arası, ön bacak ile gövde", "Radius ile ulna, os sphenoidale ile os occipitale, omurlar arası, ön bacak ile gövde", "Omurlar arası, gomphosis, symphysis pelvina, radius ile ulna", "Ön bacak ile gövde, sternebra'lar arası, omurlar arası, sutura", "Gomphosis, omurlar arası, os sphenoidale ile os occipitale, ön bacak ile gövde"], c: 1, a: "Sırayla syndesmosis, synchondrosis, symphysis ve synsarcosis'tir." }
+    - { t: test, s: "Bir köpekte yalnız ligg. alaria kopmuştur. En doğrudan beklenen sonuç hangisidir?", o: ["Articulatio atlantooccipitalis'te başın aşağı yukarı hareketi durur", "Çene geriye doğru kayar", "Bel yana aşırı bükülür", "Rotation sırasında dens'in dönmesi yeterince sınırlanamaz", "Kaburgalar yukarı kalkamaz"], c: 3, a: "Ligg. alaria dens'in yanlarından foramen magnum'a gider ve dönmeyi sınırlar. Yana bükülmeyi ligg. intertransversaria sınırlar." }
+    - { t: dy, s: "Equidae ile karnivor, hem incisura acetabuli'nin derinliği hem de cochlea tibiae'nin orta çıkıntısının yönü bakımından birbirine benzer.", c: true, a: "İkisinde de çentik derin, çıkıntı verevdir. Fibula'nın boyu ise onları ayırır." }
+    - { t: bosluk, s: "Bir femur'u dik tutuyorsun. Trochlea femoris senden öteye bakıyor, caput femoris solunda kalıyor. Kemik ___ femur'dur.", c: ["sağ|sag"], a: "Caput mediale, trochanter major laterale bakar. Caput solda kalıyorsa lateral taraf sağdır." }
+- no: 6
+  sorular:
+    - { t: test, s: "Fotoğraftaki os coxae hangi hayvana aittir?", g: anatomi/os-coxae-brum-dorsal.webp, o: ["Kedi", "Sığır", "At", "Köpek", "Eşek"], c: 1, a: "Spina ischiadica yüksek ve keskin, linea glutea laterale yakındır." }
+    - { t: bosluk, s: "İşaretli sırtın adı spina ___'dır.", g: anatomi/pelvis-eq-dorsal.webp, n: [38, 54.5], c: ["ischiadica|iskiadika"], a: "Incisura ischiadica major ile minor arasında, acetabulum düzeyindedir. Equidae'de alçak ve küttür." }
+    - { t: test, s: "Fotoğrafta trochanter major (A), caput femoris (B) düzeyini aşıyor. Femur, karnivor ile küçük ruminanttan hangisine aittir ve neden?", g: anatomi/femur-krum-proximal-caudal.webp, n: [[33.5, 13, A], [70, 25, B]], o: ["Karnivora, çünkü trochanter major düzeyi aşmıştır", "Küçük ruminanta, çünkü facies articularis sesamoidea vardır", "Küçük ruminanta, çünkü trochanter major düzeyi aşmıştır", "Karnivora, çünkü trochanter tertius vardır", "Ayırt edilemez"], c: 2, a: "Karnivorda trochanter major caput düzeyine ancak yetişir." }
+    - { t: test, s: "İşaretli kemiğin boyuna bak. Bu bacak iskeleti hangi hayvana aittir?", g: anatomi/tibia-fibula-car.webp, n: [36, 40], o: ["Koyun", "Sığır", "At", "Köpek", "Keçi"], c: 3, a: "İşaretli fibula tibia'nın distal kısmına kadar iniyor. Ruminantta kalıntıdır, Equidae'de distal uca ulaşmaz." }
+    - { t: bosluk, s: "Fotoğraf femur'un ön (cranial) yüzünü gösteriyor. A caput femoris, B trochanter major'dur. Kemik ___ bacağa aittir.", g: anatomi/femur-eq-cranial.webp, n: [[24.1, 11, A], [78.4, 12.5, B]], c: ["sol"], a: "Kemiği doğru tutup arkasından baksaydın trochanter major solda kalırdı. Önden bakışta sağ ve sol yer değiştirir." }
+    - { t: bosluk, s: "Calcaneus'un işaretli medial çıkıntısının adı sustentaculum ___'dir.", g: anatomi/talus-calcaneus-medial.webp, n: [21.2, 60.5], c: ["tali"], a: "Adı talus'tan gelir ama calcaneus'un parçasıdır." }
+    - { t: test, s: "Phalanx distalis'te işaretli çıkıntı hangisidir?", g: anatomi/phalanx-distalis-eq-medial.webp, n: [56.8, 15.2], o: ["Tuberositas flexoria", "Linea semilunaris", "Margo solearis", "Trigonum phalangis proximalis", "Proc. extensorius"], c: 4, a: "Kemiğin önünde ve üstündedir, ekstensor kiriş buraya tutunur. Margo solearis ile linea semilunaris taban tarafındadır." }
+    - { t: test, s: "Os ilium'un iç yüzünde işaretli yapı hangisidir?", g: anatomi/pelvis-eq-cranial.webp, n: [38.6, 38.2], o: ["Facies auricularis", "Facies glutea", "Facies lunata", "Crista iliaca", "Eminentia iliopubica"], c: 0, a: "Tuberositas iliaca'nın altındaki, sacrum'a komşu eklem yüzüdür." }

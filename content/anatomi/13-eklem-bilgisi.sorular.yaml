@@ -1,0 +1,86 @@
+dy:
+  - { s: "Articulationes fibrosae grubunun öteki adı diarthrosis'tir.", c: false, a: "Öteki adı synarthrosis'tir. Diarthrosis sinoviyal eklemlerdir." }
+  - { s: "Sutura yalnız kafatası kemikleri arasında bulunur.", c: true, a: "Yaş ilerledikçe kemikleşir ve hareketsiz hâle gelir." }
+  - { s: "Synchondrosis'te kemikler fibro-kıkırdakla bağlanır.", c: false, a: "Hyalin kıkırdakla bağlanır. Fibro-kıkırdak symphysis'te bulunur." }
+  - { s: "Symphysis pelvina, özellikle doğumda hafif bir esneklik sağlar.", c: true, a: "Sağ ve sol os coxae'yi fibro-kıkırdakla birleştirir." }
+  - { s: "Synovia'yı eklem kapsülünün dış tabakası olan membrana fibrosa üretir.", c: false, a: "Synovia'yı içteki membrana synovialis üretir." }
+  - { s: "Dizdeki çapraz bağlar intracapsular ligamentlere örnektir.", c: true, a: "Yan bağlar ise kapsülün dışındadır, yani extracapsular'dır." }
+  - { s: "Flexion sırasında eklem açısı büyür.", c: false, a: "Küçülür. Açının büyümesi extension'dır." }
+  - { s: "Adduction, uzvu vücudun orta hattına yaklaştıran harekettir.", c: true, a: "Tersi abduction'dır." }
+  - { s: "Articulatio humeri iki kemik arasında kurulduğu için basit eklemdir.", c: true, a: "Articulatio simplex tanımı budur. Üç ya da daha fazla kemik katılırsa composita olur." }
+  - { s: "Articulatio atlantoaxialis elips tipinde bir eklemdir.", c: false, a: "Trochoidea, yani döner eklemdir. Elips tipindeki eklem articulatio atlantooccipitalis'tir." }
+bosluk:
+  - { s: "Dişlerin çene kemiklerindeki alveolus'lara bağlanmasına ___ denir.", c: ["gomphosis|gomfozis"], a: "Öteki adı articulatio dentoalveolaris'tir." }
+  - { s: "Rostrum sphenoidale'nin vomer'in oluğuna girmesiyle kurulan birleşmeye ___ denir.", c: ["schindylesis|şindilezis"], a: "Sutura çeşitleri arasında sayılır." }
+  - { s: "Synsarcosis'te iki kemiği birbirine bağlayan doku ___ dokusudur.", c: ["kas"], a: "Örneği, ön bacağın gövdeye bağlanmasıdır. Arada kıkırdak ya da eklem kapsülü yoktur." }
+  - { s: "Eklem yüzlerini örten kıkırdak ___ kıkırdaktır.", c: ["hyalin|hiyalin"], a: "Kaygan yüzeyi sürtünmeyi azaltır." }
+  - { s: "Eklem yüzleri arasındaki synovia dolu boşluğa ___ articulare denir.", c: ["cavum"], a: "Bu boşluk kemiklerin serbest hareketine izin verir." }
+  - { s: "Çene ekleminde yüzlerin arasında yükü dağıtan bir ___ articularis bulunur.", c: ["discus|disk"], a: "Diz ekleminde ise yarımay biçimli meniscus'lar vardır." }
+  - { s: "Uzvun, eklem merkezi sabit kalarak bir koni çizmesine ___ denir.", c: ["circumduction|sirkumdüksiyon|circumductio"], a: "Flexion, extension, abduction ve adduction'ı birleştirir." }
+  - { s: "Avuç içinin yukarı bakacak biçimde çevrilmesi ___ hareketidir.", c: ["supination|supinasyon|supinatio"], a: "Tersi olan pronation'da avuç içi aşağı bakar." }
+  - { s: "Diz eklemi, yüzleri tam uymadığı için ___ ginglymus sayılır.", c: ["incongruent|inkongruent|inkongrent|uyumsuz"], a: "Dirsek eklemi ise congruent ginglymus'tur." }
+  - { s: "Parmak eklemlerinde görülen eyer biçimli eklem tipi articulatio ___'tir.", c: ["sellaris"], a: "Articulatio interphalangea proximalis ve distalis bu tiptedir." }
+test:
+  - { s: "Aşağıdakilerden hangisi symphysis örneğidir?", o: ["Sternebra'lar arasındaki birleşme", "Omurlar arasındaki birleşme", "Os sphenoidale ile os occipitale arasındaki birleşme", "Ruminantta mandibula'nın iki yarısı arasındaki birleşme", "Radius ile ulna arasındaki birleşme"], c: 1, a: "Omurlar arasında fibro-kıkırdak disk bulunur. Radius ile ulna arası syndesmosis, öteki üçü synchondrosis örneğidir." }
+  - { s: "Kemik yüzlerinin üst üste bindiği sutura çeşidi ve örneği hangisidir?", o: ["Serrata, iki os frontale arası", "Plana, os palatinum ile maxilla arası", "Foliata, os frontale ile os nasale arası", "Squamosa, os temporale ile os parietale arası", "Schindylesis, sphenoid ile vomer arası"], c: 3, a: "Öteki eşleştirmeler doğru örneklerdir, ama kenarları üst üste binmez." }
+  - { s: "Synovia'nın görevleri için hangileri doğrudur? I. Sürtünmeyi azaltır. II. Eklem kıkırdağını besler. III. Kemikleri birbirine kaynaştırır.", o: ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Synovia kaygan bir sıvıdır, kemikleri birleştirmez." }
+  - { s: "Bir iğne eklem boşluğuna dışarıdan ulaşırken kapsülde hangi sırayla ilerler?", o: ["Membrana fibrosa, membrana synovialis, cavum articulare", "Membrana synovialis, membrana fibrosa, cavum articulare", "Cavum articulare, membrana synovialis, membrana fibrosa", "Cartilago articularis, membrana fibrosa, cavum articulare", "Membrana fibrosa, cartilago articularis, membrana synovialis"], c: 0, a: "Kapsülün dış tabakası lifli, iç tabakası sıvı üreten zardır." }
+  - { s: "Labrum articulare hangi eklemlerde bulunur?", o: ["Diz ve dirsek", "Çene ve diz", "Dirsek ve çene", "Omurlar arası eklemler", "Omuz ve kalça"], c: 4, a: "Küre eklemlerin yuvasını kenarından genişletir. Dizde meniscus, çenede discus vardır." }
+  - { s: "Ligamenta extracapsularia için doğru örnek hangisidir?", o: ["Dizin ön çapraz bağı", "Dizin arka çapraz bağı", "Dizin yan bağları", "Diz meniscus'u", "Çene ekleminin discus'u"], c: 2, a: "Yan (collateral) bağlar kapsülün dışındadır. Çapraz bağlar içindedir, meniscus ve discus bağ değildir." }
+  - { s: "Bükülmüş dirseğin açılıp ön bacağın düz hâle gelmesi hangi harekettir?", o: ["Extension", "Flexion", "Adduction", "Supination", "Rotation"], c: 0, a: "Eklem açısı büyümüştür." }
+  - { s: "Başın sağa ve sola çevrilmesi hangi hareketle ve hangi yapının ekseninde olur?", o: ["Circumduction, condylus occipitalis", "Flexion, atlas'ın kanadı", "Abduction, dens", "Rotation, dens", "Pronation, axis'in proc. spinosus'u"], c: 3, a: "Atlas, axis'in çıkıntısı olan dens etrafında döner." }
+  - { s: "Hangi eklem ve tip eşleştirmesi yanlıştır?", o: ["Articulatio coxae, spheroidea", "Articulatio cubiti, ginglymus", "Articulatio sacroiliaca, plana", "Articulatio atlantooccipitalis, trochoidea", "Articulatio interphalangea distalis, sellaris"], c: 3, a: "Articulatio atlantooccipitalis ellipsoidea tipindedir. Trochoidea olan articulatio atlantoaxialis'tir." }
+  - { s: "Articulationes manus neden bileşik eklem sayılır?", o: ["Kapsülü iki tabakalı olduğu için", "Eklem yüzleri düz olduğu için", "Yalnız ileri-geri hareket ettiği için", "Boşluğunda synovia bulunduğu için", "İkiden fazla kemik katıldığı için"], c: 4, a: "Composita olmanın ölçütü kemik sayısıdır." }
+  - { s: "Hareket yeteneği azdan çoğa doğru hangi sırada dizilmiştir?", o: ["Diarthrosis, amphiarthrosis, synarthrosis", "Synarthrosis, amphiarthrosis, diarthrosis", "Amphiarthrosis, synarthrosis, diarthrosis", "Synarthrosis, diarthrosis, amphiarthrosis", "Amphiarthrosis, diarthrosis, synarthrosis"], c: 1, a: "Lifli eklemde hareket yok denecek kadar az, kıkırdaksalda sınırlı, sinoviyalde tamdır." }
+  - { s: "Yaş ilerledikçe kemikleşebilen iki birleşme hangileridir?", o: ["Symphysis ve synsarcosis", "Gomphosis ve articulatio plana", "Sutura ve synchondrosis", "Synsarcosis ve sutura", "Articulatio sellaris ve symphysis"], c: 2, a: "İkisinde de aradaki doku zamanla kemiğe dönüşebilir." }
+  - { s: "Geniş ve çok yönlü harekete izin veren eklem tipi hangisidir?", o: ["Ginglymus", "Articulatio plana", "Gomphosis", "Articulatio trochoidea", "Articulatio spheroidea"], c: 4, a: "Küre biçimli çıkıntı çukur içinde her yöne dönebilir. Omuz ve kalça bu tiptedir." }
+  - { s: "İşaretli birleşme hangisidir?", g: anatomi/cranium-eq-ventral.webp, n: [77.4, 50.7], o: ["Synchondrosis intersphenoidalis", "Synchondrosis intermandibularis", "Synchondrosis sphenooccipitalis", "Sutura plana", "Symphysis intervertebralis"], c: 2, a: "Os sphenoidale ile os occipitale arasındadır. Synchondrosis intersphenoidalis daha rostraldedir." }
+uzun:
+  - s: "Eklem çıkıntısının şekline göre eklem tiplerini yazarak birer örnek ver."
+    c: |
+      - **Articulatio plana** (düz eklem): articulatio sacroiliaca
+      - **Articulatio spheroidea** (küre eklem): articulatio humeri ve articulatio coxae
+      - **Articulatio ellipsoidea** (condylaris): articulatio atlantooccipitalis
+      - **Ginglymus** (menteşe eklem)
+        - Congruent ginglymus: articulatio cubiti
+        - Incongruent ginglymus: articulatio femorotibialis
+      - **Articulatio trochoidea** (döner eklem): articulatio atlantoaxialis
+      - **Articulatio sellaris** (eyer eklem): articulatio interphalangea proximalis ve distalis
+    olcut: ["Altı temel tip yazılmış", "Ginglymus'un iki alt tipi ayrılmış", "Her tipe doğru örnek verilmiş"]
+  - s: "Eklemleri bağlayan dokuya göre üç gruba ayır. Her grubun öteki adını, hareket yeteneğini ve alt türlerini yaz."
+    c: |
+      **1. Articulationes fibrosae (synarthrosis):** Bağ dokusuyla bağlanır, hareket yoktur ya da çok azdır. Alt türleri syndesmosis, sutura ve gomphosis'tir.
+
+      **2. Articulationes cartilagineae (amphiarthrosis):** Kıkırdakla bağlanır, hareket sınırlıdır. Synchondrosis'te hyalin kıkırdak, symphysis'te fibro-kıkırdak bulunur. Slaytta kasla birleşme olan synsarcosis de burada sayılır.
+
+      **3. Articulationes synoviales (diarthrosis):** Kapsül, eklem boşluğu ve synovia vardır, tam hareketlidir. Yapısına göre simplex ve composita, çıkıntının şekline göre plana, spheroidea, ellipsoidea, ginglymus, trochoidea ve sellaris diye ayrılır.
+    olcut: ["Üç grup ve öteki adları doğru", "Bağlayan dokular doğru", "Hareket yetenekleri karşılaştırılmış", "Alt türler sayılmış"]
+  - s: "Eklem kapsülünün tabakalarını, eklem kıkırdağını ve synovia'yı görevleriyle anlat."
+    c: |
+      **Capsula articularis** eklemi sarar ve yüzleri bir arada tutar.
+
+      - **Membrana fibrosa:** dıştaki sert, lifli tabaka. Eklem yüzlerinin ayrılmasını önler.
+      - **Membrana synovialis:** içteki yumuşak tabaka. Synovia üretir. Katlantılarına plica synovialis, sıvı üretimini destekleyen küçük çıkıntılarına villi synoviales denir.
+
+      **Cartilago articularis** hyalin kıkırdaktır, eklem yüzünü örter, sürtünmeyi azaltır ve aşınmayı önler.
+
+      **Synovia** cavum articulare'yi doldurur. Sürtünmeyi azaltarak hareketi kolaylaştırır, kıkırdağı besler.
+    olcut: ["Kapsülün iki tabakası ve görevleri doğru", "Kıkırdağın türü ve görevi yazılmış", "Synovia'nın kaynağı ve iki görevi belirtilmiş"]
+  - s: "Sutura nedir? Çeşitlerini kenarlarının biçimine göre birer örnekle yaz."
+    c: |
+      Sutura yalnız kafatası kemikleri arasında görülen, kıvrımlı ya da düz kenarlı lifli eklemdir. Yaşla birlikte kemikleşir.
+
+      - **Serrata:** testere dişi, iki os frontale arası
+      - **Squamosa:** üst üste binen yüzler, os temporale ile os parietale arası
+      - **Foliata:** yaprak biçimli kenar, os frontale ile os nasale arası
+      - **Plana:** düz kenar, os palatinum ile maxilla'nın proc. palatinus'u arası
+      - **Schindylesis:** oluğa giren kemik, rostrum sphenoidale ile vomer arası
+    olcut: ["Tanım ve yeri doğru", "Beş çeşidin adı yazılmış", "Kenar biçimleri doğru", "Örnekler doğru"]
+  - s: "Birbirinin tersi olan üç hareket çiftini açıkla. Circumduction ile rotation arasındaki fark nedir?"
+    c: |
+      - **Flexion ve extension:** Eklem açısı flexion'da küçülür, extension'da büyür.
+      - **Abduction ve adduction:** Uzuv abduction'da orta hattan uzaklaşır, adduction'da orta hatta yaklaşır.
+      - **Pronation ve supination:** Ön kol ya da ayak pronation'da içe döner ve avuç içi aşağı bakar. Supination'da dışa döner ve avuç içi yukarı bakar.
+
+      **Circumduction**'da uzuv, eklem merkezi sabit kalarak daire ya da koni çizer. Flexion, extension, abduction ve adduction'ın birleşimidir. **Rotation**'da kemik yer değiştirmeden kendi ekseni etrafında döner. Örneği atlas'ın dens etrafında dönmesidir.
+    olcut: ["Üç çift doğru tanımlanmış", "Circumduction'ın birleşik hareket olduğu yazılmış", "Rotation'ın ekseni ve örneği verilmiş"]

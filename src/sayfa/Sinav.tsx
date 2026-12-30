@@ -6,6 +6,7 @@ import type { DersKodu, Sinav, Soru } from '../tipler'
 import { DERSLER, oku, SEVIYE, sil, TUR_ADI, useBaslik, yaz } from '../ortak'
 import { CevapKutusu, cevapli, dogruMu, SoruGovde, type Cevap } from '../blok/Sorular'
 import { Pencere } from '../blok/Cerceve'
+import { SoruGorseli } from '../blok/Fotograf'
 import { Bulunamadi, Yukleniyor } from './Parcalar'
 
 type Durum = { bitis: number; cevap: Record<number, Cevap>; bayrak: number[]; i: number }
@@ -86,9 +87,9 @@ function Suren({ S, d, kaydet, bitir }: { S: Sinav; d: Durum; kaydet: (f: (e: Du
             <SoruGovde key={d.i} q={q} no={d.i + 1} c={d.cevap[d.i]} goster={false} setC={(c) => kaydet((e) => ({ ...e, cevap: { ...e.cevap, [e.i]: c } }))} />
           </div>
           <div className="mt-4 flex justify-between gap-2">
-            <button className="dugme" disabled={d.i === 0} onClick={() => git(d.i - 1)}><ChevronLeft size={18} />Önceki</button>
-            <button className="dugme lg:hidden" onClick={() => setListe(true)}>{d.i + 1} / {n}</button>
-            {d.i === n - 1 ? <button className="dugme dugme-ana" onClick={() => setOnay(true)}>Sınavı bitir</button> : <button className="dugme dugme-ana" onClick={() => git(d.i + 1)}>Sonraki<ChevronRight size={18} /></button>}
+            <button className="dugme px-3 whitespace-nowrap sm:px-4" disabled={d.i === 0} onClick={() => git(d.i - 1)}><ChevronLeft size={18} />Önceki</button>
+            <button className="dugme px-3 whitespace-nowrap tabular-nums sm:px-4 lg:hidden" onClick={() => setListe(true)}>{d.i + 1} / {n}</button>
+            {d.i === n - 1 ? <button className="dugme dugme-ana px-3 whitespace-nowrap sm:px-4" onClick={() => setOnay(true)}>Sınavı bitir</button> : <button className="dugme dugme-ana px-3 whitespace-nowrap sm:px-4" onClick={() => git(d.i + 1)}>Sonraki<ChevronRight size={18} /></button>}
           </div>
         </div>
         <aside className="hidden lg:block"><div className="panel sticky top-36 p-4"><h2 className="mb-3 text-base">Sorular</h2>{Izgara}</div></aside>
@@ -130,7 +131,7 @@ function Sonuc({ S, ders, cevap, gecen, sureDoldu, tekrar }: { S: Sinav; ders: D
         {S.sorular.map((q, i) => { const ok = al(q, i) > 0; if (suz === 'yanlis' && q.t !== 'uzun' && ok) return null; return (
           <li key={i} className={`panel border-l-4 p-4 sm:p-5 ${q.t === 'uzun' ? 'border-l-[var(--accent)]' : ok ? 'border-l-[var(--iyi)]' : 'border-l-[var(--kotu)]'}`}>
             {q.t !== 'uzun' && !cevapli(q, cevap[i]) && <div className="mb-1 text-sm font-medium text-[var(--kotu)]">Boş bıraktın</div>}
-            {q.t === 'uzun' ? <><p className="text-[1.05rem] leading-relaxed"><span className="mr-2 font-semibold text-[var(--accent)]">{i + 1}.</span>{q.s}</p><div className="mt-3 rounded-lg border border-[var(--line)] px-4 py-3 whitespace-pre-line"><div className="mb-1 font-semibold">Senin cevabın</div>{(cevap[i] as string) || <span className="text-[var(--ink-2)]">Boş bıraktın.</span>}</div></> : <SoruGovde q={q} c={cevap[i]} setC={() => {}} goster no={i + 1} />}
+            {q.t === 'uzun' ? <>{q.g && <SoruGorseli g={q.g} n={q.n} />}<p className="text-[1.05rem] leading-relaxed"><span className="mr-2 font-semibold text-[var(--accent)]">{i + 1}.</span>{q.s}</p><div className="mt-3 rounded-lg border border-[var(--line)] px-4 py-3 whitespace-pre-line"><div className="mb-1 font-semibold">Senin cevabın</div>{(cevap[i] as string) || <span className="text-[var(--ink-2)]">Boş bıraktın.</span>}</div></> : <SoruGovde q={q} c={cevap[i]} setC={() => {}} goster no={i + 1} />}
             <CevapKutusu q={q} />
             {q.t === 'uzun' && <fieldset className="mt-3"><legend className="mb-1 font-semibold">Kendini puanla ({al(q, i).toLocaleString('tr', { maximumFractionDigits: 1 })} / 5)</legend>{q.olcut.map((o, k) => <label key={k} className="flex min-h-10 cursor-pointer items-center gap-3 leading-snug"><input type="checkbox" className="h-5 w-5 shrink-0 accent-[var(--accent)]" checked={!!olcut[`${i}-${k}`]} onChange={(e) => setOlcut((x) => ({ ...x, [`${i}-${k}`]: e.target.checked }))} />{o}</label>)}</fieldset>}
           </li>) })}

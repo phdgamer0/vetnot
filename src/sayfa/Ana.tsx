@@ -11,8 +11,8 @@ function Lam({ d }: { d: DersKodu }) {
   useEffect(() => { if (matchMedia('(hover: hover)').matches || !r.current) return; const o = new IntersectionObserver(([e]) => setNet(e.isIntersecting), { rootMargin: '-28% 0px -28% 0px' }); o.observe(r.current); return () => o.disconnect() }, [])
   const okunan = oku<string[]>(`okunan-${d}`, []).filter((x) => B.some((b) => b.ad === x)).length
   return (
-    <Link ref={r} to={`/ders/${d}`} data-ders={d} data-net={net} className="lam sm:min-h-[176px]" aria-label={`${DERSLER[d].ad}: ${B.length} bölüm, ${dizin[d].sinavlar.length} sınav`}>
-      <span className="lam-etiket"><span><span className="block font-baslik text-[clamp(1.15rem,4.6vw,1.6rem)] leading-tight font-semibold [hyphens:auto]" lang="tr">{DERSLER[d].ad}</span></span>
+    <Link ref={r} to={`/ders/${d}`} data-ders={d} data-net={net} className={`lam sm:min-h-[176px] ${d === 'anatomi' ? 'lam-genis' : ''}`} aria-label={`${DERSLER[d].ad}: ${B.length} bölüm, ${dizin[d].sinavlar.length} sınav`}>
+      <span className="lam-etiket"><span><span className="lam-ad block font-baslik leading-tight font-semibold">{DERSLER[d].ad}</span></span>
         <span className="mt-3 block text-sm leading-snug text-[var(--ink-2)]">{B.length} bölüm<br />{dizin[d].sinavlar.length} sınav{okunan > 0 && <><br /><span className="font-medium text-[var(--accent)]">{okunan} bölüm bitti</span></>}</span></span>
       <span className="lam-ornek"><Ornek d={d} /></span>
     </Link>

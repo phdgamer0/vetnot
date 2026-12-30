@@ -1,0 +1,86 @@
+dy:
+  - { s: "Os coxae; os ilium, os ischii ve os pubis'in zamanla kaynaşmasıyla oluşur.", c: true, a: "Bu üç kemik cingulum membri pelvini'yi kurar." }
+  - { s: "Tuber coxae, crista iliaca'nın medial ucundaki kabarıklıktır.", c: false, a: "Medial uçtaki tuber sacrale'dir. Tuber coxae lateral uçtadır." }
+  - { s: "Incisura ischiadica minor os ischii'nin yan kenarında bulunur.", c: true, a: "Incisura ischiadica major ise os ilium'un medial kenarındadır." }
+  - { s: "Facies auricularis, facies glutea'nın ortasında yer alır.", c: false, a: "Facies auricularis kanadın iç yüzünde, facies sacropelvina'dadır ve sacrum'a komşudur." }
+  - { s: "Equidae'de incisura acetabuli oldukça dardır.", c: false, a: "Equidae'de derin bir çentiktir. Dar olan ruminantlardakidir." }
+  - { s: "Büyük ruminantta spina ischiadica yüksek ve keskindir.", c: true, a: "Equidae'de alçak ve küttür." }
+  - { s: "Karnivorda facies glutea düz, küçük ruminantta kaşık gibi içbükeydir.", c: false, a: "Tam tersi: kaşığa benzeyen karnivordaki yüzdür." }
+  - { s: "Diameter conjugata ile diameter verticalis aynı noktadan, symphysis pelvina'nın ön ucundan başlar.", c: true, a: "Sacrum'da vardıkları yer farklıdır: biri promontorium, öteki facies pelvina." }
+  - { s: "İşaretli yapıya bakarak bu os coxae'nin karnivora ait olmadığı söylenebilir.", c: true, g: anatomi/os-coxae-krum-dorsal.webp, n: [60, 78], a: "İşaretli tuber ischiadicum üç çıkıntılıdır. Karnivorda tek parça olurdu." }
+bosluk:
+  - { s: "Arka bacağı gövdeye bağlayan kemere cingulum membri ___ denir.", c: ["pelvini"], a: "Os ilium, os ischii ve os pubis'ten kurulur." }
+  - { s: "Os ilium'un öne doğru genişleyen kanadına ___ ossis ilii denir.", c: ["ala"], a: "Dar bölümü ise corpus ossis ilii'dir." }
+  - { s: "Crista iliaca'nın medial ucundaki kabarıklık tuber ___'dir.", c: ["sacrale"], a: "Lateral uçtaki tuber coxae'dir." }
+  - { s: "Foramen obturatum'u os ___ ile os ischii çevreler.", c: ["pubis"], a: "Os ilium bu açıklığın kenarına katılmaz." }
+  - { s: "Acetabulum'un hilal biçimindeki eklem yüzüne facies ___ denir.", c: ["lunata"], a: "Ortasındaki çukur fossa acetabuli'dir." }
+  - { s: "Equidae'de linea glutea, ala ossis ilii'yi ortadan ___ parçaya ayırır.", c: ["iki|2"], a: "Büyük ruminantta bu çizgi laterale yakındır." }
+  - { s: "Diameter conjugata ile diameter verticalis arasındaki açıya ___ pelvis denir.", c: ["inclinatio"], a: "Bir uzunluk değil, açıdır." }
+  - { s: "Pelvis girişinin ventral enine çapı iki eminentia ___ arasında uzanır.", c: ["iliopubica"], a: "Dorsal çap iki ala ossis sacri, orta çap iki tuberculum m. psoas minoris arasındadır." }
+  - { s: "İşaretli açıklığın adı foramen ___'dur.", g: anatomi/acetabulum-eq.webp, n: [38, 59], c: ["obturatum"], a: "Incisura acetabuli bu açıklığa doğru bakar." }
+  - { s: "İşaretli kenar iki tuber ischiadicum arasında bir yay çizer. Adı arcus ___'tur.", g: anatomi/pelvis-eq-taban.webp, n: [50, 77.4], c: ["ischiadicus"], a: "Pelvis tabanının arka kenarıdır." }
+test:
+  - { s: "Aşağıdaki yapılardan hangisi os ilium üzerinde değildir?", o: ["Linea glutea", "Tuber sacrale", "Facies auricularis", "Incisura ischiadica minor", "Tuberculum m. psoas minoris"], c: 3, a: "Incisura ischiadica minor os ischii'nin yan kenarındadır." }
+  - { s: "Yapıların önden arkaya doğru sırası hangisidir?", o: ["Spina ischiadica, incisura ischiadica major, tuber ischiadicum, incisura ischiadica minor", "Incisura ischiadica major, spina ischiadica, incisura ischiadica minor, tuber ischiadicum", "Incisura ischiadica minor, spina ischiadica, incisura ischiadica major, tuber ischiadicum", "Tuber ischiadicum, spina ischiadica, incisura ischiadica major, incisura ischiadica minor", "Incisura ischiadica major, incisura ischiadica minor, spina ischiadica, tuber ischiadicum"], c: 1, a: "Spina ischiadica iki incisura'nın arasındadır, tuber ischiadicum en arkadadır." }
+  - { s: "Facies sacropelvina'nın sacrum'a komşu eklem yüzü hangisidir?", o: ["Facies iliaca", "Facies lunata", "Facies auricularis", "Facies glutea", "Tuberositas iliaca"], c: 2, a: "Facies iliaca lateral bölgedir, tuberositas iliaca eklem yüzünün üstündeki pürüzlü alandır." }
+  - { s: "Linea arcuata üzerinde bulunan kabartı hangisidir?", o: ["Tuberculum m. psoas minoris", "Tuberculum pubicum dorsale", "Tuberculum pubicum ventrale", "Tuber coxae", "Tuber sacrale"], c: 0, a: "Pelvis girişinin orta enine çapı da bu iki kabartı arasında ölçülür." }
+  - { s: "Bir os coxae'de tuber ischiadicum üç çıkıntılı, spina ischiadica yüksek ve keskin, linea glutea laterale yakındır. Kemik hangi hayvana aittir?", o: ["At", "Köpek", "Eşek", "Kedi", "Sığır"], c: 4, a: "Üç özellik de büyük ruminanta uyar. Equidae'de tuber iki parçalı, spina alçak ve küttür." }
+  - { s: "Equidae ile karnivor os coxae'sinin ortak özelliği hangisidir?", o: ["Üç çıkıntılı tuber ischiadicum", "Derin bir incisura acetabuli", "Kaşık gibi içbükey facies glutea", "Yüksek ve keskin spina ischiadica", "İki parçalı tuber ischiadicum"], c: 1, a: "Çentik ikisinde de derindir, ruminantlarda dardır." }
+  - { s: "Diameter verticalis hangi iki yer arasında ölçülür?", o: ["Symphysis pelvina'nın ön ucu ile promontorium", "İki ala ossis sacri", "Symphysis pelvina'nın arka ucu ile sacrum'un facies pelvina'sı", "Symphysis pelvina'nın ön ucu ile sacrum'un facies pelvina'sı", "İki spina ischiadica"], c: 3, a: "Promontorium'a giden eğik çap diameter conjugata'dır." }
+  - { s: "Pelvis girişinin orta enine çapının uç noktaları hangileridir?", o: ["İki spina ischiadica", "İki eminentia iliopubica", "İki tuberculum m. psoas minoris", "İki ala ossis sacri", "İki tuber coxae"], c: 2, a: "Spina ischiadica'lar boşluğun orta çapına aittir, girişinkine değil." }
+  - { s: "Hangisi cavum pelvis'te ölçülen bir enine çaptır?", o: ["İki incisura ischiadica major arası", "İki ala ossis sacri arası", "İki eminentia iliopubica arası", "Symphysis ile promontorium arası", "İki tuberculum m. psoas minoris arası"], c: 0, a: "Boşluğun ön çapıdır. Orta çap spina ischiadica'lar, arka çap tuber ischiadicum'ların iç kısımları arasındadır." }
+  - { s: "İşaretli yapı hangisidir?", g: anatomi/pelvis-eq-cranial.webp, n: [35.2, 70.8], o: ["Eminentia iliopubica", "Tuberculum pubicum dorsale", "Spina ischiadica", "Tuber sacrale", "Tuberculum m. psoas minoris"], c: 4, a: "Linea arcuata'nın üzerindedir. Eminentia iliopubica daha aşağıda, os pubis sınırındadır." }
+  - { s: "A ve B ile gösterilen yapılar sırasıyla hangileridir?", g: anatomi/acetabulum-eq.webp, n: [[46, 35, A], [57, 43.5, B]], o: ["Fossa acetabuli, facies lunata", "Facies lunata, fossa acetabuli", "Facies glutea, incisura acetabuli", "Facies lunata, foramen obturatum", "Incisura acetabuli, facies lunata"], c: 1, a: "Hilal biçimindeki düzgün yüz facies lunata, ortadaki pürüzlü çukur fossa acetabuli'dir." }
+  - { s: "Fotoğraftaki os coxae hangi hayvana aittir?", g: anatomi/os-coxae-car-lateral.webp, o: ["Koyun", "At", "Sığır", "Köpek", "Keçi"], c: 3, a: "Crista iliaca dışbükey, facies glutea kaşık gibi içbükeydir. Bunlar karnivor özelliğidir." }
+  - { s: "İşaretli tuber coxae'ye bakarak kemiğin hangi türe ait olduğunu ve nedenini seç.", g: anatomi/tuber-coxae-eq.webp, n: [24, 50], o: ["Büyük ruminant, çünkü ortadan şişkin tek parçadır", "Equidae, çünkü üç çıkıntılıdır", "Equidae, çünkü ortadan basık iki parçadır", "Büyük ruminant, çünkü ortadan basık iki parçadır", "Karnivor, çünkü dışbükeydir"], c: 2, a: "Büyük ruminantta tuber coxae ortadan şişkin ve tek parçadır." }
+uzun:
+  - s: "Os ilium'un bölümlerini, iki yüzünü ve kenarlarını üzerindeki yapılarla birlikte anlat."
+    c: |
+      Os ilium dar bir gövde (**corpus ossis ilii**) ile öne doğru genişleyen kanattan (**ala ossis ilii**) oluşur.
+
+      **Dış yüz, facies glutea:** Üzerinden linea glutea geçer.
+
+      **İç yüz, facies sacropelvina:** Lateralde facies iliaca, medialde pürüzlü tuberositas iliaca, onun altında sacrum'a komşu eklem yüzü facies auricularis bulunur.
+
+      **Ön kenar, crista iliaca:** Lateral ucu tuber coxae, medial ucu tuber sacrale'dir.
+
+      **Medial kenar:** Derin bir girinti yapar, incisura ischiadica major.
+
+      Kanattan os pubis'e inen iç kenar çizgisi linea arcuata'dır, üzerinde tuberculum m. psoas minoris vardır.
+    olcut: ["Gövde ve kanat ayrılmış", "İki yüz ve üzerindeki yapılar doğru", "Crista iliaca'nın iki ucu doğru", "Incisura ischiadica major ve linea arcuata yazılmış"]
+  - s: "Equidae ile büyük ruminantın os coxae'si arasındaki beş farkı yaz."
+    c: |
+      | Yapı | Equidae | Büyük ruminant |
+      |---|---|---|
+      | Incisura acetabuli | Derin bir çentik | Oldukça dar |
+      | Tuber ischiadicum | İki parçalı | Üç çıkıntılı |
+      | Linea glutea | Kanadı ortadan ikiye ayırır | Laterale yakın |
+      | Tuber coxae | Ortadan basık, iki parça | Ortadan şişkin, tek parça |
+      | Spina ischiadica | Alçak ve küt | Yüksek ve keskin |
+
+      En basit ayrım incisura acetabuli'dir.
+    olcut: ["Beş yapının adı yazılmış", "Her farkta tür doğru eşleştirilmiş", "En kolay ayrım belirtilmiş"]
+  - s: "Pelvis çaplarını gruplandır, her birinin uç noktalarını belirt. Inclinatio pelvis nedir?"
+    c: |
+      **1. Diameter conjugata:** Symphysis pelvina'nın ön ucundan promontorium'a çizilen eğik uzunluk.
+
+      **2. Diameter verticalis:** Aynı uçtan sacrum'un facies pelvina'sına çizilen dik uzunluk.
+
+      Bu ikisinin arasındaki açı **inclinatio pelvis**'tir.
+
+      **3. Diameter transversa**
+
+      - Apertura pelvis cranialis'te: dorsal çap iki ala ossis sacri, orta çap iki tuberculum m. psoas minoris, ventral çap iki eminentia iliopubica arasındadır.
+      - Cavum pelvis'te: ön çap iki incisura ischiadica major, orta çap iki spina ischiadica, arka çap iki tuber ischiadicum'un iç kısımları arasındadır.
+    olcut: ["Conjugata ve verticalis'in uç noktaları doğru", "Inclinatio pelvis açı olarak tanımlanmış", "Girişteki üç enine çap doğru", "Boşluktaki üç enine çap doğru"]
+  - s: "Elinde küçük boylu bir hayvana ait os coxae var. Karnivora mı, küçük ruminanta mı ait olduğunu hangi yapılara bakarak anlarsın?"
+    c: |
+      Dört yapıya bakarım:
+
+      1. **Incisura acetabuli:** Derin bir çentikse karnivor, oldukça darsa küçük ruminant.
+      2. **Facies glutea:** Kaşık gibi içbükeyse karnivor, düzse küçük ruminant.
+      3. **Crista iliaca:** Dışbükeyse karnivor, düzse küçük ruminant.
+      4. **Tuber ischiadicum:** Tek parçaysa karnivor, üç çıkıntılıysa küçük ruminant.
+
+      Ayrıma en basit yerden, incisura acetabuli'den başlarım, sonucu öteki üç yapıyla doğrularım.
+    olcut: ["Dört yapı sayılmış", "Her yapının iki türdeki hâli doğru", "Ayrımın sırası gerekçelendirilmiş"]

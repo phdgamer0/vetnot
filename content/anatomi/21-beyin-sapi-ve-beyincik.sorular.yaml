@@ -1,0 +1,82 @@
+dy:
+  - { s: "Myelencephalon, medulla oblongata'dan oluşur.", c: true, a: "Metencephalon ise pons ve cerebellum'dan oluşur. İkisi birlikte rhombencephalon'dur." }
+  - { s: "Cerebellum mesencephalon'un bir parçasıdır.", c: false, a: "Cerebellum, pons ile birlikte metencephalon'a aittir." }
+  - { s: "Decussatio pyramidum'da istemli hareketin lifleri karşı tarafa geçer.", c: true, a: "Bu yüzden sağ beyin vücudun sol tarafını yönetir." }
+  - { s: "Nucleus gracilis üst ekstremiteden gelen dokunma duyusunu işler.", c: false, a: "Nucleus gracilis alt ekstremiteye (arka bacak), nucleus cuneatus üst ekstremiteye (ön bacak) aittir." }
+  - { s: "Colliculi caudales işitme ile ilgili reflekslerin merkezidir.", c: true, a: "Colliculi rostrales ise görme refleksleriyle ilgilidir." }
+  - { s: "Fossa rhomboidea üçüncü ventrikülün tabanını oluşturur.", c: false, a: "Dördüncü ventrikülün tabanıdır." }
+  - { s: "Substantia nigra dopamin üreten hücrelerden oluşur.", c: true, a: "Tegmentum mesencephali'dedir. Dopamin eksikliği Parkinson hastalığıyla ilişkilidir." }
+  - { s: "Vermis, cerebellum'un iki yanındaki yarımkürelerin adıdır.", c: false, a: "Vermis orta hattadır. Yandakiler hemispherium cerebelli'dir." }
+  - { s: "Formatio reticularis yalnız mesencephalon'da bulunur.", c: false, a: "Medulla oblongata, pons ve crus cerebri düzeyinde, bütün beyin sapına yayılmıştır." }
+  - { s: "Sulcus pontocruralis, pons ile crus cerebri arasındaki oluktur.", c: true, a: "Pons ile medulla oblongata arasındaki oluk ise sulcus pontobulbaris'tir." }
+bosluk:
+  - { s: "Beyin ve omurilik embriyoda ___ tüpten gelişir.", c: ["nöral|noral|neural"], a: "Tüp bölgelere ayrılarak beyni ve omuriliği oluşturur." }
+  - { s: "Metencephalon, pons ve ___ bölümlerinden oluşur.", c: ["cerebellum|beyincik|serebellum"], a: "Ard beyin adıyla da geçer." }
+  - { s: "Cerebellum'u ön ve arka loba ayıran derin yarığa fissura ___ denir.", c: ["prima"], a: "Önünde lobus rostralis, arkasında lobus caudalis kalır." }
+  - { s: "Beyincikteki beyaz maddenin ağaç gibi dallanan görünümüne arbor ___ cerebelli denir.", c: ["vitae"], a: "Hayat ağacı anlamına gelir." }
+  - { s: "Üçüncü ventrikülü dördüncü ventriküle bağlayan dar kanal ___ mesencephali adını alır.", c: ["aquaductus|aqueductus|akuaduktus"], a: "İçinden beyin omurilik sıvısı geçer." }
+  - { s: "Pons'un ventral yüzünün ortasındaki sulcus ___ içinden aynı adlı arter geçer.", c: ["basilaris"], a: "Arter, a. basilaris'tir." }
+  - { s: "Crus cerebri ile tegmentum mesencephali'ye birlikte pedunculus ___ denir.", c: ["cerebri"], a: "Tectum bu adın dışında kalır, orta beynin dorsal bölümüdür." }
+  - { s: "Yutma ve ses çıkarma hareketleriyle ilgili motor çekirdek nucleus ___ adını taşır.", c: ["ambiguus"], a: "IX, X ve XI. sinirlerle çalışır." }
+  - { s: "Cerebellum'un denge ve postürle ilgili çekirdeği nucleus ___ adını taşır.", c: ["fastigii"], a: "Nucleus dentatus motor planlama, nucleus emboliformis ve globosus koordinasyonla ilgilidir." }
+  - { s: "İki pedunculus cerebri arasındaki çukura fossa ___ denir.", c: ["interpeduncularis"], a: "N. oculomotorius bu çukurdan çıkar." }
+test:
+  - { s: "Aşağıdakilerden hangisi rhombencephalon'a ait değildir?", o: ["Pons", "Cerebellum", "Medulla oblongata", "Tectum mesencephali", "Myelencephalon"], c: 3, a: "Tectum orta beynin dorsal bölümüdür." }
+  - { s: "Beynin sol tarafındaki motor komut merkezi hasar görürse istemli hareket en çok hangi tarafta bozulur?", o: ["Sol tarafta, çünkü lifler düz iner", "Sağ tarafta, çünkü lifler decussatio pyramidum'da çaprazlaşır", "Sağ tarafta, çünkü lifler chiasma opticum'da çaprazlaşır", "İki tarafta eşit, çünkü lifler ikiye bölünür", "Yalnız başta, çünkü lifler medulla spinalis'e ulaşmaz"], c: 1, a: "Chiasma opticum görme liflerinin çaprazıdır, hareketle ilgisi yoktur." }
+  - { s: "Beynin alt yüzünde önden arkaya doğru sıralama hangisidir?", o: ["Chiasma opticum, bulbus olfactorius, pons, corpus mamillare, pyramis", "Bulbus olfactorius, corpus mamillare, chiasma opticum, pyramis, pons", "Bulbus olfactorius, chiasma opticum, corpus mamillare, pons, pyramis", "Pons, corpus mamillare, chiasma opticum, bulbus olfactorius, pyramis", "Bulbus olfactorius, pons, chiasma opticum, corpus mamillare, pyramis"], c: 2, a: "Crus cerebri ve fossa interpeduncularis, corpus mamillare ile pons arasında kalır." }
+  - { s: "VI, VII ve VIII. cranial sinirlerin çıkış hattı hangi oluktur?", o: ["Sulcus pontocruralis", "Sulcus basilaris", "Sulcus lateralis ventralis", "Sulcus medianus dorsalis", "Sulcus pontobulbaris"], c: 4, a: "Sulcus lateralis ventralis ise n. hypoglossus gibi motor köklerin çıkış yeridir." }
+  - { s: "Pons; emme, aksırma ve yutkunma reflekslerini hangi yapıyla birlikte düzenler?", o: ["Medulla oblongata", "Thalamus", "Cerebellum", "Tectum mesencephali", "Hypothalamus"], c: 0, a: "İkisi beyin sapında komşudur." }
+  - { s: "Cerebellum'un motor planlama ile ilgili çekirdeği hangisidir?", o: ["Nucleus fastigii", "Nucleus ruber", "Nucleus dentatus", "Nucleus olivaris", "Nucleus globosus"], c: 2, a: "Nucleus ruber mesencephalon'da, nucleus olivaris medulla oblongata'dadır." }
+  - { s: "Cerebellum'u pons'a bağlayan ve motor bilgi taşıyan sap hangisidir?", o: ["Pedunculus cerebellaris rostralis", "Pedunculus cerebri", "Pedunculus cerebellaris caudalis", "Pedunculus cerebellaris medius", "Pedunculus olfactorius"], c: 3, a: "Rostralis mesencephalon'a, caudalis medulla oblongata'ya bağlanır." }
+  - { s: "Bir köpek yürürken adımlarını ayarlayamıyor, hareketleri uyumsuz. Öncelikle hangi yapının lezyonu düşünülür?", o: ["Corpus trapezoideum", "Cerebellum", "Colliculus caudalis", "Nucleus gracilis", "Sulcus basilaris"], c: 1, a: "Koordinasyon kaybı (ataksi) cerebellum lezyonunun temel bulgusudur." }
+  - { s: "Ani bir sese başını çeviren hayvanda refleks merkezi neresidir?", o: ["Colliculus rostralis", "Nucleus ruber", "Nucleus dentatus", "Nucleus ambiguus", "Colliculus caudalis"], c: 4, a: "Arka tümsekler işitsel uyarana göre baş ve göz hareketlerini ayarlar." }
+  - { s: "Substantia nigra beynin hangi bölümündedir?", o: ["Tegmentum mesencephali", "Tectum mesencephali", "Pons", "Corpus medullare", "Medulla oblongata"], c: 0, a: "Tegmentum'da nucleus ruber ile III ve IV. sinir çekirdekleri de bulunur." }
+  - { s: "Corpus trapezoideum'da çaprazlaşan lifler hangi duyuyla ilgilidir?", o: ["Görme", "Koku", "İşitme", "Tat", "Dokunma"], c: 2, a: "VII ve VIII. sinirlere komşudur, işitme sinyallerini çaprazlar." }
+  - { s: "Sulcus transversus laminae tecti hangi yapıları ayırır?", o: ["Pons ile medulla oblongata'yı", "Thalamus ile tectum'u", "Sağ ve sol tümsekleri", "Ön ve arka tümsekleri", "Tectum ile cerebellum'u"], c: 3, a: "Öndekiler colliculi rostrales, arkadakiler colliculi caudales'tir. Sağ ve sol tümsekleri sulcus medianus laminae tecti ayırır." }
+  - { s: "Aşağıdakilerden hangisi formatio reticularis'in görevlerinden değildir?", o: ["Uyanıklığı sürdürmek", "Görme algısını oluşturmak", "Kas tonusunu ayarlamak", "Solunumu düzenlemek", "Ağrı algısını etkilemek"], c: 1, a: "Görme algısı cortex visualis'te oluşur." }
+  - { s: "Crus cerebri'den geçen yollar hangi şıkta doğru verilmiştir?", o: ["Radiatio optica ve tractus opticus", "Tractus olfactorius lateralis ve tractus olfactorius medialis", "Corticospinal, corticobulbar ve corticopontin yollar", "Pedunculus cerebellaris medius ve caudalis", "Fornix ve corpus callosum"], c: 2, a: "Korteksten alt merkezlere inen motor liflerdir." }
+uzun:
+  - s: "Beynin bölümlerini yaz."
+    c: |
+      **1. Prosencephalon (ön beyin):** telencephalon (uç beyin) ve diencephalon (ara beyin)
+
+      **2. Mesencephalon (orta beyin):** crus cerebri, tegmentum mesencephali, tectum mesencephali
+
+      **3. Rhombencephalon (yamuk beyin):**
+
+      - Metencephalon (ard beyin): pons ve cerebellum
+      - Myelencephalon (ilik beyin): medulla oblongata
+    olcut: ["Üç ana bölüm yazılmış", "Prosencephalon ikiye ayrılmış", "Mesencephalon'un üç parçası sayılmış", "Metencephalon ve myelencephalon'un içeriği doğru"]
+  - s: "Medulla oblongata'nın ventral yüzündeki yapıları yaz ve decussatio pyramidum'un önemini açıkla."
+    c: |
+      Orta hatta **fissura mediana ventralis**, iki yanında **pyramis medullae oblongatae** vardır. Pyramis, tractus pyramidalis'in (corticospinalis) dışarıdan görünen kabarıklığıdır. Yanında **sulcus lateralis ventralis** bulunur, n. hypoglossus buradan çıkar. Önde **corpus trapezoideum** işitme liflerini çaprazlar, **sulcus pontobulbaris** pons ile sınırı çizer.
+
+      **Decussatio pyramidum**'da istemli hareketin lifleri karşı tarafa geçer. Bu yüzden sağ beyin vücudun sol tarafını, sol beyin sağ tarafını yönetir.
+    olcut: ["En az dört ventral yapı doğru yeriyle yazılmış", "Pyramis ile tractus pyramidalis ilişkisi kurulmuş", "Çaprazlaşmanın sonucu açıklanmış"]
+  - s: "Cerebellum'un bölümlerini, çekirdeklerini ve saplarını görevleriyle anlat. Lezyonunda ne görülür?"
+    c: |
+      **Bölümler:** İki hemispherium cerebelli (hareket kontrolü) ve ortada vermis (denge, postür). Fissura prima, lobus rostralis ile lobus caudalis'i ayırır. Dışta cortex cerebelli, içte corpus medullare ve arbor vitae cerebelli bulunur.
+
+      **Çekirdekler:** Nucleus dentatus (motor planlama), nucleus emboliformis ve globosus (koordinasyon), nucleus fastigii (denge, postür).
+
+      **Saplar:** Rostralis mesencephalon'a, medius pons'a, caudalis medulla oblongata'ya bağlanır.
+
+      **Lezyon:** Koordinasyon kaybı (ataksi), kas spazmı ve tonus bozukluğu; insanda dizartri.
+    olcut: ["Hemispherium ve vermis görevleriyle ayrılmış", "Dört çekirdek doğru eşleşmiş", "Üç sap komşularıyla yazılmış", "Ataksi belirtilmiş"]
+  - s: "Mesencephalon'un üç bölümünü içlerindeki yapılarla karşılaştır."
+    c: |
+      **Crus cerebri (ventral):** Corticospinal, corticobulbar ve corticopontin yollar. İki yanın arasında fossa interpeduncularis, n. oculomotorius ve substantia perforata caudalis.
+
+      **Tegmentum (orta):** Substantia nigra (dopamin), nucleus ruber (koordinasyon, postür), III ve IV. sinir çekirdekleri, formatio reticularis; aquaductus mesencephali.
+
+      **Tectum (dorsal):** Colliculi rostrales (görme refleksi), colliculi caudales (işitme refleksi), brachium'larla thalamus'a bağlanır. Arkasından n. trochlearis çıkar.
+    olcut: ["Üç bölüm yönüyle yazılmış", "Crus cerebri'nin motor yolları sayılmış", "Tegmentum'un çekirdekleri doğru", "Tümsekler duyularıyla eşleşmiş"]
+  - s: "Formatio reticularis nedir? Dört görevini kısaca açıkla."
+    c: |
+      Medulla oblongata, pons ve crus cerebri düzeyinde bütün beyin sapına yayılmış nuclei reticulares'in oluşturduğu sinir ağıdır. Beynin ön ve arka bölgeleriyle, cranial sinir çekirdekleriyle geniş bağlantı kurar.
+
+      1. Uyanıklık ve dikkati sürdürür, davranışı düzenler.
+      2. Kas tonusunu ve omuriliğin segmental reflekslerini ayarlar.
+      3. Solunum, dolaşım ve kan basıncı gibi otonomik işlevleri düzenler.
+      4. Cornu dorsale'den gelen sinyalleri etkileyerek ağrı algısını değiştirir.
+    olcut: ["Beyin sapına yayıldığı belirtilmiş", "Nuclei reticulares yazılmış", "Dört görev de açıklanmış"]

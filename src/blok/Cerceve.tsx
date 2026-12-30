@@ -7,9 +7,9 @@ export function Cerceve({ baslik, children, etkin, alt, className = '', ic = 'p-
   return (
     <figure className={`panel @container my-7 overflow-hidden ${className}`}>
       {(baslik || etkin) && (
-        <div className="flex min-h-13 items-center justify-between gap-3 border-b border-[var(--line)] px-4 py-2.5 sm:px-5">
-          <figcaption className="min-w-0 flex-1 font-baslik text-[1.08rem] leading-snug font-semibold"><M t={baslik} /></figcaption>
-          <div className="shrink-0">{etkin}</div>
+        <div className="flex min-h-13 flex-wrap items-center justify-between gap-x-3 gap-y-0 border-b border-[var(--line)] px-4 py-2.5 sm:px-5">
+          <figcaption className="min-w-0 flex-1 basis-40 font-baslik text-[1.08rem] leading-snug font-semibold"><M t={baslik} /></figcaption>
+          <div className="ml-auto shrink-0">{etkin}</div>
         </div>
       )}
       <div className={ic}>{children}</div>

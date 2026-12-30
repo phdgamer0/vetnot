@@ -1,0 +1,84 @@
+dy:
+  - { s: "Kalp kası çizgilidir ama istemsiz çalışır.", c: true, a: "Kırmızı ve çizgili oluşuyla iskelet kasına, istemsiz çalışmasıyla organ kasına benzer." }
+  - { s: "Bütün iskelet kasları iki kemik arasına gerilidir, bunun istisnası yoktur.", c: false, a: "M. orbicularis oris, m. sphincter ani externus ve dilin iç kaslarının iskeletle bağlantısı yoktur." }
+  - { s: "Bir kasın caput'u insertio'suna, cauda'sı origo'suna karşılık gelir.", c: false, a: "Tam tersi: caput origo'dur (başlangıç), cauda insertio'dur (sonlanma)." }
+  - { s: "Aynı hareketi destekleyen kaslara sinerjist denir.", c: true, a: "Zıt hareket yapanlar antagonisttir." }
+  - { s: "Fasyalar damar ve sinir bakımından zengin oluşumlardır.", c: false, a: "Fasyalar beyaz renklidir, damar ve sinirce fakirdir." }
+  - { s: "Bursa synovialis'in dış tabakası membrana fibrosa, iç tabakası membrana synovialis'tir.", c: true, a: "İki katlı bu duvarın içinde synovia bulunur." }
+  - { s: "Ruminantta m. gluteus superficialis ile m. biceps femoris birleşir ve m. gluteobiceps adını alır.", c: true, a: "Bu ad ruminant tanımada iyi bir ipucudur." }
+  - { s: "M. depressor labii inferioris karnivorda da bulunur.", c: false, a: "Bu kas karnivorda yoktur; Equidae, ruminant ve domuzda bulunur." }
+  - { s: "M. masseter ruminantta mandibulayı yana doğru da hareket ettirir.", c: true, a: "Bütün türlerde ise mandibulayı yukarı ve öne çeker." }
+  - { s: "M. digastricus'un iki karnını da n. facialis innerve eder.", c: false, a: "Venter rostralis n. mandibularis'ten, venter caudalis n. facialis'ten sinir alır." }
+bosluk:
+  - { s: "Kas bilgisine ___ denir.", c: ["myologia|miyoloji|myoloji"], a: "Kasların yapısını, adlarını ve görevlerini inceler." }
+  - { s: "Kasın başladığı noktaya ___, sonlandığı noktaya ___ denir.", c: ["origo|orijin", "insertio|insersiyo|insersiyon"], a: "Caput origo'ya, cauda insertio'ya karşılık gelir." }
+  - { s: "Kas adında geçen major büyük, ___ küçük anlamına gelir.", c: ["minor|minör"], a: "Büyüklük, yedi adlandırma ölçütünden biridir." }
+  - { s: "Birbirine zıt hareket yapan kaslara ___ kaslar denir.", c: ["antagonist|antagonistik"], a: "M. biceps brachii ile m. triceps brachii bunun örneğidir." }
+  - { s: "Avuç içini yukarı döndüren kaslara ___ denir.", c: ["supinator|supinatör|süpinatör"], a: "Aşağı döndürenler pronator'dur." }
+  - { s: "Bursa synovialis'in içinde sürtünmeyi azaltan ___ sıvısı vardır.", c: ["synovia|sinovia|sinovya|sinovyal|synovial"], a: "Bursa kas ile kemik gibi sert yapıların arasında yastık görevi görür." }
+  - { s: "Kiriş kılıfının iltihabına ___ denir.", c: ["tendovaginitis|tendovajinitis|tendovajinit"], a: "Adında hem tendo hem vagina (kılıf) geçer." }
+  - { s: "Equidae ve ruminantta m. levator nasolabialis'in iki parçası arasından ___ geçer.", c: ["m. caninus|caninus|musculus caninus"], a: "M. caninus burun kanadında ve üst dudakta sonlanır." }
+  - { s: "Yanağı dişlere bastırarak vestibulum buccale'deki yiyeceği boşaltan kas ___ adını taşır.", c: ["m. buccinator|buccinator|musculus buccinator"], a: "Pars molaris ve pars buccalis'ten oluşur." }
+  - { s: "M. masseter ve m. temporalis'in siniri, n. trigeminus'un ___ dalından gelir.", c: ["n. mandibularis|mandibularis|nervus mandibularis|mandibular"], a: "M. masseter'e n. massetericus, m. temporalis'e nn. temporales profundi gider." }
+test:
+  - { s: "Hangi seçenekte kas tipi ile özellikleri doğru eşleşmiştir?", o: ["Kalp kası: soluk, düz, istemsiz", "Organ kası: kırmızı, çizgili, istemli", "İskelet kası: kırmızı, çizgili, istemli", "Kalp kası: kırmızı, çizgili, istemli", "Organ kası: soluk, çizgili, istemsiz"], c: 2, a: "Organ kası soluk, düz ve istemsizdir. Kalp kası kırmızı, çizgili ve istemsizdir." }
+  - { s: "Aşağıdakilerden hangisinde organ kası bulunmaz?", o: ["Kan damarlarının duvarı", "Dilin iç kasları", "Göz yuvarlağı", "Kıl kökleri", "Boşluklu organlar"], c: 1, a: "Dilin iç kasları iskelete bağlanmasa da istemli çalışan iskelet kaslarındandır." }
+  - { s: "M. quadriceps femoris adındaki \"quadriceps\" sözcüğü hangi adlandırma ölçütüne dayanır?", o: ["Liflerin seyri", "Kasın uzunluğu", "Kasın büyüklüğü", "Baş (origo) sayısı", "Kasın biçimi"], c: 3, a: "Kas dört ayrı noktadan başlar, quadriceps dört başlı demektir." }
+  - { s: "Adında \"transversus\" geçen bir kasın lifleri nasıl uzanır?", o: ["Enine", "Boylamasına ve düz", "Çapraz", "Halka biçiminde", "İki yana açılan demetler hâlinde"], c: 0, a: "Rectus düz, obliquus eğik (çapraz) seyri anlatır." }
+  - { s: "Yerinden atma ya da itme görevi yapan kaslara ne ad verilir?", o: ["Corrugator", "Rotator", "Erector", "Sphincter", "Detrusor"], c: 4, a: "Örneği m. detrusor vesicae'dir. Corrugator buruşturur, erector dik tutar, sphincter büzer." }
+  - { s: "Hangi çiftteki görevler birbirine zıttır?", o: ["Sphincter ve constrictor", "Levator ve erector", "Levator ve depressor", "Compressor ve constrictor", "Cremaster ve levator"], c: 2, a: "Levator kaldırır, depressor indirir. Öteki çiftler benzer yönde çalışır." }
+  - { s: "Tendoyu çepeçevre saran ve mesotendineum'u oluşturan yapı hangisidir?", o: ["Bursa synovialis submuscularis", "Vagina synovialis tendinis", "Vagina fibrosa tendinis", "Trochlea muscularis", "Fascia superficialis"], c: 1, a: "Vagina fibrosa daha dıştadır ve fasyanın kemiğe tutunmasıyla oluşur. Bursa ise tendoyu sarmaz." }
+  - { s: "Fasya için aşağıdakilerden hangisi yanlıştır?", o: ["Beyaz renklidir", "Kasları sarar ve yerinde tutar", "Liflerin kopmasını engeller", "Retinaculum oluşturabilir", "Kasın kuvvetini kemiğe iletir"], c: 4, a: "Kuvveti kemiğe ileten yapı tendodur." }
+  - { s: "Yüzeysel diseksiyonda m. gluteobiceps ile m. cleidooccipitalis'i birlikte görüyorsun. Hayvan hangisidir?", o: ["At", "Köpek", "Sığır", "Kedi", "Eşek"], c: 2, a: "M. gluteobiceps ruminanta özgüdür. M. cleidooccipitalis de ruminantta (ve domuzda) bulunur." }
+  - { s: "M. sartorius hangi türde dışarıdan görülür?", o: ["Köpek", "At", "Sığır", "Koyun", "Keçi"], c: 0, a: "Karnivorda uyluğun ön kenarında yüzeysel olarak seçilir." }
+  - { s: "Ağız köşesini yukarı ve geriye çeken kas hangisidir?", o: ["M. mentalis", "M. depressor anguli oris", "M. caninus", "M. incisivus inferior", "M. zygomaticus"], c: 4, a: "Arcus zygomaticus ve crista facialis'ten başlar. M. depressor anguli oris köşeyi aşağı çeker." }
+  - { s: "Equidae'de os lacrimale'den başlayıp uzun bir tendoyla üst dudakta sonlanan kas hangisidir?", o: ["M. levator nasolabialis", "M. zygomaticus", "M. levator labii superioris", "M. buccinator", "M. malaris"], c: 2, a: "Ruminantta aynı kas tuber faciale'den başlar. Üstünü kısmen m. levator nasolabialis örter." }
+  - { s: "Aşağıdakilerden hangisi çiğneme kasları (musculi masticatores) arasında sayılmaz?", o: ["M. temporalis", "M. buccinator", "M. pterygoideus medialis", "M. digastricus", "M. masseter"], c: 1, a: "M. buccinator yanak kasıdır ve yüz kaslarındandır. Çiğneme kasları beş tanedir, beşincisi m. pterygoideus lateralis'tir." }
+  - { s: "Mandibulayı aşağı ve geriye çeken çiğneme kası hangisidir?", o: ["M. masseter", "M. temporalis", "M. pterygoideus medialis", "M. digastricus", "M. pterygoideus lateralis"], c: 3, a: "M. masseter ve m. temporalis yukarı çeker, iki m. pterygoideus birlikte öne çeker." }
+uzun:
+  - s: "Kaslara yardımcı oluşumlar nelerdir? Birini ayrıntılı açıkla."
+    c: |
+      Altı oluşum vardır: **fascia, bursa synovialis, vagina synovialis tendinis, vagina fibrosa tendinis, tendo ve trochlea muscularis**.
+
+      **Örnek açıklama, bursa synovialis:** Kas ile kemik gibi sert yapıların arasında bulunan sıvı yastığıdır. İçindeki synovia sürtünmeyi azaltır. Dışta membrana fibrosa, içte membrana synovialis olmak üzere iki katlıdır. Deri altında subcutanea, kas altında submuscularis, bağ altında subligamentosa adını alır. Bursa büyüyüp tendoyu sararsa vagina synovialis tendinis oluşur.
+    olcut: ["Altı oluşumun en az beşi sayılmış", "Seçilen oluşumun yeri ve görevi yazılmış", "Tabakaları, çeşitleri ya da örneği verilmiş"]
+  - s: "Kasların adlandırılmasında kullanılan yedi ölçütü birer örnekle yaz."
+    c: |
+      1. **Liflerin seyri:** m. rectus abdominis (düz), m. transversus abdominis (enine), m. obliquus abdominis (eğik)
+      2. **Yerleştiği yer:** m. temporalis (şakak), m. pectoralis (göğüs)
+      3. **Büyüklük:** m. rectus capitis dorsalis major
+      4. **Uzunluk:** m. extensor carpi radialis longus
+      5. **Baş (origo) sayısı:** m. quadriceps femoris
+      6. **Biçim:** m. trapezius
+      7. **Başlama ve bitiş yeri:** m. sternohyoideus
+    olcut: ["Yedi ölçütün en az altısı doğru", "Örnekler ölçütle uyumlu", "Rectus, transversus ve obliquus'un anlamı karıştırılmamış"]
+  - s: "Çiğneme kaslarını sinirleri ve görevleriyle birlikte yaz."
+    c: |
+      | Kas | Sinir | Görev |
+      |---|---|---|
+      | M. masseter | N. mandibularis → n. massetericus | Mandibulayı yukarı ve öne çeker, ruminantta yana da oynatır |
+      | M. temporalis | N. mandibularis → nn. temporales profundi | Mandibulayı yukarı kaldırır |
+      | M. pterygoideus lateralis | N. mandibularis → n. pterygoideus lateralis | M. pterygoideus medialis ile birlikte öne çeker |
+      | M. pterygoideus medialis | N. mandibularis → n. pterygoideus medialis | Tek taraflı çalışınca içe, öteki pterygoideus ile birlikte öne çeker |
+      | M. digastricus | Venter rostralis: n. mandibularis → n. alveolaris inferior; venter caudalis: n. facialis | Aşağı ve geriye çeker |
+
+      N. mandibularis, n. trigeminus'un (V) dalıdır.
+    olcut: ["Beş kasın adı eksiksiz", "N. mandibularis ortak kaynak olarak yazılmış", "M. digastricus'un çift innervasyonu belirtilmiş", "Görev yönleri doğru"]
+  - s: "Üst dudağı, alt dudağı ve ağız köşesini hareket ettiren kasları çekiş yönlerine göre grupla. Bu kasların ortak sinirini de belirt."
+    c: |
+      **Üst dudak:** yukarı m. incisivus superior ve m. levator nasolabialis; aşağı m. caninus ve m. depressor labii superioris.
+
+      **Alt dudak:** yukarı ve öne m. mentalis; aşağı m. depressor labii inferioris; geriye m. incisivus inferior.
+
+      **Ağız köşesi:** yukarı ve geriye m. zygomaticus; aşağı m. depressor anguli oris; geriye m. buccinator.
+
+      Ortadaki m. orbicularis oris dudakları kapatır. Yüz (mimik) kaslarının siniri **n. facialis**'tir (VII).
+    olcut: ["Üç bölgenin her biri için en az iki kas yazılmış", "Yukarı ve aşağı çekenler karıştırılmamış", "N. facialis belirtilmiş"]
+  - s: "Köpek, at ve sığırın yüzeysel kaslarını boyun ve kalça bölgesinde karşılaştır. Türü hangi kaslardan anlarsın?"
+    c: |
+      **Boyun:** M. sternocephalicus köpekte m. sternooccipitalis, at ve sığırda m. sternomandibularis olarak görülür. M. brachiocephalicus'un başa giden parçası köpekte m. cleidocervicalis, sığırda m. cleidooccipitalis ile m. cleidomastoideus'tur.
+
+      **Kalça:** Köpekte ve atta m. gluteus superficialis ile m. biceps femoris ayrı kaslardır. Sığırda birleşip m. gluteobiceps olurlar. M. sartorius yalnız köpekte dışarıdan görülür.
+
+      Yani m. gluteobiceps sığırı, dışarıdan görülen m. sartorius ile m. cleidocervicalis köpeği ele verir.
+    olcut: ["Boyunda en az bir tür farkı doğru verilmiş", "M. gluteobiceps ruminanta bağlanmış", "M. sartorius'un karnivorda yüzeysel olduğu yazılmış"]

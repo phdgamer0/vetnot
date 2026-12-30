@@ -1,0 +1,65 @@
+dy:
+  - { s: "Vomer ve os pterygoideum viscerocranium kemikleri arasında sayılır.", c: false, a: "İkisi de neurocranium listesindedir." }
+  - { s: "Synchondrosis sphenooccipitalis genç hayvanda belirgindir, erişkinde kemikleşerek kaybolur.", c: true, a: "Os sphenoidale ile os occipitale arasındaki kıkırdaklı eklemdir." }
+  - { s: "Tuberculum pharyngeum ruminantın pars basilaris'inde bulunur.", c: false, a: "Bu çıkıntı karnivora aittir ve farinkse yakındır." }
+  - { s: "Foramen lacerum Equidae ve domuzda bulunur.", c: true, a: "İçinden a. carotis interna, sinir ve venler geçer." }
+  - { s: "Ruminantta ligamentum nuchae'nin tutunduğu yer crista nuchae adını alır.", c: false, a: "Ruminantta linea nuchae vardır. Crista nuchae karnivor, Equidae ve domuzdadır." }
+  - { s: "Os interparietale yaşlı hayvanda gençtekinden daha belirgindir.", c: false, a: "Genç hayvanda belirgindir, yaşla birlikte komşu kemiklerle kaynaşabilir." }
+  - { s: "Os presphenoidale, os basisphenoidale'nin önünde yer alır.", c: true, a: "İkisi synchondrosis intersphenoidalis ile birleşir." }
+  - { s: "N. canalis pterygoidei hem parasempatik hem sempatik lif taşır.", c: true, a: "Vidi siniri de denir. Canalis pterygoideus içinden geçer." }
+  - { s: "İşaretli açıklık, burun boşluğunu farinkse bağlayan choana'dır.", c: true, a: "Choana burun boşluğunun arkada nazofarinkse açıldığı yerdir.", g: anatomi/cranium-eq-ventral.webp, n: [53.5, 54] }
+bosluk:
+  - { s: "Beyin sapı kafatasından ___ yoluyla çıkar ve medulla spinalis ile birleşir.", c: ["foramen magnum|for. magnum|magnum"], a: "Os occipitale'nin büyük deliğidir." }
+  - { s: "Neurocranium ile viscerocranium'un her birinde ___ kemik vardır.", c: ["9|dokuz"], a: "Toplam 18 kemik eder." }
+  - { s: "Tuberculum musculare'ye tutunan ve başa fleksiyon yaptıran kas m. rectus capitis ___ adını taşır.", c: ["ventralis"], a: "M. rectus capitis lateralis ise processus jugularis'e tutunur." }
+  - { s: "Pons, pars basilaris'in iç yüzündeki impressio ___ üzerine oturur.", c: ["pontina"], a: "Medulla oblongata ise impressio medullaris'e yerleşir." }
+  - { s: "Pars lateralis'teki kanaldan geçip dili hareket ettiren sinir n. ___ adını taşır.", c: ["hypoglossus|hipoglossus"], a: "Kanalın adı canalis nervi hypoglossi, ağzının adı foramen hypoglossi'dir." }
+  - { s: "Hipofiz bezi, sella turcica'nın ortasındaki fossa ___ içinde durur.", c: ["hypophysialis|hypophysealis|hipofizyalis"], a: "Arka sınırını dorsum sellae oluşturur." }
+  - { s: "Ruminantta fissura orbitalis ile foramen rotundum'un işini tek bir delik görür: foramen ___.", c: ["orbitorotundum"], a: "Göz kaslarının üç siniri, n. ophthalmicus ve n. maxillaris ruminantta buradan geçer." }
+  - { s: "Burun bölmesinin kıkırdağı, vomer'deki ___ vomeris'e oturur.", c: ["sulcus"], a: "Kıkırdağın adı cartilago septi nasi'dir." }
+  - { s: "Büyük ruminantın kafa tabanında işaretli delikten n. mandibularis geçer. Adı foramen ___ olur.", c: ["ovale"], a: "Foramen ovale ruminant ve karnivorda bulunur.", g: anatomi/orbita-brum-lateral.webp, n: [35.7, 63.4] }
+test:
+  - { s: "Aşağıdakilerden hangisi viscerocranium kemiğidir?", o: ["Os ethmoidale", "Os sphenoidale", "Vomer", "Os lacrimale", "Os pterygoideum"], c: 3, a: "Ötekilerin hepsi neurocranium kemiğidir." }
+  - { s: "Tentorium cerebelli osseum'u kuran processus tentoricus'lar hangi kemiklerden gelir?", o: ["Os parietale, os interparietale, os occipitale", "Os frontale, os parietale, os temporale", "Os sphenoidale, os temporale, os occipitale", "Os ethmoidale, os frontale, os parietale", "Os temporale, os interparietale, vomer"], c: 0, a: "Os occipitale'den katılan parça squama occipitalis'in processus tentoricus'udur." }
+  - { s: "Processus jugularis'e tutunan kaslar hangileridir?", o: ["M. rectus capitis ventralis ve m. semispinalis capitis", "M. temporalis ve m. masseter", "M. rectus capitis lateralis ve m. obliquus capitis cranialis", "M. semispinalis capitis ve m. tensor veli palatini", "M. masseter ve m. rectus capitis ventralis"], c: 2, a: "İlki başa lateral fleksiyon yaptırır, ikincisi rotasyon ve stabilizasyonda görevlidir." }
+  - { s: "Hangi hayvanda crista nuchae yerine linea nuchae bulunur?", o: ["At", "Köpek", "Domuz", "Keçi", "Kedi"], c: 3, a: "Linea nuchae ruminantlara özgüdür. Görevi crista nuchae ile aynıdır." }
+  - { s: "Foramen lacerum'dan geçen arter hangisidir?", o: ["A. carotis interna", "A. carotis externa", "A. vertebralis", "A. facialis", "A. maxillaris"], c: 0, a: "Arterle birlikte sinir ve venler de geçer." }
+  - { s: "Hipofiz bezinin arka sınırını hangi yapı oluşturur?", o: ["Crista nuchae", "Dorsum sellae", "Tuberculum pharyngeum", "Hamulus pterygoideus", "Impressio pontina"], c: 1, a: "Dorsum sellae, sella turcica'nın arkasındaki kemik sırtıdır." }
+  - { s: "Ruminantta n. ophthalmicus ile n. maxillaris kafatasını hangi delikten terk eder?", o: ["Foramen ovale", "Foramen rotundum", "Fissura orbitalis", "Foramen orbitorotundum", "Foramen opticum"], c: 3, a: "Karnivorda ise n. ophthalmicus fissura orbitalis'ten, n. maxillaris foramen rotundum'dan çıkar." }
+  - { s: "Slaytlarda yalnız atta sayılan delik hangisidir?", o: ["Foramen ovale", "Foramen alare parvum", "Foramen caroticum", "Foramen alare orale", "Foramen orbitorotundum"], c: 1, a: "Foramen caroticum yalnız karnivorda, foramen orbitorotundum yalnız ruminantta sayılır. Foramen ovale ruminant ve karnivorda, foramen alare orale at ve karnivorda vardır." }
+  - { s: "Karnivorda birden çok sayıda bulunan ve bu yüzden çoğul adla anılan delik hangisidir?", o: ["Foramen opticum", "Foramen ovale", "Foramen ethmoidale", "Foramen caroticum", "Foramen alare aborale"], c: 2, a: "Karnivorda foramina ethmoidalia denir." }
+  - { s: "Yumuşak damak ve farinks kaslarının tutunduğu küçük çıkıntı hangisidir?", o: ["Hamulus pterygoideus", "Tuberculum musculare", "Processus jugularis", "Ala vomeris", "Protuberantia occipitalis externa"], c: 0, a: "Os pterygoideum'un arka kısmındadır, yutmaya katkı verir." }
+  - { s: "İşaretli delik hangisidir? (Büyük ruminant, orbita)", o: ["Foramen opticum", "Foramen ethmoidale", "Foramen ovale", "Foramen lacerum", "Foramen orbitorotundum"], c: 4, a: "Orbitanın içindeki deliklerin en büyüğüdür. Fissura orbitalis ile foramen rotundum'un yerini tutar.", g: anatomi/orbita-brum-dorsal.webp, n: [50.6, 53.6] }
+  - { s: "At kafa tabanında A ile gösterilen açıklık hangisidir?", o: ["Foramen magnum", "Choana", "Foramen lacerum", "Foramen ovale", "Canalis pterygoideus"], c: 2, a: "Pars basilaris'in iki yanında kalan geniş açıklıktır.", g: anatomi/basis-cranii-eq.webp, n: [[59.5, 50, A]] }
+  - { s: "İşaretli yapı hangisidir? (At, arkadan)", o: ["Condylus occipitalis", "Processus jugularis", "Crista nuchae", "Hamulus pterygoideus", "Tuberculum musculare"], c: 1, a: "Condylus occipitalis'in dışında aşağı uzanır, pars lateralis'e aittir.", g: anatomi/cranium-eq-caudal.webp, n: [78.3, 74.5] }
+uzun:
+  - s: "Os occipitale'nin üç bölümünü, her birindeki önemli yapıları ve buralara tutunan kasları yaz."
+    c: |
+      **Pars basilaris:** Alt kısım. Önde synchondrosis sphenooccipitalis ile os sphenoidale'ye bağlanır. Dış yüzünde tuberculum musculare (m. rectus capitis ventralis) ve karnivorda tuberculum pharyngeum, iç yüzünde impressio pontina ile impressio medullaris bulunur. Equidae ve domuzda yanında foramen lacerum vardır.
+
+      **Pars lateralis:** Yan kısım. Condylus occipitalis atlas ile eklem yapar. Processus jugularis'e m. rectus capitis lateralis ve m. obliquus capitis cranialis tutunur. Canalis nervi hypoglossi buradadır.
+
+      **Squama occipitalis:** Arka ve üst kısım. Crista nuchae (karnivor, Equidae, domuz) ya da linea nuchae (ruminant) ligamentum nuchae'yi tutar. Protuberantia occipitalis externa'ya ligamentum nuchae ve m. semispinalis capitis tutunur. İç yüzden processus tentoricus çıkar.
+    olcut: ["Üç bölümün adı ve yeri doğru", "Her bölümde en az iki yapı sayılmış", "Tutunan kaslar doğru yerleştirilmiş"]
+  - s: "Orbita çevresindeki sinir deliklerini at, ruminant ve karnivorda karşılaştır. Göz kaslarına giden sinirler ile n. trigeminus'un ilk iki dalının çıkış yerlerini belirt."
+    c: |
+      **Ortak:** Foramen ethmoidale (karnivorda çoğul) ve n. opticus'un geçtiği foramen opticum.
+
+      **At ve karnivor:** Fissura orbitalis, foramen rotundum, foramen alare orale ve aborale ayrı ayrıdır. N. oculomotorius, n. trochlearis, n. abducens ve n. ophthalmicus fissura orbitalis'ten, n. maxillaris foramen rotundum'dan geçer.
+
+      **Ruminant:** Fissura orbitalis ile foramen rotundum'un yerinde tek delik, foramen orbitorotundum vardır. Aynı beş sinir buradan geçer.
+
+      **Yalnız birinde sayılanlar:** Foramen alare parvum atta, foramen caroticum karnivorda. Foramen ovale ruminant ve karnivorda sayılır, buradan n. mandibularis geçer.
+    olcut: ["Foramen orbitorotundum'un neyin yerini tuttuğu yazılmış", "Yalnız bir türde sayılan en az bir delik verilmiş", "En az üç sinirin çıkış yeri doğru"]
+  - s: "Os sphenoidale hangi parçalardan oluşur? Hipofiz bezinin yerleştiği yapıyı bölümleriyle anlat."
+    c: |
+      Önde os presphenoidale, arkada os basisphenoidale vardır. İkisi synchondrosis intersphenoidalis ile birleşir. Presphenoidale'nin kanadına ala orbitalis, basisphenoidale'ninkine ala temporalis denir.
+
+      Hipofiz, os basisphenoidale'nin üst yüzündeki sella turcica'da durur. Sella turcica'nın ortasındaki çukur fossa hypophysialis'tir, bez buraya oturur. Arkasındaki kemik sırtı dorsum sellae'dir ve hipofizin arka sınırını çizer.
+    olcut: ["İki parça ve aralarındaki birleşme adıyla verilmiş", "Sella turcica'nın hangi kemikte olduğu yazılmış", "Fossa hypophysialis ve dorsum sellae ayrılmış"]
+  - s: "Os pterygoideum ile vomer'in yerini, parçalarını ve görevlerini yaz."
+    c: |
+      **Os pterygoideum:** Kafatasının alt kısmında ince, uzun kemik. Ağız, burun ve farinks bölgesini destekler. Arka kısmındaki hamulus pterygoideus'a yumuşak damak ve farinks kasları tutunur, yutmaya katkı verir. Domuzda iç yüzünde fossa pterygoidea bulunur.
+
+      **Vomer:** Burun boşluğunun alt kısmında, burun bölmesinin bir parçası. Sulcus vomeris'e cartilago septi nasi oturur. Ala vomeris kemiği os sphenoidale'ye bağlar. Üçüncü yapısı crista vomeris'tir.
+    olcut: ["Hamulus pterygoideus ve görevi yazılmış", "Fossa pterygoidea'nın domuza ait olduğu belirtilmiş", "Sulcus vomeris ve ala vomeris görevleriyle verilmiş"]

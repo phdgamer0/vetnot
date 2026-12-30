@@ -1,0 +1,103 @@
+dy:
+  - { s: "M. brachiocephalicus tek taraflı kasılınca baş ve boynu kasılan tarafa çeker.", c: true, a: "Bacak yere kuvvetle basarken kasılırsa baş ve boynu aşağı çeker." }
+  - { s: "M. cleidocervicalis, ruminantta m. cleidocephalicus'un bir parçasıdır.", c: false, a: "M. cleidocervicalis karnivora aittir. Ruminant ve domuzda m. cleidomastoideus'un yanında m. cleidooccipitalis bulunur." }
+  - { s: "Equidae'de m. sternocephalicus yalnız m. sternomandibularis'ten oluşur.", c: true, a: "Tek parçalıdır ve ramus mandibulae'nin ventral kısmına bağlanır." }
+  - { s: "Koyunda sulcus jugularis'in ventral sınırını m. sternomandibularis yapar.", c: false, a: "Koyunda ventral sınır m. sternothyroideus'tur. M. sternomandibularis Equidae, büyük ruminant ve keçide sınırdır." }
+  - { s: "M. rhomboideus capitis karnivor ve domuzda bulunur.", c: true, a: "M. rhomboideus cervicis ve thoracis için böyle bir tür sınırlaması verilmez." }
+  - { s: "Foramen venae cavae diaphragma'nın pars lumbalis'inde yer alır.", c: false, a: "Centrum tendineum'da bulunur. Pars lumbalis'te hiatus aorticus ve hiatus esophageus vardır." }
+  - { s: "M. transversus abdominis, vagina musculi recti abdominis'in lamina externa'sını oluşturur.", c: false, a: "Lamina interna'yı oluşturur. Lamina externa'yı iki m. obliquus yapar." }
+  - { s: "Karın kasları kasılınca diaphragma'yı yukarı iter ve aktif ekspirasyona yardım eder.", c: true, a: "Aynı kasılma doğum, miksiyon ve defekasyonda da karın içi basıncını artırır." }
+  - { s: "Canalis inguinalis bütün türlerin dişilerinde bulunur.", c: false, a: "Erkek hayvanlarda ve dişilerden yalnız köpekte bulunur." }
+  - { s: "Mm. intercostales interni ekspirasyona yardım eder.", c: true, a: "Mm. intercostales externi ise inspirasyon kaslarındandır." }
+bosluk:
+  - { s: "M. brachiocephalicus'un orta noktasındaki köprücük kemiği ara hattına intersectio ___ denir.", c: ["clavicularis|klavikularis"], a: "Kol tarafında m. cleidobrachialis, baş tarafında m. cleidocephalicus kalır." }
+  - { s: "M. sternocephalicus'un origo'su manubrium ___ yapısıdır.", c: ["sterni"], a: "Kas sternum'dan başlar, başın arka kesiminde sonlanır." }
+  - { s: "Sulcus jugularis'in içinde ___ externa uzanır.", c: ["v. jugularis|vena jugularis|jugularis"], a: "Oluk, adını bu venden alır." }
+  - { s: "Equidae'de boynun üst yarısında v. jugularis externa ile a. carotis communis'in arasına m. ___ girer.", c: ["omohyoideus|m. omohyoideus"], a: "Bu yüzden bölge i.v. işlemler için güvenli kabul edilir." }
+  - { s: "Diaphragma'nın siniri n. ___ adını taşır.", c: ["phrenicus|n. phrenicus|frenikus"], a: "Diaphragma solunumda ana rolü oynar." }
+  - { s: "Aorta, ductus thoracicus ve v. azygos, hiatus ___ içinden geçer.", c: ["aorticus"], a: "Bu açıklık crus dextrum ile crus sinistrum'un arasındadır." }
+  - { s: "Karın duvarının en dıştaki kası m. obliquus ___ abdominis'tir.", c: ["externus|eksternus"], a: "Üstünü tunica abdominalis örter." }
+  - { s: "Linea alba, cartilago xiphoidea'dan tendo ___ yapısına kadar uzanır.", c: ["prepubicus"], a: "Ortasına yakın bir yerde umbilicus bulunur." }
+  - { s: "Karnivorda lamina interna'ya, m. transversus abdominis ile birlikte m. obliquus ___ abdominis'in aponeurozu da katılır.", c: ["internus|m. obliquus internus"], a: "Vagina musculi recti abdominis'in tür farkı budur." }
+  - { s: "Anulus inguinalis superficialis, m. obliquus externus abdominis'in crus laterale'si ile crus ___ arasında kalır.", c: ["mediale|mediale'si|medialis"], a: "Anulus inguinalis profundus ise fascia transversalis düzeyindedir." }
+test:
+  - { s: "Karnivorda m. cleidocephalicus hangi parçalardan oluşur?", o: ["Yalnız m. cleidomastoideus", "M. cleidomastoideus ve m. cleidooccipitalis", "M. cleidomastoideus ve m. cleidocervicalis", "M. cleidooccipitalis ve m. cleidocervicalis", "Yalnız m. cleidooccipitalis"], c: 2, a: "Equidae'de yalnız m. cleidomastoideus, ruminant ve domuzda m. cleidomastoideus ile m. cleidooccipitalis bulunur." }
+  - { s: "M. sternocephalicus'u hem processus mastoideus'a hem mandibula'ya uzanan iki parçadan oluşan hayvan hangisidir?", o: ["At", "Sığır", "Koyun", "Köpek", "Domuz"], c: 1, a: "Sığır ve keçide m. sternomastoideus ile m. sternomandibularis birlikte bulunur." }
+  - { s: "Karnivorda sulcus jugularis'in sınırları hangi seçenekte doğru verilmiştir?", o: ["Dorsal m. cleidomastoideus, ventral m. sternomandibularis", "Dorsal m. cleidomastoideus, ventral m. sternothyroideus", "Dorsal m. sternothyroideus, ventral m. sternooccipitalis", "Dorsal m. trapezius, ventral m. omohyoideus", "Dorsal m. sternooccipitalis, ventral m. sternothyroideus"], c: 4, a: "İlk seçenek Equidae, büyük ruminant ve keçiye, ikincisi koyuna aittir." }
+  - { s: "Atta v. jugularis externa'ya yapılacak i.v. işlemde boynun üst yarısının seçilme nedeni nedir?", o: ["M. omohyoideus'un ven ile arterin arasına girmesi", "A. carotis communis'in bu bölgede hiç bulunmaması", "Venin bu bölgede m. trapezius'un altında yatması", "M. sternomandibularis'in bu bölgede sonlanmış olması", "N. phrenicus'un bu bölgeden geçmemesi"], c: 0, a: "Araya giren kas, iğnenin ya da kateterin a. carotis communis'e zarar verme riskini azaltır." }
+  - { s: "M. brachiocephalicus'un kol tarafında kalan, m. deltoideus'un pars clavicularis'i sayılan parçası hangisidir?", o: ["M. cleidomastoideus", "M. cleidooccipitalis", "M. omotransversarius", "M. cleidobrachialis", "M. cleidocervicalis"], c: 3, a: "M. cleidomastoideus, m. cleidooccipitalis ve m. cleidocervicalis intersectio clavicularis'in baş tarafındadır." }
+  - { s: "Diaphragma'nın centrum tendineum'undan geçen yapı hangisidir?", o: ["Aorta", "Ductus thoracicus", "V. cava caudalis", "Özofagus", "V. azygos"], c: 2, a: "Foramen venae cavae kirişli bölümdedir. Aorta, ductus thoracicus ve v. azygos hiatus aorticus'tan, özofagus hiatus esophageus'tan geçer." }
+  - { s: "Diaphragma'nın cartilago xiphoidea'dan başlayan bölümü hangisidir?", o: ["Pars sternalis", "Pars costalis", "Crus dextrum", "Crus sinistrum", "Arcus lumbocostalis"], c: 0, a: "Pars costalis arcus costarum'un iç yüzünden, iki crus'u taşıyan pars lumbalis ilk dört lumbal vertebra'dan başlar." }
+  - { s: "Lifleri craniodorsal'den caudoventral'e (önden-yukarıdan arkaya-aşağıya) uzanan karın kası hangisidir?", o: ["M. transversus abdominis", "M. obliquus internus abdominis", "M. rectus abdominis", "M. obliquus externus abdominis", "M. quadratus lumborum"], c: 3, a: "M. obliquus internus'un lifleri onu çaprazlar, arkadan-yukarıdan öne-aşağıya iner." }
+  - { s: "4-9. cartilago costalis'lerin lateral yüzünden başlayıp pecten ossis pubis'te sonlanan kas hangisidir?", o: ["M. obliquus externus abdominis", "M. transversus abdominis", "M. quadratus lumborum", "M. obliquus internus abdominis", "M. rectus abdominis"], c: 4, a: "Kas ayrıca processus xiphoideus'tan başlar ve tendo prepubicus'a da bağlanır." }
+  - { s: "M. obliquus internus abdominis için hangisi doğrudur?", o: ["Karın duvarının en dıştaki katıdır", "Son 5 cartilago costalis'te de sonlanır", "Lifleri tam enine uzanır", "Tunica abdominalis ile örtülüdür", "Linea alba boyunca düz bir şerit yapar"], c: 1, a: "Insertio'su son 5 cartilago costalis, son costa, linea alba ve tendo prepubicus'tur. Öteki özellikler başka karın kaslarına aittir." }
+  - { s: "Acetabulum'a verdiği bantla lig. accessorium ossis femoris'in oluşumuna katılan kas ve bunun görüldüğü tür hangisidir?", o: ["M. transversus abdominis, Equidae", "M. rectus abdominis, karnivor", "M. rectus abdominis, Equidae", "M. obliquus internus abdominis, ruminant", "M. quadratus lumborum, domuz"], c: 2, a: "Bant lig. capitis ossis femoris ile birleşir ve kalça ekleminin sabit kalmasına yardım eder." }
+  - { s: "Tendo prepubicus nerede bulunur?", o: ["İki eminentia iliopubica arasında", "İki tuber coxae arasında", "Umbilicus ile cartilago xiphoidea arasında", "Crus dextrum ile crus sinistrum arasında", "Son iki costa arasında"], c: 0, a: "Karın kaslarının aponeurozları ve linea alba bu fibröz yapıya bağlanır." }
+  - { s: "Anulus inguinalis profundus'un sınırında hangisi yer alır?", o: ["M. obliquus externus'un crus laterale'si", "M. obliquus externus'un crus mediale'si", "Tunica abdominalis", "Fascia transversalis", "Umbilicus'un halkası"], c: 3, a: "M. transversus abdominis'in ve m. obliquus internus abdominis'in falx inguinalis'i de bu halkadadır. İki crus yüzeysel halkaya aittir." }
+  - { s: "Aşağıdakilerden hangisi inspirasyon kasıdır?", o: ["M. serratus dorsalis caudalis", "M. retractor costae", "Mm. intercostales interni", "M. quadratus lumborum", "M. serratus dorsalis cranialis"], c: 4, a: "Cranialis parçası soluk aldırır, caudalis parçası verdirir. Öteki üçü de ekspirasyon kasıdır." }
+uzun:
+  - s: "M. cleidocephalicus ve m. sternocephalicus'un hayvan türlerine göre ayrımını yap."
+    c: |
+      **M. cleidocephalicus** intersectio clavicularis'ten başa uzanır:
+
+      - Equidae: m. cleidomastoideus
+      - Ruminant ve domuz: m. cleidomastoideus, m. cleidooccipitalis
+      - Karnivor: m. cleidomastoideus, m. cleidocervicalis
+
+      **M. sternocephalicus** manubrium sterni'den başlar:
+
+      - Equidae: m. sternomandibularis
+      - Sığır ve keçi: m. sternomastoideus, m. sternomandibularis
+      - Koyun ve domuz: m. sternomastoideus
+      - Karnivor: m. sternomastoideus, m. sternooccipitalis
+
+      Parçanın adı tutunduğu yeri söyler: mastoideus processus mastoideus, occipitalis os occipitale, mandibularis ramus mandibulae'nin ventrali.
+    olcut: ["İki kasın başlangıcı yazılmış", "Dört tür grubunun parçaları doğru", "Tutunma yerleri belirtilmiş"]
+  - s: "Sulcus jugularis'i sınırlandıran kasları hayvan türüne göre yaz ve klinik önemini belirt."
+    c: |
+      Sulcus jugularis, boyunda v. jugularis externa'nın yerleştiği oluktur.
+
+      | Tür | Dorsal sınır | Ventral sınır |
+      |---|---|---|
+      | Equidae, büyük ruminant, keçi | M. cleidomastoideus | M. sternomandibularis |
+      | Koyun | M. cleidomastoideus | M. sternothyroideus |
+      | Karnivor | M. sternooccipitalis | M. sternothyroideus |
+
+      **Klinik önemi:** Equidae'de m. omohyoideus boynun üst yarısında v. jugularis externa ile a. carotis communis arasına girer. İğne ya da kateter uygulamasında atardamara zarar verme riskini azalttığı için bu bölge i.v. işlemlerde güvenli kabul edilir.
+    olcut: ["Oluğun tanımı verilmiş", "Üç tür grubunun sınırları doğru", "M. omohyoideus'un yeri ve koruyucu rolü açıklanmış"]
+  - s: "Diaphragma hakkında bilgi ver."
+    c: |
+      Diaphragma musculofibröz yapıdadır. Ortasında kirişimsi **centrum tendineum**, çevresinde **pars muscularis** bulunur.
+
+      - **Pars lumbalis:** İlk dört lumbal vertebra'nın alt yüzünden başlar, crus dextrum ve crus sinistrum'a ayrılır. Üst kenarları arcus lumbocostalis'i yapar.
+      - **Pars costalis:** Arcus costarum'un iç yüzünden başlar, centrum tendineum'da sonlanır.
+      - **Pars sternalis:** Cartilago xiphoidea'nın üst yüzünden başlar, centrum tendineum'da sonlanır.
+
+      **Açıklıklar:** hiatus aorticus (aorta, ductus thoracicus, v. azygos), hiatus esophageus (özofagus, truncus vagalis dorsalis ve ventralis), foramen venae cavae (v. cava caudalis).
+
+      **Siniri** n. phrenicus'tur. Solunumda ana rolü oynar; defekasyon, miksiyon ve doğumda ıkınmaya yardım eder.
+    olcut: ["Üç kas bölümü ve origo'ları yazılmış", "Üç açıklık içinden geçenlerle verilmiş", "N. phrenicus ve görevleri belirtilmiş"]
+  - s: "Karın kaslarını origo ve insertio'larıyla yaz. Vagina musculi recti abdominis'in hayvan türüne göre farkını açıkla."
+    c: |
+      | Kas | Origo | Insertio |
+      |---|---|---|
+      | M. obliquus externus abdominis | 4-18. costa'ların lateral yüzü, fascia thoracolumbalis | Linea alba, tendo prepubicus, lig. inguinale, tuber coxae |
+      | M. obliquus internus abdominis | Spina iliaca ventralis (Equidae), lumbal processus transversus'lar, fascia thoracolumbalis | Son 5 cartilago costalis, son costa, linea alba, tendo prepubicus |
+      | M. transversus abdominis | 7-18. cartilago costalis'lerin medial yüzü, lumbal processus transversus'lar | Linea alba |
+      | M. rectus abdominis | 4-9. cartilago costalis'lerin lateral yüzü, processus xiphoideus | Tendo prepubicus, pecten ossis pubis |
+
+      **Vagina:** Lamina externa'yı bütün türlerde m. obliquus externus ve internus yapar. Lamina interna'yı bütün türlerde m. transversus abdominis yapar; **karnivorda** buna m. obliquus internus abdominis'in aponeurozu da katılır.
+    olcut: ["Dört kasın adı eksiksiz", "Origo ve insertio'ların çoğu doğru", "Farkın lamina interna'da ve karnivorda olduğu yazılmış"]
+  - s: "Canalis inguinalis hakkında bilgi ver."
+    c: |
+      Canalis inguinalis (spatium inguinale), karın boşluğu ile dışarısı arasında geçişi sağlayan, sağda ve solda birer tane olan kanaldır. Erkek hayvanlarda ve yalnızca dişi köpekte bulunur.
+
+      **Geçen yapılar:** ductus deferens, penis'e ve memeye giden damarlar, lenf damarları ve sinirler.
+
+      **Halkaları:**
+
+      - Anulus inguinalis superficialis: m. obliquus externus abdominis'in crus laterale'si ile crus mediale'si arasındadır.
+      - Anulus inguinalis profundus: fascia transversalis ile m. transversus abdominis'in ve m. obliquus internus abdominis'in falx inguinalis'i arasındadır.
+
+      M. obliquus internus abdominis, lig. inguinale ile birlikte kanalın oluşmasına katılır.
+    olcut: ["Hangi hayvanlarda bulunduğu yazılmış", "En az üç geçen yapı sayılmış", "İki halka sınırlarıyla verilmiş"]

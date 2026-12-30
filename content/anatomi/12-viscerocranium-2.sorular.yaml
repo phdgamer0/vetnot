@@ -1,0 +1,74 @@
+dy:
+  - { s: "Lamina perpendicularis sert damağın arka kısmını oluşturur.", c: false, a: "Sert damağı lamina horizontalis kurar. Lamina perpendicularis burun boşluğunun yan duvarındadır." }
+  - { s: "Atta sinus palatinus lamina perpendicularis'tedir.", c: true, a: "Ruminantta ise lamina horizontalis'te yer alır." }
+  - { s: "M. temporalis, processus articularis'e tutunur.", c: false, a: "Processus muscularis'e (coronoideus) tutunur. Processus articularis çene eklemini yapar." }
+  - { s: "Foramen mandibulae mandibulanın iç yüzündedir.", c: true, a: "Canalis mandibulae'nin girişidir. Çıkışı dış yüzdeki foramen mentale'dir." }
+  - { s: "Ruminantın mandibulasında margo ventralis yere paralel uzanır.", c: false, a: "Yere paralel uzanan atınkidir. Ruminantta alt kenar dışbükeydir." }
+  - { s: "Processus angularis karnivorda bulunur, küçük ruminantta bulunmaz.", c: true, a: "Çiğneme kaslarına ek tutunma yeri verir." }
+  - { s: "Ceratohyoideum, epihyoideum ile stylohyoideum arasındadır.", c: false, a: "Bu ikisi komşudur, arada kemik yoktur. Ceratohyoideum epihyoideum ile basihyoideum'un arasındadır." }
+  - { s: "Karnivorun os hyoideum'unda processus lingualis bulunmaz.", c: true, a: "Atta uzun ve keskin, ruminantta kısa ve yumrudur." }
+  - { s: "İşaretli çukur, m. masseter'in tutunduğu fossa masseterica'dır.", c: true, a: "Karnivorda belirgin bir çukurdur.", g: anatomi/mandibula-car-lateral.webp, n: [19.6, 55] }
+bosluk:
+  - { s: "Os palatinum'un burun bölmesiyle birleşen orta hat sırtı crista ___ adını taşır.", c: ["nasalis"], a: "Damak tarafındaki sırtın adı crista palatina'dır." }
+  - { s: "Canalis mandibulae'den n. ___ inferior geçer.", c: ["alveolaris"], a: "Alt dişlere dal verir." }
+  - { s: "Canalis mandibulae önde foramen ___ ile dışarı açılır.", c: ["mentale"], a: "Karnivorda birden çok olduğu için foramina mentalia denir." }
+  - { s: "Mandibulanın dik yükselen ve çene eklemini yapan kısmına ___ mandibulae denir.", c: ["ramus"], a: "Dişleri taşıyan yatay kısım corpus mandibulae'dir." }
+  - { s: "Processus articularis'in eklem yüzeyini taşıyan yuvarlak başı ___ mandibulae adını alır.", c: ["caput"], a: "Altındaki boyun collum mandibulae'dir." }
+  - { s: "İki mandibula yarısını orta hatta birleştiren kıkırdaklı bölge synchondrosis ___ adını taşır.", c: ["intermandibularis"], a: "Slaytlarda at mandibulasının ön ucunda gösterilir." }
+  - { s: "Os hyoideum'u os temporale'ye bağlayan parça ___ adını taşır.", c: ["tympanohyoideum"], a: "Zincirin en üst parçasıdır, ince ya da kıkırdak yapıdadır." }
+  - { s: "Os hyoideum'un gırtlağa bağlanan parçası ___ adını alır.", c: ["thyrohyoideum|thyreohyoideum"], a: "Yutkunma sırasında gırtlağın hareketini kolaylaştırır." }
+  - { s: "İşaretli parça, karnivorda çok uzun olan ___ kemiğidir.", c: ["epihyoideum"], a: "Atta küçük, ruminantta geniştir.", g: anatomi/os-hyoideum-car-lateral.webp, n: [49.5, 34.8] }
+test:
+  - { s: "Os palatinum'un üst çene kemiğiyle birleştiği yüzey hangisidir?", o: ["Facies labialis", "Facies maxillaris", "Facies nasalis", "Facies buccalis", "Facies externa"], c: 1, a: "Lamina perpendicularis'in yüzüdür. Facies nasalis ise burun boşluğuna bakar." }
+  - { s: "Bir sığırda sinus palatinus nerede aranır?", o: ["Os palatinum'un yatay levhasında", "Os palatinum'un dik levhasında", "Maxilla'nın facies nasalis'inde", "Os incisivum'un gövdesinde", "Vomer'in kanadında"], c: 0, a: "Ruminantta lamina horizontalis'te, atta lamina perpendicularis'tedir." }
+  - { s: "Ramus mandibulae'nin tepesinde, önde duran çıkıntıya hangi kas tutunur?", o: ["M. masseter", "M. tensor veli palatini", "M. temporalis", "M. rectus capitis ventralis", "M. stylohyoideus"], c: 2, a: "Öndeki çıkıntı processus muscularis'tir. M. temporalis mandibulayı kaldırır." }
+  - { s: "Angulus mandibulae'ye özellikle hangi kas tutunur?", o: ["M. temporalis", "M. masseter", "M. semispinalis capitis", "M. stylohyoideus", "M. obliquus capitis cranialis"], c: 1, a: "Karnivorda m. masseter ayrıca fossa masseterica'ya da tutunur." }
+  - { s: "Incisura vasorum facialium'dan ne geçer?", o: ["N. alveolaris inferior", "N. facialis", "Gözyaşı kanalı", "Yüz damarları", "Damak sinirleri"], c: 3, a: "Mandibulanın alt kenarındaki çentiktir." }
+  - { s: "Alt çenesinde canine diş bulunan, processus angularis'i olmayan ve alt kenarı yere paralel uzanan hayvan hangisidir?", o: ["Koyun", "Köpek", "Sığır", "Keçi", "At"], c: 4, a: "Ruminantların mandibulasında canine diş yoktur, alt kenar dışbükeydir. Köpekte canine vardır ama processus angularis de bulunur." }
+  - { s: "Os hyoideum'un parçaları os temporale'den başlayarak hangi sırayla dizilir?", o: ["Tympano, epi, stylo, cerato, basi", "Stylo, tympano, epi, basi, cerato", "Tympano, stylo, epi, cerato, basi", "Basi, cerato, stylo, epi, tympano", "Tympano, stylo, cerato, epi, basi"], c: 2, a: "Zincir os temporale'ye tympanohyoideum ile asılır, basihyoideum'da biter." }
+  - { s: "Processus lingualis hangi parçadan çıkar?", o: ["Basihyoideum", "Stylohyoideum", "Epihyoideum", "Tympanohyoideum", "Thyrohyoideum"], c: 0, a: "Basihyoideum'un ön kısmından dile doğru uzanır." }
+  - { s: "Sığırın os hyoideum'unu at ve köpeğinkinden ayıran özellik çifti hangisidir?", o: ["Epihyoideum küçük, processus lingualis uzun", "Epihyoideum çok uzun, processus lingualis yok", "Epihyoideum geniş, processus lingualis kısa", "Epihyoideum geniş, processus lingualis yok", "Epihyoideum küçük, processus lingualis kısa"], c: 2, a: "İlk çift ata, ikinci çift karnivora aittir. Ruminantta processus lingualis yumru biçimindedir." }
+  - { s: "Mandibulanın yanağa bakan yüzü hangisidir?", o: ["Facies lingualis", "Facies palatina", "Facies labialis", "Facies nasalis", "Facies buccalis"], c: 4, a: "Facies labialis dudağa, facies lingualis dile bakar." }
+  - { s: "İşaretli yapı hangisidir? (At, mandibulanın dış yüzü)", o: ["Processus articularis", "Processus angularis", "Incisura mandibulae", "Processus muscularis", "Collum mandibulae"], c: 3, a: "Öndeki ve daha yüksek olan çıkıntıdır, m. temporalis tutunur.", g: anatomi/mandibula-eq-lateral.webp, n: [24.4, 9] }
+  - { s: "Fotoğraftaki mandibula hangi gruba aittir?", o: ["Equidae", "Büyük ruminant", "Küçük ruminant", "Karnivor", "Belirlenemez"], c: 3, a: "Processus angularis, çukur fossa masseterica, iri canine diş ve birden çok foramen mentale karnivoru gösterir.", g: anatomi/mandibula-car-lateral.webp }
+  - { s: "A ile gösterilen delik hangisidir? (At, alttan)", o: ["Foramen palatinum aborale", "Foramen palatinum majus", "Foramen mentale", "Foramen lacerum", "Foramen incisivum"], c: 1, a: "Sert damakta, azı sırasının iç yanındadır.", g: anatomi/cranium-eq-ventral.webp, n: [[49.6, 59.5, A]] }
+uzun:
+  - s: "Os palatinum'un iki levhasını yapıları ve komşularıyla anlat. Sinus palatinus türlere göre nerede bulunur?"
+    c: |
+      **Lamina horizontalis** yataydır, sert damağın arka kısmını kurar. Orta hattında burun tarafında crista nasalis, ağız tarafında crista palatina bulunur. Crista nasalis burun bölmesiyle birleşir.
+
+      **Lamina perpendicularis** diktir, burun boşluğunun yan duvarındadır ve orbitanın alt kısmını destekler. Facies nasalis burun boşluğuna, facies maxillaris maxilla'ya bakar.
+
+      **Sinus palatinus** ruminantta lamina horizontalis'te, atta lamina perpendicularis'tedir. Burun boşluğuyla bağlantılıdır.
+    olcut: ["İki levha yeriyle verilmiş", "Crista nasalis ile crista palatina ayrılmış", "Sinusun yeri iki türde doğru"]
+  - s: "Ramus mandibulae'deki yapıları, tutunan kasları ve ekleme katılan kısımları yaz."
+    c: |
+      - **Processus muscularis (coronoideus):** önde, yüksek; m. temporalis tutunur.
+      - **Processus articularis (condylaris):** arkada; caput mandibulae çene ekleminin yüzeyini taşır, collum mandibulae boynudur.
+      - **Incisura mandibulae:** ikisinin arasındaki çentik.
+      - **Angulus mandibulae:** arka alt köşe, m. masseter tutunur.
+      - **Processus angularis ve fossa masseterica:** karnivorda bulunur, çiğneme kaslarına ek yer sağlar.
+      - **Foramen mandibulae:** iç yüzde, canalis mandibulae'nin girişi.
+    olcut: ["İki tepe çıkıntısı doğru ayrılmış", "M. temporalis ve m. masseter doğru yerde", "Karnivora özgü yapılar belirtilmiş"]
+  - s: "Alt dişlere giden sinirin mandibuladaki yolunu giriş ve çıkış delikleriyle anlat."
+    c: |
+      Sinirin adı n. alveolaris inferior'dur. Ramus mandibulae'nin iç yüzündeki **foramen mandibulae**'den girer, kemiğin içindeki **canalis mandibulae** boyunca ilerler ve alt dişlere dal verir. Kanal önde **foramen mentale**'den dışarı açılır. Karnivorda bu çıkış birden çoktur, foramina mentalia denir. Damarlar da aynı yolu kullanır.
+    olcut: ["Sinirin adı doğru", "Giriş ve çıkış delikleri yüzleriyle verilmiş", "Karnivordaki çoğul çıkış belirtilmiş"]
+  - s: "At, ruminant ve karnivor mandibulasını birbirinden nasıl ayırırsın?"
+    c: |
+      **At:** Alt kenar yere paraleldir, canine diş bulunur, foramen mentale tektir.
+
+      **Ruminant:** Alt kenar dışbükeydir, canine diş yoktur, foramen mentale tektir. Tepedeki ön çıkıntı uzundur ve arkaya kıvrılır.
+
+      **Karnivor:** Processus angularis vardır, fossa masseterica belirgin çukurdur, canine diş bulunur, foramen mentale birden çoktur.
+    olcut: ["Her tür için en az iki işaret", "Canine dişin olmadığı grup doğru", "Karnivorun üç işaretinden en az ikisi var"]
+  - s: "Os hyoideum'un parçalarını sırasıyla yaz ve üç türdeki farklarını belirt."
+    c: |
+      Os temporale'den başlayarak tympanohyoideum, stylohyoideum, epihyoideum, ceratohyoideum ve basihyoideum dizilir. Basihyoideum'dan öne processus lingualis, arkaya gırtlağa giden thyrohyoideum uzanır.
+
+      | | Epihyoideum | Processus lingualis |
+      |---|---|---|
+      | At | Küçük | Uzun ve keskin |
+      | Ruminant | Geniş | Kısa, yumru |
+      | Karnivor | Çok uzun | Yok |
+    olcut: ["Parçalar doğru sırada", "Os temporale ve gırtlak bağlantısı yazılmış", "Üç tür için iki fark doğru"]

@@ -15,11 +15,11 @@ export default function Ders() {
   return (
     <div data-ders={ders} className="pb-24">
       <div className="relative overflow-hidden border-b border-[var(--line)] bg-[var(--surface)]">
-        <div className="absolute inset-y-0 right-0 w-[46%] opacity-30 sm:opacity-100 [&>svg]:h-full [&>svg]:w-full [mask-image:linear-gradient(90deg,transparent,#000_45%)]"><Ornek d={ders} /></div>
+        <div className="absolute inset-y-0 right-0 w-[36%] opacity-70 sm:w-[46%] sm:opacity-100 [&>svg]:h-full [&>svg]:w-full [mask-image:linear-gradient(90deg,transparent,#000_45%)]"><Ornek d={ders} /></div>
         <div className="relative mx-auto max-w-6xl px-4 py-9 sm:px-6 sm:py-12">
           <h1 className="text-[clamp(2.1rem,6vw,3.25rem)]">{DERSLER[ders].ad}</h1>
-          <p className="mt-2 max-w-md text-lg text-[var(--ink-2)]">{DERSLER[ders].tanim}</p>
-          <div className="mt-6 max-w-sm"><div className="mb-1.5 text-[.95rem]">{n ? `${D.bolumler.length} bölümün ${n} tanesini bitirdin` : `${D.bolumler.length} bölüm, ${D.sinavlar.length} sınav`}</div><div className="h-2 overflow-hidden rounded-full bg-[var(--surface-2)]"><div className="h-full rounded-full bg-[var(--accent)]" style={{ width: `${(n / Math.max(1, D.bolumler.length)) * 100}%` }} /></div></div>
+          <p className="mt-2 max-w-[64%] text-lg leading-snug text-[var(--ink-2)] sm:max-w-md">{DERSLER[ders].tanim}</p>
+          <div className="mt-6 max-w-[64%] sm:max-w-sm"><div className="mb-1.5 text-[.95rem]">{n ? `${D.bolumler.length} bölümün ${n} tanesini bitirdin` : `${D.bolumler.length} bölüm, ${D.sinavlar.length} sınav`}</div><div className="h-2 overflow-hidden rounded-full bg-[var(--surface-2)]"><div className="h-full rounded-full bg-[var(--accent)]" style={{ width: `${(n / Math.max(1, D.bolumler.length)) * 100}%` }} /></div></div>
         </div>
       </div>
       <div className="mx-auto grid max-w-6xl gap-12 px-4 pt-9 sm:px-6 lg:grid-cols-[1fr_340px]">

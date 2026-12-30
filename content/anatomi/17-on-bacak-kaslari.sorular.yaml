@@ -1,0 +1,76 @@
+dy:
+  - { s: "Omuz ekleminin önünden geçen kaslar eklemi açar, dirsek ekleminin önünden geçenler büker.", c: true, a: "M. biceps brachii ikisinin de önünden geçer: omuzu açar, dirseği büker." }
+  - { s: "M. teres major ve m. teres minor omuz ekleminin ekstansörüdür.", c: false, a: "İkisi de omuzun arkasından geçer ve fleksördür." }
+  - { s: "Bursa subtendinea m. infraspinati, kasın tendosu ile humerus arasındadır.", c: true, a: "Aradaki sürtünmeyi azaltır." }
+  - { s: "M. brachialis ile m. biceps brachii tuberositas radii'de sonlanır.", c: true, a: "İkisi de dirseği büker." }
+  - { s: "M. triceps brachii'nin caput accessorium'u bütün evcil türlerde bulunur.", c: false, a: "Karnivor, domuz, koyun ve tavşanda bulunur." }
+  - { s: "M. anconeus dirsek ekleminin fleksörüdür.", c: false, a: "Olecranon'a bağlanır ve dirseği açar (ekstansör)." }
+  - { s: "M. flexor carpi ulnaris'in iki başı da os carpi accessorium'da sonlanır.", c: true, a: "Caput humerale epicondylus medialis'ten, caput ulnare tuber olecrani'den başlar." }
+  - { s: "M. brachioradialis ön kolu içe döndüren bir pronatordur.", c: false, a: "Supinatordur, ön kolu dışa döndürür. Özellikle kedide belirgindir." }
+  - { s: "M. extensor digitorum lateralis Equidae ve ruminantta tek karınlıdır.", c: true, a: "Domuz ve karnivorda iki karınlıdır." }
+  - { s: "Dirsek, karpus ve parmak ekstansörlerinin ortak siniri n. medianus'tur.", c: false, a: "Bu ekstansörleri n. radialis çalıştırır. N. medianus fleksör ve pronator kaslara gider." }
+bosluk:
+  - { s: "M. infraspinatus fossa infraspinata'dan başlar ve humerus'un tuberculum ___ çıkıntısında sonlanır.", c: ["majus|majus'u|majus'unda"], a: "M. supraspinatus da aynı çıkıntıya, Equidae ve ruminantta tuberculum minus'a da bağlanır." }
+  - { s: "M. deltoideus'un insertio'su humerus'taki tuberositas ___ çıkıntısıdır.", c: ["deltoidea"], a: "Çıkıntı adını kastan alır." }
+  - { s: "M. teres major ve m. teres minor'un siniri n. ___ adını taşır.", c: ["axillaris|n. axillaris|aksillaris"], a: "İkisi de omuzu büker." }
+  - { s: "M. biceps brachii'yi fascia antebrachii'ye bağlayan lifli banda lacertus ___ denir.", c: ["fibrosus"], a: "Equidae'nin uzun süre ayakta kalmasını ve dinlenmesini destekler." }
+  - { s: "M. biceps brachii, m. brachialis ve m. coracobrachialis'in siniri n. ___ adını taşır.", c: ["musculocutaneus|n. musculocutaneus"], a: "Equidae'de m. brachialis'e n. radialis'ten de dal gelir." }
+  - { s: "M. triceps brachii'nin başları tuber ___ üzerinde sonlanır.", c: ["olecrani|olekrani"], a: "Bu yüzden kas dirseği açar." }
+  - { s: "Ön kolun fleksörleri epicondylus ___ humeri'den başlar.", c: ["medialis"], a: "Ekstansörler epicondylus lateralis'ten başlar." }
+  - { s: "M. flexor digitorum profundus Equidae'de phalanx distalis'in facies ___ yüzünde sonlanır.", c: ["flexoria|flexoria'sı|flexoria'sında"], a: "Üç başı metacarpus düzeyinde tek tendoda birleşir." }
+  - { s: "M. extensor digitorum communis, phalanx distalis'teki processus ___ çıkıntısına bağlanır.", c: ["extensorius|ekstensorius"], a: "Karnivorda dört kola ayrılıp 2-5. parmaklara gider." }
+  - { s: "M. flexor digitorum superficialis ile m. flexor digitorum profundus'un arasında bulunup tendolarını gergin tutan kaslar mm. ___ adını taşır.", c: ["interflexorii|mm. interflexorii|interflexorius"], a: "Adı, iki flexor kasın arasında olduğunu söyler." }
+test:
+  - { s: "Aşağıdakilerden hangisi omuz eklemini büker?", o: ["M. biceps brachii", "M. subscapularis", "M. coracobrachialis", "M. teres major", "M. anconeus"], c: 3, a: "İlk üç kas omuzu açar. M. anconeus ise dirseği açar." }
+  - { s: "M. subscapularis nerede sonlanır?", o: ["Tuberculum minus humeri", "Tuberculum majus humeri", "Tuberositas deltoidea", "Tuberositas radii", "Tuber olecrani"], c: 0, a: "Fossa subscapularis'ten başlar, nn. subscapulares'ten sinir alır." }
+  - { s: "Processus coracoideus'tan başlayıp omuzu hem açan hem bacağı gövdeye yaklaştıran kas hangisidir?", o: ["M. brachialis", "M. teres minor", "M. deltoideus", "M. infraspinatus", "M. coracobrachialis"], c: 4, a: "Humerus'un medial yüzünün ortasında sonlanır, siniri n. musculocutaneus'tur." }
+  - { s: "Equidae'nin uzun süre ayakta dinlenebilmesini destekleyen yapı hangi kasa aittir?", o: ["M. triceps brachii", "M. biceps brachii", "M. extensor carpi radialis", "M. flexor carpi ulnaris", "M. brachialis"], c: 1, a: "Lacertus fibrosus, m. biceps brachii'nin kuvvetini fascia antebrachii'ye ve m. extensor carpi radialis'in tendosuna taşır." }
+  - { s: "M. triceps brachii'nin scapula'dan başlayan başı hangisidir?", o: ["Caput laterale", "Caput mediale", "Caput longum", "Caput accessorium", "Caput radiale"], c: 2, a: "Caput longum margo caudalis scapulae'den çıkar. Caput laterale ve mediale humerus'tan başlar. Caput radiale başka bir kasın başıdır." }
+  - { s: "Dirseği açan, ayrıca fascia antebrachii'yi geren kas hangisidir?", o: ["M. anconeus", "M. brachialis", "M. pronator teres", "M. tensor fasciae antebrachii", "M. teres major"], c: 3, a: "Margo caudalis scapulae ve m. latissimus dorsi'den başlar, siniri n. radialis'tir." }
+  - { s: "Os carpi accessorium'da sonlanan kas hangisidir?", o: ["M. flexor carpi ulnaris", "M. flexor carpi radialis", "M. extensor carpi radialis", "M. flexor digitorum profundus", "M. pronator teres"], c: 0, a: "Caput humerale ve caput ulnare aynı kemikte biter." }
+  - { s: "Equidae'de aşağıdaki kaslardan hangisi en distalde sonlanır?", o: ["M. extensor carpi radialis", "M. flexor digitorum profundus", "M. flexor carpi radialis", "M. extensor digitorum lateralis", "M. flexor digitorum superficialis"], c: 1, a: "Phalanx distalis'e kadar iner. M. flexor digitorum superficialis phalanx media'da, m. extensor digitorum lateralis phalanx proximalis'te, öteki ikisi metacarpus'ta biter." }
+  - { s: "M. flexor digitorum superficialis'in insertio'su bir hayvanda yalnız 3. ve 4. parmaktadır. Bu hayvan hangisidir?", o: ["At", "Köpek", "Kedi", "Eşek", "Sığır"], c: 4, a: "Ruminantta 3. ve 4. parmağa, Equidae'de phalanx media'nın torus palmaris'ine, karnivorda 2-5. parmaklara gider." }
+  - { s: "Özellikle kedide belirgin olan, epicondylus lateralis'in proximal yüzünden başlayan supinator hangisidir?", o: ["M. pronator quadratus", "M. extensor carpi radialis", "M. brachioradialis", "M. pronator teres", "M. extensor digitorum lateralis"], c: 2, a: "Radius'un distal ve medial yüzünde sonlanır, siniri n. radialis'tir." }
+  - { s: "M. flexor digitorum profundus'un hangi başı n. medianus'tan sinir alır?", o: ["Caput humerale", "Caput radiale", "Caput ulnare", "Caput longum", "Caput laterale"], c: 1, a: "Caput humerale ve caput ulnare n. ulnaris'ten sinir alır." }
+  - { s: "Hangi kas-sinir eşleşmesi yanlıştır?", o: ["M. anconeus: n. radialis", "M. flexor carpi radialis: n. medianus", "M. subscapularis: nn. subscapulares", "M. extensor digitorum communis: n. ulnaris", "M. coracobrachialis: n. musculocutaneus"], c: 3, a: "M. extensor digitorum communis'in siniri n. radialis'tir." }
+  - { s: "M. pronator teres için hangisi doğrudur?", o: ["Equidae'de lig. collaterale mediale'ye karışmış bir banttır", "N. radialis'ten sinir alır ve dirseği açar", "Yalnız kedide bulunur ve ön kolu dışa döndürür", "Epicondylus lateralis'ten başlar, os metacarpale III'te biter", "İki başı os carpi accessorium'da birleşir"], c: 0, a: "Epicondylus medialis'ten başlar, radius'un proximal ve medial yüzünde biter, n. medianus ile çalışır ve ön kolu içe döndürür." }
+  - { s: "M. extensor carpi radialis'in tendosunu çaprazlayan tendo hangi kasa aittir?", o: ["M. extensor digitorum lateralis", "M. brachioradialis", "M. flexor carpi radialis", "M. extensor carpi ulnaris", "M. abductor pollicis longus"], c: 4, a: "M. extensor carpi radialis Equidae'de os metacarpale III'te, karnivorda os metacarpale II ve III'te sonlanır." }
+uzun:
+  - s: "Omuz ve dirsek eklemini büken ve açan kasları yaz. M. biceps brachii'nin neden iki grupta da yer aldığını açıkla."
+    c: |
+      **Omuz:** Bükenler m. teres major ve m. teres minor'dur. Açanlar m. biceps brachii, m. coracobrachialis ve m. subscapularis'tir.
+
+      **Dirsek:** Bükenler m. biceps brachii ve m. brachialis'tir. Açanlar m. triceps brachii, m. anconeus ve m. tensor fasciae antebrachii'dir.
+
+      M. biceps brachii tuberculum supraglenoidale scapulae'den başlayıp tuberositas radii'de sonlandığı için iki eklemi birden aşar. İkisinin de önünden geçer; bu yüzden omuzu açar, dirseği büker.
+    olcut: ["Dört grubun kasları doğru yazılmış", "M. biceps brachii'nin origo ve insertio'su verilmiş", "İki eklemi aştığı açıklanmış"]
+  - s: "M. triceps brachii'nin başlarını origo, insertio, görev ve sinirleriyle anlat. Tür farkını belirt."
+    c: |
+      - **Caput longum:** margo caudalis scapulae
+      - **Caput laterale:** linea musculi tricipitis ile tuberositas deltoidea arası
+      - **Caput mediale:** humerus'un proximal ve medial yüzü
+      - **Caput accessorium:** karnivor, domuz, koyun ve tavşanda bulunan dördüncü baş
+
+      Hepsi tuber olecrani'de sonlanır. Kas articulatio cubiti'nin ekstansörüdür, siniri n. radialis'tir.
+    olcut: ["Üç temel başın origo'su doğru", "Tuber olecrani, ekstansör ve n. radialis yazılmış", "Caput accessorium'un türleri verilmiş"]
+  - s: "Ön kolun fleksörlerini origo ve insertio (Equidae) yönünden karşılaştır. Karpusu bükenlerin sinirlerini de yaz."
+    c: |
+      | Kas | Origo | Insertio (Equidae) |
+      |---|---|---|
+      | M. flexor carpi radialis | Epicondylus medialis | Metacarpus'un medial, caudal ve proximal kısmı |
+      | M. flexor carpi ulnaris | Epicondylus medialis ve tuber olecrani | Os carpi accessorium |
+      | M. flexor digitorum superficialis | Epicondylus medialis | Phalanx media'nın torus palmaris'i |
+      | M. flexor digitorum profundus | Epicondylus medialis, radius'un caudal yüzü, ulna'nın proximal ve medial yüzü | Phalanx distalis'in facies flexoria'sı |
+
+      İlk ikisi karpusu, son ikisi parmakları büker. M. flexor carpi radialis'in siniri n. medianus, m. flexor carpi ulnaris'inki n. ulnaris'tir.
+    olcut: ["Epicondylus medialis ortak origo olarak yazılmış", "Dört insertio düzeyi doğru", "Karpus ve parmak bükenler ayrılmış", "Karpusu bükenlerin sinirleri doğru"]
+  - s: "N. radialis'in çalıştırdığı kasları yaz. Bu sinir çalışmazsa hangi eklemlerin hangi hareketi etkilenir?"
+    c: |
+      **Kol:** m. triceps brachii, m. anconeus, m. tensor fasciae antebrachii.
+
+      **Ön kol:** m. extensor carpi radialis, m. extensor digitorum communis, m. extensor digitorum lateralis, m. brachioradialis.
+
+      Equidae'de m. brachialis'e de dal verir.
+
+      Bu kasların hemen hepsi ekstansördür. Sinir çalışmazsa **dirsek, karpus ve parmakların açılması** (ekstansiyon) etkilenir. M. brachioradialis nedeniyle karnivorda ön kolun dışa döndürülmesi de zayıflar.
+    olcut: ["Kol ve ön kol kasları ayrı ayrı sayılmış", "Üç eklem yazılmış", "Etkilenen hareketin ekstansiyon olduğu belirtilmiş"]

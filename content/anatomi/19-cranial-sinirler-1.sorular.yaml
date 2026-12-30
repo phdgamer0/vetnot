@@ -1,0 +1,81 @@
+dy:
+  - { s: "N. opticus'un lifleri chiasma opticum'da kısmen çapraz yapar.", c: true, a: "Liflerin yalnız bir bölümü karşıya geçer. Çaprazlama oranı türe göre değişir." }
+  - { s: "N. trochlearis, gözü dışa çeviren m. rectus lateralis'i innerve eder.", c: false, a: "M. rectus lateralis n. abducens'e aittir. N. trochlearis yalnız m. obliquus dorsalis'i çalıştırır." }
+  - { s: "Ganglion ciliare, n. oculomotorius'un parasempatik liflerinin uğradığı gangliondur.", c: true, a: "Orbita içindedir. Buradan çıkan nn. ciliares breves m. sphincter pupillae ve m. ciliaris'e gider." }
+  - { s: "Işık yalnız bir göze tutulursa karşı gözün pupillası değişmez.", c: false, a: "Pretectal alan uyarıyı iki taraftaki Edinger-Westphal çekirdeğine yollar. Karşı gözdeki daralmaya konsensüel refleks denir." }
+  - { s: "N. maxillaris hem duyusal hem motor lif taşır.", c: false, a: "N. ophthalmicus ve n. maxillaris yalnız duyusaldır. Motor lif taşıyan dal n. mandibularis'tir." }
+  - { s: "Koku liflerinin aksonları miyelinsizdir.", c: true, a: "Bipolar nöronların miyelinsiz aksonları lamina cribrosa'dan geçip bulbus olfactorius'a girer." }
+  - { s: "M. ciliaris kasılınca zonula lifleri gerilir ve lens yassılaşır.", c: false, a: "Kas kasılınca zonula lifleri gevşer, lens küreselleşir. Yassılaşma kas gevşediğinde olur." }
+  - { s: "N. trigeminus pons'un yan tarafından çıkar.", c: true, a: "Duyusal ve motor olmak üzere iki kökle başlar." }
+  - { s: "Tractus olfactorius medialis kokuyu lobus piriformis ve hippocampus'a taşır.", c: false, a: "Bu yapılara tractus olfactorius lateralis gider. Medialis, nucleus septalis ve hypothalamus'a uzanır." }
+  - { s: "Ruminantlarda n. maxillaris foramen orbitorotundum'dan geçer.", c: true, a: "Ruminantta fissura orbitalis ile foramen rotundum tek delikte birleşmiştir." }
+bosluk:
+  - { s: "Koku lifleri os ethmoidale'nin lamina ___ adlı delikli plakasından geçer.", c: ["cribrosa"], a: "Lifler buradan cavum cranii'ye girip bulbus olfactorius'a ulaşır." }
+  - { s: "N. opticus, retina'daki ___ hücrelerinin aksonlarından oluşur.", c: ["ganglion|gangliyon"], a: "Uyarı onlara fotoreseptör ve bipolar hücreler üzerinden gelir." }
+  - { s: "Tractus opticus corpus geniculatum ___ içinde sonlanır.", c: ["laterale|lateralis"], a: "Buradan çıkan radiatio optica görme korteksine gider." }
+  - { s: "Göz bebeğinin daralmasına ___ denir.", c: ["miyozis|miosis|myosis"], a: "Bunu m. sphincter pupillae yapar." }
+  - { s: "N. oculomotorius'un parasempatik çekirdeğine ___ çekirdeği denir.", c: ["Edinger-Westphal|Edinger Westphal"], a: "Işık refleksinde uyarıyı pretectal alandan alır." }
+  - { s: "N. trochlearis liflerinin karşı tarafa geçişine ___ nervi trochlearis denir.", c: ["decussatio"], a: "Bu yüzden her n. trochlearis karşı gözün kasını çalıştırır." }
+  - { s: "N. trigeminus'un duyusal kökündeki büyük düğüme ganglion ___ denir.", c: ["trigeminale|Gasser|Gasseri"], a: "Gasser ganglionu adıyla da bilinir." }
+  - { s: "Sığırda n. lacrimalis, boynuzu innerve eden n. ___ adını alır.", c: ["cornualis"], a: "Boynuzun çevresindeki deri ve periosteum da bu sinirden duyu alır." }
+  - { s: "Feromonları algılayan organum ___, bilgiyi bulbus olfactorius accessorius'a verir.", c: ["vomeronasale"], a: "Sosyal ve cinsel davranışla ilgili limbik yapılara bağlanır." }
+  - { s: "N. alveolaris mandibularis, foramen mandibulae'ye girmeden önce motor dalı olan n. ___ dalını verir.", c: ["mylohyoideus"], a: "Sinirin devamı n. mentalis olarak çeneye çıkar." }
+test:
+  - { s: "Aşağıdakilerden hangisi yalnız duyusal lif taşır?", o: ["N. trigeminus", "N. vestibulocochlearis", "N. facialis", "N. accessorius", "N. glossopharyngeus"], c: 1, a: "Yalnız duyusal olanlar I, II ve VIII'dir. N. accessorius motor, diğerleri karışıktır." }
+  - { s: "Parasempatik lif taşıyan cranial sinirler hangi şıkta doğru verilmiştir?", o: ["II, III, VII, IX", "III, V, VII, X", "III, VII, IX, X", "V, VII, IX, XI", "III, VI, IX, X"], c: 2, a: "N. trigeminus'un parasempatik ganglionlarla bağlantısı dolaylıdır." }
+  - { s: "Hangi sinir-ganglion eşleşmesi yanlıştır?", o: ["N. oculomotorius, ganglion ciliare", "N. facialis, ganglion pterygopalatinum", "N. glossopharyngeus, ganglion oticum", "N. facialis, ganglion submandibulare", "N. vagus, ganglion trigeminale"], c: 4, a: "Ganglion trigeminale n. trigeminus'un duyusal ganglionudur. N. vagus'un parasempatik ganglionları organ duvarındadır." }
+  - { s: "Bulbus olfactorius'ta mitral hücrelerin etkinliğini ayarlayan tabaka hangisidir?", o: ["Stratum granulosum", "Stratum glomerulare", "Stratum mitrale", "Regio olfactoria", "Lamina cribrosa"], c: 0, a: "Stratum glomerulare bilgiyi toplar, stratum mitrale iletir." }
+  - { s: "Bir kokunun eski bir anıyı canlandırması en iyi hangi bağlantıyla açıklanır?", o: ["Pretectal alandan Edinger-Westphal çekirdeğine giden lifler", "Tractus olfactorius medialis'in nucleus septalis ve hypothalamus'a uzanması", "Bulbus olfactorius accessorius'un feromon algılaması", "Tractus olfactorius lateralis'in hippocampus ve corpus amygdaloideum'a uzanması", "Liflerin lamina cribrosa'dan geçmesi"], c: 3, a: "Bu yapılar limbik sistemle ilişkilidir, kokuyu duygu ve bellekle bağlar." }
+  - { s: "Görme yolunun doğru sırası hangisidir?", o: ["Retina, tractus opticus, chiasma opticum, n. opticus, corpus geniculatum laterale, radiatio optica", "Retina, n. opticus, chiasma opticum, tractus opticus, corpus geniculatum laterale, radiatio optica", "N. opticus, retina, tractus opticus, chiasma opticum, radiatio optica, corpus geniculatum laterale", "Retina, corpus geniculatum laterale, n. opticus, chiasma opticum, tractus opticus, radiatio optica", "Retina, n. opticus, radiatio optica, chiasma opticum, corpus geniculatum laterale, tractus opticus"], c: 1, a: "Radiatio optica yolu cortex visualis'te tamamlar." }
+  - { s: "Aniden beliren bir cisme başını ve gözlerini refleks olarak çeviren hayvanda hangi istasyon görev yapar?", o: ["Corpus geniculatum laterale", "Ganglion ciliare", "Colliculus rostralis", "Bulbus olfactorius", "Ganglion trigeminale"], c: 2, a: "Colliculus rostralis görsel uyarana bağlı refleks hareketleri düzenler. Corpus geniculatum laterale görme algısının istasyonudur." }
+  - { s: "N. oculomotorius tümüyle işlevini yitirirse hangi kas yine kasılabilir?", o: ["M. rectus medialis", "M. rectus dorsalis", "M. obliquus ventralis", "M. levator palpebrae superioris", "M. rectus lateralis"], c: 4, a: "M. rectus lateralis n. abducens'ten sinir alır. Bu yüzden III felcinde göz dışa kayar." }
+  - { s: "Bir göze ışık tutulunca iki pupillanın da daralmasının nedeni hangisidir?", o: ["N. trochlearis liflerinin çıkar çıkmaz karşı tarafa geçmesi", "Pretectal alanın iki taraftaki Edinger-Westphal çekirdeğine lif yollaması", "M. ciliaris'in iki gözde de kasılıp lensi küreselleştirmesi", "Corpus geniculatum laterale'nin iki göze birden parasempatik lif yollaması", "Ganglion ciliare'nin iki göz için ortak tek bir düğüm olması"], c: 1, a: "Giden yol iki yanlı olduğu için direkt ve konsensüel refleks birlikte görülür." }
+  - { s: "Göz uzaktaki bir cisimden yakındaki bir cisme odaklanırken ne olur?", o: ["M. ciliaris gevşer, zonula gerilir", "Zonula lifleri gerilir, lens yassılaşır", "M. ciliaris kasılır, lens küreselleşir", "Lensin kırma gücü azalır", "Odak uzaklığı artar"], c: 2, a: "Zonula lifleri gevşer, kırma gücü artar, odak uzaklığı kısalır." }
+  - { s: "Bir kedinin sağ gözü burun tarafına kaymış, göz dışa çevrilemiyor. Hangi sinirin felcini düşünürsün?", o: ["N. abducens", "N. oculomotorius", "N. trochlearis", "N. opticus", "N. ophthalmicus"], c: 0, a: "M. rectus lateralis çalışmayınca m. rectus medialis gözü içe çeker. III felcinde göz dışa ve aşağı kayardı." }
+  - { s: "Yumuşak damağın (palatum molle) duyusunu taşıyan dal hangisidir?", o: ["N. palatinus major", "N. nasalis caudalis", "N. buccalis", "N. palatinus minor", "N. zygomaticus"], c: 3, a: "N. palatinus major sert damağa gider. İkisi de n. pterygopalatinus'tan ayrılır." }
+  - { s: "Ruminantta foramen orbitorotundum'dan geçmeyen hangisidir?", o: ["N. mandibularis", "N. maxillaris", "N. ophthalmicus", "N. abducens", "N. trochlearis"], c: 0, a: "N. mandibularis ruminantta foramen ovale'den geçer." }
+  - { s: "Alt çenenin azı dişlerinde ağrısız işlem yapmak için hangi sinir uyuşturulur?", o: ["N. infraorbitalis", "N. frontalis", "N. alveolaris mandibularis", "N. pterygopalatinus", "N. masticatorius"], c: 2, a: "N. alveolaris inferior adıyla da geçer. Üst dişler için n. maxillaris'in dalları hedeflenir." }
+uzun:
+  - s: "Cranial sinirleri sırasıyla yaz. Parasempatik lif taşıyanları ganglionlarıyla birlikte belirt."
+    c: |
+      I n. olfactorius, II n. opticus, III n. oculomotorius, IV n. trochlearis, V n. trigeminus, VI n. abducens, VII n. facialis, VIII n. vestibulocochlearis, IX n. glossopharyngeus, X n. vagus, XI n. accessorius, XII n. hypoglossus.
+
+      Parasempatik lif taşıyanlar:
+
+      - **III:** ganglion ciliare
+      - **VII:** ganglion pterygopalatinum ve ganglion submandibulare (mandibulare)
+      - **IX:** ganglion oticum
+      - **X:** organ duvarlarındaki intramural ganglionlar
+    olcut: ["On iki sinir doğru sırada", "Parasempatik sinirler III, VII, IX, X olarak verilmiş", "Dört adlı ganglion doğru sinirle eşleşmiş", "N. vagus için intramural ganglionlar yazılmış"]
+  - s: "Göz kaslarını hangi sinirler innerve eder? Kasları sinirlerine göre grupla."
+    c: |
+      **N. oculomotorius (III):** m. rectus dorsalis, m. rectus ventralis, m. rectus medialis, m. obliquus ventralis, m. levator palpebrae superioris. Parasempatik lifleri göz içindeki m. sphincter pupillae ve m. ciliaris'e gider.
+
+      **N. trochlearis (IV):** m. obliquus dorsalis.
+
+      **N. abducens (VI):** m. rectus lateralis ve m. retractor bulbi'nin lateral kısmı.
+    olcut: ["III'ün beş kası sayılmış", "IV için yalnız m. obliquus dorsalis", "VI için m. rectus lateralis ve m. retractor bulbi'nin lateral kısmı", "Göz içi kasların parasempatik innervasyonu ayrıca belirtilmiş"]
+  - s: "Pupilla ışık refleksinin yolunu gelen ve giden kollarıyla anlat. Direkt ve konsensüel refleks ne demektir?"
+    c: |
+      **Gelen yol:** Işık retina'yı uyarır. Uyarı n. opticus, chiasma opticum ve tractus opticus üzerinden pretectal alana gelir.
+
+      **Giden yol:** Pretectal alandan çıkan lifler iki taraftaki Edinger-Westphal çekirdeğine ulaşır. Buradan çıkan preganglionik parasempatik lifler n. oculomotorius ile ganglion ciliare'ye gider ve sinaps yapar. Postganglionik lifler (nn. ciliares breves) m. sphincter pupillae'yi kasar, pupilla daralır (miyozis).
+
+      Işık tutulan gözdeki daralma **direkt**, karşı gözdeki daralma **konsensüel** reflekstir. Pretectal alan iki tarafa birden lif gönderdiği için ikisi birlikte görülür.
+    olcut: ["Gelen kol n. opticus, giden kol n. oculomotorius olarak yazılmış", "Pretectal alan ve Edinger-Westphal çekirdeği sırada", "Ganglion ciliare'de sinaps belirtilmiş", "Direkt ve konsensüel ayrımı doğru"]
+  - s: "N. trigeminus'un üç ana dalını tip, ruminantta geçtiği delik ve innerve ettiği bölge açısından karşılaştır."
+    c: |
+      **N. ophthalmicus:** Yalnız duyusal. Ruminantta foramen orbitorotundum'dan geçer. Alın, göz, üst göz kapağı, gözyaşı bezi ve burun boşluğunun üst kısmı.
+
+      **N. maxillaris:** Yalnız duyusal. O da foramen orbitorotundum'dan geçer. Üst çene, üst dişler, damak, burun boşluğunun alt kısmı, alt göz kapağı.
+
+      **N. mandibularis:** Duyusal ve motor. Foramen ovale'den geçer. Alt çene, alt dişler, dilin ön kısmı, yanak; motor lifleri çiğneme kaslarına gider.
+    olcut: ["Yalnız n. mandibularis'in motor lif taşıdığı yazılmış", "İlk iki dal için foramen orbitorotundum, n. mandibularis için foramen ovale yazılmış", "Üç duyu alanı doğru ayrılmış", "Çiğneme kasları n. mandibularis'e bağlanmış"]
+  - s: "Koku bilgisinin burun mukozasından beyne uzanan yolunu anlat. Lateral ve medial yollar neden farklı sonuçlar doğurur?"
+    c: |
+      Regio olfactoria'daki bipolar nöronların cilia'sı koku moleküllerini yakalar. Miyelinsiz aksonlar lamina cribrosa'dan geçip bulbus olfactorius'a girer. Bulbus'ta stratum glomerulare bilgiyi toplar, stratum mitrale iletir, stratum granulosum mitral hücreleri ayarlar. Bilgi pedunculus olfactorius ile ilerler.
+
+      **Tractus olfactorius lateralis** lobus piriformis, corpus amygdaloideum ve hippocampus'a gider. Bu yapılar limbik sistemle ilişkili olduğundan koku duygu ve anılarla bağlanır.
+
+      **Tractus olfactorius medialis** nucleus septalis ve hypothalamus'a uzanır, salivasyon gibi olfaktovisceral reflekslere katkıda bulunur.
+    olcut: ["Bipolar nöron ve lamina cribrosa belirtilmiş", "Bulbus'un üç tabakası görevleriyle yazılmış", "Lateral yolun limbik hedefleri doğru", "Medial yolun refleksle ilişkisi doğru"]

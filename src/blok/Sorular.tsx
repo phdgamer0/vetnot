@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { Check, Eye, EyeOff, RotateCcw, X } from 'lucide-react'
 import type { Bolum, Soru, SoruTuru } from '../tipler'
 import { boslukDogru, M, TUR_ADI, useBellek } from '../ortak'
+import { SoruGorseli } from './Fotograf'
 
 export type Cevap = boolean | number | string | string[] | null | undefined
 const HARF = 'ABCDEFGH'
@@ -17,13 +18,17 @@ export const cevapli = (q: Soru, c: Cevap) => c != null && (Array.isArray(c) ? c
 export const dogruMetin = (q: Soru) => q.t === 'dy' ? (q.c ? 'Doğru' : 'Yanlış') : q.t === 'test' ? `${HARF[q.c]}) ${q.o[q.c]}` : q.t === 'bosluk' ? q.c.map((x) => x.split('|')[0]).join(', ') : ''
 
 /** Soru gövdesi. goster=true iken doğru/yanlış renkleri açılır ve seçim kilitlenir. */
-export function SoruGovde({ q, c, setC, goster, no }: { q: Soru; c: Cevap; setC: (c: Cevap) => void; goster: boolean; no: number }) {
+type GovdeOzellik = { q: Soru; c: Cevap; setC: (c: Cevap) => void; goster: boolean; no: number }
+export function SoruGovde(p: GovdeOzellik) {
+  return <>{p.q.g && <SoruGorseli g={p.q.g} n={p.q.n} />}<SoruIci {...p} /></>
+}
+function SoruIci({ q, c, setC, goster, no }: GovdeOzellik) {
   if (q.t === 'bosluk') {
     const P = q.s.split(/_{3,}/); const V = Array.isArray(c) ? c : []
     return (
       <div className="text-[1.05rem] leading-[2.6]">
         <span className="mr-2 font-semibold text-[var(--accent)]">{no}.</span>
-        {P.map((p, i) => <span key={i}><M t={p} />{i < P.length - 1 && <input value={goster && !V[i]?.trim() ? q.c[i].split('|')[0] : V[i] ?? ''} readOnly={goster} onChange={(e) => { const y = q.c.map((_, k) => V[k] ?? ''); y[i] = e.target.value; setC(y) }} aria-label={`${no}. soru, ${i + 1}. boşluk`} autoComplete="off" autoCapitalize="off" spellCheck={false} style={{ width: `${Math.min(18, Math.max(7, q.c[i].split('|')[0].length + 3))}ch` }} className={`mx-1 h-10 max-w-full rounded-md border-2 border-dashed bg-[var(--bg)] px-2 text-center leading-none font-medium ${goster ? (!V[i]?.trim() ? 'border-[var(--iyi)] text-[var(--iyi)]' : boslukDogru(V[i], q.c[i]) ? 'border-[var(--iyi)] bg-[var(--iyi-soft)]' : 'border-[var(--kotu)] bg-[var(--kotu-soft)]') : 'border-[var(--ink-2)] focus:border-[var(--accent)]'}`} />}</span>)}
+        {P.map((p, i) => <span key={i}><M t={p} />{i < P.length - 1 && <input value={goster && !V[i]?.trim() ? q.c[i].split('|')[0] : V[i] ?? ''} readOnly={goster} onChange={(e) => { const y = q.c.map((_, k) => V[k] ?? ''); y[i] = e.target.value; setC(y) }} aria-label={`${no}. soru, ${i + 1}. boşluk`} autoComplete="off" autoCapitalize="off" spellCheck={false} style={{ width: `${Math.min(30, Math.max(7, q.c[i].split('|')[0].length + 3))}ch` }} className={`ml-1 ${/^[.,;:)'’!?]/.test(P[i + 1]) ? 'mr-0.5' : 'mr-1'} h-10 max-w-full rounded-md border-2 border-dashed bg-[var(--bg)] px-2 text-center leading-none font-medium ${goster ? (!V[i]?.trim() ? 'border-[var(--iyi)] text-[var(--iyi)]' : boslukDogru(V[i], q.c[i]) ? 'border-[var(--iyi)] bg-[var(--iyi-soft)]' : 'border-[var(--kotu)] bg-[var(--kotu-soft)]') : 'border-[var(--ink-2)] focus:border-[var(--accent)]'}`} />}</span>)}
       </div>
     )
   }

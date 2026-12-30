@@ -1,0 +1,86 @@
+dy:
+  - { s: "M. iliopsoas, m. iliacus ile m. psoas major'dan oluşur.", c: true, a: "İki parça trochanter minor'da birlikte sonlanır." }
+  - { s: "M. psoas major, os coxae'daki tuberculum musculi psoas minoris'te sonlanır.", c: false, a: "Orada m. psoas minor sonlanır. M. psoas major trochanter minor'a gider." }
+  - { s: "Equidae'de m. gluteus superficialis trochanter tertius'ta sonlanır.", c: true, a: "M. gluteus medius ve profundus ise trochanter major'da biter." }
+  - { s: "M. gluteus medius kalça ekleminin fleksörüdür.", c: false, a: "Kalçanın ekstansörüdür. Kalçayı bükenlere örnek m. iliopsoas'tır." }
+  - { s: "M. tensor fasciae latae tuber coxae'den başlar ve fascia lata'da sonlanır.", c: true, a: "Fascia lata, fascia glutea ve fascia cruris'i gerer." }
+  - { s: "M. biceps femoris'in ön kısmı dizi açar, arka kısmı büker.", c: true, a: "Aynı kas bacağı da uzaklaştırır." }
+  - { s: "M. gracilis, m. pectineus ve m. adductor bacağı uzaklaştırır.", c: false, a: "Üçü de addüktördür, bacağı orta hatta yaklaştırır." }
+  - { s: "M. adductor ruminant ve domuzda longus, brevis ve magnus olarak üçe ayrılır.", c: false, a: "Ruminant ve domuzda tek kastır, öteki türlerde üçe ayrılır." }
+  - { s: "M. peroneus (fibularis) tertius karnivorda bulunmaz.", c: true, a: "Equidae'de bulunmayan ise m. peroneus longus'tur." }
+  - { s: "Fascia lata aşağıda fascia cruris ile devam eder.", c: true, a: "Zincir fascia dorsalis pedis ve fascia plantaris ile sürer." }
+bosluk:
+  - { s: "M. iliopsoas femur'un trochanter ___ çıkıntısında sonlanır.", c: ["minor|minör"], a: "Kalçayı büker, ayak yere bastığında gövdeyi geri çeker." }
+  - { s: "Ruminantta m. gluteus superficialis ile m. biceps femoris birleşir ve ___ adını alır.", c: ["m. gluteobiceps|gluteobiceps|musculus gluteobiceps"], a: "Kadavra listesinde de yalnız ruminant için yazılır." }
+  - { s: "M. quadriceps femoris'in dört başı patella ve crista ___ üzerinde sonlanır.", c: ["tibiae|tibia"], a: "Kas dizin en güçlü ekstansörüdür." }
+  - { s: "M. quadriceps femoris ve m. sartorius'a giden sinir n. ___ adını taşır.", c: ["femoralis|n. femoralis"], a: "Equidae'de addüktörlere de dal verir." }
+  - { s: "M. gracilis, m. pectineus ve m. adductor'un ortak siniri n. ___ adını taşır.", c: ["obturatorius|n. obturatorius"], a: "Üçü de uyluğun iç yüzündedir." }
+  - { s: "M. sartorius, femoral damarların da bulunduğu trigonum ___ bölgesindedir.", c: ["femorale"], a: "Bu yüzden damarlar için önemli bir işaret noktasıdır." }
+  - { s: "M. semitendinosus ve m. semimembranosus tuber ___ çıkıntısından başlar.", c: ["ischiadicum|iskiadikum"], a: "M. biceps femoris'in pelvinal başı da aynı yerden çıkar." }
+  - { s: "Tendo calcaneus communis topukta tuber ___ çıkıntısına bağlanır.", c: ["calcanei|kalkanei"], a: "Hayvanın yeri kuvvetle itmesini destekler." }
+  - { s: "M. triceps surae, m. gastrocnemius ile m. ___ kaslarından oluşur.", c: ["soleus|m. soleus"], a: "İkisi de tendo calcaneus communis'e katılır." }
+  - { s: "Calcaneus'un medialindeki flexor kaslar için retinaculum flexorum'u fascia ___ oluşturur.", c: ["plantaris"], a: "Bu fasya regio calcanei'yi örter ve fascia dorsalis pedis'in devamıdır." }
+test:
+  - { s: "Aşağıdaki kaslardan hangisi trochanter major'da sonlanır?", o: ["M. iliopsoas", "M. gluteus profundus", "M. psoas minor", "M. tensor fasciae latae", "M. gracilis"], c: 1, a: "M. iliopsoas trochanter minor'da, m. psoas minor os coxae'da, m. tensor fasciae latae fascia lata'da, m. gracilis fascia cruris'te biter." }
+  - { s: "Kedide bulunan, ilk kuyruk omurundan başlayıp kuyruğu da oynatan kas hangisidir?", o: ["M. abductor cruris caudalis", "M. piriformis", "M. gluteofemoralis", "M. psoas minor", "M. gluteus medius"], c: 2, a: "Fascia lata aracılığıyla patella'ya ulaşır. Öteki adı m. abductor cruris cranialis'tir." }
+  - { s: "Pelvis'i öne ve yukarı çekerek coitus, defekasyon ve miksiyona yardım eden kas hangisidir?", o: ["M. psoas minor", "M. iliacus", "M. gluteus profundus", "M. articularis coxae", "M. pectineus"], c: 0, a: "Ayrıca columna vertebralis'i sabitler ve büker, tek taraflı kasılınca gövdeyi yana büker." }
+  - { s: "Articulatio genus'un en güçlü ekstansörü hangisidir?", o: ["M. semitendinosus", "M. gluteus medius", "M. gracilis", "M. popliteus", "M. quadriceps femoris"], c: 4, a: "Dört başı patella ve crista tibiae'de birleşir. M. semitendinosus dizi büker." }
+  - { s: "Aşağıdakilerden hangisi m. quadriceps femoris'in başlarından biri değildir?", o: ["M. rectus femoris", "M. vastus lateralis", "M. vastus intermedius", "M. quadratus femoris", "M. vastus medialis"], c: 3, a: "M. quadratus femoris cavum pelvis'in taban kaslarındandır." }
+  - { s: "Uyluğun caudolateral yüzünde, m. biceps femoris ile m. semimembranosus arasında yer alan kas hangisidir?", o: ["M. gracilis", "M. semitendinosus", "M. adductor", "M. sartorius", "M. pectineus"], c: 1, a: "Dizi büker, tendo calcaneus communis'e de katılır." }
+  - { s: "Femur'un ve tibia'nın condylus medialis'inde sonlanan kas hangisidir?", o: ["M. sartorius", "M. pectineus", "M. gracilis", "M. semitendinosus", "M. semimembranosus"], c: 4, a: "Tuber ischiadicum'dan başlar, n. tibialis'ten sinir alır." }
+  - { s: "Equidae'de fascia iliaca ve m. psoas minor'un kirişinden, öteki türlerde spina iliaca ventralis'ten başlayan kas hangisidir?", o: ["M. gracilis", "M. adductor", "M. sartorius", "M. tensor fasciae latae", "M. pectineus"], c: 2, a: "Fascia femoralis ve fascia cruris'te sonlanır, kalça fleksiyonunda rol oynar." }
+  - { s: "Hangi kas-sinir eşleşmesi doğrudur?", o: ["M. gluteus profundus: n. gluteus cranialis", "M. semimembranosus: n. obturatorius", "M. pectineus: n. tibialis", "M. tensor fasciae latae: n. ischiadicus", "M. articularis coxae: n. gluteus caudalis"], c: 0, a: "M. semimembranosus n. tibialis, m. pectineus n. obturatorius, m. tensor fasciae latae n. gluteus cranialis, m. articularis coxae n. femoralis ile çalışır." }
+  - { s: "Equidae'de bulunmayan bacak kası hangisidir?", o: ["M. tibialis cranialis", "M. peroneus (fibularis) tertius", "M. gastrocnemius", "M. peroneus (fibularis) longus", "M. extensor digitorum longus"], c: 3, a: "M. peroneus tertius ise karnivorda yoktur." }
+  - { s: "Aşağıdakilerden hangisi tendo calcaneus communis'i oluşturan kaslardan değildir?", o: ["M. gastrocnemius", "M. biceps femoris", "M. tibialis cranialis", "M. flexor digitorum superficialis", "M. semitendinosus"], c: 2, a: "M. tibialis cranialis bacağın ön yüzündedir. Listede ayrıca m. soleus vardır." }
+  - { s: "Aşağıdakilerden hangisi cavum pelvis'in taban kaslarındandır?", o: ["M. popliteus", "Mm. gemelli", "M. sartorius", "M. iliacus", "M. soleus"], c: 1, a: "Ötekiler m. obturatorius internus, m. obturatorius externus ve m. quadratus femoris'tir." }
+  - { s: "Fascia lata'nın m. gracilis, m. semitendinosus ve m. semimembranosus üzerinde devam eden medial kısmına ne ad verilir?", o: ["Fascia iliaca", "Fascia dorsalis pedis", "Fascia plantaris", "Fascia glutea", "Fascia (lamina) femoralis"], c: 4, a: "Fascia cruris'in yüzeysel kısmı bu fasyanın devamıdır." }
+  - { s: "M. adductor'un longus, brevis ve magnus olarak üç bölüm hâlinde bulunması hangi hayvanda beklenir?", o: ["At", "Sığır", "Koyun", "Keçi", "Domuz"], c: 0, a: "Ruminant ve domuzda m. adductor tek kastır." }
+uzun:
+  - s: "Tendo calcaneus communis'i oluşturan kasları yaz. Nereye bağlandığını ve ne işe yaradığını belirt."
+    c: |
+      Tendo calcaneus communis (ortak Aşil tendosu) birkaç kasın tendosunun birleşmesiyle oluşur ve **tuber calcanei**'ye bağlanır.
+
+      - **M. triceps surae:** m. gastrocnemius (caput laterale ve mediale) ve m. soleus.
+      - **M. biceps femoris:** bacağın dış yanından güçlü bir katkı verir.
+      - **M. semitendinosus:** uzun ve güçlü bir kastır.
+      - **M. flexor digitorum superficialis:** aponörotik uzantısıyla katılır.
+
+      Arka bacağın hareketine katılır, hayvanın yeri kuvvetle itmesini destekler.
+    olcut: ["Beş kasın en az dördü yazılmış", "M. triceps surae'nin iki parçası belirtilmiş", "Tuber calcanei ve itme görevi yazılmış"]
+  - s: "M. gluteus superficialis, medius ve profundus'u insertio, görev ve sinir yönünden karşılaştır. Tür farklarını yaz."
+    c: |
+      | Kas | Insertio | Görev | Sinir |
+      |---|---|---|---|
+      | M. gluteus superficialis | Equidae'de trochanter tertius | Kalçayı büker; karnivorda ayrıca açar | N. gluteus cranialis ve caudalis |
+      | M. gluteus medius | Trochanter major | Kalçayı açar | N. gluteus cranialis ve caudalis |
+      | M. gluteus profundus | Trochanter major | Bacağı uzaklaştırır, dönmeye yardım eder | N. gluteus cranialis |
+
+      **Tür farkı:** Ruminantta m. gluteus superficialis, m. biceps femoris ile birleşip m. gluteobiceps olur.
+    olcut: ["Üç insertio doğru", "Fleksör, ekstansör ve abdüktör ayrımı yapılmış", "M. gluteobiceps belirtilmiş"]
+  - s: "Uyluğun medial kaslarını origo, görev ve sinirleriyle anlat."
+    c: |
+      - **M. sartorius:** Equidae'de fascia iliaca ve m. psoas minor'un kirişinden, öteki türlerde spina iliaca ventralis'ten başlar. Kalça fleksiyonuna katılır. Siniri n. femoralis, kısmen n. saphenus'tur. Trigonum femorale'de femoral damarların işaret noktasıdır.
+      - **M. gracilis:** Symphysis pelvina'dan başlar, fascia cruris'te sonlanır.
+      - **M. pectineus:** Eminentia iliopubica ve pecten ossis pubis'ten başlar, facies aspera'nın labium mediale'sinde sonlanır.
+      - **M. adductor:** Os pubis ve os ischii'den başlar, femur'un facies aspera'sında sonlanır. Ruminant ve domuzda tek, öteki türlerde longus, brevis ve magnus olarak üç parçalıdır.
+
+      Son üçü addüktördür. Sinirleri n. obturatorius'tur, Equidae'de ayrıca n. femoralis'ten dal alırlar.
+    olcut: ["Dört kas da yazılmış", "Üç addüktör ayrılmış", "N. femoralis ve n. obturatorius doğru eşleştirilmiş", "M. adductor'un tür farkı verilmiş"]
+  - s: "M. biceps femoris'i başları, insertio'su, görevi ve sinirleriyle anlat. Dizde neden iki zıt görev yaptığını açıkla."
+    c: |
+      **Vertebral başı** sacrum ve lig. sacrospinotuberale'den, **pelvinal başı** tuber ischiadicum'dan başlar. Patella'da ve tendo calcaneus communis'te sonlanır.
+
+      Patella'ya giden **ön kısmı** dizi açar, arkada kalan kısmı **büker**. Ayrıca bacağı uzaklaştırır (abdüktör).
+
+      Sinirleri n. gluteus caudalis, n. ischiadicus ve n. tibialis'tir. Ruminantta m. gluteus superficialis ile birleşip m. gluteobiceps adını alır.
+    olcut: ["İki baş origo'larıyla yazılmış", "Ön kısmın ekstansör, arka kısmın fleksör olduğu açıklanmış", "En az iki sinir ve ruminant özelliği verilmiş"]
+  - s: "Arka bacağın fasyalarını kalçadan ayağa doğru sırala ve her birinin örttüğü yeri ya da özelliğini yaz."
+    c: |
+      1. **Fascia glutea** kalçadadır, fascia lata ile devam eder.
+      2. **Fascia lata** femur'un dış yan kaslarını örter, m. tensor fasciae latae'nin aponeurozuyla karışır. Medial kısmı fascia (lamina) femoralis'tir.
+      3. **Fascia cruris** crus'u metatarsus'a kadar sarar. Yüzeysel ve derin iki kısmı crus'un ortasında birleşir. Tarsal bölgede tendolara kanallar yapar.
+      4. **Fascia dorsalis pedis** fascia cruris'in devamıdır.
+      5. **Fascia plantaris** regio calcanei'yi örter, flexor kaslar için retinaculum flexorum'u oluşturur.
+
+      Bu zincirin dışında **fascia iliaca** m. iliopsoas'ın alt yüzünü örter.
+    olcut: ["Sıra doğru", "Fascia lata ve cruris'in özellikleri yazılmış", "Retinaculum flexorum fascia plantaris'e bağlanmış"]

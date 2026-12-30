@@ -1,0 +1,6 @@
+- { no: 1, ad: Isınma, seviye: 1, sure: 20, karisik: true, aciklama: "Temel terimler, kemiklerin adları ve ana bölümler." }
+- { no: 2, ad: Temel, seviye: 2, sure: 25, karisik: true, aciklama: "Kemik yapıları, eklem tipleri, başlıca kaslar ve sinirler." }
+- { no: 3, ad: Orta düzey, seviye: 3, sure: 35, karisik: true, aciklama: "Tür farkları, kas-sinir ilişkisi ve karşılaştırma soruları." }
+- { no: 4, ad: Zor, seviye: 4, sure: 45, karisik: true, aciklama: "Kemik, eklem, kas ve siniri bir arada düşündüren sorular." }
+- { no: 5, ad: Final provası, seviye: 5, sure: 60, karisik: true, aciklama: "Bütün dersi kapsayan, çok adımlı ve öncüllü sorular." }
+- { no: 6, ad: "Pratik sınav: kemik tanıma", seviye: 3, sure: 25, karisik: true, aciklama: "Fotoğraftaki yapıyı, kemiği ve hayvan türünü tanı." }

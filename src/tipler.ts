@@ -1,4 +1,4 @@
-export type DersKodu = 'biyokimya' | 'fizyoloji' | 'viroloji' | 'mikrobiyoloji'
+export type DersKodu = 'anatomi' | 'biyokimya' | 'fizyoloji' | 'viroloji' | 'mikrobiyoloji'
 export type Gorsel = { src: string; w: number; h: number; alt?: string }
 export type Dugum = { ad: string; not?: string; ok?: string }
 export type AgacDugum = { ad: string; not?: string; alt?: AgacDugum[] }
@@ -20,12 +20,20 @@ export type Blok =
   | { t: 'svg'; baslik?: string; aciklama?: string; kod: string }
   | { t: 'etiketli'; baslik?: string; gorsel?: Gorsel; svg?: string; noktalar: { x: number; y: number; ad: string; not?: string }[] }
   | { t: 'widget'; ad: string }
+  | { t: 'farklar'; baslik?: string; turler: string[]; farklar: Fark[] }
+  | { t: 'kaslar'; baslik?: string; kaslar: Kas[] }
+export type Cerceve4 = [number, number, number, number]
+export type Fark = { ad: string; metin?: string; degerler: string[]; gorseller?: (Gorsel | null)[]; cerceve?: Cerceve4[][] }
+export type Kas = { ad: string; origo?: string; insertio?: string; fonksiyon?: string; innervasyon?: string; not?: string }
+export type Isaret = [number, number] | [number, number, string]
 export type GrafikVeri = { t: 'grafik'; tur: 'cubuk' | 'cizgi' | 'alan' | 'pasta'; baslik?: string; birim?: string; x: (string | number)[]; seriler: { ad: string; veri: (number | null)[] }[]; not?: string; sematik?: boolean }
-export type Soru =
+type SoruResmi = { g?: Gorsel; n?: Isaret[] }
+export type Soru = SoruResmi & (
   | { t: 'dy'; s: string; c: boolean; a?: string }
   | { t: 'bosluk'; s: string; c: string[]; a?: string }
   | { t: 'test'; s: string; o: string[]; c: number; a?: string }
   | { t: 'uzun'; s: string; c: string; olcut: string[] }
+)
 export type SoruTuru = Soru['t']
 export type Kesit = { id: string; baslik: string; bloklar: Blok[] }
 export type Bolum = { baslik: string; ozet: string; grup: string; sure: number; hedefler: string[]; kesitler: Kesit[]; sorular: Record<SoruTuru, Soru[]> }

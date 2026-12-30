@@ -1,0 +1,78 @@
+dy:
+  - { s: "Caput ossis femoris mediale bakar.", c: true, a: "Femur'un sağ mı sol mu olduğunu bulurken ilk dayanak budur." }
+  - { s: "Trochanter tertius büyük ruminantta bulunur, Equidae'de bulunmaz.", c: false, a: "Tersi doğrudur: Equidae'de vardır, büyük ruminantta yoktur." }
+  - { s: "Trochlea ossis femoris distal ucun arka yüzündedir.", c: false, a: "Ön yüzdedir ve patella üzerinde kayar. Arka yüzde iki condylus bulunur." }
+  - { s: "Küçük ruminantta trochanter major, caput femoris düzeyini aşar.", c: true, a: "Karnivorda ise ancak bu düzeye yetişir." }
+  - { s: "Equidae'de fossa supracondylaris derin, fossa trochanterica sığdır.", c: true, a: "Büyük ruminantta ikisi de ters görünüm verir." }
+  - { s: "Küçük ruminant femur'unun arka yüzünde fabella için iki eklem yüzü bulunur.", c: false, a: "Facies articularis sesamoidea lateralis ve medialis karnivora özgüdür." }
+  - { s: "Trochanter minor, collum'un altında ve medialdedir.", c: true, a: "Trochanter major ile trochanter tertius ise lateraldedir." }
+  - { s: "Femur'da fossa intercondylaris, trochanter major ile caput arasında kalan çukurdur.", c: false, a: "Condylus lateralis ile condylus medialis arasındadır, yani distal uçtadır." }
+  - { s: "İşaretli çıkıntı bu femur'un Equidae'ye ait olduğunu gösterir.", c: true, g: anatomi/femur-eq-cranial.webp, n: [79, 38.5], a: "İşaretli yapı trochanter tertius'tur, ruminantta bulunmaz." }
+bosluk:
+  - { s: "Caput ossis femoris üzerindeki küçük çukura ___ capitis denir.", c: ["fovea"], a: "Equidae'de oldukça derin, büyük ruminantta daha küçüktür." }
+  - { s: "Femur başını gövdeye bağlayan boyun ___ ossis femoris'tir.", c: ["collum"], a: "Baş caput, gövde corpus adını alır." }
+  - { s: "Equidae'de trochanter major'u pars cranialis ve pars caudalis'e ayıran çentiğin adı incisura ___'dır.", c: ["trochanterica"], a: "Ruminantta trochanter major tek parçadır, bu çentik görülmez." }
+  - { s: "Patella'nın üzerinde kaydığı yapı ___ ossis femoris'tir.", c: ["trochlea"], a: "Femur'u humerus'tan ayırmanın en kolay yolu da bu yapıdır." }
+  - { s: "İki condylus arasındaki çukura fossa ___ denir.", c: ["intercondylaris"], a: "Femur'un distal ucunda, arka yüzdedir." }
+  - { s: "Karnivorda condylus'ların arkasına oturan ossa sesamoidea m. gastrocnemii'nin öteki adı ___'dır.", c: ["fabella|fabellae"], a: "Lateral ve medial olmak üzere iki eklem yüzüne otururlar." }
+  - { s: "Karnivorda fossa supracondylaris yerine ___ supracondylaris bulunur.", c: ["tuberositas"], a: "Biri çukur, öteki kabartıdır." }
+  - { s: "Yön tayininde trochlea femoris craniale bakarken trochanter major ___ tarafta kalır.", c: ["lateral|lateralde|dış"], a: "Trochanter major hangi yandaysa femur o tarafa aittir." }
+  - { s: "İşaretli çukurun adı fossa ___'dir.", g: anatomi/femur-eq-caudal.webp, n: [57.8, 64], c: ["supracondylaris"], a: "Condylus lateralis'in üstüne düşer. Equidae'de derindir." }
+  - { s: "İşaretli çukurun adı fossa ___'dır.", g: anatomi/femur-brum-proximal-caudal.webp, n: [37.2, 41.3], c: ["trochanterica"], a: "Büyük ruminantta, Equidae'dekinden daha derindir." }
+test:
+  - { s: "Aşağıdakilerden hangisi femur'un distal ucunda yer almaz?", o: ["Condylus medialis", "Fossa intercondylaris", "Trochlea ossis femoris", "Fossa trochanterica", "Condylus lateralis"], c: 3, a: "Fossa trochanterica proximal uçta, trochanter major'un medialindedir." }
+  - { s: "Femur'un lateral kenarında bulunan iki çıkıntı hangileridir?", o: ["Trochanter major ve trochanter minor", "Trochanter major ve trochanter tertius", "Trochanter minor ve caput ossis femoris", "Trochanter tertius ve condylus medialis", "Trochanter minor ve trochanter tertius"], c: 1, a: "Trochanter minor ile caput medialdedir." }
+  - { s: "Femur'u humerus'tan ayırırken bakılacak en kolay yapı hangisidir?", o: ["Collum ossis femoris", "Fovea capitis", "Trochanter minor", "Corpus ossis femoris", "Trochlea ossis femoris"], c: 4, a: "Distal ucun ön yüzündeki bu makara patella'nın kayması içindir." }
+  - { s: "Trochanter major'u tek parça, fossa trochanterica'sı derin, trochanter tertius'u olmayan büyük bir femur kime aittir?", o: ["Sığıra", "Ata", "Köpeğe", "Kediye", "Eşeğe"], c: 0, a: "Üç özellik de büyük ruminanta uyar. At ve eşekte trochanter tertius bulunurdu." }
+  - { s: "Karnivor ile küçük ruminant femur'unu ayırmaya yaramayan yapı hangisidir?", o: ["Trochanter major'un yüksekliği", "Tuberositas supracondylaris", "Trochanter tertius", "Facies articularis sesamoidea lateralis", "Facies articularis sesamoidea medialis"], c: 2, a: "Trochanter tertius Equidae'yi büyük ruminanttan ayırırken işe yarar." }
+  - { s: "Trochanter major için hangi eşleştirme doğrudur?", o: ["Equidae: tek parça", "Karnivor: caput düzeyini aşar", "Büyük ruminant: iki parça", "Küçük ruminant: caput düzeyini aşar", "Küçük ruminant: caput düzeyinin altında kalır"], c: 3, a: "Equidae'de iki parçalı, büyük ruminantta tek parçadır. Karnivorda caput düzeyine ancak yetişir." }
+  - { s: "Fabella'nın eklemleştiği yer neresidir?", o: ["Patella'nın facies cranialis'i", "Condylus'ların arka yüzünün üst kısmı", "Trochanter major'un medialindeki çukur", "Fossa intercondylaris'in tabanı", "Caput ossis femoris'in üstü"], c: 1, a: "Burada facies articularis sesamoidea lateralis ve medialis bulunur." }
+  - { s: "Bir femur'u caput yukarıda, trochlea öne bakacak biçimde önünde tutuyorsun ve sen de kemikle aynı yöne bakıyorsun. Trochanter major sağında kalıyor. Kemik hangisidir?", o: ["Sol femur", "Sağ femur", "Taraf ancak patella ile anlaşılır", "Taraf ancak fossa trochanterica ile anlaşılır", "Sağ ya da sol olabilir"], c: 1, a: "Doğru tutulan femur'da trochanter major hangi yandaysa kemik o tarafa aittir." }
+  - { s: "Femur'un caudal görünümünde condylus lateralis'in üstüne bakıyorsun ve çukur yerine bir kabartı görüyorsun. Hangi sonuca varırsın?", o: ["Kemik Equidae'ye aittir", "Kemik büyük ruminanta aittir", "Kemik karnivora aittir", "Kemik küçük ruminanta aittir", "Kemik humerus'tur"], c: 2, a: "Kabartı tuberositas supracondylaris'tir. Öteki gruplarda burada fossa supracondylaris vardır." }
+  - { s: "A, B ve C ile gösterilen yapılar sırasıyla hangileridir?", g: anatomi/femur-eq-proximal-caudal.webp, n: [[32.3, 28.2, A], [67.4, 42, B], [50.8, 64.8, C]], o: ["Fossa trochanterica, fovea capitis, trochanter minor", "Fovea capitis, trochanter minor, fossa trochanterica", "Fovea capitis, fossa trochanterica, trochanter minor", "Fovea capitis, fossa trochanterica, trochanter tertius", "Fossa intercondylaris, fossa trochanterica, trochanter major"], c: 2, a: "A caput üzerinde, B trochanter major'un medialinde, C medial kenardadır." }
+  - { s: "İşaretli eklem yüzleri kemiğin hangi hayvana ait olduğunu gösterir?", g: anatomi/femur-car-distal-caudal.webp, n: [[28.4, 74.5], [76.1, 79.8]], o: ["Koyun", "At", "Keçi", "Sığır", "Köpek"], c: 4, a: "İşaretli yüzler fabella içindir ve yalnız karnivorda bulunur." }
+  - { s: "Fotoğraftaki kemik ve ait olduğu hayvan grubu hangisidir?", g: anatomi/femur-brum-cranial.webp, o: ["Humerus, büyük ruminant", "Femur, büyük ruminant", "Femur, Equidae", "Humerus, Equidae", "Tibia, büyük ruminant"], c: 1, a: "Önde trochlea var, yani femur'dur. Trochanter tertius yok ve trochanter major tek parça, yani büyük ruminanttır." }
+  - { s: "İşaretli yapı hangisidir?", g: anatomi/femur-eq-caudal.webp, n: [76.2, 85.5], o: ["Condylus medialis", "Trochlea ossis femoris", "Trochanter tertius", "Condylus lateralis", "Fossa intercondylaris"], c: 3, a: "Trochanter tertius ile aynı taraftadır. Condylus medialis caput'un tarafındadır." }
+uzun:
+  - s: "Femur'un proximal ve distal ucundaki yapıları yerleriyle birlikte yaz."
+    c: |
+      **Proximal uç**
+
+      - Caput ossis femoris: medialdeki baş. Üzerinde fovea capitis bulunur.
+      - Collum ossis femoris: başı gövdeye bağlayan boyun.
+      - Trochanter major: lateralde, üstte. Medialinde, arka yüzde fossa trochanterica vardır.
+      - Trochanter minor: medialde, collum'un altında.
+      - Trochanter tertius: lateralde, trochanter major'un altında. Equidae'de vardır, ruminantta yoktur.
+
+      **Distal uç**
+
+      - Trochlea ossis femoris: ön yüzde, patella burada kayar.
+      - Condylus lateralis ve condylus medialis: arka yüzde.
+      - Fossa intercondylaris: iki condylus arasında.
+      - Fossa supracondylaris: arkada, condylus lateralis'in üstünde. Karnivorda onun yerinde tuberositas supracondylaris vardır.
+    olcut: ["Caput, fovea ve collum yazılmış", "Üç trochanter'in yeri doğru", "Distal uçtaki eklem yüzleri doğru", "Çukurların yeri doğru"]
+  - s: "Equidae ile büyük ruminant femur'u arasındaki beş farkı yaz."
+    c: |
+      | Yapı | Equidae | Büyük ruminant |
+      |---|---|---|
+      | Trochanter tertius | Vardır | Yoktur |
+      | Trochanter major | Incisura trochanterica ile pars cranialis ve pars caudalis'e ayrılır | Tek parça |
+      | Fovea capitis | Oldukça derin | Daha küçük |
+      | Fossa trochanterica | Sığ | Daha derin |
+      | Fossa supracondylaris | Derin | Daha sığ |
+
+      En basit ayrım trochanter tertius'un varlığıdır.
+    olcut: ["Beş yapı sayılmış", "Türler doğru eşleştirilmiş", "Incisura trochanterica anılmış", "En kolay ayrım belirtilmiş"]
+  - s: "Karnivor femur'unu küçük ruminantınkinden nasıl ayırırsın? Üç farkı açıkla."
+    c: |
+      1. **Trochanter major:** Karnivorda caput femoris düzeyine ancak yetişir. Küçük ruminantta bu düzeyi aşar.
+      2. **Condylus lateralis'in üstü:** Karnivorda tuberositas supracondylaris, küçük ruminantta fossa supracondylaris bulunur.
+      3. **Facies articularis sesamoidea:** Karnivorda condylus'ların arka yüzünün üst kısmında lateralis ve medialis olmak üzere iki tanedir. Buraya ossa sesamoidea m. gastrocnemii (fabella) eklemleşir. Küçük ruminantta bu yüzler yoktur.
+    olcut: ["Trochanter major'un düzeyi doğru", "Kabartı ve çukur ayrılmış", "Fabella ve eklem yüzleri açıklanmış"]
+  - s: "Önünde bir femur var. Sağ mı sol mu olduğunu adım adım nasıl bulursun?"
+    c: |
+      1. Kemiği caput yukarıda kalacak biçimde dik tutarım.
+      2. **Caput femoris mediale** bakar, gövdenin orta hattını gösterir.
+      3. **Trochlea femoris craniale** bakar, trochlea'yı öne çeviririm.
+      4. **Trochanter major lateraldedir.** Kemik doğru durduğunda trochanter major hangi yandaysa femur o tarafa aittir.
+    olcut: ["Üç yapı ve yönleri doğru", "Kemiğin tutuluşu anlatılmış", "Karar trochanter major'a dayandırılmış"]

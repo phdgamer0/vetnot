@@ -1,0 +1,78 @@
+dy:
+  - { s: "N. facialis ile n. vestibulocochlearis os temporale'ye aynı delikten girer.", c: true, a: "Ortak giriş porus acusticus internus'tur." }
+  - { s: "Processus muscularis domuzda bulunmaz.", c: true, a: "Karnivorda vardır ama kısadır." }
+  - { s: "Orta kulağı os temporale'nin pars squamosa'sı barındırır.", c: false, a: "Orta kulak pars tympanica'dadır. Pars squamosa çene ekleminin çukurunu taşır." }
+  - { s: "Tuberculum articulare fossa mandibularis'in arkasındadır.", c: false, a: "Önündedir. Eklemin arkasında processus retroarticularis bulunur." }
+  - { s: "Planum temporale hem büyük hem küçük ruminantın os parietale'sinde vardır.", c: true, a: "Ayıran düzlem büyükte planum nuchale, küçükte planum parietale'dir." }
+  - { s: "Gözyaşı bezinin yerleştiği fossa glandulae lacrimalis os frontale üzerindedir.", c: true, a: "Adı os lacrimale'yi çağrıştırır ama çukur os frontale'nin yapılarındandır." }
+  - { s: "Endoturbinale I, concha nasalis media'nın öteki adıdır.", c: false, a: "Endoturbinale I concha nasalis dorsalis, endoturbinale II concha nasalis media'dır." }
+  - { s: "Lamina cribrosa'nın deliklerinden n. opticus geçer.", c: false, a: "Koku siniri n. olfactorius geçer. N. opticus foramen opticum'dan geçer." }
+  - { s: "İşaretli yapı protuberantia intercornualis'tir.", c: true, a: "İki processus cornualis'in arasında, os frontale üzerindedir.", g: anatomi/cranium-brum-caudal.webp, n: [50, 37.6] }
+bosluk:
+  - { s: "N. facialis kafatasından foramen ___ yoluyla çıkar.", c: ["stylomastoideum"], a: "Processus mastoideus ile processus styloideus arasındadır." }
+  - { s: "Orta kulağı barındıran ve kafatasının altında görülen kabarıklığın adı ___ tympanica'dır.", c: ["bulla"], a: "İçindeki boşluk cavum tympani'dir." }
+  - { s: "İç kulak yolunun dibini ___ transversa üst ve alt yarıya böler.", c: ["crista"], a: "Üstte area vestibularis superior ve area nervi facialis, altta area vestibularis inferior ve area cochleae kalır." }
+  - { s: "Mandibulanın kondili os temporale'deki fossa ___ içine oturur.", c: ["mandibularis"], a: "Çukurun içindeki kıkırdaklı yüzey facies articularis'tir." }
+  - { s: "Dilin ön 2/3'ünden tat duyusunu taşıyan n. facialis dalı ___ tympani adını alır.", c: ["chorda"], a: "Fissura petrotympanica yoluyla orta kulaktan geçer." }
+  - { s: "İki boynuz çıkıntısının arasındaki çıkıntıya ___ intercornualis denir.", c: ["protuberantia"], a: "Os frontale üzerindedir." }
+  - { s: "Os ethmoidale'nin orbitanın medial duvarını oluşturan levhası lamina ___ adını taşır.", c: ["orbitalis"], a: "Göz ile burun boşluğu arasındaki sınırdır, ince ve hassastır." }
+  - { s: "Kafatasının tavanını kuran kemikte büyük ruminantta planum nuchale, küçük ruminantta onun yerine planum ___ sayılır.", c: ["parietale"], a: "Os parietale'nin düz yüzeyidir. Planum temporale ikisinde de vardır." }
+  - { s: "Büyük ruminantta işaretli delikten n. ___ ve damarları geçer.", c: ["supraorbitalis"], a: "Deliğin adı foramen supraorbitale'dir, os frontale'dedir.", g: anatomi/cranium-brum-dorsal.webp, n: [37.3, 34.3] }
+test:
+  - { s: "Aşağıdakilerden hangisi pars petrosa'ya ait değildir?", o: ["Porus acusticus internus", "Processus mastoideus", "Processus styloideus", "Foramen stylomastoideum", "Bulla tympanica"], c: 4, a: "Bulla tympanica pars tympanica'dadır." }
+  - { s: "Crista transversa'nın üstünde, area nervi facialis'in yanında hangi alan bulunur?", o: ["Area cochleae", "Area vestibularis superior", "Area vestibularis inferior", "Cavum tympani", "Facies articularis"], c: 1, a: "Area cochleae ile area vestibularis inferior çizginin altındadır." }
+  - { s: "M. tensor veli palatini hangi çıkıntıya tutunur?", o: ["Processus styloideus", "Processus mastoideus", "Processus muscularis", "Tuberculum articulare", "Crista galli"], c: 2, a: "Bulla tympanica'nın üzerindeki küçük çıkıntıdır. Kas yutmada yumuşak damağı oynatır." }
+  - { s: "Çene eklemi bölgesindeki yapıların önden arkaya sırası hangisidir?", o: ["Fossa mandibularis, tuberculum articulare, processus retroarticularis", "Processus retroarticularis, fossa mandibularis, tuberculum articulare", "Tuberculum articulare, fossa mandibularis, processus retroarticularis", "Tuberculum articulare, processus retroarticularis, fossa mandibularis", "Processus retroarticularis, tuberculum articulare, fossa mandibularis"], c: 2, a: "Kondil ortadaki çukurda oynar, öndeki ve arkadaki çıkıntı onu yerinde tutar." }
+  - { s: "Foramen stylomastoideum hangi iki yapının arasındadır?", o: ["Processus retroarticularis ve tuberculum articulare", "Bulla tympanica ve processus muscularis", "Processus zygomaticus ve fossa mandibularis", "Processus mastoideus ve processus styloideus", "Crista galli ve lamina orbitalis"], c: 3, a: "Deliğin adı da iki çıkıntının adından gelir." }
+  - { s: "Falx cerebri os ethmoidale'nin hangi yapısına tutunur?", o: ["Lamina cribrosa", "Lamina orbitalis", "Lamina basalis", "Crista galli", "Endoturbinale II"], c: 3, a: "Crista galli beyin zarlarını sabitler." }
+  - { s: "Büyük ruminantta boyun kaslarının tutunduğu planum nuchale hangi kemiktedir?", o: ["Os parietale", "Os occipitale", "Os interparietale", "Os temporale", "Os frontale"], c: 0, a: "Slaytta büyük ruminantın os parietale'sine ait bir düzlem olarak verilir." }
+  - { s: "Arcus orbitae'nin tam kapanmadığı türlerde orbitayı ne tamamlar?", o: ["Ligamentum nuchae", "Ligamentum orbitale", "Ligamentum stylohyoideum", "Processus cornualis", "Lamina orbitalis"], c: 1, a: "Kemik yayın eksik kısmını bir bağ kapatır." }
+  - { s: "Ses dalgası kulak zarını geçtikten hemen sonra nereye ulaşır?", o: ["Porus acusticus internus", "Meatus acusticus externus", "Fundus meatus acusticus internus", "Porus acusticus externus", "Cavum tympani"], c: 4, a: "Orta kulak boşluğudur. İşitme kemikçikleri titreşimi buradan iç kulağa iletir." }
+  - { s: "Koku sinirleri zedelenen bir hayvanda delikli levhanın kırıldığı görülüyor. Kırık hangi kemiktedir?", o: ["Os sphenoidale", "Os frontale", "Os ethmoidale", "Os temporale", "Vomer"], c: 2, a: "N. olfactorius, os ethmoidale'nin lamina cribrosa'sından geçer." }
+  - { s: "İşaretli yapı hangisidir? (At, yandan)", o: ["Tuberculum articulare", "Processus mastoideus", "Processus styloideus", "Porus acusticus externus", "Processus retroarticularis"], c: 4, a: "Çene ekleminin hemen arkasında aşağı sarkar.", g: anatomi/os-temporale-eq-lateral.webp, n: [43, 66.8] }
+  - { s: "A ile gösterilen yapı hangisidir? (Büyük ruminant, alttan)", o: ["Condylus occipitalis", "Bulla tympanica", "Processus muscularis", "Tuberculum musculare", "Fossa mandibularis"], c: 1, a: "Orta kulağı barındıran kabarıklıktır. Öne doğru processus muscularis uzanır.", g: anatomi/cranium-brum-ventral.webp, n: [[61.4, 18.1, A]] }
+  - { s: "Kafatası boşluğundan bakışta işaretli levha hangisidir?", o: ["Lamina tectoria", "Lamina orbitalis", "Lamina basalis", "Lamina cribrosa", "Lamina perpendicularis"], c: 3, a: "Delikli görünümü ayırt ettirir. Koku sinirleri buradan geçer.", g: anatomi/cavum-cranii-brum-rostral.webp, n: [54.7, 38] }
+uzun:
+  - s: "N. facialis'in os temporale'ye girişini, çıkışını ve chorda tympani'nin izlediği yolu anlat."
+    c: |
+      N. facialis, n. vestibulocochlearis ile birlikte pars petrosa'nın iç yüzündeki **porus acusticus internus**'tan girer ve **meatus acusticus internus** boyunca ilerler. Kanalın sonu olan fundus'ta sinirler dallanır.
+
+      N. facialis kafatasını alt yüzdeki **foramen stylomastoideum**'dan terk eder. Bu delik processus mastoideus ile processus styloideus arasındadır. Sinir yüz kaslarına motor uyarı götürür.
+
+      Dalı **chorda tympani** orta kulaktan ve **fissura petrotympanica**'dan geçer, dilin ön 2/3'ünün tat duyusunu taşır.
+    olcut: ["Giriş ve çıkış delikleri doğru", "Birlikte giren öteki sinir yazılmış", "Chorda tympani'nin yarığı ve görevi verilmiş"]
+  - s: "Os temporale'nin üç parçasını, her parçadaki önemli yapıları ve görevlerini yaz."
+    c: |
+      **Pars petrosa:** İç yüzünde porus ve meatus acusticus internus (n. facialis, n. vestibulocochlearis), alt yüzünde processus mastoideus (boyun kasları), processus styloideus (m. stylohyoideus, lig. stylohyoideum) ve foramen stylomastoideum (n. facialis) bulunur.
+
+      **Pars tympanica:** Bulla tympanica orta kulağı barındırır, içindeki boşluk cavum tympani'dir. Porus ve meatus acusticus externus sesi kulak zarına taşır. Processus muscularis'e m. tensor veli palatini tutunur.
+
+      **Pars squamosa:** Processus zygomaticus os zygomaticum ile arcus zygomaticus'u kurar. Fossa mandibularis mandibulayla eklem yapar. Önünde tuberculum articulare, arkasında processus retroarticularis ve foramen retroarticulare vardır.
+    olcut: ["Üç parça adıyla verilmiş", "Her parçada en az iki yapı doğru", "Çene eklemi ve kulakla ilişki kurulmuş"]
+  - s: "Os parietale'nin yapılarını yaz. Büyük ve küçük ruminantta düzlemler nasıl değişir?"
+    c: |
+      Tuber parietale arkadaki hafif çıkıntıdır. Crista sagittalis externa iki kemiğin arasında dışta, crista sagittalis interna içtedir; içtekine hemisferleri ayıran yapılar tutunur. Processus tentoricus tentorium cerebelli osseum'a katılır. Linea temporalis'e temporal kaslar tutunur.
+
+      **Büyük ruminant:** planum nuchale (boyun kasları) ve planum temporale (temporal kaslar).
+
+      **Küçük ruminant:** planum parietale (düz yüzey) ve planum temporale (temporal kaslar).
+    olcut: ["Dış ve iç crista ayrılmış", "Processus tentoricus'un katıldığı yapı yazılmış", "Düzlemler türüyle doğru verilmiş"]
+  - s: "Os ethmoidale'nin levhalarını ve görevlerini yaz."
+    c: |
+      - **Lamina cribrosa:** delikli levha, n. olfactorius geçer.
+      - **Crista galli:** yukarı uzanan çıkıntı, falx cerebri tutunur.
+      - **Lamina perpendicularis:** dikey levha, burun bölmesinin kemik kısmı.
+      - **Lamina orbitalis:** yanda, orbitanın medial duvarı.
+      - **Lamina tectoria:** üstte, yatay levha.
+      - **Lamina basalis:** altta, burun boşluğunun alt bölümünü destekler.
+
+      Burun boşluğuna uzanan ethmoturbinalia'dan endoturbinale I concha nasalis dorsalis, endoturbinale II concha nasalis media adını alır.
+    olcut: ["En az beş yapı sayılmış", "Lamina cribrosa'dan geçen sinir doğru", "Lamina orbitalis'in orbita ile ilişkisi yazılmış"]
+  - s: "Os frontale'nin dört bölümünü ve üzerindeki yapıları anlat. Boynuzlu hayvanda hangi yapılar eklenir?"
+    c: |
+      **Squama frontalis:** en geniş ve düz kısım. **Pars orbitalis:** orbitanın üst kısmı. **Pars nasalis:** burun yapılarına komşu ön kısım. **Pars temporalis:** temporal kasların tutunduğu yan kısım.
+
+      Orbitanın üstünde n. supraorbitalis ve damarlarının geçtiği foramen supraorbitale vardır. Arcus orbitae orbitanın üst kısmını oluşturur, tam kapanmadığı türlerde ligamentum orbitale tamamlar. Gözyaşı bezi fossa glandulae lacrimalis'e yerleşir.
+
+      Boynuzlu hayvanda boynuzun çıktığı processus cornualis ile ikisinin arasındaki protuberantia intercornualis eklenir.
+    olcut: ["Dört bölüm adıyla verilmiş", "Foramen supraorbitale'den geçenler yazılmış", "Boynuzla ilgili iki yapı sayılmış"]

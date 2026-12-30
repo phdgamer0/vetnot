@@ -37,7 +37,7 @@ export function Esles({ b }: { b: B<'esles'> }) {
     if (sec === j) { setTamam((x) => [...x, j]); setSec(null) } else { setYanlis(j); setHata((h) => h + 1); setTimeout(() => setYanlis(null), 450) }
   }
   const bitti = tamam.length === b.ciftler.length
-  const st = (d: boolean, s: boolean, y: boolean) => `min-h-12 w-full rounded-lg border px-3 py-2 text-left text-[.97rem] leading-snug transition-colors ${d ? 'border-[var(--iyi)] bg-[var(--iyi-soft)]' : y ? 'border-[var(--kotu)] bg-[var(--kotu-soft)]' : s ? 'border-[var(--accent)] bg-[var(--accent-soft)]' : 'border-[var(--line)] bg-[var(--bg)] hover:border-[var(--ink-2)]'}`
+  const st = (d: boolean, s: boolean, y: boolean) => `min-h-12 w-full rounded-lg border px-2.5 py-2 text-left break-words sm:px-3 text-[.97rem] leading-snug transition-colors ${d ? 'border-[var(--iyi)] bg-[var(--iyi-soft)]' : y ? 'border-[var(--kotu)] bg-[var(--kotu-soft)]' : s ? 'border-[var(--accent)] bg-[var(--accent-soft)]' : 'border-[var(--line)] bg-[var(--bg)] hover:border-[var(--ink-2)]'}`
   return (
     <Cerceve baslik={b.baslik ?? 'Eşleştir'} etkin={<Yenile f={() => { setTur((t) => t + 1); setSec(null); setTamam([]); setHata(0) }} />} alt={<span aria-live="polite">{bitti ? `Tamamlandı. ${hata ? `${hata} yanlış denemeyle bitirdin.` : 'Hiç hata yapmadın.'}` : sec == null ? 'Önce soldan bir öge seç, sonra sağdaki karşılığına dokun.' : 'Şimdi sağdaki karşılığını seç.'}</span>}>
       <div className="grid grid-cols-2 gap-2.5 sm:gap-4">

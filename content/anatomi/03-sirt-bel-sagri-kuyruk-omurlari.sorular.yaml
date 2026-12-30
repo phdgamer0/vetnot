@@ -1,0 +1,69 @@
+dy:
+  - { s: "Fovea costalis cranialis, sırt omurunun corpus'unun ön kenarında bulunur.", c: true, a: "Caudalis arka kenarda, üçüncü çukur ise processus transversus üzerindedir." }
+  - { s: "Domuzda 13 sırt omuru vardır.", c: false, a: "Domuzda 14 sırt omuru bulunur. 13 sayısı ruminant ve karnivora aittir." }
+  - { s: "Ruminantın sırt omurunda incisura vertebralis caudalis kapanıp foramen vertebrale laterale'ye dönüşmüştür.", c: true, a: "Equidae'de aynı yer açık bir çentik hâlindedir." }
+  - { s: "Equidae sırt omurunda processus spinosus'un serbest ucu yassıdır.", c: false, a: "Equidae'de uç kalın ve kabarık, ruminantta yassıdır." }
+  - { s: "Karnivorun bel omurunda processus mamilloarticularis koç boynuzuna benzer.", c: false, a: "Koç boynuzu biçimi ruminantındır. Karnivorda çıkıntı düz ve sagittaldir." }
+  - { s: "Processus accessorius karnivorun bel omurunda bulunur.", c: true, a: "Processus articularis caudalis'lerin altındaki ek çıkıntıdır." }
+  - { s: "Os sacrum'un basis'i arkaya, apex'i öne bakar.", c: false, a: "Geniş olan basis öne, dar olan apex arkaya bakar." }
+  - { s: "Equidae os sacrum'unda processus spinosus'ların uçları serbesttir.", c: true, a: "Ruminantta bunlar birleşip crista sacralis mediana'yı oluşturur." }
+  - { s: "Karnivorda facies auricularis laterale bakar.", c: true, a: "Çünkü ala ossis sacri yere dik durur." }
+bosluk:
+  - { s: "Equidae'de ___ sırt omuru bulunur.", c: ["18|on sekiz"], a: "Türler içinde en yüksek sayıdır." }
+  - { s: "Kaburgalar için sırt omurunda bulunan eklem çukurlarına fovea ___ denir.", c: ["costalis|costales"], a: "Cranialis, caudalis ve processus transversi olmak üzere üç yerdedir." }
+  - { s: "Merkep ve Arap atında ___ bel omuru bulunur.", c: ["5|beş"], a: "Öteki atlarda bu sayı 6'dır." }
+  - { s: "Ruminantın bel omurunda processus mamilloarticularis'in biçimi ___ benzetilir.", c: ["koç boynuzuna|koç boynuzu"], a: "Equidae ve karnivorda düz ve sagittaldir." }
+  - { s: "Os sacrum'un basis'inin alt kenarındaki çıkıntıya ___ denir.", c: ["promontorium"], a: "Pelvis boşluğunun girişine bakar." }
+  - { s: "Os sacrum'un kanadına ala ossis sacri, bunun üzerindeki eklem yüzüne facies ___ denir.", c: ["auricularis"], a: "Yönü türe göre değişir." }
+  - { s: "Os sacrum'da birleşmiş processus spinosus'ların oluşturduğu orta kabartı crista sacralis ___ adını alır.", c: ["mediana"], a: "Yanındaki intermedia, en dıştaki lateralis'tir." }
+  - { s: "Karnivorda os sacrum ___ omurdan oluşur.", c: ["3|üç"], a: "Equidae ve sığırda 5, koyunda 4 omur kaynaşır." }
+  - { s: "İşaretli yapının adı ___ biçimindedir.", g: anatomi/sacrum-brum-cranial.webp, n: [51, 72], c: ["promontorium"], a: "Os sacrum'un önden görünüşünde basis'in alt kenarındadır." }
+  - { s: "İşaretli çizgi, kaynaşmış omurların sınırıdır ve linea ___ adını alır.", g: anatomi/sacrum-eq-ventral.webp, n: [50, 36.5], c: ["transversa"], a: "Facies pelvina üzerinde görülür." }
+test:
+  - { s: "Fovea costalis caudalis nerede bulunur?", o: ["Processus transversus'un üzerinde", "Processus spinosus'un ucunda", "Corpus'un arka kenarında", "Corpus'un alt yüzünün ortasında", "Arcus'un iç yüzünde"], c: 2, a: "Arkadaki omurun cranial çukuruyla yan yana gelir ve kaburga başına yuva olur." }
+  - { s: "Arkadan bakınca processus spinosus'u ikiye çatallanmış ve küt görünen sırt omuru hangi hayvanındır?", o: ["Büyük ruminant", "Küçük ruminant", "Karnivor", "Equidae", "Domuz"], c: 3, a: "Ruminantta aynı çıkıntı keskindir." }
+  - { s: "Corpus'u uzun ve makara biçimli olan sırt omuru hangi hayvana aittir?", o: ["Büyük ruminant", "Equidae", "Karnivor", "Domuz", "Kedi"], c: 0, a: "Equidae ve karnivorda corpus kısadır." }
+  - { s: "Bir sırt omurunda incisura vertebralis caudalis'in en derin noktasından inen çizgi corpus'u 1/3 ve 2/3 oranında bölüyor. Omur hangi hayvanındır?", o: ["Köpek", "At", "Kedi", "Domuz", "Koyun"], c: 4, a: "Bu oran küçük ruminanta özgüdür. Karnivorda iki parça eşittir." }
+  - { s: "Bel omurunda processus spinosus'un yüksekliği ile genişliği eşit (1/1) ise hayvan hangisidir?", o: ["Equidae", "Büyük ruminant", "Karnivor", "Domuz", "Kedi"], c: 1, a: "Equidae'de yükseklik genişlikten fazladır, oran 5/3'tür." }
+  - { s: "Aşağıdakilerden hangisi os sacrum'un pars lateralis bölümünde yer alır?", o: ["Promontorium", "Linea transversa", "Ala ossis sacri", "Crista sacralis mediana", "Canalis sacralis"], c: 2, a: "Pars lateralis'te kanat ve üzerindeki facies auricularis bulunur." }
+  - { s: "Os sacrum'da ortadan dışa doğru doğru sıra hangisidir?", o: ["Crista sacralis mediana, intermedia, lateralis", "Crista sacralis lateralis, mediana, intermedia", "Crista sacralis intermedia, mediana, lateralis", "Crista sacralis mediana, lateralis, intermedia", "Crista sacralis lateralis, intermedia, mediana"], c: 0, a: "Mediana tam ortada, intermedia yanında, lateralis en dıştadır." }
+  - { s: "Ala ossis sacri'si yere paralel, facies auricularis'i dorsale bakan os sacrum hangi hayvanındır?", o: ["Büyük ruminant", "Küçük ruminant", "Karnivor", "Köpek", "Equidae"], c: 4, a: "Ruminantta kanat eğik, karnivorda diktir." }
+  - { s: "Hangisi ruminant os sacrum'unun özelliklerinden biri değildir?", o: ["Ön eklem yüzlerinin koç boynuzuna benzemesi", "Son bel omuru için kanatta eklem yüzü bulunması", "Processus spinosus'ların birleşmesi", "Crista sacralis intermedia'nın bulunması", "Facies auricularis'in caudodorsale bakması"], c: 1, a: "Son bel omuruyla eklemleşen bu ek yüz Equidae'de bulunur." }
+  - { s: "Düz ve sagittal processus mamilloarticularis taşıyan bir bel omurunda ayrıca processus accessorius görülüyor. Hayvan hangisidir?", o: ["At", "Sığır", "Köpek", "Koyun", "Merkep"], c: 2, a: "Düz çıkıntı Equidae ve karnivorda ortaktır. Processus accessorius karnivoru gösterir." }
+  - { s: "İşaretli çukurlar hangisidir?", g: anatomi/thoracal-eq-fovea.webp, n: [[14, 77], [72, 77]], o: ["Fovea costalis cranialis", "Fovea costalis processus transversi", "Foramen transversarium", "Fovea dentis", "Facies auricularis"], c: 0, a: "Önden bakılan sırt omurunda corpus'un iki yanındaki geniş ve belirgin çukurlardır." }
+  - { s: "Fotoğraftaki bel omuru hangi hayvanındır?", g: anatomi/lumbal-brum-cranial.webp, n: [[37, 44], [61, 42]], o: ["At", "Köpek", "Kedi", "Sığır", "Merkep"], c: 3, a: "İşaretli çıkıntılar koç boynuzu gibi kıvrıktır, bu ruminantı gösterir." }
+  - { s: "Fotoğraftaki os sacrum hangi hayvanındır?", g: anatomi/sacrum-eq-lateral.webp, o: ["Köpek", "At", "Sığır", "Koyun", "Keçi"], c: 1, a: "Processus spinosus'ların uçları serbesttir. Ruminantta birleşip tek bir kabartı oluşturur." }
+  - { s: "A ve B ile gösterilen yapılar sırasıyla hangisidir?", g: anatomi/sacrum-eq-dorsal.webp, n: [[75, 70.5, A], [57.7, 51.5, B]], o: ["Ala ossis sacri, linea transversa", "Promontorium, foramina sacralia ventralia", "Facies auricularis, canalis sacralis", "Facies auricularis, foramina sacralia dorsalia", "Processus articularis cranialis, foramina sacralia ventralia"], c: 3, a: "Facies auricularis kanadın üzerinde, foramina sacralia dorsalia üst yüzdedir." }
+uzun:
+  - s: "Sırt omurundaki kaburga çukurlarını yerleriyle yaz ve bir kaburganın omurgaya nasıl tutunduğunu açıkla."
+    c: |
+      1. **Fovea costalis cranialis:** corpus'un ön kenarında
+      2. **Fovea costalis caudalis:** corpus'un arka kenarında
+      3. **Fovea costalis processus transversi:** processus transversus üzerinde
+
+      Omurlar art arda dizilince öndeki omurun caudal çukuru ile arkadakinin cranial çukuru yan yana gelir. Kaburga başı bu ortak yuvaya, yani iki omur gövdesine birden bağlanır.
+    olcut: ["Üç çukurun adı ve yeri doğru", "İki omurun birlikte yuva oluşturduğu belirtilmiş"]
+  - s: "Equidae ile büyük ruminantın sırt omurlarını en az dört özellikle karşılaştır."
+    c: |
+      | Özellik | Equidae | Büyük ruminant |
+      |---|---|---|
+      | Processus spinosus, arkadan | Çatallı ve küt | Keskin |
+      | Serbest ucu | Kalın, kabarık | Yassı |
+      | Incisura vertebralis caudalis | Açık çentik | Foramen vertebrale laterale'ye dönüşmüş |
+      | Fovea costalis cranialis | Geniş, belirgin | Sığ, yayvan |
+      | Corpus | Kısa | Uzun, makara biçimli |
+    olcut: ["En az dört fark doğru", "Her özellik iki tür için de yazılmış"]
+  - s: "Türü bilinmeyen bir bel omurunu nasıl tanırsın? Kullandığın işaretleri sırayla anlat."
+    c: |
+      Önce **processus mamilloarticularis**'e bakılır. Koç boynuzu gibi kıvrıksa omur ruminanta aittir.
+
+      Düz ve sagittalse Equidae ya da karnivordur. Processus articularis caudalis'lerin altında **processus accessorius** varsa karnivordur, yoksa Equidae'dir.
+
+      Büyük hayvanlarda processus spinosus da yardım eder: yükseklik/genişlik oranı Equidae'de 5/3, büyük ruminantta 1/1'dir.
+    olcut: ["Processus mamilloarticularis'in iki biçimi yazılmış", "Processus accessorius karnivorla eşleşmiş", "Oranlar doğru"]
+  - s: "Os sacrum'u Equidae, ruminant ve karnivorda karşılaştır."
+    c: |
+      - **Equidae:** 5 omur. Processus spinosus'ların uçları serbest. Ön eklem yüzleri düz ve sagittal. Ala yere paralel, facies auricularis dorsale bakar. Kanatta son bel omuru için eklem yüzü vardır.
+      - **Ruminant:** Sığırda 5, koyunda 4 omur. Processus spinosus'lar birleşip crista sacralis mediana'yı oluşturur, ayrıca crista sacralis intermedia vardır. Ön eklem yüzleri koç boynuzu gibidir. Ala yere eğik, facies auricularis caudodorsale bakar.
+      - **Karnivor:** 3 omur. Ön eklem yüzleri düz ve sagittal. Ala yere dik, facies auricularis laterale bakar.
+    olcut: ["Omur sayıları doğru", "Kanadın eğimi üç grupta doğru", "Processus spinosus farkı yazılmış", "Ön eklem yüzleri karşılaştırılmış"]

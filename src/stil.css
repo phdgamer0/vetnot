@@ -5,7 +5,7 @@
   --font-baslik: 'Bricolage Grotesque Variable', 'Onest Variable', system-ui, sans-serif;
 }
 
-/* Renkler histolojik boyalardan: Sudan (lipid), eozin, metil yeşili, kristal viyole */
+/* Renkler histolojik boyalardan: Alsiyan mavisi (kıkırdak-kemik), Sudan (lipid), eozin, metil yeşili, kristal viyole */
 :root {
   color-scheme: light;
   --bg: #f1f3f7; --surface: #ffffff; --surface-2: #e8ecf3; --ink: #1a2133; --ink-2: #525d76; --line: #d3d9e5;
@@ -25,10 +25,12 @@
   --accent: #a893f5; --accent-soft: #2f2a4d; --accent-ust: #14101f;
   --golge: 0 1px 2px rgb(0 0 0 / .3), 0 10px 28px -14px rgb(0 0 0 / .7);
 }
+[data-ders='anatomi'] { --accent: #1c5cab; --accent-soft: #dde9f9; }
 [data-ders='biyokimya'] { --accent: #a65a00; --accent-soft: #fbead0; }
 [data-ders='fizyoloji'] { --accent: #bb2a56; --accent-soft: #fae0e8; }
 [data-ders='viroloji'] { --accent: #00766a; --accent-soft: #d7f1ed; }
 [data-ders='mikrobiyoloji'] { --accent: #5b3fb8; --accent-soft: #e9e4fa; }
+[data-tema='koyu'] [data-ders='anatomi'] { --accent: #82b4ff; --accent-soft: #1e3355; --accent-ust: #061529; }
 [data-tema='koyu'] [data-ders='biyokimya'] { --accent: #eda544; --accent-soft: #40301b; --accent-ust: #1c1204; }
 [data-tema='koyu'] [data-ders='fizyoloji'] { --accent: #f485a4; --accent-soft: #452433; --accent-ust: #22070f; }
 [data-tema='koyu'] [data-ders='viroloji'] { --accent: #4cc7b7; --accent-soft: #173a3a; --accent-ust: #04201c; }
@@ -79,13 +81,17 @@
 .metin.dar { font-size: 1rem; line-height: 1.62; }
 .metin.dar > * + * { margin-top: .65em; }
 
-.tablo { overflow-x: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); -webkit-overflow-scrolling: touch; }
+/* Sığmayan tablo yana kayar; kenardaki gölge devamı olduğunu gösterir, sona gelince kaybolur. */
+.tablo { --g: rgb(20 28 48 / .22); overflow-x: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 10px; background: linear-gradient(90deg, var(--surface) 35%, transparent) 0 0 / 44px 100% no-repeat local, linear-gradient(-90deg, var(--surface) 35%, transparent) 100% 0 / 44px 100% no-repeat local, linear-gradient(90deg, var(--g), transparent) 0 0 / 14px 100% no-repeat scroll, linear-gradient(-90deg, var(--g), transparent) 100% 0 / 14px 100% no-repeat scroll, var(--surface); -webkit-overflow-scrolling: touch; }
+[data-tema='koyu'] .tablo { --g: rgb(0 0 0 / .6); }
 .tablo table { border-collapse: collapse; width: 100%; font-size: .95rem; line-height: 1.5; }
 .tablo th { text-align: left; font-weight: 650; background: var(--surface-2); white-space: nowrap; }
 .tablo th, .tablo td { padding: .6rem .85rem; vertical-align: top; min-width: 6.4rem; }
 .tablo tbody tr + tr { border-top: 1px solid var(--line); }
 
-@media (max-width: 480px) { .tablo table { font-size: .9rem; } .tablo th, .tablo td { padding: .5rem .6rem; min-width: 5.4rem; } .tablo th { white-space: normal; } }
+@media (max-width: 480px) { .tablo table { font-size: .9rem; } .tablo th, .tablo td { padding: .5rem .6rem; min-width: 5.4rem; } .tablo th { white-space: normal; } .tablo :is(th, td):first-child { min-width: 2.4rem; } }
+/* Dar ekranda yana kayarken satırın adı yerinde kalır. */
+@media (max-width: 640px) { .tablo :is(th, td):first-child { position: sticky; left: 0; z-index: 1; background: var(--surface); } .tablo th:first-child { background: var(--surface-2); } .tablo :is(th, td):first-child::after { content: ''; position: absolute; inset: 0 auto 0 100%; width: .6rem; background: linear-gradient(90deg, var(--surface), transparent); pointer-events: none; } .tablo th:first-child::after { background: linear-gradient(90deg, var(--surface-2), transparent); } .tablo.kisa :is(th, td) { min-width: 0; padding-inline: .5rem; } }
 
 /* İçerik SVG'leri */
 .cizim svg { display: block; width: 100%; height: auto; font-family: var(--font-sans); }
@@ -98,10 +104,12 @@
 .anim-suzul { animation: suzul 4s ease-in-out infinite; }
 
 /* Lam: ana sayfanın imzası */
-.lam { position: relative; display: grid; grid-template-columns: minmax(8.4rem, 34%) 1fr; min-height: 148px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(105deg, color-mix(in oklab, var(--surface) 92%, transparent), color-mix(in oklab, var(--surface) 70%, var(--accent-soft))); box-shadow: var(--golge); text-align: left; transition: border-color .2s, box-shadow .2s; }
+.lam { container-type: inline-size; position: relative; display: grid; grid-template-columns: minmax(8.4rem, 34%) 1fr; min-height: 148px; border-radius: 6px; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(105deg, color-mix(in oklab, var(--surface) 92%, transparent), color-mix(in oklab, var(--surface) 70%, var(--accent-soft))); box-shadow: var(--golge); text-align: left; transition: border-color .2s, box-shadow .2s; }
 .lam::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(112deg, transparent 42%, rgb(255 255 255 / .28) 47%, transparent 53%); }
 [data-tema='koyu'] .lam::after { opacity: .18; }
 .lam-etiket { background: color-mix(in oklab, var(--accent) 16%, var(--surface)); border-right: 1px solid var(--line); padding: 1rem .85rem 1rem 1rem; display: flex; flex-direction: column; justify-content: space-between; min-width: 0; }
+.lam-ad { font-size: min(1.6rem, calc((max(8.4rem, 34cqw) - 30px) / 5.9)); }
+@media (min-width: 768px) { .lam-genis { grid-column: span 2; grid-template-columns: max(8.4rem, calc((50% - 10px) * .34)) 1fr; } .lam-genis .lam-ad { font-size: min(1.6rem, calc((max(8.4rem, 17cqw) - 30px) / 5.9)); } }
 .lam-ornek { position: relative; overflow: hidden; }
 .lam-ornek svg { position: absolute; inset: 0; width: 100%; height: 100%; filter: blur(3px); transform: scale(1.03); transition: filter .55s ease, transform .9s ease; }
 .lam:hover .lam-ornek svg, .lam:focus-visible .lam-ornek svg, .lam[data-net='true'] .lam-ornek svg { filter: blur(0); transform: scale(1.1); }

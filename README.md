@@ -1,6 +1,6 @@
 # Vetnot
 
-Veteriner fakültesi öğrencileri için Türkçe, etkileşimli ders notları: biyokimya, fizyoloji, viroloji ve mikrobiyoloji. Bölümler, bölüm sonu soruları ve süreli sınavlar içerir.
+Veteriner fakültesi öğrencileri için Türkçe, etkileşimli ders notları: anatomi, biyokimya, fizyoloji, viroloji ve mikrobiyoloji. Bölümler, bölüm sonu soruları ve süreli sınavlar içerir.
 
 ## Yapı
 
@@ -25,4 +25,4 @@ Yayımlanan sürüm `gh-pages` dalındadır.
 
 ## Görseller
 
-Fotoğraf ve mikroskop görüntüleri ders slaytlarından alınmıştır, hakları sahiplerine aittir. Açık lisanslı çizimlerin künyesi sitedeki Kaynaklar sayfasındadır.
+Fotoğraf ve mikroskop görüntüleri ders slaytlarından alınmıştır, hakları sahiplerine aittir. Anatomi dersinin kemik ve iskelet fotoğrafları [Veterinary Anatomy Academy](https://www.veterinaryanatomyacademy.com)'ye aittir ve izinle kullanılmıştır; başka yerde kullanmak için kendilerine sorun. Açık lisanslı çizimlerin künyesi sitedeki Kaynaklar sayfasındadır.

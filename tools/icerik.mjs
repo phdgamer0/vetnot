@@ -3,11 +3,12 @@ import path from 'node:path'
 import YAML from 'yaml'
 import { Marked } from 'marked'
 import { imageSizeFromFile } from 'image-size/fromFile'
+import { imageSize } from 'image-size'
 
 export const KOK = path.resolve(import.meta.dirname, '..')
-export const DERSLER = ['biyokimya', 'fizyoloji', 'viroloji', 'mikrobiyoloji']
+export const DERSLER = ['anatomi', 'biyokimya', 'fizyoloji', 'viroloji', 'mikrobiyoloji']
 const KUTU = ['onemli', 'bilgi', 'klinik', 'dikkat', 'ozet']
-const BLOK = ['akis', 'dongu', 'agac', 'adimlar', 'kartlar', 'karsilastir', 'grafik', 'esles', 'sirala', 'gruplandir', 'zaman', 'svg', 'etiketli', 'widget']
+const BLOK = ['akis', 'dongu', 'agac', 'adimlar', 'kartlar', 'karsilastir', 'grafik', 'esles', 'sirala', 'gruplandir', 'zaman', 'svg', 'etiketli', 'widget', 'farklar', 'kaslar']
 
 export const slug = (s) =>
   s.replace(/<[^>]+>/g, '').toLocaleLowerCase('tr').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ı/g, 'i').replace(/ö/g, 'o').replace(/ş/g, 's').replace(/ü/g, 'u').normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60)
@@ -23,7 +24,8 @@ const marked = new Marked({
       const hiza = (a) => (a ? ` style="text-align:${a}"` : '')
       const bas = t.header.map((h) => `<th${hiza(h.align)}>${this.parser.parseInline(h.tokens)}</th>`).join('')
       const gov = t.rows.map((r) => '<tr>' + r.map((h) => `<td${hiza(h.align)}>${this.parser.parseInline(h.tokens)}</td>`).join('') + '</tr>').join('')
-      return `<div class="tablo" tabindex="0" role="region" aria-label="Tablo"><table><thead><tr>${bas}</tr></thead><tbody>${gov}</tbody></table></div>`
+      const kisa = t.header.length > 4 && t.rows.every((r) => r.every((h, i) => !i || h.text.length <= 14)) // sayı tabloları telefonda sıkışabilir
+      return `<div class="tablo${kisa ? ' kisa' : ''}" tabindex="0" role="region" aria-label="Tablo"><table><thead><tr>${bas}</tr></thead><tbody>${gov}</tbody></table></div>`
     },
     link({ href, tokens }) {
       const ic = this.parser.parseInline(tokens)
@@ -42,6 +44,17 @@ async function resim(yol, hata) {
   } catch { return { src: yol, w: 600, h: 400 } }
 }
 
+const boyut = new Map()
+/** Soru görselleri için eşzamanlı sürüm. */
+function resimHemen(yol, hata) {
+  if (boyut.has(yol)) return boyut.get(yol)
+  const f = path.join(KOK, 'public/img', String(yol))
+  if (!fs.existsSync(f)) { hata(`görsel yok: ${yol}`); return { src: yol, w: 600, h: 400 } }
+  try { const { width, height } = imageSize(fs.readFileSync(f)); const r = { src: yol, w: Math.round(width), h: Math.round(height) }; boyut.set(yol, r); return r } catch { return { src: yol, w: 600, h: 400 } }
+}
+const yuzde = (v) => typeof v === 'number' && v >= 0 && v <= 100
+const kutu4 = (c) => Array.isArray(c) && c.length === 4 && c.every((v) => typeof v === 'number')
+
 function svgDenetle(kod, hata) {
   const m = /viewBox="([\d.\s-]+)"/.exec(kod)
   if (!m) return hata('svg: viewBox yok')
@@ -55,11 +68,12 @@ function svgDenetle(kod, hata) {
 
 const zorunlu = {
   akis: ['dugumler'], dongu: ['dugumler'], agac: ['kok'], adimlar: ['adimlar'], kartlar: ['kartlar'], karsilastir: ['sutunlar', 'satirlar'],
-  grafik: ['tur', 'x', 'seriler'], esles: ['ciftler'], sirala: ['ogeler'], gruplandir: ['gruplar'], zaman: ['olaylar'], svg: ['kod'], etiketli: ['noktalar'], widget: ['ad'],
+  grafik: ['tur', 'x', 'seriler'], esles: ['ciftler'], sirala: ['ogeler'], gruplandir: ['gruplar'], zaman: ['olaylar'], svg: ['kod'], etiketli: ['noktalar'], widget: ['ad'], farklar: ['turler', 'farklar'], kaslar: ['kaslar'],
 }
 
 /** Tırnaksız virgül yüzünden bölünen metinleri yakalar: { not: a, b } -> b: null */
 function bosAnahtar(d, hata, yol = '') {
+  if (/\.(cerceve|gorseller)$/.test(yol)) return
   if (Array.isArray(d)) d.forEach((x, i) => bosAnahtar(x, hata, `${yol}[${i}]`))
   else if (d && typeof d === 'object') for (const [k, v] of Object.entries(d)) { if (v === null) hata(`${yol}.${k}: boş değer (tırnaksız virgül olabilir)`); else bosAnahtar(v, hata, `${yol}.${k}`) }
 }
@@ -74,6 +88,17 @@ async function blokCoz(tur, ham, hata) {
   if (tur === 'adimlar') for (const a of d.adimlar) { a.html = md(a.metin); if (a.gorsel) a.gorsel = await resim(a.gorsel, hata) }
   if (tur === 'svg') svgDenetle(d.kod, hata)
   if (tur === 'etiketli') { if (d.svg) svgDenetle(d.svg, hata); else if (d.gorsel) d.gorsel = await resim(d.gorsel, hata); else hata('etiketli: gorsel veya svg gerekli') }
+  if (tur === 'etiketli') d.noktalar.forEach((n, i) => { if (!yuzde(n?.x) || !yuzde(n?.y)) hata(`etiketli: ${i + 1}. noktanın x/y değeri 0-100 olmalı`); if (!n?.ad) hata(`etiketli: ${i + 1}. noktanın adı yok`) })
+  if (tur === 'farklar') {
+    if (!Array.isArray(d.turler) || d.turler.length < 2 || d.turler.length > 4) { hata('farklar: 2-4 tür olmalı'); return null }
+    for (const f of d.farklar) {
+      const k = `farklar "${f.ad}"`
+      if (!Array.isArray(f.degerler) || f.degerler.length !== d.turler.length) { hata(`${k}: ${f.degerler?.length ?? 0} değer, ${d.turler.length} tür`); return null }
+      if (f.gorseller) { if (f.gorseller.length !== d.turler.length) hata(`${k}: görsel sayısı tür sayısıyla uyuşmuyor`); f.gorseller = await Promise.all(f.gorseller.map((g) => (g ? resim(g, (e) => hata(`${k}: ${e}`)) : null))) }
+      if (f.cerceve) { if (f.cerceve.length !== d.turler.length) hata(`${k}: çerçeve sayısı tür sayısıyla uyuşmuyor`); f.cerceve = f.cerceve.map((c) => { const L = c == null ? [] : kutu4(c) ? [c] : c; if (!Array.isArray(L) || !L.every(kutu4)) { hata(`${k}: çerçeve [x, y, en, boy] olmalı`); return [] } return L }) }
+    }
+  }
+  if (tur === 'kaslar') for (const m of d.kaslar) { if (!m?.ad) hata('kaslar: adı olmayan kas'); for (const a of Object.keys(m ?? {})) if (!['ad', 'origo', 'insertio', 'fonksiyon', 'innervasyon', 'not'].includes(a)) hata(`kaslar "${m.ad}": beklenmeyen alan "${a}"`) }
   if (tur === 'karsilastir') for (const s of d.satirlar) if (!Array.isArray(s.degerler) || s.degerler.length !== d.sutunlar.length) { hata(`karsilastir: "${s.ozellik}" satırında ${s.degerler?.length} değer, ${d.sutunlar.length} sütun`); return null }
   if (tur === 'grafik') {
     if (!['cubuk', 'cizgi', 'alan', 'pasta'].includes(d.tur)) hata(`grafik: tur "${d.tur}"`)
@@ -132,11 +157,19 @@ export async function bolumCoz(ham, hata = () => {}) {
   return { ...meta, hedefler: meta.hedefler ?? [], kesitler }
 }
 
+/** [x, y] ya da [[x, y, "A"], ...] -> hep liste */
+function isaretler(n) {
+  const L = Array.isArray(n) && typeof n[0] === 'number' ? [n] : n
+  return Array.isArray(L) && L.length && L.every((p) => Array.isArray(p) && yuzde(p[0]) && yuzde(p[1])) ? L.map((p) => (p[2] == null ? [p[0], p[1]] : [p[0], p[1], String(p[2])])) : null
+}
 export function soruDenetle(q, t, hata) {
   if (!q || typeof q.s !== 'string') return hata(`${t}: soru metni (s) yok`)
   const k = `${t} "${q.s.slice(0, 40)}…"`
   bosAnahtar(q, (e) => hata(`${k}${e}`))
-  const izin = ['s', 'c', 'a', 'o', 'olcut', 't', 'puan']; for (const x of Object.keys(q)) if (!izin.includes(x)) hata(`${k}: beklenmeyen alan "${x}"`)
+  const izin = ['s', 'c', 'a', 'o', 'olcut', 't', 'puan', 'g', 'n']; for (const x of Object.keys(q)) if (!izin.includes(x)) hata(`${k}: beklenmeyen alan "${x}"`)
+  if (q.g) resimHemen(q.g, (e) => hata(`${k}: ${e}`))
+  if (q.n != null && !isaretler(q.n)) hata(`${k}: n, [x, y] ya da [[x, y, "A"], ...] olmalı (0-100)`)
+  if (q.n != null && !q.g) hata(`${k}: n var ama g (görsel) yok`)
   if (t === 'dy') { if (typeof q.c !== 'boolean') hata(`${k}: c true/false olmalı`) }
   else if (t === 'test') { if (!Array.isArray(q.o) || q.o.length !== 5) hata(`${k}: 5 şık olmalı`); else { if (!Number.isInteger(q.c) || q.c < 0 || q.c >= q.o.length) hata(`${k}: c geçersiz`); if (new Set(q.o.map(String)).size !== q.o.length) hata(`${k}: şık tekrarı`) } }
   else if (t === 'bosluk') { const n = (q.s.match(/_{3,}/g) ?? []).length; if (!Array.isArray(q.c) || q.c.length !== n || !n) hata(`${k}: ${n} boşluk, ${q.c?.length ?? 0} cevap`) }
@@ -151,7 +184,7 @@ function siklariDagit(q) {
   const d = o.map((x, i) => [x, i]); for (let i = d.length - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822519) + i; const j = (h >>> 0) % (i + 1); [d[i], d[j]] = [d[j], d[i]] }
   return { o: d.map((x) => x[0]), c: d.findIndex((x) => x[1] === q.c) }
 }
-const soruDuzelt = (q, t) => ({ ...q, t, s: String(q.s), ...(q.a != null && { a: String(q.a) }), ...(t === 'test' && siklariDagit(q)), ...(t === 'bosluk' && { c: (q.c ?? []).map(String) }), ...(t === 'uzun' && { c: md(q.c), olcut: (q.olcut ?? []).map(String) }) })
+const soruDuzelt = (q, t) => ({ ...q, t, s: String(q.s), ...(q.g && { g: resimHemen(q.g, () => {}), ...(q.n != null && { n: isaretler(q.n) ?? undefined }) }), ...(q.a != null && { a: String(q.a) }), ...(t === 'test' && siklariDagit(q)), ...(t === 'bosluk' && { c: (q.c ?? []).map(String) }), ...(t === 'uzun' && { c: md(q.c), olcut: (q.olcut ?? []).map(String) }) })
 
 export function sorularCoz(ham, hata = () => {}) {
   let d; try { d = YAML.parse(ham) ?? {} } catch (e) { hata('YAML: ' + e.message.split('\n')[0]); return { dy: [], bosluk: [], test: [], uzun: [] } }
@@ -166,16 +199,41 @@ export function sinavlarCoz(dosyalar, hata = () => {}) {
     let d; try { d = YAML.parse(ham) } catch (e) { hata(`${ad} YAML: ${e.message.split('\n')[0]}`); continue }
     for (const x of Array.isArray(d) ? d : []) {
       if (!Number.isInteger(x.no)) { hata(`${ad}: no yok`); continue }
-      const v = M.get(x.no) ?? { no: x.no, sorular: [] }
+      const v = M.get(x.no) ?? { no: x.no, sorular: [], parca: [] }
       const L = x.sorular ?? []; L.forEach((q, i) => soruDenetle(q, q?.t, (e) => hata(`${ad} sınav ${x.no} soru ${i + 1}: ${e}`)))
-      M.set(x.no, { ...v, ...x, sorular: [...v.sorular, ...L.filter((q) => q?.s && q?.t).map((q) => soruDuzelt(q, q.t))] })
+      const S = L.filter((q) => q?.s && q?.t).map((q) => soruDuzelt(q, q.t))
+      M.set(x.no, { ...v, ...x, sorular: [...v.sorular, ...S], parca: S.length ? [...v.parca, S] : v.parca })
     }
   }
   const R = [...M.values()].sort((a, b) => a.no - b.no)
+  // karisik: true ise konular iç içe geçer: her dosyadan sırayla bir soru alınır.
+  for (const s of R) { if (s.karisik) { const n = Math.max(0, ...s.parca.map((p) => p.length)); s.sorular = Array.from({ length: n }, (_, i) => s.parca.flatMap((p) => (i < p.length ? [p[i]] : []))).flat() } delete s.parca; delete s.karisik }
   // Yazılı sorular sınavın sonunda durur.
   for (const s of R) s.sorular = [...s.sorular.filter((q) => q.t !== 'uzun'), ...s.sorular.filter((q) => q.t === 'uzun')]
   return R
 }
+
+/* Anatomi fotoğrafları izne bağlı: klasör yoksa ya da FOTO=0 ise site onlarsız derlenir. */
+const FOTO_KLASORU = path.join(KOK, 'public/img/anatomi')
+export const fotoVar = () => process.env.FOTO !== '0' && fs.existsSync(FOTO_KLASORU) && fs.readdirSync(FOTO_KLASORU).length > 0
+const izinli = (g) => !!g && !g.src.startsWith('anatomi/')
+const kac = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;')
+export function fotosuzBolum(b) {
+  for (const k of b.kesitler) k.bloklar = k.bloklar.flatMap((x) => {
+    if (x.t === 'resim') { const g = x.gorseller.filter(izinli); return g.length ? [{ ...x, gorseller: g }] : [] }
+    if (x.t === 'etiketli' && x.gorsel && !izinli(x.gorsel)) {
+      const N = x.noktalar.filter((n, i) => x.noktalar.findIndex((m) => m.ad === n.ad) === i)
+      const html = N.filter((n) => n.not).length * 2 >= N.length ? `<ul>${N.map((n) => `<li><strong>${kac(n.ad)}</strong>${n.not ? ': ' + kac(n.not) : ''}</li>`).join('')}</ul>` : `<p>${N.map((n) => kac(n.ad)).join(', ')}.</p>`
+      return [{ t: 'kutu', tur: 'ozet', baslik: x.baslik ?? 'Yapılar', html }]
+    }
+    if (x.t === 'farklar') return [{ ...x, farklar: x.farklar.map(({ gorseller, cerceve, ...f }) => (gorseller?.every((g) => !g || izinli(g)) ? { ...f, gorseller, cerceve } : f)) }]
+    if (x.t === 'adimlar') return [{ ...x, adimlar: x.adimlar.map((a) => (a.gorsel && !izinli(a.gorsel) ? { ...a, gorsel: undefined } : a)) }]
+    return [x]
+  })
+  return b
+}
+export const fotosuzSorular = (s) => Object.fromEntries(Object.entries(s).map(([t, L]) => [t, L.filter((q) => !q.g || izinli(q.g))]))
+export const fotosuzSinavlar = (R) => R.map((x) => ({ ...x, sorular: x.sorular.filter((q) => !q.g || izinli(q.g)) })).filter((x) => x.sorular.length)
 
 export function bolumDosyalari(ders) {
   const k = path.join(KOK, 'content', ders)

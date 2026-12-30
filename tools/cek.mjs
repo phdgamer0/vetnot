@@ -12,6 +12,9 @@ const T = await p.evaluate(() => { const W = document.documentElement.clientWidt
     const ad = s.closest('figure')?.querySelector('figcaption')?.textContent ?? '?'
     for (const k of K) if (k.x < v.x - 1 || k.X > v.x + v.width + 1 || k.y < v.y - 1 || k.Y > v.y + v.height + 1) L.push(`SVG "${ad}": yazı dışarı taşıyor: ${k.t}`)
     for (let i = 0; i < K.length; i++) for (let j = i + 1; j < K.length; j++) { const a = K[i], c = K[j]; if (Math.min(a.X, c.X) - Math.max(a.x, c.x) > 4 && Math.min(a.Y, c.Y) - Math.max(a.y, c.y) > 6) L.push(`SVG "${ad}": yazılar çakışıyor: ${a.t} / ${c.t}`) } }
+  if (/^Bu sayfa yok/.test(document.querySelector('main')?.textContent ?? '')) L.push('adres yok: ' + location.hash)
+  for (const t of document.querySelectorAll('.tablo')) if (t.scrollWidth > t.clientWidth + 2) L.push(`tablo yana kayıyor (${t.scrollWidth - t.clientWidth} px): ${t.textContent.trim().slice(0, 40)}`)
+  for (const e of document.querySelectorAll('main *')) { if (e.closest('svg, .tablo') || e.children.length || !e.textContent.trim()) continue; const c = getComputedStyle(e); if (c.overflowX !== 'visible' || c.display === 'inline') continue; if (e.scrollWidth > e.clientWidth + 2 && e.clientWidth) L.push(`metin kutusundan taşıyor (${e.scrollWidth - e.clientWidth} px): ${e.textContent.trim().slice(0, 40)}`) }
   for (const i of document.images) if (i.complete && !i.naturalWidth) L.push('görsel açılmadı: ' + i.src); return L })
 T.forEach((x) => console.log('UYARI', x)); if (!T.length) console.log('taşma/çakışma yok')
 const k = o.find((x) => x.startsWith('#'))

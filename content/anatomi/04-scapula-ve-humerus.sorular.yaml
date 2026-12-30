@@ -1,0 +1,71 @@
+dy:
+  - { s: "Evcil memelilerde ön bacak gövdeye bir eklemle bağlanır.", c: false, a: "Bağlantıyı omuz kasları kurar, buna synsarcosis denir." }
+  - { s: "Scapula bütün evcil memelilerde bulunur.", c: true, a: "Clavicula bazı büyük köpek ırklarında, os coracoides ise ancak processus coracoideus olarak kalmıştır." }
+  - { s: "Scapula'da spina'nın önündeki çukur fossa supraspinata'dır.", c: true, a: "Arkadaki geniş çukur fossa infraspinata'dır." }
+  - { s: "Acromion Equidae'de belirgindir.", c: false, a: "Equidae'de acromion yoktur, spina scapulae alçalarak sonlanır." }
+  - { s: "Köpekte scapula'nın iki çukuru yaklaşık olarak eşit genişliktedir.", c: true, a: "Karnivorda oran 1/2-1/2'dir." }
+  - { s: "Tuberculum intermedium ruminant humerus'unda bulunur.", c: false, a: "Equidae'ye özgüdür. Ruminantta sulcus intertubercularis tektir." }
+  - { s: "Büyük ruminantta tuberculum majus, caput humeri'yi aşar.", c: true, a: "Aynı zamanda tuberculum minus'a doğru kıvrılır." }
+  - { s: "Foramen supratrochleare köpek humerus'unda bulunur.", c: true, a: "Fossa olecrani ile fossa radialis'i birleştirir." }
+  - { s: "Caput humeri sana dönükken tuberculum majus solundaysa kemik sağ humerus'tur.", c: false, a: "Tuberculum majus hangi taraftaysa kemik o yöne aittir, bu kemik soldur." }
+bosluk:
+  - { s: "Ön bacağın gövdeye kaslarla bağlanmasına ___ denir.", c: ["synsarcosis|sinsarkozis|sinsarkoz"], a: "Evcil memelilerde ön bacak ile gövde arasında eklem yoktur." }
+  - { s: "Evcil memelilerde os coracoides, scapula üzerindeki processus ___ hâlini almıştır.", c: ["coracoideus"], a: "Bu çıkıntı mediale bakar ve yön tayininde kullanılır." }
+  - { s: "Scapula'nın dış yüzünü iki çukura ayıran kemik sırta spina ___ denir.", c: ["scapulae"], a: "Önde fossa supraspinata, arkada fossa infraspinata kalır." }
+  - { s: "Equidae ve domuzda spina scapulae üzerindeki kabartının adı ___ biçimindedir.", c: ["tuber spinae scapulae|tuber spinae"], a: "Ruminantta belirgin değildir." }
+  - { s: "Köpekte acromion'un ucunda processus ___, kedide processus ___ bulunur.", c: ["hamatus", "suprahamatus"], a: "Ruminantta uç yalnızca acromion adını alır." }
+  - { s: "Humerus başını alan eklem çukuru cavitas ___ adını taşır.", c: ["glenoidalis"], a: "Fossa articularis de denir." }
+  - { s: "Tuberculum majus ile tuberculum minus arasındaki oluk sulcus ___ adını alır.", c: ["intertubercularis"], a: "Equidae'de çift, ruminantta tektir." }
+  - { s: "Kedi humerus'unda distal uçtaki deliğin adı foramen ___ biçimindedir.", c: ["supracondylare"], a: "Köpekte foramen supratrochleare bulunur." }
+  - { s: "İşaretli çukur fossa ___ adını alır.", g: anatomi/humerus-eq-caudal.webp, n: [48.5, 82], c: ["olecrani"], a: "Humerus'un arka yüzünde, distal uçtadır." }
+  - { s: "İşaretli çentiğin adı incisura ___ biçimindedir.", g: anatomi/scapula-eq-ventral.webp, n: [58, 67], c: ["glenoidalis"], a: "Eklem çukurunun kenarındadır, Equidae'de bulunur." }
+test:
+  - { s: "Clavicula için hangisi doğrudur?", o: ["Bütün evcil memelilerde gelişmiş, ayrı bir kemik olarak bulunur", "Bazı büyük köpek ırklarında m. brachiocephalicus'un içindedir", "Atta scapula'nın alt ucuyla kaynaşıp tek kemik oluşturur", "Evcil memelilerde processus coracoideus'a dönüşmüştür", "Yalnız ruminantta omuz kaslarının içinde tam kemik hâlindedir"], c: 1, a: "Ruminant ve domuzda aynı yerde yalnız izi görülebilir." }
+  - { s: "Proximalden distale doğru sıralama hangisidir?", o: ["Humerus, scapula, radius-ulna, ossa carpi", "Scapula, radius-ulna, humerus, ossa metacarpalia", "Scapula, humerus, ossa carpi, radius-ulna", "Scapula, humerus, radius-ulna, ossa carpi", "Humerus, radius-ulna, scapula, ossa carpi"], c: 3, a: "Ossa carpi'den sonra ossa metacarpalia ve parmak kemikleri gelir." }
+  - { s: "Spina scapulae'nin fossa supraspinata ile infraspinata'yı 1/4-3/4 oranında böldüğü scapula hangi hayvanındır?", o: ["At", "Köpek", "Sığır", "Kedi", "Merkep"], c: 2, a: "Bu oran ruminantındır. Equidae'de 1/3-2/3, karnivorda 1/2-1/2'dir." }
+  - { s: "Bir scapula'da acromion yok, tuber spinae scapulae belirgin, eklem çukurunun kenarında çentik var. Hayvan hangisidir?", o: ["At", "Koyun", "Sığır", "Köpek", "Kedi"], c: 0, a: "Üç özellik birlikte Equidae'yi gösterir." }
+  - { s: "Aşağıdaki yapılardan hangisi scapula'nın facies costalis'inde bulunur?", o: ["Fossa supraspinata", "Tuber spinae scapulae", "Acromion", "Facies serrata", "Fossa infraspinata"], c: 3, a: "Facies serrata ve facies subscapularis iç yüzdedir, ötekiler dış yüzdedir." }
+  - { s: "Scapula'nın yön tayininde hangi eşleştirme doğrudur?", o: ["Spina scapulae: mediale", "Incisura scapulae: craniale", "Processus coracoideus: laterale", "Margo dorsalis: aşağıya", "Incisura scapulae: caudale"], c: 1, a: "Spina laterale, processus coracoideus mediale bakar." }
+  - { s: "Sulcus intertubercularis'in çift olmasının nedeni nedir?", o: ["Caput humeri'nin iki parçalı olması", "Tuberositas deltoidea'nın çıkıntılı olması", "Tuberculum majus'un kıvrılması", "Foramen supratrochleare'nin bulunması", "Tuberculum intermedium'un oluğu bölmesi"], c: 4, a: "Equidae'de üçüncü kabartı oluğun ortasına yerleşir." }
+  - { s: "Humerus'un distal ucunda, fossa olecrani'nin yanında bir delik görülüyor. Hayvan hangisidir?", o: ["Köpek", "Koyun", "Kedi", "At", "Sığır"], c: 2, a: "Foramen supracondylare kediye özgüdür. Köpekte delik fossa olecrani'nin içindedir." }
+  - { s: "Köpek ile küçük ruminant humerus'unu ayıran özellik hangisidir?", o: ["Köpekte tuberculum majus caput'u aşar", "Köpekte foramen supratrochleare vardır", "Küçük ruminantta tuberculum intermedium vardır", "Küçük ruminantta sulcus intertubercularis çifttir", "Köpekte fossa olecrani bulunmaz"], c: 1, a: "Tuberculum majus köpekte caput ile aynı hizadadır, küçük ruminantta onu aşar." }
+  - { s: "İşaretli yapı hangisidir?", g: anatomi/scapula-brum-spina.webp, n: [77.5, 10], o: ["Tuber spinae scapulae", "Processus coracoideus", "Tuberculum supraglenoidale", "Acromion", "Processus hamatus"], c: 3, a: "Ruminantta spina scapulae'nin alt ucu acromion ile biter." }
+  - { s: "A ve B ile gösterilen çukurlar sırasıyla hangisidir?", g: anatomi/scapula-eq-lateral.webp, n: [[76, 27, A], [43, 27, B]], o: ["Fossa infraspinata, fossa supraspinata", "Fossa supraspinata, fossa infraspinata", "Fossa subscapularis, cavitas glenoidalis", "Fossa supraspinata, fossa subscapularis", "Fossa infraspinata, incisura scapulae"], c: 1, a: "Dar olan ön çukur supraspinata, geniş olan arka çukur infraspinata'dır." }
+  - { s: "Fotoğraftaki humerus hangi hayvanındır?", g: anatomi/humerus-eq-proximal.webp, n: [42, 14], o: ["At", "Sığır", "Koyun", "Köpek", "Kedi"], c: 0, a: "İşaretli kabartı tuberculum intermedium'dur ve Equidae'ye özgüdür." }
+  - { s: "İşaretli delik hangisidir?", g: anatomi/humerus-felis-distal.webp, n: [29.3, 57.5], o: ["Foramen supratrochleare", "Fossa olecrani", "Foramen supracondylare", "Fossa radialis", "Sulcus intertubercularis"], c: 2, a: "Kedide delik, fossa olecrani'nin yanında ince bir kemik köprünün altındadır." }
+  - { s: "Fotoğraftaki humerus'a arkadan bakılıyor, işaretli yapı tuberculum majus. Kemik hangi taraftandır?", g: anatomi/humerus-sag-caudal.webp, n: [55, 15], o: ["Sağ", "Sol", "Belirlenemez, tuberositas gerekir", "Belirlenemez, caput gerekir", "Ön bacağa ait değildir"], c: 0, a: "Caput humeri bize bakarken tuberculum majus sağdaysa kemik sağ humerus'tur." }
+uzun:
+  - s: "Omuz kemerini oluşturan kemikleri ve evcil memelilerdeki durumlarını yaz. Ön bacağın gövdeye bağlanışını açıkla."
+    c: |
+      Omuz kemerine cingulum membri thoracici denir. Kuş ve sürüngenlerde üç kemik de bulunur. Evcil memelilerde:
+
+      - **Scapula:** Hepsinde bulunur.
+      - **Clavicula:** Bazı büyük köpek ırklarında m. brachiocephalicus'un içindedir, ruminant ve domuzda aynı yerde iz olarak görülebilir.
+      - **Os coracoides:** Processus coracoideus'a dönüşmüştür.
+
+      Ön bacak gövdeye eklemle değil omuz kaslarıyla bağlanır. Bu bağlantıya synsarcosis denir.
+    olcut: ["Üç kemiğin durumu doğru", "Synsarcosis tanımlanmış", "Eklem bulunmadığı belirtilmiş"]
+  - s: "Scapula'nın yüzlerini ve açılarını say, dış yüzdeki yapıları anlat."
+    c: |
+      **Yüzler:** facies lateralis, facies costalis. **Açılar:** angulus cranialis, caudalis, ventralis.
+
+      **Dış yüz:** Spina scapulae yüzü ikiye böler. Önde fossa supraspinata, arkada fossa infraspinata bulunur. Spina üzerinde Equidae ve domuzda tuber spinae scapulae vardır. Spina'nın alt ucu ruminantta acromion, köpekte processus hamatus, kedide processus suprahamatus ile biter. Equidae'de acromion yoktur.
+    olcut: ["İki yüz ve üç açı sayılmış", "Spina ve iki çukurun yeri doğru", "Spina'nın ucu türlere göre yazılmış"]
+  - s: "Equidae ile büyük ruminantı scapula ve humerus üzerinden karşılaştır."
+    c: |
+      | Yapı | Equidae | Büyük ruminant |
+      |---|---|---|
+      | Çukurların oranı | 1/3-2/3 | 1/4-3/4 |
+      | Acromion | Yok | Var |
+      | Tuber spinae scapulae | Belirgin | Belirgin değil |
+      | Incisura glenoidalis | Var | Yok |
+      | Tuberculum intermedium | Var, oluk çift | Yok, oluk tek |
+      | Tuberculum majus | Caput hizasında | Caput'u aşar, kıvrılır |
+      | Tuberositas deltoidea | Çıkıntı | Tümsek |
+    olcut: ["Scapula'dan en az üç fark", "Humerus'tan en az iki fark", "Özellikler doğru türe yazılmış"]
+  - s: "Bir scapula ile bir humerus'un sağ mı sol mu olduğunu nasıl anlarsın?"
+    c: |
+      **Scapula:** Margo dorsalis yukarıda tutulur. Spina scapulae laterale, incisura scapulae craniale, processus coracoideus mediale bakacak biçimde çevrilir. Bu yönlerin birlikte sağlandığı taraf kemiğin tarafıdır.
+
+      **Humerus:** Proximal uç yukarıda, caput humeri bize dönük tutulur. Tuberculum majus ve Equidae'de tuberositas deltoidea hangi tarafta kalıyorsa kemik o yöne aittir.
+    olcut: ["Scapula için üç yapı ve yönü doğru", "Humerus'ta caput'un bakana dönük olduğu yazılmış", "Lateral yapıların tarafı belirlediği açıklanmış"]

@@ -22,4 +22,8 @@ function Kapsid() {
 function Gram() {
   return <svg {...V}>{sac(17, 50, 4).map((p, i) => <g key={i} transform={`translate(${p.x} ${p.y}) rotate(${p.a})`}>{i % 3 === 0 ? <rect x="-15" y="-5.5" width="30" height="11" rx="5.5" fill="var(--c4)" opacity=".8" /> : i % 3 === 1 ? [0, 1, 2, 3, 4].map((k) => <circle key={k} cx={k * 11 - 22} cy={Math.sin(k * 1.3) * 5} r="5.6" fill="var(--c1)" opacity=".9" />) : [[0, 0], [10, 3], [4, 10], [-7, 7], [-4, -9], [8, -8]].map(([x, y], k) => <circle key={k} cx={x} cy={y} r="5.6" fill="var(--c1)" opacity=".9" />)}</g>)}</svg>
 }
-export const Ornek = ({ d }: { d: DersKodu }) => d === 'biyokimya' ? <Lipid /> : d === 'fizyoloji' ? <Villus /> : d === 'viroloji' ? <Kapsid /> : <Gram />
+/* Kompakt kemik kesiti: osteonlar, Havers kanalları ve lakünalar */
+function Osteon() {
+  return <svg {...V}><rect width="360" height="200" fill="var(--c5-soft)" />{sac(24, 57, 12).map((p, i) => { const r = 24 + p.k * 9; const h = [1, .76, .53]; return <g key={i} transform={`translate(${p.x} ${p.y}) rotate(${p.a}) scale(1 ${.86 + p.k * .14})`}><circle r={r + 3.5} fill="var(--surface)" opacity=".55" />{h.map((q, k) => <circle key={k} r={r * q} fill="var(--c5)" fillOpacity={.13} stroke="var(--c5)" strokeOpacity=".55" strokeWidth="1.3" />)}{h.flatMap((q, k) => Array.from({ length: 9 - k * 2 }, (_, m) => { const a = (m / (9 - k * 2)) * 6.283 + k * .5, d = r * (q - .115); return <ellipse key={`${k}-${m}`} cx={d * Math.cos(a)} cy={d * Math.sin(a)} rx="2.7" ry="1.15" transform={`rotate(${(a * 180) / Math.PI + 90} ${d * Math.cos(a)} ${d * Math.sin(a)})`} fill="var(--c5)" /> }))}<circle r={r * .2} fill="var(--surface)" stroke="var(--c5)" strokeWidth="1.4" /></g> })}</svg>
+}
+export const Ornek = ({ d }: { d: DersKodu }) => d === 'anatomi' ? <Osteon /> : d === 'biyokimya' ? <Lipid /> : d === 'fizyoloji' ? <Villus /> : d === 'viroloji' ? <Kapsid /> : <Gram />

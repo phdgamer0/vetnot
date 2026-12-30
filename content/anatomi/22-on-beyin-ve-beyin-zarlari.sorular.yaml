@@ -1,0 +1,96 @@
+dy:
+  - { s: "Koku duyusu dışında, çevreden gelen duyular cortex cerebri'ye gitmeden önce thalamus'a uğrar.", c: true, a: "Thalamus duyuları düzenler ve ilgili kortekse dağıtır." }
+  - { s: "Corpus geniculatum mediale görme bilgisini oksipital loba iletir.", c: false, a: "Mediale işitme bilgisini temporal loba iletir. Görme corpus geniculatum laterale'nin işidir." }
+  - { s: "Glandula pinealis melatonin salgılar.", c: true, a: "Epithalamus'a aittir, uyku-uyanıklık gibi ritimleri düzenler." }
+  - { s: "Falx cerebri beyin ile beyincik arasında yer alır.", c: false, a: "Falx cerebri iki yarımkürenin arasındadır. Beyin ile beyincik arasındaki uzantı tentorium cerebelli membranaceum'dur." }
+  - { s: "Corpus callosum sağ ve sol yarımküreyi birbirine bağlar.", c: true, a: "Yarımküreler arasında bilgi alışverişi sağlayan kalın lif demetidir." }
+  - { s: "Evcil memeliler mikrosmatik hayvanlardır.", c: false, a: "Koku duyuları güçlü olduğu için makrosmatiktirler. Mikrosmatik gruba primatlar örnektir." }
+  - { s: "Nucleus lentiformis, putamen ve globus pallidus'tan oluşur.", c: true, a: "Nucleus caudatus ile birlikte corpus striatum içinde ele alınır." }
+  - { s: "Beyin omurilik sıvısı, venöz sisteme granulationes arachnoidales aracılığıyla geçer.", c: true, a: "Bunlar arachnoidea'nın venöz boşluğa uzanan çıkıntılarıdır." }
+  - { s: "Pia mater kafatasına yapışık olan en dış zardır.", c: false, a: "En dışta kafatasına yapışık olan dura mater'dir. Pia mater en içtedir ve beyni doğrudan sarar." }
+  - { s: "Proteinler kan-beyin bariyerini oksijenden daha kolay geçer.", c: false, a: "Oksijen yağda çözünür ve kolay geçer. Proteinler ve elektrolitler çok yavaş geçer." }
+bosluk:
+  - { s: "Thalamus'un sağ ve sol yarısını ___ interthalamica birleştirir.", c: ["adhesio"], a: "Orta kesitte yuvarlak bir yüzey olarak görünür." }
+  - { s: "Hypothalamus'u hipofize bağlayan sapa ___ denir.", c: ["infundibulum"], a: "Çevresindeki hypothalamus bölümü tuber cinereum'dur." }
+  - { s: "Sağ ve sol yarımküreyi ayıran derin yarığın adı fissura ___ cerebri'dir.", c: ["longitudinalis"], a: "Beyni beyincikten ayıran yarık ise fissura transversa cerebri'dir." }
+  - { s: "Yarımkürelerin dışındaki gri madde tabakasına ___ cerebri denir.", c: ["cortex|korteks"], a: "Bilinçli düşünme, öğrenme ve hafıza burada gerçekleşir." }
+  - { s: "Korku ve öfke gibi duyguları işleyen yapı corpus ___ adını taşır.", c: ["amygdaloideum"], a: "Amigdala adıyla da bilinir." }
+  - { s: "Ventriculus lateralis'i ventriculus tertius'a bağlayan geçit foramen ___ adını alır.", c: ["interventriculare"], a: "Fornix'in altında, thalamus'un ön ucundadır." }
+  - { s: "Beyin omurilik sıvısını üreten damar ağına plexus ___ denir.", c: ["choroideus|chorioideus|koroideus"], a: "Yan, üçüncü ve dördüncü ventrikülde bulunur." }
+  - { s: "Arachnoidea ile pia mater arasındaki, sıvıyla dolu boşluk cavum ___ adını alır.", c: ["subarachnoideale|subarachnoidale|subarachnoidales"], a: "Beyin omurilik sıvısı beynin çevresinde burada dolaşır." }
+  - { s: "Hipofizin üzerindeki dura mater uzantısı ___ sellae'dir.", c: ["diaphragma|diafragma"], a: "Öteki iki uzantı falx cerebri ve tentorium cerebelli membranaceum'dur." }
+  - { s: "Kan-beyin bariyerinde endotel hücrelerini destekleyen hücrelere ___ denir.", c: ["astrosit|astrositler|astrocyte"], a: "Uzantılarıyla bariyerin bütünlüğünü korurlar." }
+test:
+  - { s: "Aşağıdakilerden hangisi diencephalon'a ait değildir?", o: ["Thalamus", "Epithalamus", "Hypothalamus", "Corpus striatum", "Metathalamus"], c: 3, a: "Corpus striatum telencephalon'daki bazal ganglionlardandır." }
+  - { s: "Vücut sıcaklığını, açlığı ve susuzluğu düzenleyen merkez hangisidir?", o: ["Epithalamus", "Hypothalamus", "Metathalamus", "Corpus callosum", "Lobus occipitalis"], c: 1, a: "Hypothalamus otonomik ve endokrin kontrol merkezidir, homeostazı korur." }
+  - { s: "Colliculus caudalis'ten gelen işitme bilgisi thalamus bölgesinde nereye uğrar?", o: ["Corpus geniculatum laterale", "Corpus mamillare", "Glandula pinealis", "Tuber cinereum", "Corpus geniculatum mediale"], c: 4, a: "Buradan temporal lobdaki işitme merkezine gider." }
+  - { s: "Uyku-uyanıklık düzeni ve mevsime uyumu bozulan bir hayvanda hangi yapıyı düşünürsün?", o: ["Glandula pinealis", "Hypophysis", "Nucleus caudatus", "Corpus mamillare", "Septum pellucidum"], c: 0, a: "Melatonin salgısı biyolojik ritmi ve mevsim uyumunu düzenler." }
+  - { s: "Yarımkürenin orta hatta bakan yüzüne ne ad verilir?", o: ["Facies convexa", "Facies basilaris", "Facies medialis", "Polus rostralis", "Polus caudalis"], c: 2, a: "Facies convexa dışbükey dış yüz, facies basilaris taban yüzüdür." }
+  - { s: "Dokunma, basınç ve sıcaklığın algılandığı lob hangisidir?", o: ["Lobus frontalis", "Lobus temporalis", "Lobus occipitalis", "Lobus parietalis", "Lobus olfactorius"], c: 3, a: "Thalamus bu duyuları parietal lobdaki somatosensorik kortekse gönderir." }
+  - { s: "Kısa süreli belleği uzun süreli belleğe dönüştüren ve kuduz tanısında kullanılan yapı hangisidir?", o: ["Corpus amygdaloideum", "Hippocampus", "Fornix", "Lobus piriformis", "Putamen"], c: 1, a: "Uzaysal hafızayla da ilişkilidir." }
+  - { s: "Bulbus olfactorius accessorius hangi uyarana yanıt verir?", o: ["Işık", "Ses titreşimi", "Sıcaklık", "Yerçekimi", "Feromon"], c: 4, a: "Ana bulbus'un yanında çalışır, özel kimyasal uyarıları algılar." }
+  - { s: "Bazal ganglionların yanından geçen ve korteks ile omurilik arasında bilgi taşıyan lif yolu hangisidir?", o: ["Capsula interna", "Capsula externa", "Corpus callosum", "Fornix", "Septum pellucidum"], c: 0, a: "Capsula externa bazal ganglionları beynin öteki bölgelerine bağlar. Corpus callosum iki yarımküreyi birleştirir." }
+  - { s: "Bazal ganglionları etkilenmiş bir hayvanda hangi bulgular beklenir?", o: ["Koku kaybı ve salya artışı", "İşitme kaybı ve tinnitus", "Hareketlerde titreme ve sertlik", "Görme alanının yarısının kaybı", "Dilin arka kısmında tat kaybı"], c: 2, a: "Bazal ganglionlar hareketi planlar ve düzenler. Koordinasyon kaybı da görülebilir." }
+  - { s: "Beyin omurilik sıvısının izlediği yolun doğru sırası hangisidir?", o: ["Ventriculus tertius, ventriculus lateralis, aquaductus mesencephali, ventriculus quartus", "Ventriculus quartus, aquaductus mesencephali, ventriculus tertius, foramen interventriculare", "Cavum subarachnoideale, ventriculus lateralis, ventriculus tertius, ventriculus quartus", "Ventriculus lateralis, foramen interventriculare, ventriculus tertius, aquaductus mesencephali, ventriculus quartus", "Ventriculus lateralis, aquaductus mesencephali, ventriculus tertius, foramen interventriculare, ventriculus quartus"], c: 3, a: "Sıvı dördüncü ventrikülden sonra cavum subarachnoideale'ye çıkar." }
+  - { s: "Virchow-Robin aralığı (spatium perivasculare) nerededir?", o: ["Dura mater ile kafatası arasında", "Kan damarlarının beyne girdiği yerde", "İki yan ventrikülün arasında", "Hipofizin üzerinde", "Sulcus splenialis'in içinde"], c: 1, a: "Pia mater'in damar çevresinde oluşturduğu aralıktır, içinde liquor cerebrospinalis bulunur." }
+  - { s: "Kan-beyin bariyerinin kesintisiz bağlantıları (tight junction) hangi hücreler arasındadır?", o: ["Astrositler", "Mitral hücreler", "Ganglion hücreleri", "Pia mater hücreleri", "Endotel hücreleri"], c: 4, a: "Astrositler endoteli dışarıdan destekler." }
+  - { s: "Beyne etki etmesi istenen bir ilacın bariyeri kolay geçmesi için hangi özelliği taşıması beklenir?", o: ["Yağda çözünmesi", "Elektrolit yapısında olması", "Büyük bir protein olması", "Yalnız suda çözünmesi", "Melatonine bağlanması"], c: 0, a: "Lipofilik maddeler kolay geçer. Elektrolit, protein ve yağda çözünmeyen maddeler yavaş geçer." }
+uzun:
+  - s: "Beyin omurilik sıvısının (BOS) seyrini yaz."
+    c: |
+      BOS'u ventriküllerdeki plexus choroideus üretir. Yolu:
+
+      1. **Ventriculus lateralis** (sağ ve sol)
+      2. **Foramen interventriculare**
+      3. **Ventriculus tertius** (diencephalon'da)
+      4. **Aquaductus mesencephali**
+      5. **Ventriculus quartus** (fossa rhomboidea'nın üzerinde)
+      6. **Apertura lateralis ventriculi quarti**; slayta göre insan ve köpekte apertura mediana da
+      7. **Cavum subarachnoideale**
+      8. **Granulationes arachnoidales** ile venöz sistem
+
+      Sıvı beyni korur, destekler ve metabolik atıkları uzaklaştırır.
+    olcut: ["Plexus choroideus'un ürettiği yazılmış", "Dört ventrikül ve iki geçit doğru sırada", "Ventrikülden çıkış açıklığı belirtilmiş", "Granulationes arachnoidales ile venöz sisteme geçiş yazılmış"]
+  - s: "Meninges nelerdir? Dura mater'in dublikatörlerini yaz."
+    c: |
+      Dıştan içe üç zar vardır:
+
+      1. **Dura mater encephali** (sert zar): kafatasına yapışıktır, mekanik hasardan korur.
+      2. **Arachnoidea** (örümceksi zar): ortadadır. Altındaki cavum subarachnoideale'de BOS dolaşır.
+      3. **Pia mater** (ince zar): beyni doğrudan sarar, damar girişlerinde spatium perivasculare'yi oluşturur.
+
+      Dura mater'in dublikatörleri:
+
+      - **Falx cerebri:** iki yarımküre arasında
+      - **Tentorium cerebelli membranaceum:** beyin ile beyincik arasında
+      - **Diaphragma sellae:** hipofizin üzerinde
+    olcut: ["Üç zar doğru sırada", "Cavum subarachnoideale'nin yeri belirtilmiş", "Üç dublikatör yazılmış", "Her dublikatörün yeri doğru"]
+  - s: "Diencephalon'un bölümlerini ve görevlerini yaz. Hypothalamus'a ait yapıları say."
+    c: |
+      **Thalamus:** Koku dışındaki duyuları işler ve kortekse dağıtır. İki yarısını adhesio interthalamica birleştirir.
+
+      **Metathalamus:** Corpus geniculatum laterale (görme) ve mediale (işitme).
+
+      **Epithalamus:** Glandula pinealis (melatonin, biyolojik ritim) ve habenula çekirdekleri.
+
+      **Hypothalamus:** Otonomik ve endokrin kontrol, homeostaz. Yapıları corpus mamillare, tuber cinereum, infundibulum, chiasma opticum ile tractus opticus ve hypophysis'tir.
+
+      Genel özette bunlara **subthalamus** da eklenir.
+    olcut: ["Dört bölüm görevleriyle yazılmış", "Koku istisnası belirtilmiş", "Görme ve işitme cisimcikleri ayrılmış", "Hypothalamus'un en az dört yapısı sayılmış"]
+  - s: "Limbik sistem nedir? Başlıca yapılarını görevleriyle yaz, rhinencephalon ile ilişkisini açıkla."
+    c: |
+      Duygu, motivasyon, içgüdüsel davranış ve hafızayı düzenleyen sistemdir. Rhinencephalon (koku beyni) onun bir parçasıdır, bu yüzden koku duygu ve davranışla bağlantılıdır.
+
+      - **Hippocampus:** bellek ve öğrenme, kısa süreli belleği uzun süreliye çevirir. Kuduz tanısında kullanılır.
+      - **Corpus amygdaloideum:** korku, öfke, tehlikeye hızlı yanıt.
+      - **Fornix:** hippocampus, septum pellucidum ve hypothalamus arasında bağlantı.
+      - **Pars septalis rhinencephali:** duygusal tepki, ödül ve motivasyon.
+    olcut: ["Tanımda duygu, davranış ve hafıza geçiyor", "Rhinencephalon ilişkisi kurulmuş", "Hippocampus ve corpus amygdaloideum görevleriyle ayrılmış", "Fornix'in bağlantı görevi yazılmış"]
+  - s: "Kan-beyin bariyerinin yapısını ve hangi maddelerin nasıl geçtiğini açıkla."
+    c: |
+      Kan ile beyin arasında seçici bir süzgeçtir, beynin kimyasal ortamını sabit tutar.
+
+      **Yapısı:** Endotel hücreleri tight junction ile kesintisiz bağlanır. Astrositler endoteli destekler. Damarın çevresinde liquor cerebrospinalis içeren spatium perivasculare bulunur.
+
+      **Geçiş:** Yağda çözünen maddeler (oksijen, karbondioksit, bazı lipofilik ilaçlar) kolay geçer. Elektrolitler, yağda çözünmeyen maddeler ve proteinler öteki dokulara göre çok daha yavaş geçer.
+    olcut: ["Tight junction yazılmış", "Astrositlerin rolü belirtilmiş", "Kolay geçen maddelere örnek verilmiş", "Yavaş geçenler sayılmış"]

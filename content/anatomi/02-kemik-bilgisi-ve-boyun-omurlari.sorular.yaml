@@ -1,0 +1,74 @@
+dy:
+  - { s: "Scapula yassı kemiklere (ossa plana) örnektir.", c: true, a: "Uzun kemiğe femur, kısa kemiğe phalanx örnek verilir." }
+  - { s: "Patella bir os pneumaticum'dur.", c: false, a: "Patella susam kemiğidir (os sesamoideum). Havalı kemikler kanatlılarda bulunur." }
+  - { s: "Uzun kemikte metaphysis, diaphysis ile epiphysis arasında yer alır.", c: true, a: "Ortadaki gövde diaphysis, uçlar epiphysis, aradaki geçiş bölgesi metaphysis'tir." }
+  - { s: "Genç hayvanda kemik iliği sarıdır (medulla ossea flava).", c: false, a: "Gençte kırmızı (rubra), yaşlıda sarı (flava) ilik bulunur." }
+  - { s: "Boyun omurlarının sayısı türden türe değişir.", c: false, a: "Bütün türlerde 7 boyun omuru vardır." }
+  - { s: "Ruminantta ala atlantis üzerinde foramen transversarium bulunmaz.", c: true, a: "Bu delik Equidae ve karnivor atlasında vardır." }
+  - { s: "Dens, atlas'ın öne doğru uzanan çıkıntısıdır.", c: false, a: "Dens axis'e aittir ve atlas'ın fovea dentis'ine oturur." }
+  - { s: "Boyun omurlarının corpus'u 3. omurdan 7. omura doğru kısalır.", c: true, a: "En uzun corpus öndeki omurlardadır." }
+  - { s: "6. boyun omurunda crista ventralis bulunmaz.", c: true, a: "Bu özellik onu 3., 4. ve 5. omurlardan ayırır." }
+  - { s: "7. boyun omurunda hem fovea costalis cranialis hem caudalis bulunur.", c: false, a: "Yalnız fovea costalis caudalis vardır. İkisi birden sırt omurlarında bulunur." }
+bosluk:
+  - { s: "Kemiğin dışını saran kemik zarına ___ denir.", c: ["periosteum|periost"], a: "İlik boşluğunun iç yüzünü döşeyen zar ise endosteum'dur." }
+  - { s: "Substantia compacta tıkız doku, substantia ___ sünger dokudur.", c: ["spongiosa"], a: "Sünger doku kemik uçlarının içini doldurur." }
+  - { s: "Gövde ekseninin iskeletine skeleton axiale, bacakların iskeletine skeleton ___ denir.", c: ["appendiculare"], a: "Omurga, kafatası ve göğüs iskeleti axiale bölümündedir." }
+  - { s: "Omur gövdesinin öne bakan dışbükey ucu ___ vertebrae, arkaya bakan içbükey ucu ___ vertebrae adını alır.", c: ["caput", "fossa"], a: "Her omurun başı, önündeki omurun çukuruna oturur." }
+  - { s: "Equidae'de ___, domuzda ___ sırt omuru bulunur.", c: ["18|on sekiz", "14|on dört"], a: "Ruminant ve karnivorda bu sayı 13'tür." }
+  - { s: "Karnivorda bel omuru sayısı ___, sağrı omuru sayısı ___ olarak verilir.", c: ["7|yedi", "3|üç"], a: "Karnivorun formülünü bu iki sayı ele verir." }
+  - { s: "Atlas'ın kanat biçimli processus transversus'una ___ denir.", c: ["ala atlantis|ala"], a: "Altında fossa atlantis bulunur." }
+  - { s: "Karnivorda foramen alare'nin yerini tutan çentiğe ___ denir.", c: ["incisura alaris|inc. alaris"], a: "Atlas kanadının ön kenarındadır." }
+  - { s: "İşaretli yapının adı ___ biçimindedir.", g: anatomi/axis-eq-lateral.webp, n: [10, 69], c: ["dens|dens axis"], a: "Axis'in öne uzanan dişidir." }
+  - { s: "İşaretli delik foramen ___ adını alır.", g: anatomi/boyun-eq-caudal.webp, n: [53, 36], c: ["vertebrale"], a: "Corpus ile arcus arasındaki bu delikler art arda dizilip canalis vertebralis'i oluşturur." }
+test:
+  - { s: "Aşağıdaki kemiklerden hangisi düzensiz kemiklere (os irregulare) örnektir?", o: ["Vertebra", "Femur", "Scapula", "Phalanx", "Patella"], c: 0, a: "Femur uzun, scapula yassı, phalanx kısa, patella susam kemiğidir." }
+  - { s: "Uzun kemiğin gövdesinde dıştan içe doğru sıra hangisidir?", o: ["Endosteum, compacta, periosteum, cavum medullare", "Periosteum, endosteum, compacta, cavum medullare", "Periosteum, compacta, endosteum, cavum medullare", "Compacta, periosteum, cavum medullare, endosteum", "Cavum medullare, endosteum, compacta, periosteum"], c: 2, a: "Zar, tıkız doku, iç zar ve ilik boşluğu sırasıyla gelir." }
+  - { s: "7 boyun, 13 sırt, 7 bel ve 3 sağrı omuru olan hayvan hangisidir?", o: ["Equidae", "Domuz", "Büyük ruminant", "Küçük ruminant", "Karnivor"], c: 4, a: "Üç sağrı omuru yalnız karnivorda bulunur." }
+  - { s: "Fovea dentis nerede bulunur?", o: ["Axis'in processus spinosus'unda", "Atlas'ın arcus ventralis'inde", "Atlas'ın arcus dorsalis'inde", "6. boyun omurunun arcus'unda", "Axis'in corpus'unun arka ucunda"], c: 1, a: "Axis'in dişi, atlas halkasının alt yarısının iç yüzüne oturur." }
+  - { s: "Bir atlasın kanadında foramen transversarium var, ön kenarında ise delik yerine çentik görülüyor. Bu atlas hangi hayvanındır?", o: ["Büyük ruminant", "Equidae", "Karnivor", "Küçük ruminant", "Domuz"], c: 2, a: "Foramen transversarium ruminantı dışarıda bırakır, incisura alaris karnivoru gösterir." }
+  - { s: "Equidae axis'i için hangisi doğrudur?", o: ["Dens mil biçimlidir", "Processus spinosus dik sonlanır", "Dens yarım silindir biçimlidir", "Processus spinosus arkada çatallanır", "Facies articularis cranialis tek parçadır"], c: 3, a: "Equidae'de dens kürek biçimlidir, eklem yüzü ikiye ayrılır, processus spinosus geriye uzanıp çatallanır." }
+  - { s: "Processus spinosus'u öne doğru dens'in ucuna kadar uzanan axis hangi hayvanındır?", o: ["Karnivor", "Equidae", "Büyük ruminant", "Küçük ruminant", "Domuz"], c: 0, a: "Karnivorda ayrıca dens mil biçimlidir." }
+  - { s: "Bir boyun omurunda crista ventralis yok, foramen transversarium var. Bu hangi omurdur?", o: ["Atlas", "3. boyun omuru", "5. boyun omuru", "6. boyun omuru", "7. boyun omuru"], c: 3, a: "Crista ventralis'in olmaması 3-5'i, foramen transversarium'un bulunması 7'yi eler." }
+  - { s: "7. boyun omurunu sırt omurundan ayıran özellik hangisidir?", o: ["Foramen vertebrale taşıması", "Yalnız fovea costalis caudalis taşıması", "Processus spinosus'unun bulunmaması", "Crista ventralis taşıması", "Corpus'unun olmaması"], c: 1, a: "Sırt omurunda fovea costalis cranialis de vardır." }
+  - { s: "Üstten bakınca kare görünen 3-5. boyun omuru hangi hayvanındır?", o: ["Equidae", "Karnivor", "Büyük ruminant", "Domuz", "Kedi"], c: 2, a: "Equidae'de aynı omurlar dikdörtgen görünür." }
+  - { s: "İşaretli yapı hangisidir?", g: anatomi/atlas-eq-dorsal.webp, n: [20.5, 61.5], o: ["Foramen alare", "Foramen vertebrale laterale", "Foramen vertebrale", "Foramen transversarium", "Fossa atlantis"], c: 3, a: "Kanadın arka yarısındaki deliktir. Foramen alare kanadın ön kenarına yakındır." }
+  - { s: "Fotoğraftaki atlas hangi hayvanındır?", g: anatomi/atlas-car-dorsal.webp, n: [[21, 28], [76.5, 26]], o: ["Equidae", "Karnivor", "Büyük ruminant", "Küçük ruminant", "Domuz"], c: 1, a: "İşaretli çentikler incisura alaris'tir ve karnivora özgüdür." }
+  - { s: "A ve B ile gösterilen yapılar sırasıyla hangisidir?", g: anatomi/axis-eq-cranial.webp, n: [[53, 88, A], [25, 73, B]], o: ["Dens, facies articularis cranialis", "Dens, processus transversus", "Caput vertebrae, fossa vertebrae", "Processus spinosus, dens", "Crista ventralis, facies articularis cranialis"], c: 0, a: "Ortada kürek biçimli dens, iki yanında ayrı ayrı eklem yüzleri vardır. Bu düzen Equidae'ye aittir." }
+  - { s: "Fotoğraftaki omur, işaretli delikler göz önüne alınırsa hangisi olabilir?", g: anatomi/c6-eq-cranial.webp, n: [[36, 53], [67.5, 53]], o: ["7. boyun omuru", "Sırt omuru", "6. boyun omuru", "Atlas", "Axis"], c: 2, a: "İşaretli delikler foramen transversarium'dur. 7. boyun omurunda bulunmaz." }
+uzun:
+  - s: "Uzun bir kemiğin bölümlerini ve yapısını dıştan içe doğru anlat."
+    c: |
+      **Bölümleri:** Ortada diaphysis (gövde), uçlarda epiphysis, ikisinin arasında metaphysis bulunur. Eklem yapan uçlar cartilago articularis ile kaplıdır.
+
+      **Yapısı:**
+
+      1. Periosteum: kemik zarı
+      2. Substantia compacta: tıkız doku
+      3. Substantia spongiosa: sünger doku, uçlarda
+      4. Endosteum: ilik boşluğunun iç zarı
+      5. Cavum medullare: ilik boşluğu
+      6. Medulla ossea: gençte kırmızı (rubra), yaşlıda sarı (flava)
+    olcut: ["Üç bölüm yerleriyle yazılmış", "Katmanlar doğru sırada", "İliğin yaşa göre rengi belirtilmiş"]
+  - s: "Bir omurda bulunması gereken ana parçaları ve bunların üzerindeki yapıları yaz."
+    c: |
+      **Corpus vertebrae:** Önde caput vertebrae, arkada fossa vertebrae, uçlarda cartilago articularis; üstte crista dorsalis, altta crista ventralis.
+
+      **Arcus vertebrae:** Corpus'la birlikte foramen vertebrale'yi çevreler. Bu delikler canalis vertebralis'i oluşturur. Kenarlarında incisura vertebralis cranialis ve caudalis bulunur.
+
+      **Processus vertebrae:** Processus spinosus (tek), processus transversus (çift), processus articularis cranialis ve caudalis (çift). Kimi omurlarda processus mamillaris, accessorius ve muscularis de görülür.
+    olcut: ["Corpus, arcus ve processus ayrılmış", "Caput ve fossa yönleriyle doğru", "Foramen vertebrale ile canalis vertebralis ilişkisi kurulmuş"]
+  - s: "Atlas'ı Equidae, ruminant ve karnivorda karşılaştır."
+    c: |
+      - **Equidae:** Ala atlantis ventrale uzar, fossa atlantis derindir. Kanat üzerinde foramen alare ve foramen transversarium vardır.
+      - **Ruminant:** Fossa atlantis sığdır. Kanat üzerinde foramen transversarium bulunmaz.
+      - **Karnivor:** Foramen alare, incisura alaris'e dönüşmüştür. Foramen transversarium vardır.
+
+      Ayırmak için önce foramen transversarium'a, sonra kanadın ön kenarına bakılır.
+    olcut: ["Foramen transversarium'un türlere dağılımı doğru", "Incisura alaris karnivorla eşleşmiş", "Fossa atlantis ve kanat farkı yazılmış"]
+  - s: "Elinde 3. ile 7. arasındaki boyun omurlarından biri var. Hangisi olduğunu ve bir sırt omuru olmadığını nasıl anlarsın?"
+    c: |
+      1. **Crista ventralis** varsa omur 3., 4. ya da 5. boyun omurudur.
+      2. Yoksa **foramen transversarium**'a bakılır. Varsa 6. boyun omurudur.
+      3. O da yoksa ve omurun arka kenarında yalnız **fovea costalis caudalis** varsa 7. boyun omurudur.
+      4. Hem fovea costalis cranialis hem caudalis varsa omur boyuna değil sırta aittir.
+    olcut: ["Ayırt etme adımları doğru sırada", "6. ve 7. omurun işaretleri doğru", "Sırt omurundan ayrım yazılmış"]

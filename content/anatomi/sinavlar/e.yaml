@@ -1,0 +1,53 @@
+- no: 1
+  sorular:
+    - { t: test, s: "Görme sinirinin Latince adı hangisidir?", o: ["N. olfactorius", "N. opticus", "N. facialis", "N. vagus", "N. trochlearis"], c: 1, a: "II. cranial sinirdir. N. olfactorius koklama siniridir." }
+    - { t: dy, s: "Cranial sinirler toplam 12 çifttir.", c: true, a: "I'den XII'ye kadar Romen rakamıyla numaralanırlar." }
+    - { t: test, s: "Medulla spinalis (omurilik) ile doğrudan devam eden beyin bölümü hangisidir?", o: ["Thalamus", "Cerebellum", "Medulla oblongata", "Mesencephalon", "Bulbus olfactorius"], c: 2, a: "Beynin en arkadaki bölümüdür, bulbus adıyla da bilinir." }
+    - { t: bosluk, s: "Beyinciğin Latince adı ___ olarak yazılır.", c: ["cerebellum"], a: "Cerebrum ise beyin yarımkürelerini anlatır." }
+- no: 2
+  sorular:
+    - { t: test, s: "Dil kaslarını çalıştıran cranial sinir hangisidir?", o: ["N. glossopharyngeus", "N. facialis", "N. trigeminus", "N. hypoglossus", "N. accessorius"], c: 3, a: "XII. sinirdir, yalnız motor lif taşır." }
+    - { t: test, s: "Üst dişlerin ve damağın duyusunu taşıyan sinir hangisidir?", o: ["N. maxillaris", "N. mandibularis", "N. ophthalmicus", "N. facialis", "N. vagus"], c: 0, a: "N. trigeminus'un yalnız duyusal olan ikinci ana dalıdır. Alt dişlerin duyusu n. mandibularis'e aittir." }
+    - { t: bosluk, s: "Denge ve işitmeden sorumlu VIII. sinirin adı n. ___ olarak geçer.", c: ["vestibulocochlearis|vestibulo-cochlearis|vestibulokoklearis"], a: "N. vestibularis denge, n. cochlearis işitme dalıdır." }
+    - { t: dy, s: "Prosencephalon, telencephalon ve diencephalon'dan oluşur.", c: true, a: "Ön beyindir. Mesencephalon orta beyin, rhombencephalon yamuk beyindir." }
+    - { t: test, s: "Görsel bilginin işlendiği lob hangisidir?", o: ["Lobus frontalis", "Lobus temporalis", "Lobus parietalis", "Lobus olfactorius", "Lobus occipitalis"], c: 4, a: "Yarımkürenin arka bölümündedir. Radiatio optica burada sonlanır." }
+- no: 3
+  sorular:
+    - { t: test, s: "N. abducens kafatasını at ve sığırda sırasıyla hangi açıklıklardan terk eder?", o: ["Foramen rotundum, foramen ovale", "Foramen orbitorotundum, fissura orbitalis", "Fissura orbitalis, foramen orbitorotundum", "Foramen opticum, foramen opticum", "Foramen lacerum aborale, foramen jugulare"], c: 2, a: "Ruminantta fissura orbitalis ile foramen rotundum birleşerek foramen orbitorotundum'u yapar." }
+    - { t: test, s: "N. petrosus major ve n. petrosus minor sırasıyla hangi ganglionlara lif götürür?", o: ["Ganglion ciliare, ganglion oticum", "Ganglion pterygopalatinum, ganglion oticum", "Ganglion oticum, ganglion pterygopalatinum", "Ganglion submandibulare, ganglion ciliare", "Ganglion spirale, ganglion vestibulare"], c: 1, a: "Major n. facialis'e, minor n. glossopharyngeus'un n. tympanicus dalına bağlıdır." }
+    - { t: test, s: "Hangi yapı-görev eşleştirmesi yanlıştır?", o: ["Nucleus fastigii, denge ve postür", "Substantia nigra, dopamin üretimi", "Nucleus ambiguus, yutma", "Colliculus caudalis, görme refleksi", "Glandula pinealis, melatonin"], c: 3, a: "Colliculus caudalis işitme refleksinin merkezidir. Görme refleksi colliculus rostralis'e aittir." }
+    - { t: bosluk, s: "Macula utriculi lineer hareketi, crista ampullaris ise başın ___ hareketlerini algılar.", c: ["dönme|dönüş|rotasyon|rotasyonel|açısal"], a: "Crista ampullaris yarım daire kanallarının ampullalarındadır." }
+    - t: uzun
+      s: "N. oculomotorius, n. trochlearis ve n. abducens'i çıkış yeri, innerve ettiği kaslar ve felcinde gözün aldığı konum açısından karşılaştır."
+      c: |
+        **N. oculomotorius (III):** Mesencephalon'da crus cerebri'nin ventral yüzünden çıkar. M. rectus dorsalis, ventralis ve medialis, m. obliquus ventralis, m. levator palpebrae superioris. Felcinde göz dışa ve aşağı kayar. Parasempatik lif de taşır.
+
+        **N. trochlearis (IV):** Tectum mesencephali'nin arka yüzünden, dorsalden çıkar ve çaprazlaşır. M. obliquus dorsalis. Felcinde göz kendi ekseninde döner.
+
+        **N. abducens (VI):** Medulla oblongata'da pyramis'in lateralinden, corpus trapezoideum'un yakınından çıkar. M. rectus lateralis ve m. retractor bulbi'nin lateral kısmı. Felcinde göz içe kayar.
+      olcut: ["Üç sinirin çıkış yeri doğru", "Kaslar doğru sinire dağıtılmış", "Üç felçte gözün konumu doğru yazılmış", "N. trochlearis'in dorsal çıkışı ya da çaprazı belirtilmiş"]
+- no: 4
+  sorular:
+    - { t: test, s: "Ruminantta foramen orbitorotundum'dan geçen sinirler hangi şıkta tam olarak verilmiştir?\nI. N. oculomotorius\nII. N. maxillaris\nIII. N. mandibularis\nIV. N. ophthalmicus", o: ["I ve III", "II ve III", "I, II ve IV", "I, III ve IV", "I, II, III ve IV"], c: 2, a: "N. mandibularis ruminantta foramen ovale'den geçer." }
+    - { t: test, s: "Sağ n. oculomotorius'u tümüyle çalışmayan bir köpekte ışık sol göze tutulursa ne görülür?", o: ["Yalnız sol pupilla daralır", "Yalnız sağ pupilla daralır", "İki pupilla da daralır", "İki pupilla da değişmez", "Sol pupilla genişler, sağ pupilla daralır"], c: 0, a: "Sol n. opticus uyarıyı getirir, pretectal alan iki yandaki Edinger-Westphal çekirdeğine yollar. Giden kol yalnız solda sağlamdır, sağda konsensüel daralma olmaz." }
+    - { t: test, s: "N. facialis, foramen stylomastoideum'dan çıktıktan hemen sonra kesilirse hangi işlev korunur?", o: ["Dudakların hareketi", "Göz kapağının kapanması", "M. buccinator'un kasılması", "Alt dudak kaslarının çalışması", "Dilin ön 2/3'ünden tat alınması"], c: 4, a: "Chorda tympani sinirden daha önce, canalis facialis içinde ayrılır. Yüz kaslarına giden dallar ise bu delikten sonra çıkar." }
+    - { t: test, s: "Larynx kasları felç olmuş bir at gürültülü soluyor. En olası etkilenen sinir ve seyri hangisidir?", o: ["N. laryngeus cranialis, larynx'e yukarıdan girer", "N. laryngeus recurrens, aşağı inip bir arterin çevresinden döner", "R. pharyngeus, plexus pharyngeus'u yapar", "N. accessorius spinalis, foramen magnum'dan kafatasına girer", "N. hypoglossus, canalis nervi hypoglossi'den geçer"], c: 1, a: "Larynx kaslarının çoğunu çalıştırır. Hasarının atlardaki sonucu roaring'dir." }
+    - { t: dy, s: "Sağ yarımküreden inen istemli hareket lifleri, crus cerebri düzeyinde hâlâ sağ taraftadır.", c: true, a: "Lifler daha arkada, medulla oblongata'daki decussatio pyramidum'da karşıya geçer." }
+    - { t: bosluk, s: "Beyin omurilik sıvısı dördüncü ventrikülden cavum subarachnoideale'ye ___ lateralis ventriculi quarti yoluyla çıkar.", c: ["apertura|aperturae"], a: "Dördüncü ventrikülün yan açıklıklarıdır. Sıvı buradan beynin çevresine geçer." }
+- no: 5
+  sorular:
+    - { t: test, s: "Bir köpekte yutkunma güçlüğü, larynx kaslarında zayıflık ve m. trapezius'ta erime birlikte görülüyor. Üçünü birden açıklayan tek nokta hangi açıklıktaki baskıdır?", o: ["Foramen ovale", "Foramen stylomastoideum", "Foramen jugulare", "Fissura orbitalis", "Canalis nervi hypoglossi"], c: 2, a: "Karnivorda IX (yutkunma), X (larynx) ve XI (m. trapezius) kafatasını birlikte foramen jugulare'den terk eder." }
+    - { t: test, s: "Bir atın gözü hiçbir yöne dönmüyor, pupillası ışıkla daralmıyor, alın derisi hissiz, ama görmesi normal. Baskı en olası hangi açıklıktadır?", o: ["Foramen opticum", "Fissura orbitalis", "Foramen rotundum", "Foramen lacerum aborale", "Foramen stylomastoideum"], c: 1, a: "III, IV, VI ve n. ophthalmicus atta fissura orbitalis'ten geçer. N. opticus foramen opticum'dan geçtiği için görme etkilenmez." }
+    - { t: test, s: "Aşağıdaki bulgulardan hangileri n. facialis hasarıyla açıklanır?\nI. Yemek yerken gözyaşı akması\nII. Seslere aşırı duyarlılık\nIII. Vertigo\nIV. Göz kapağının kapanamaması", o: ["I ve III", "II ve III", "III ve IV", "I, II ve IV", "I, II, III ve IV"], c: 3, a: "Vertigo n. vestibularis (VIII) lezyonunun bulgusudur." }
+    - { t: test, s: "Aquaductus mesencephali tıkanırsa beyin omurilik sıvısının öncelikle hangi boşluklarda birikmesi beklenir?", o: ["Yalnız ventriculus quartus", "Ventriculus quartus ve cavum subarachnoideale", "Yalnız cavum subarachnoideale", "Yalnız spatium perivasculare", "Ventriculus lateralis ve ventriculus tertius"], c: 4, a: "Sıvı yan ventrikülden üçüncü ventriküle, oradan aquaductus ile dördüncüye geçer. Tıkanmanın önünde kalan boşluklar genişler." }
+    - { t: bosluk, s: "Sol gözün m. obliquus dorsalis kasını çalıştıran sinir lifleri, beynin ___ yarısındaki çekirdekten başlar.", c: ["sağ"], a: "N. trochlearis çıkar çıkmaz karşı tarafa geçer (decussatio nervi trochlearis). Bu yüzden her sinir karşı gözün kasını çalıştırır." }
+    - t: uzun
+      s: "Yüz ve ağız bölgesinde deri duyusu, çiğneme, mimik, tat, tükürük ve gözyaşı hangi cranial sinirlerin işidir? Parasempatik ganglionları da belirterek görev paylaşımını yaz."
+      c: |
+        - **Deri ve mukoza duyusu:** n. trigeminus (V). N. ophthalmicus üst yüz ve göz, n. maxillaris üst çene ve damak, n. mandibularis alt çene ve yanak.
+        - **Çiğneme:** n. mandibularis (V).
+        - **Mimik:** n. facialis (VII).
+        - **Tat:** Ön 2/3 chorda tympani (VII), arka 1/3 n. glossopharyngeus (IX), dil kökü n. vagus (X).
+        - **Tükürük:** Çene altı ve dil altı bezleri VII, ganglion submandibulare üzerinden. Gl. parotis IX, ganglion oticum üzerinden; postganglionik lifler n. auriculotemporalis (V) ile gider.
+        - **Gözyaşı:** n. petrosus major (VII), ganglion pterygopalatinum üzerinden.
+      olcut: ["Duyu ve çiğneme V'e, mimik VII'ye verilmiş", "Tat üç sinire doğru dağıtılmış", "Tükürük bezleri doğru sinir ve ganglionla eşleşmiş", "Gözyaşı için ganglion pterygopalatinum yazılmış"]

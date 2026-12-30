@@ -1,0 +1,95 @@
+dy:
+  - { s: "Çene ekleminde iki kemiğin arasında fibro-kıkırdaktan bir disk bulunur.", c: true, a: "Discus articularis yüzlerin uyumunu artırır ve çiğneme basıncını dağıtır." }
+  - { s: "Tuberculum articulare çene ekleminin arkasında yer alır.", c: false, a: "Eklemin önündedir. Arkadaki çıkıntı processus retroarticularis'tir." }
+  - { s: "Nucleus pulposus, diskin çevresindeki sert ve lifli halkadır.", c: false, a: "Merkezdeki jel kıvamlı bölümdür. Lifli halka anulus fibrosus'tur." }
+  - { s: "Lig. flavum elastiktir ve komşu omurların lamina'ları arasında bulunur.", c: true, a: "Omurga oynadıkça gerilir, omurları eski yerine döndürür." }
+  - { s: "Ligg. intertransversaria en çok boyun bölgesinde belirgindir.", c: false, a: "Özellikle bel bölgesinde belirgindir ve yan hareketleri sınırlar." }
+  - { s: "Karnivorda laminae nuchae bulunmaz.", c: true, a: "Karnivorda yalnız funiculus nuchae vardır ve axis'in proc. spinosus'una tutunur." }
+  - { s: "Articulatio atlantoaxialis başın aşağı yukarı hareketini sağlar.", c: false, a: "Sağa sola dönmeyi sağlar. Aşağı yukarı hareket articulatio atlantooccipitalis'te olur." }
+  - { s: "Ruminantta dens'i lig. longitudinale dentis tutar.", c: true, a: "Bu bağ Equidae ve ruminantta bulunur." }
+  - { s: "Articulatio costotransversaria kaburganın yukarı aşağı hareketine izin verir.", c: true, a: "Kaburga ile aynı sıradaki omurun proc. transversus'u arasındadır." }
+  - { s: "Membrana sterni Equidae ve karnivorda bulunur.", c: false, a: "Domuz ve ruminantta bulunur. Equidae ve karnivorda lig. costoxiphoideum vardır." }
+bosluk:
+  - { s: "Mandibula'nın çene eklemine katılan çıkıntısı processus ___'tir.", c: ["condylaris|articularis"], a: "Tepesindeki eklem yüzüne caput mandibulae denir." }
+  - { s: "Çene eklemini arkadan koruyan bağın adı ligamentum ___'dir.", c: ["caudale"], a: "Yandaki bağ ligamentum laterale'dir." }
+  - { s: "Discus intervertebralis'in merkezindeki jel kıvamlı bölüm nucleus ___'tur.", c: ["pulposus"], a: "Yükü emer ve basıncı dağıtır." }
+  - { s: "Komşu omurların proc. spinosus'ları arasındaki bağlara ligamenta ___ denir.", c: ["interspinalia"], a: "Üstlerinden geçen kesintisiz bağ lig. supraspinale'dir." }
+  - { s: "Lig. longitudinale dorsale ___ omurundan başlar ve sacrum'a kadar uzanır.", c: ["axis|C2|ikinci boyun|2. boyun"], a: "Vertebral kanalın içinde, omur gövdelerinin dorsal yüzündedir." }
+  - { s: "Ligamentum nuchae'nin üstteki kalın, ip biçimli bölümü ___ nuchae'dir.", c: ["funiculus"], a: "Alttaki yelpaze biçimli bölüm laminae nuchae'dir." }
+  - { s: "Son bel omurunun proc. transversus'u ile os ilium arasındaki bağ ligamentum ___'dir.", c: ["iliolumbale"], a: "Pelvis'i omurgaya bağlar." }
+  - { s: "Karnivor ve domuzda dens'in yanlarından foramen magnum'a uzanan bağlar ligamenta ___'dır.", c: ["alaria"], a: "Rotation sırasında dens'in fazla dönmesini sınırlar." }
+  - { s: "Karşılıklı iki kaburga başını birbirine bağlayan ligamentum ___, diskin dorsal yüzü boyunca uzanır.", c: ["intercapitale"], a: "Diski dorsalden örttüğü için disk hernisinin bu yöne ilerlemesini sınırlayabilir." }
+  - { s: "İşaretli kalın parçanın adı pars ___'tir.", g: anatomi/nuchae-brum.webp, n: [32.6, 64.9], c: ["cucullaris|cucularis"], a: "Funiculus nuchae'nin cidago bölgesinde kalınlaşan parçasıdır." }
+test:
+  - { s: "Mandibula'nın geriye doğru aşırı kaymasına karşı duran iki yapı hangileridir?", o: ["Tuberculum articulare ve lig. laterale", "Processus retroarticularis ve lig. caudale", "Fossa mandibularis ve discus articularis", "Tuberculum articulare ve lig. caudale", "Caput mandibulae ve lig. laterale"], c: 1, a: "İkisi de eklemin arkasındadır. Tuberculum articulare öndedir, lig. laterale dışa kaymayı önler." }
+  - { s: "Çene ekleminin çukurunu hangi kemik taşır?", o: ["Os occipitale", "Mandibula", "Os zygomaticum", "Maxilla", "Os temporale"], c: 4, a: "Fossa mandibularis os temporale üzerindedir. Mandibula ekleme processus condylaris ile katılır." }
+  - { s: "Hangi bağ vertebral kanalın içinde, omur gövdeleri boyunca uzanır?", o: ["Lig. longitudinale dorsale", "Lig. supraspinale", "Lig. longitudinale ventrale", "Ligg. interspinalia", "Ligg. intertransversaria"], c: 0, a: "Lig. longitudinale ventrale gövdelerin alt yüzündedir, ötekiler çıkıntıları bağlar." }
+  - { s: "Bir hayvanın beli yana fazla bükülüyor. İlk hangi bağların işlevi düşünülmelidir?", o: ["Ligg. interspinalia", "Ligg. alaria", "Ligg. intertransversaria", "Laminae nuchae", "Lig. costoxiphoideum"], c: 2, a: "Proc. transversus'lar arasındaki bu bağlar yan hareketleri sınırlar ve belde belirgindir." }
+  - { s: "Lig. nuchae ile lig. supraspinale arasındaki ilişki hangisidir?", o: ["İkisi aynı yerde üst üste durur", "Lig. supraspinale, laminae nuchae'nin eski adıdır", "Laminae nuchae belde kalınlaşıp lig. supraspinale adıyla protuberantia occipitalis'e döner", "Funiculus nuchae cidagodan sonra incelerek lig. supraspinale olarak sacrum'a uzanır", "İkisi arasında bağlantı yoktur"], c: 3, a: "Bağ, omurlara tutunduktan sonra ince bir şerit hâlinde sürer." }
+  - { s: "Boyun diseksiyonunda ense bağı başa ulaşmadan axis'te bitiyor ve altında yaprak biçimli bölüm görülmüyor. Hayvan hangisidir?", o: ["At", "Sığır", "Köpek", "Koyun", "Eşek"], c: 2, a: "Bağın axis'e tutunması ve laminae nuchae'nin bulunmaması karnivor özelliğidir." }
+  - { s: "Articulatio atlantooccipitalis'in tipi ve ana hareketi hangisidir?", o: ["Trochoidea, rotation", "Ellipsoidea, flexion ve extension", "Spheroidea, circumduction", "Sellaris, abduction ve adduction", "Plana, kayma"], c: 1, a: "Bu eklem başı aşağı yukarı oynatır, yana eğilmeye sınırlı izin verir." }
+  - { s: "Dens'i lig. transversum atlantis, lig. apicis dentis ve ligg. alaria ile tutulan hayvan hangisidir?", o: ["At", "Sığır", "Keçi", "Koyun", "Domuz"], c: 4, a: "Bu üç bağ karnivor ve domuzda bulunur. Equidae ve ruminantta lig. longitudinale dentis vardır." }
+  - { s: "Aşağıdaki eklemlerden hangisi Equidae'ye özgü verilir?", o: ["Articulatio intertransversaria lumbosacralis", "Articulatio zygapophysialis lumbosacralis", "Symphysis intervertebralis", "Articulatio capitis costae", "Articulatio atlantoaxialis"], c: 0, a: "Bel omuru ile sacrum'un transvers çıkıntıları arasındadır." }
+  - { s: "I. Articulatio capitis costae II. Articulatio costotransversaria III. Articulatio costochondralis. Kaburganın omurla yaptığı eklemler hangileridir?", o: ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"], c: 2, a: "Üçüncüsü kaburga kemiği ile kendi kıkırdağı arasındadır." }
+  - { s: "Bir disk hernisinin dorsale, vertebral kanala ilerlemesini sınırlayabilen kaburga bağı hangisidir?", o: ["Lig. costotransversarium", "Lig. lumbocostale", "Lig. costoxiphoideum", "Lig. intercapitale", "Lig. capitis costae radiatum"], c: 3, a: "Diskin dorsal yüzü boyunca uzanır ve onu örter. Radiatum ventral yüze yayılır." }
+  - { s: "Kaburganın boynu ile proc. transversus'u birleştiren bağ hangisidir?", o: ["Lig. capitis costae intraarticulare", "Lig. costotransversarium", "Lig. intercapitale", "Lig. lumbocostale", "Lig. iliolumbale"], c: 1, a: "Articulatio costotransversaria'nın bağıdır. Intraarticulare olan bağ kaburga başını iki omur gövdesine bağlar." }
+  - { s: "A ve B ile gösterilen yapılar sırasıyla hangileridir?", g: anatomi/nuchae-eq.webp, n: [[48.5, 49, A], [47, 64.5, B]], o: ["Lig. supraspinale, funiculus nuchae", "Laminae nuchae, funiculus nuchae", "Funiculus nuchae, pars cucullaris", "Lig. interspinale, laminae nuchae", "Funiculus nuchae, laminae nuchae"], c: 4, a: "A üst kenardaki kalın iptir, B onunla boyun omurları arasındaki yapraktır." }
+  - { s: "İşaretli bağ köpekte önde hangi kemiğe tutunur?", g: anatomi/nuchae-canis.webp, n: [56.1, 27.7], o: ["Os occipitale", "Atlas", "Axis", "Os temporale", "Scapula"], c: 2, a: "İşaretli bağ funiculus nuchae'dir. At ve ruminantta başa, os occipitale'deki protuberantia occipitalis externa'ya ulaşır." }
+uzun:
+  - s: "Articulatio temporomandibularis'i oluşturan yapıları ve bağlarını görevleriyle anlat."
+    c: |
+      Mandibula ile os temporale arasındaki eklemdir, çiğnemeyi sağlar.
+
+      **Os temporale:** Tuberculum articulare önde, processus retroarticularis arkadadır. İkisi de hareketi sınırlar. Aralarındaki fossa mandibularis'e mandibula oturur.
+
+      **Mandibula:** Processus condylaris ile katılır. Tepesindeki eklem yüzü caput mandibulae'dir.
+
+      **Discus articularis:** Fibro-kıkırdaktır, uyumu artırır, çiğneme basıncını eşit dağıtır.
+
+      **Bağlar:** Lig. laterale yandadır, dışa kaymayı önler. Lig. caudale arkadadır, geriye aşırı kaymayı önler.
+    olcut: ["Os temporale'nin üç yapısı doğru", "Mandibula'nın katkısı yazılmış", "Discus'un görevi belirtilmiş", "İki bağın yeri ve görevi doğru"]
+  - s: "Discus intervertebralis'in bölümlerini açıkla. Lig. flavum, ligg. intertransversaria, ligg. interspinalia ve lig. supraspinale'nin yerini ve görevini yaz."
+    c: |
+      **Discus intervertebralis** komşu omur gövdeleri arasındaki fibro-kıkırdak disktir.
+
+      - Nucleus pulposus: merkezde, jel kıvamında. Yükü emer, basıncı dağıtır.
+      - Anulus fibrosus: çevrede, sert ve lifli. Nucleus pulposus'un dışarı fırlamasını önler.
+
+      **Bağlar**
+
+      - Lig. flavum: lamina'lar arasında. Elastiktir, omurları eski yerine döndürür, vertebral kanalı korur.
+      - Ligg. intertransversaria: proc. transversus'lar arasında. Yan hareketleri sınırlar.
+      - Ligg. interspinalia: proc. spinosus'lar arasında. Öne eğilmeyi sınırlar.
+      - Lig. supraspinale: proc. spinosus'ların üstünde, omurga boyunca. Öne eğilmeyi sınırlar, sürekli destek verir.
+    olcut: ["Diskin iki bölümü ve görevleri doğru", "Dört bağın yeri doğru", "Dört bağın görevi doğru"]
+  - s: "Ligamentum nuchae'nin bölümlerini anlat. At, sığır ve köpekteki farkları yaz."
+    c: |
+      Ligamentum nuchae başın taşınmasına yardım eden elastik bağdır.
+
+      **Funiculus nuchae:** Üstteki kalın, ip biçimli bölümdür. Cidago bölgesinde omurların proc. spinosus'larına tutunur, burada kalınlaşan parçası pars cucullaris'tir. Sonra incelip lig. supraspinale olarak sacrum'a uzanır.
+
+      **Laminae nuchae:** Funiculus ile boyun omurlarının proc. spinosus'ları arasındaki yelpaze biçimli yapraktır.
+
+      **Tür farkı:** At ve sığırda bağ protuberantia occipitalis externa'ya tutunur ve laminae nuchae bulunur. Köpekte axis'in proc. spinosus'una tutunur, laminae nuchae yoktur.
+    olcut: ["Funiculus ve laminae ayrılmış", "Pars cucullaris ve lig. supraspinale anılmış", "Tutunma yerleri türlere göre doğru", "Laminae'nin karnivorda bulunmadığı yazılmış"]
+  - s: "Başın iki eklemini tip ve hareket açısından karşılaştır, dens'i tutan bağları türlere göre yaz."
+    c: |
+      **Articulatio atlantooccipitalis:** Os occipitale ile atlas arasındadır, ellipsoidea tipindedir. Flexion ve extension yaptırır, sınırlı yana eğilme vardır. İki yanda lig. laterale bulunur.
+
+      **Articulatio atlantoaxialis:** Atlas ile axis arasındadır, trochoidea tipindedir. Atlas dens çevresinde döner, baş sağa sola çevrilir.
+
+      **Dens'in bağları**
+
+      - Karnivor ve domuz: lig. transversum atlantis, lig. apicis dentis, ligg. alaria
+      - Equidae ve ruminant: lig. longitudinale dentis
+    olcut: ["İki eklemin tipi doğru", "Hareketleri doğru", "Karnivor ve domuzdaki üç bağ yazılmış", "Equidae ve ruminanttaki tek bağ yazılmış"]
+  - s: "Kaburganın omurla yaptığı iki eklemi ve kaburga başını tutan bağları açıkla."
+    c: |
+      **Articulatio capitis costae:** Kaburga başı ile omur gövdeleri arasındadır. Üç bağı vardır:
+
+      - Lig. capitis costae radiatum: kaburga başından omur gövdelerinin ventral yüzüne ve disklere ışınsal yayılır, kapsülü güçlendirir.
+      - Lig. capitis costae intraarticulare: eklemin içindedir, kaburga başını iki komşu omur gövdesine ve diske bağlar.
+      - Lig. intercapitale: karşılıklı iki kaburga başını bağlar, diskin dorsal yüzünden geçer.
+
+      **Articulatio costotransversaria:** Kaburga ile aynı sıradaki omurun proc. transversus'u arasındadır. Kaburganın yukarı aşağı hareketine izin verir. Bağı lig. costotransversarium'dur.
+    olcut: ["İki eklem ve yerleri doğru", "Üç kaburga başı bağı sayılmış", "Bağların uzanışı doğru", "Kaburganın hareketi belirtilmiş"]

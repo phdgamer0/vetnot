@@ -1,17 +1,21 @@
 import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { dizin } from 'virtual:dizin'
 import type { DersKodu } from './tipler'
 
 export const DERSLER: Record<DersKodu, { ad: string; tanim: string }> = {
+  anatomi: { ad: 'Anatomi', tanim: 'Kemikler, eklemler, kaslar, cranial sinirler ve beyin' },
   biyokimya: { ad: 'Biyokimya', tanim: 'Lipid ve karbonhidrat metabolizması, vitaminler' },
   fizyoloji: { ad: 'Fizyoloji', tanim: 'Sindirim, solunum, boşaltım ve hormonlar' },
   viroloji: { ad: 'Viroloji', tanim: 'Virüslerin yapısı, sınıflandırılması ve çoğalması' },
   mikrobiyoloji: { ad: 'Mikrobiyoloji', tanim: 'Bakteriler, genetik, virülans ve laboratuvar' },
 }
-export const DERS_KODLARI = Object.keys(DERSLER) as DersKodu[]
+/* Bölümü olmayan ders menülerde görünmez. */
+export const DERS_KODLARI = (Object.keys(DERSLER) as DersKodu[]).filter((d) => dizin[d]?.bolumler.length)
 export const TUR_ADI = { dy: 'Doğru / Yanlış', bosluk: 'Boşluk doldurma', test: 'Çoktan seçmeli', uzun: 'Yazılı' } as const
 export const SEVIYE = ['', 'Kolay', 'Kolay-orta', 'Orta', 'Zor', 'Çok zor']
 
-export const gorselYolu = (s: string) => `${import.meta.env.BASE_URL}img/${s}`
+/* Özel önizlemede görseller tek dosyadan gelir (tools/onizleme.mjs); sitede img/ klasöründen okunur. */
+export const gorselYolu = (s: string) => (globalThis as { __GORSEL?: Record<string, string> }).__GORSEL?.[s] ?? `${import.meta.env.BASE_URL}img/${s}`
 
 /* Tarayıcı belleği: kapalıysa site yine çalışır. */
 export function oku<T>(k: string, v: T): T { try { const s = localStorage.getItem('vn-' + k); return s == null ? v : (JSON.parse(s) as T) } catch { return v } }

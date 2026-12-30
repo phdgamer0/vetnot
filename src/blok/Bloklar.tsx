@@ -2,7 +2,8 @@ import { Component, lazy, Suspense, type ComponentType, type ReactNode } from 'r
 import { AlertTriangle, BookOpen, ClipboardCheck, ListChecks, Stethoscope } from 'lucide-react'
 import type { Blok } from '../tipler'
 import { M } from '../ortak'
-import { Adimlar, Agac, Akis, Dongu, Etiketli, Karsilastir, Resim, Svg, Zaman } from './Semalar'
+import { Adimlar, Agac, Akis, Dongu, Karsilastir, Resim, Svg, Zaman } from './Semalar'
+import { Etiketli, Farklar, Kaslar } from './Fotograf'
 import { Esles, Gruplandir, Kartlar, Sirala } from './Oyunlar'
 import { Grafik } from './Grafik'
 
@@ -57,6 +58,8 @@ export function BlokGoster({ b }: { b: Blok }) {
     case 'zaman': return <Zaman b={b} />
     case 'svg': return <Svg b={b} />
     case 'etiketli': return <Etiketli b={b} />
+    case 'farklar': return <Farklar b={b} />
+    case 'kaslar': return <Kaslar b={b} />
     case 'widget': return <Widget ad={b.ad} />
   }
 }

@@ -143,7 +143,7 @@ export function Karsilastir({ b }: { b: B<'karsilastir'> }) {
         {b.satirlar.map((s, i) => (
           <div key={i} className={i ? 'border-t border-[var(--line)]' : ''}>
             <div className="bg-[var(--surface-2)] px-4 py-1.5 text-[.95rem] font-semibold"><M t={s.ozellik} /></div>
-            <dl className="grid gap-2 px-4 py-3">{b.sutunlar.map((k, j) => <div key={j} className="grid grid-cols-[minmax(6.5rem,34%)_1fr] gap-3"><dt className="text-[.92rem] font-medium text-[var(--accent)]"><M t={k} /></dt><dd className="text-[.97rem] leading-snug"><M t={s.degerler[j]} /></dd></div>)}</dl>
+            <dl className="grid gap-2 px-4 py-3">{b.sutunlar.map((k, j) => <div key={j} className="grid grid-cols-[minmax(7.25rem,34%)_1fr] gap-3"><dt className="text-[.92rem] font-medium text-[var(--accent)]"><M t={k} /></dt><dd className="text-[.97rem] leading-snug"><M t={s.degerler[j]} /></dd></div>)}</dl>
           </div>
         ))}
       </div>
@@ -186,46 +186,23 @@ export function Svg({ b }: { b: B<'svg'> }) {
   )
 }
 
+/** Yan yana görseller en-boy oranına göre genişler: aynı satırdakiler eşit yükseklikte durur, boşluk kalmaz. Dar dört görsel telefonda 3+1 değil 2+2 dizilir. */
 export function Resim({ b }: { b: { gorseller: Gorsel[] } }) {
-  const [i, setI] = useState<number | null>(null); const G = b.gorseller; const g = i == null ? null : G[i]
+  const [i, setI] = useState<number | null>(null); const G = b.gorseller; const g = i == null ? null : G[i]; const oran = (r: Gorsel) => r.w / r.h
+  const cift = G.length === 4 && G.every((r) => oran(r) < .9)
+  const sekil = (r: Gorsel, k: number) => { const o = oran(r); const svg = r.src.endsWith('.svg'); return (
+    <figure key={k} className={G.length === 1 ? 'w-fit max-w-full' : 'min-w-0'} style={G.length > 1 ? { flex: `${o} ${o} ${o * 150}px`, maxWidth: svg ? 240 : Math.min(o * 430, r.w * 1.6) } : undefined}>
+      <button onClick={() => setI(k)} aria-label={`Büyüt: ${r.alt}`} className={`block overflow-hidden rounded-lg border border-[var(--line)] ${svg ? 'bg-white' : ''} ${G.length > 1 ? 'w-full' : ''}`}>
+        <img src={gorselYolu(r.src)} width={r.w} height={r.h} alt={r.alt ?? ''} loading="lazy" className={G.length > 1 ? 'w-full' : 'max-h-[460px] w-auto object-contain'} style={G.length === 1 ? { width: svg ? 320 : Math.min(r.w * 1.35, 460 * o, 720) } : undefined} />
+      </button>
+      {r.alt && <figcaption className="mt-2 max-w-[60ch] text-sm leading-snug text-[var(--ink-2)]"><M t={r.alt} /></figcaption>}
+    </figure>) }
   return (
     <>
-      <div className={`my-7 grid gap-4 ${G.length > 1 ? 'grid-cols-1 sm:grid-cols-2' : ''} ${G.length === 3 ? 'lg:grid-cols-3' : ''}`}>
-        {G.map((r, k) => (
-          <figure key={k} className={G.length === 1 ? 'w-fit max-w-full' : ''}>
-            <button onClick={() => setI(k)} aria-label={`Büyüt: ${r.alt}`} className={`block overflow-hidden rounded-lg border border-[var(--line)] ${G.length > 1 ? 'w-full bg-[var(--surface-2)]' : 'bg-white'}`}>
-              <img src={gorselYolu(r.src)} width={r.w} height={r.h} alt={r.alt ?? ''} loading="lazy" className={G.length > 1 ? 'h-52 w-full object-contain' : 'max-h-[460px] w-auto object-contain'} style={G.length === 1 ? { width: r.src.endsWith('.svg') ? 320 : Math.min(r.w * 1.35, 720) } : undefined} />
-            </button>
-            {r.alt && <figcaption className="mt-2 max-w-[60ch] text-sm leading-snug text-[var(--ink-2)]"><M t={r.alt} /></figcaption>}
-          </figure>
-        ))}
+      <div className={`my-7 ${G.length > 1 ? 'flex flex-wrap gap-x-4 gap-y-5' : ''}`}>
+        {cift ? [0, 2].map((k) => { const t = oran(G[k]) + oran(G[k + 1]); return <div key={k} className="flex min-w-0 gap-4" style={{ flex: `${t} ${t} ${t * 150 + 16}px` }}>{sekil(G[k], k)}{sekil(G[k + 1], k + 1)}</div> }) : G.map(sekil)}
       </div>
-      <Pencere acik={!!g} kapat={() => setI(null)} baslik="Görsel" tur="tam">{g && <figure><img src={gorselYolu(g.src)} alt={g.alt ?? ''} className="mx-auto max-h-[72dvh] w-auto rounded bg-white object-contain" style={{ minWidth: 'min(100%, 480px)' }} /><figcaption className="mt-3 text-center text-[var(--ink-2)]"><M t={g.alt} /></figcaption></figure>}</Pencere>
+      <Pencere acik={!!g} kapat={() => setI(null)} baslik="Görsel" tur="tam">{g && <figure><img src={gorselYolu(g.src)} alt={g.alt ?? ''} className="mx-auto max-h-[72dvh] w-auto rounded object-contain" style={{ minWidth: 'min(100%, 480px)', background: g.src.endsWith('.svg') ? '#fff' : undefined }} /><figcaption className="mt-3 text-center text-[var(--ink-2)]"><M t={g.alt} /></figcaption></figure>}</Pencere>
     </>
-  )
-}
-
-export function Etiketli({ b }: { b: B<'etiketli'> }) {
-  const [i, setI] = useState<number | null>(null)
-  return (
-    <Cerceve baslik={b.baslik} etkin={<span className="text-sm text-[var(--ink-2)]">Noktalara dokun</span>}>
-      <div className="grid gap-5 @3xl:grid-cols-[1.35fr_1fr]">
-        <div className="relative mx-auto h-fit w-full" style={{ maxWidth: b.gorsel ? Math.min(b.gorsel.w * 1.4, 720) : 560 }}>
-          {b.gorsel ? <img src={gorselYolu(b.gorsel.src)} width={b.gorsel.w} height={b.gorsel.h} alt={b.baslik ?? ''} loading="lazy" className="w-full rounded-lg bg-white" /> : <div className="cizim" dangerouslySetInnerHTML={{ __html: b.svg! }} />}
-          {b.noktalar.map((n, k) => (
-            <button key={k} onClick={() => setI(k)} aria-label={n.ad} aria-pressed={i === k} className="absolute grid h-10 w-10 -translate-x-1/2 -translate-y-1/2 place-items-center" style={{ left: `${n.x}%`, top: `${n.y}%` }}>
-              <span className={`grid place-items-center rounded-full border-2 border-white text-[.82rem] font-bold shadow-[0_1px_4px_rgb(0_0_0/.45)] transition-all ${i === k ? 'h-8 w-8 bg-[var(--ink)] text-[var(--bg)]' : 'h-6.5 w-6.5 bg-[var(--accent)] text-[var(--accent-ust)]'}`}>{k + 1}</span>
-            </button>
-          ))}
-        </div>
-        <ol className="flex flex-col gap-0.5">
-          {b.noktalar.map((n, k) => (
-            <li key={k}><button onClick={() => setI(i === k ? null : k)} aria-expanded={i === k} className={`flex min-h-10 w-full gap-2.5 rounded-lg px-3 py-2 text-left transition-colors ${i === k ? 'bg-[var(--accent-soft)]' : 'hover:bg-[var(--surface-2)]'}`}>
-              <span className="w-5 shrink-0 text-right font-semibold text-[var(--accent)]">{k + 1}</span><span><span className="font-medium"><M t={n.ad} /></span>{i === k && n.not && <span className="block text-[.95rem] leading-snug"><M t={n.not} /></span>}</span>
-            </button></li>
-          ))}
-        </ol>
-      </div>
-    </Cerceve>
   )
 }

@@ -1,0 +1,78 @@
+dy:
+  - { s: "N. vestibulocochlearis kafatasını foramen stylomastoideum'dan terk eder.", c: false, a: "VIII kafatasını hiç terk etmez, iç kulakta sonlanır. Foramen stylomastoideum'dan çıkan n. facialis'tir." }
+  - { s: "Chorda tympani dilin ön 2/3'ünden tat duyusu taşır.", c: true, a: "N. facialis'in canalis facialis içinde verdiği dallardan biridir." }
+  - { s: "N. petrosus major, gözyaşı bezini ganglion pterygopalatinum üzerinden uyarır.", c: true, a: "Burun ve damak mukozasının bezleri de aynı yoldan uyarılır." }
+  - { s: "Crista ampullaris başın düz (lineer) hareketini algılar.", c: false, a: "Crista ampullaris dönmeyi algılar. Lineer hareketi macula utriculi ve macula sacculi algılar." }
+  - { s: "N. laryngeus recurrens larynx kaslarının çoğunu innerve eder.", c: true, a: "Göğüste bir arterin çevresinden dönüp larynx'e geri çıkar." }
+  - { s: "N. glossopharyngeus'un motor dalı m. cricothyroideus'a gider.", c: false, a: "IX'un motor hedefi m. stylopharyngeus'tur. M. cricothyroideus, n. vagus'un n. laryngeus cranialis dalından sinir alır." }
+  - { s: "N. accessorius'un spinal kökleri kafatasına foramen magnum'dan girer.", c: true, a: "Sonra foramen jugulare'den, atta foramen lacerum aborale'den yeniden çıkar." }
+  - { s: "Timsah gözyaşında, tükürük bezine gitmesi gereken lifler n. petrosus major yoluna girmiştir.", c: true, a: "Yemek uyarısı bu yüzden gözyaşı bezine ulaşır." }
+  - { s: "N. hypoglossus dilin hem kaslarını çalıştırır hem tat duyusunu taşır.", c: false, a: "N. hypoglossus yalnız motordur. Tadı VII, IX ve X taşır." }
+  - { s: "Truncus vagosympathicus boyunda hem parasempatik hem sempatik lif taşır.", c: true, a: "N. vagus ile truncus sympathicus boyunda birlikte seyreder." }
+bosluk:
+  - { s: "N. facialis, canalis facialis'e ulaşmadan önce meatus acusticus ___ içinden geçer.", c: ["internus"], a: "Canalis facialis'in sonunda foramen stylomastoideum'dan çıkar." }
+  - { s: "N. facialis'in duyusal ve parasempatik lif taşıyan köküne n. ___ da denir.", c: ["intermedius"], a: "Radix sensoria'nın öteki adıdır." }
+  - { s: "Yüz felcinde göz kapağının kapanamamasına ___ denir.", c: ["lagophthalmos|lagoftalmus|lagoftalmos"], a: "M. orbicularis oculi n. auriculopalpebralis'ten sinir alır." }
+  - { s: "N. stapedius hasarında seslere karşı oluşan aşırı duyarlılığa ___ denir.", c: ["hiperakuzi|hyperacusis|hiperakuzis"], a: "M. stapedius ses titreşimlerini düzenleyemez." }
+  - { s: "N. cochlearis'in sinir hücreleri ganglion ___ içindedir.", c: ["spirale"], a: "Denge dalının hücreleri ise ganglion vestibulare'dedir." }
+  - { s: "Gl. parotis'e giden parasempatik lifler ganglion ___ içinde sinaps yapar.", c: ["oticum"], a: "Ganglion'a n. petrosus minor ile gelirler, n. auriculotemporalis ile beze ulaşırlar." }
+  - { s: "Karnivor ve ruminantta IX, X ve XI. sinirler foramen ___ içinden geçer.", c: ["jugulare"], a: "Atta aynı sinirler foramen lacerum aborale'den geçer." }
+  - { s: "Atlarda n. laryngeus recurrens hasarında görülen gürültülü solunuma ___ denir.", c: ["roaring"], a: "Larynx kaslarının felcinden kaynaklanır." }
+  - { s: "N. vagus bağırsakların colon ___ dışındaki bölümünü innerve eder.", c: ["descendens"], a: "Mide ve öteki bağırsak bölümlerinin motilitesini ve salgısını düzenler." }
+  - { s: "N. glossopharyngeus'un motor lifleri, bir yutak kası olan m. ___ kasını çalıştırır.", c: ["stylopharyngeus"], a: "Bu kasa ramus m. stylopharyngei caudalis gider." }
+test:
+  - { s: "Aşağıdakilerden hangisi n. facialis'ten canalis facialis içinde ayrılır?", o: ["N. auriculopalpebralis", "N. stapedius", "R. digastricus", "R. colli", "N. auricularis caudalis"], c: 1, a: "Kanal içindeki öteki dallar n. petrosus major ve chorda tympani'dir." }
+  - { s: "Ganglion pterygopalatinum'un görevi bozulursa hangi bulgu beklenir?", o: ["Parotis salgısı durur", "Pupilla daralamaz", "Gözyaşı salgısı azalır", "Dil felç olur", "İşitme kaybolur"], c: 2, a: "Gözyaşı bezi lifleri bu ganglionda sinaps yapar. Parotis için ganglion oticum, pupilla için ganglion ciliare gerekir." }
+  - { s: "Timsah gözyaşının nedeni hangisidir?", o: ["Çiğneme kaslarının kasılırken gözyaşı bezini sıkıştırması", "N. ophthalmicus'un kesilmesiyle gözün duyusunu yitirmesi", "Parotise giden liflerin ganglion oticum yerine ganglion ciliare'ye bağlanması", "Yeniden büyüyen liflerin chorda tympani yerine n. petrosus major yoluna girmesi", "N. stapedius hasarıyla orta kulaktaki kasın aşırı çalışması"], c: 3, a: "Yemek sırasında tükürük için gönderilen uyarı gözyaşı bezine gider." }
+  - { s: "Başını yatay düzlemde sağa sola çeviren hayvanda en çok hangi reseptör uyarılır?", o: ["Yan ampulladaki crista ampullaris", "Macula utriculi", "Macula sacculi", "Corti organı", "Arka ampulladaki crista ampullaris"], c: 0, a: "Bu bilgiyi n. ampullaris lateralis taşır. Arka ampulla dikey düzlemdeki dönmeyi algılar." }
+  - { s: "Kan basıncı ve kan gazı bilgisini taşıyan dal hangisidir?", o: ["N. tympanicus", "R. pharyngeus", "N. petrosus minor", "Rr. tonsillares", "R. sinus carotici"], c: 4, a: "N. glossopharyngeus'un dalıdır. Sinus caroticus'tan baroreseptör, glomus caroticum'dan kemoreseptör bilgisi alır." }
+  - { s: "Gl. parotis'e giden parasempatik yolun doğru sırası hangisidir?", o: ["Chorda tympani, ganglion submandibulare, n. lingualis", "N. petrosus major, ganglion pterygopalatinum, n. zygomaticus", "N. tympanicus, n. petrosus minor, ganglion oticum, n. auriculotemporalis", "N. auriculotemporalis, ganglion oticum, n. tympanicus, n. petrosus minor", "N. petrosus minor, ganglion ciliare, n. auriculotemporalis"], c: 2, a: "Preganglionik lif ganglion oticum'da biter, postganglionik lif n. auriculotemporalis ile beze ulaşır." }
+  - { s: "M. cricothyroideus'u innerve eden dal hangisidir?", o: ["N. laryngeus recurrens", "N. laryngeus cranialis'in ramus internus'u", "R. pharyngeus", "N. laryngeus cranialis'in ramus externus'u", "N. accessorius spinalis"], c: 3, a: "Ramus internus larynx mukozasının duyusunu alır. Larynx'in öteki kaslarının çoğu n. laryngeus recurrens'e aittir." }
+  - { s: "Truncus vagalis ventralis'in hedefi hangisidir?", o: ["Böbrekler", "Karaciğer", "Kalp", "Larynx", "Colon descendens"], c: 1, a: "Karaciğer, mide ve pankreasa gider. Böbrekler ve bağırsaklar truncus vagalis dorsalis'in alanındadır." }
+  - { s: "Atta IX, X ve XI. sinirlerin geçtiği açıklık hangisidir?", o: ["Foramen jugulare", "Foramen ovale", "Fissura orbitalis", "Canalis nervi hypoglossi", "Foramen lacerum aborale"], c: 4, a: "Karnivor ve ruminantta bu sinirler foramen jugulare'den geçer." }
+  - { s: "Bir köpekte m. trapezius erimiş, baş ve boyun hareketleri kısıtlı. Hangi siniri düşünürsün?", o: ["N. accessorius", "N. vagus", "N. hypoglossus", "N. facialis", "N. glossopharyngeus"], c: 0, a: "N. accessorius spinalis m. trapezius, m. sternocephalicus ve m. cleidocephalicus'u çalıştırır." }
+  - { s: "Dil kökünün (radix linguae) tat duyusunu hangi sinir alır?", o: ["N. facialis", "N. trigeminus", "N. vagus", "N. hypoglossus", "N. accessorius"], c: 2, a: "Ön 2/3 n. facialis'e, arka 1/3 n. glossopharyngeus'a aittir." }
+  - { s: "Dilin ön kısmında tat kaybolmuş, tükürük azalmış, ama mimikler ve işitme normal. Hasar en olası nerededir?", o: ["Radix motoria", "Plexus parotideus", "N. stapedius", "N. hypoglossus", "Chorda tympani"], c: 4, a: "Radix motoria ya da plexus parotideus hasarında mimik kaybı, n. stapedius hasarında hiperakuzi olurdu." }
+  - { s: "Hangi eşleştirme yanlıştır?", o: ["N. vestibularis, nistagmus", "N. accessorius, lagophthalmos", "N. cochlearis, tinnitus", "N. laryngeus recurrens, roaring", "N. stapedius, hiperakuzi"], c: 1, a: "Lagophthalmos n. facialis felcinin bulgusudur." }
+  - { s: "N. hypoglossus'un iki taraflı hasarında hangisi beklenir?", o: ["Dilin ön ve arka kısmında tat duyusunun kaybı", "Göz kapağının kapanamaması ve dudak sarkması", "Çiğneme kaslarının felci ve yüzde his kaybı", "Dil hareketinin ağır kaybı ve beslenme güçlüğü", "Baş dönmesi ve gözlerde istemsiz hareket"], c: 3, a: "N. hypoglossus dilin bütün kaslarını çalıştırır, tat duyusu taşımaz." }
+uzun:
+  - s: "Dilin tat duyusunu alan sinirler hangileridir? Dilin hareketini hangi sinir sağlar?"
+    c: |
+      **Tat:**
+
+      - Ön 2/3: **n. facialis** (VII), chorda tympani dalıyla
+      - Arka 1/3: **n. glossopharyngeus** (IX), rr. linguales ile
+      - Dil kökü (radix linguae): **n. vagus** (X)
+
+      **Hareket:** Dilin bütün kasları **n. hypoglossus**'tan (XII) sinir alır.
+    olcut: ["Ön 2/3 için chorda tympani ve VII yazılmış", "Arka 1/3 için IX yazılmış", "Dil kökü için X yazılmış", "Hareket için XII belirtilmiş"]
+  - s: "Timsah gözyaşı nedir, nasıl oluşur?"
+    c: |
+      Yemek yerken istemsiz gözyaşı akmasıdır. N. facialis'in (VII) hasarı ya da yanlış rejenerasyonu sonucu gelişir.
+
+      Normalde chorda tympani çene altı ve dil altı tükürük bezlerine, n. petrosus major gözyaşı bezine parasempatik lif taşır. Hasardan sonra yeniden büyüyen lifler chorda tympani yerine n. petrosus major yoluna bağlanabilir. Yemek sırasında tükürük bezine gitmesi gereken uyarı gözyaşı bezine ulaşır ve gözyaşı akar. Bu bir refleks bozukluğudur.
+    olcut: ["Tanım yemekle ilişkilendirilmiş", "N. facialis hasarı ve yanlış rejenerasyon yazılmış", "Chorda tympani ile n. petrosus major'ün normal görevleri ayrılmış", "Yanlış bağlantının sonucu açıklanmış"]
+  - s: "N. facialis'in beyinden yüze kadar olan yolunu ve canalis facialis içindeki dallarını anlat. Hasarın yeri bulguyu nasıl değiştirir?"
+    c: |
+      Corpus trapezoideum'un lateralinden radix motoria ve radix sensoria (n. intermedius) ile çıkar. Meatus acusticus internus'tan canalis facialis'e girer, foramen stylomastoideum'dan yüze çıkar.
+
+      Kanal içindeki dallar: **n. petrosus major** (gözyaşı, burun ve damak bezleri), **n. stapedius** (m. stapedius), **chorda tympani** (dilin ön 2/3'ünün tadı, çene altı ve dil altı bezleri).
+
+      Yüz dalları hasar görürse mimik kaybı, dudak sarkması ve lagophthalmos olur. Chorda tympani hasarında dilin önünde tat kaybı ve tükürükte azalma, n. stapedius hasarında hiperakuzi görülür.
+    olcut: ["Giriş ve çıkış delikleri doğru", "Kanal içindeki üç dal görevleriyle yazılmış", "En az iki farklı hasar yeri farklı bulguyla eşleştirilmiş"]
+  - s: "N. vagus'un motor, duyusal ve parasempatik görevlerini yaz. N. laryngeus recurrens'in yolunu ve hasarında ne olduğunu açıkla."
+    c: |
+      **Motor:** Larynx, pharynx ve damak kasları.
+
+      **Duyusal:** Larynx, trachea, esophagus mukozası ve dura mater'in bir bölümü.
+
+      **Parasempatik:** Kalp, trachea ve akciğerler, mide, bağırsaklar (colon descendens hariç), karaciğer, böbrek, pankreas.
+
+      N. laryngeus recurrens boyundan aşağı iner, bir arterin çevresinde dönüp larynx'e geri çıkar. Larynx'in çoğu kasını, özellikle m. cricoarytenoideus dorsalis'i çalıştırır. Hasarında larynx kasları felç olur, solunum gürültülü olur. Atlarda buna roaring denir.
+    olcut: ["Üç işlev ayrı yazılmış", "Colon descendens istisnası belirtilmiş", "Sinirin arter çevresinde dönüşü anlatılmış", "Roaring açıklanmış"]
+  - s: "Tükürük bezlerinin parasempatik innervasyonunu iki sinir üzerinden, geçtikleri ganglionlarla birlikte yaz."
+    c: |
+      **N. facialis (VII):** Chorda tympani ile çıkar, ganglion submandibulare'de (mandibulare) sinaps yapar, gl. mandibularis ve gl. sublingualis'e gider.
+
+      **N. glossopharyngeus (IX):** N. tympanicus, ardından n. petrosus minor ile ganglion oticum'a gelir. Postganglionik lifler n. auriculotemporalis ile gl. parotis'e ulaşır.
+    olcut: ["Chorda tympani ve ganglion submandibulare eşleşmiş", "IX'un yolu sırasıyla verilmiş", "Ganglion oticum yazılmış", "Bezler doğru sinire bağlanmış"]

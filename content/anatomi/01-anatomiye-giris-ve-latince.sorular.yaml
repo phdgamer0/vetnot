@@ -1,0 +1,71 @@
+dy:
+  - { s: "Anatomi, vücudun yapısını makroskobik düzeyde inceler.", c: true, a: "Çıplak gözle görülen yapılarla ve bunların birbiriyle ilişkisiyle uğraşır." }
+  - { s: "Zootomia bitkilerin yapısını araştıran daldır.", c: false, a: "Bitkilerinki phytotomia'dır. Zootomia hayvan anatomisini inceler." }
+  - { s: "Planum sagittale, planum medianum'a paraleldir.", c: true, a: "İkisi de baştan kuyruğa ve sırttan karna uzanır; medianum tam ortadan, sagittale yanından geçer." }
+  - { s: "Planum transversale hayvanı sağ ve sol iki yarıya ayırır.", c: false, a: "Sağ ile solu planum medianum ayırır. Transversale sırttan karna ve sağdan sola geçerek enine böler." }
+  - { s: "Rostralis, burun ya da gaga tarafında olan demektir.", c: true, a: "Baş tarafı için cranialis, kuyruk tarafı için caudalis denir." }
+  - { s: "Latincede sıfat, nitelediği isimden önce gelir.", c: false, a: "Sıfat isimden sonra gelir: foramen magnum, vena saphena magna." }
+  - { s: "Cervix sözcüğündeki c harfi s gibi okunur.", c: true, a: "C harfi e, i, ae, oe ve y'den önce s okunur: serviks." }
+  - { s: "Sonu -on ile biten bir terimin çoğulu -i ile biter.", c: false, a: "-on kalkar, yerine -a gelir: ganglion, ganglia." }
+  - { s: "Eponim, kişi adı taşıyan terimdir ve anatomi öğretiminde bundan kaçınılır.", c: true, a: "Klinikte sık geçtiği için gerektiğinde açıklanır, ama standart ad Latince olandır." }
+bosluk:
+  - { s: "Tam ortadan geçip vücudu sağ ve sol yarıya ayıran düzlem planum ___ adını alır.", c: ["medianum|median"], a: "Baştan kuyruğa, sırttan karna uzanır." }
+  - { s: "Sırta paralel uzanan yatay düzleme planum ___ denir.", c: ["horizontale|horizontal|dorsale"], a: "Vücudu sırt ve karın tarafı olarak ayırır." }
+  - { s: "Yunanca kökenli anatome teriminin Latincedeki karşılığı ___ sözcüğüdür.", c: ["dissecare"], a: "İkisi de kesip ayırarak incelemeyi anlatır." }
+  - { s: "Bacakta gövdeye yakın olan uca proximalis, uzak olan uca ___ denir.", c: ["distalis|distal"], a: "Bu çift bacaklarda, kuyrukta ve penis'te kullanılır." }
+  - { s: "Musculus sözcüğünün çoğulu ___ olur.", c: ["musculi"], a: "-us kalkar, yerine -i gelir." }
+  - { s: "Epiphyses sözcüğünün tekili ___ olur.", c: ["epiphysis"], a: "-is ile biten sözcükler çoğulda -es alır." }
+  - { s: "\"Arasında\" anlamına gelen ön ek ___-, \"içinde\" anlamına gelen ön ek ___- biçimindedir.", c: ["inter", "intra"], a: "Intercostal kaburgalar arasında, intramural duvar içi demektir." }
+  - { s: "Magnus sıfatının süperlatif (en üstünlük) derecesi ___ biçimindedir.", c: ["maximus"], a: "Sıra magnus, major, maximus biçimindedir." }
+  - { s: "Bacağın orta hattan uzaklaşması ___, orta hatta yaklaşması ___ hareketidir.", c: ["abductio|abdüksiyon|abduksiyon|abduction", "adductio|addüksiyon|adduksiyon|adduction"], a: "Ab- uzaklaşma bildirir; abductor da uzaklaştıran demektir." }
+test:
+  - { s: "Aristoteles'in kullandığı \"anatome\" terimi hangi yöntemi öne çıkarır?", o: ["Kesip ayırmayı", "Gözle muayeneyi", "Kil tablete çizmeyi", "Mikroskopla bakmayı", "Hastayı dinlemeyi"], c: 0, a: "Tome kesmek demektir. Terim, vücudu bölerek incelemeyi anlatır." }
+  - { s: "Organ, kas, damar ve sinirlerin bir bölgede nasıl yerleştiğini inceleyen dal hangisidir?", o: ["Anatomia comparativa veterinaria systematica", "Anatomia comparativa veterinaria chirurgica", "Anthropotomie", "Anatomia comparativa veterinaria topographica", "Phytotomia"], c: 3, a: "Topografik anatomiye bölgesel anatomi de denir, tanı ve tedavide önemlidir." }
+  - { s: "Aşağıdaki sözcüklerin hangisinde c harfi k gibi okunur?", o: ["Cisterna", "Cellula", "Caput", "Cerebrum", "Facies"], c: 2, a: "C, a'dan önce geldiği için k okunur: kaput. Ötekilerde e ya da i'den önce geldiği için s okunur." }
+  - { s: "Substantia sözcüğünün doğru okunuşu hangisidir?", o: ["Substantia", "Substansya", "Substanka", "Subtantiya", "Substanzia"], c: 1, a: "T harfi ia, io ve iu'dan önce s okunur." }
+  - { s: "Bir kesitte baş tarafı ile kuyruk tarafı birbirinden ayrılmıştır. Kesit hangi düzlemdedir?", o: ["Planum medianum", "Planum sagittale", "Planum horizontale", "Planum paramedianum", "Planum transversale"], c: 4, a: "Enine geçen düzlem gövdeyi öne ve arkaya böler." }
+  - { s: "Baştan kuyruğa ve sırttan karna uzanan, aynı hayvanda birbirine paralel çok sayıda çizilebilen düzlem hangisidir?", o: ["Planum sagittale", "Planum medianum", "Planum transversale", "Planum horizontale", "Planum frontale"], c: 0, a: "Planum medianum tam ortadan geçtiği için tektir. Ona paralel olanların her biri planum sagittale'dir. Planum horizontale sırttan karna uzanmaz." }
+  - { s: "Hangi terim çifti doğru eşleşmiştir?", o: ["Palmaris: ayak tabanı", "Plantaris: avuç içi", "Superficialis: yüzeyel", "Sinister: sağ", "Occipitalis: alın tarafı"], c: 2, a: "Palmaris avuç içi, plantaris ayak tabanı, sinister sol, occipitalis kafanın arkasıdır." }
+  - { s: "Aşağıdaki tekil-çoğul çiftlerinden hangisi yanlıştır?", o: ["Vertebra, vertebrae", "Radix, radices", "Atrium, atria", "Canalis, canali", "Nervus, nervi"], c: 3, a: "-is ile biten sözcük -es alır: canalis, canales." }
+  - { s: "\"Arteria facialis\" teriminin çoğulu hangisidir?", o: ["Arteriae facialis", "Arteria faciales", "Arteriae faciales", "Arteriis facialis", "Arteri faciali"], c: 2, a: "İsim de sıfat da çoğul olur: arteria, arteriae; facialis, faciales." }
+  - { s: "Neutrum (tarafsız) cinste bir isimle hangi sıfat biçimi kullanılır?", o: ["Magnus", "Magna", "Brevis", "Longus", "Magnum"], c: 4, a: "Foramen tarafsızdır, sıfatı magnum olur: foramen magnum." }
+  - { s: "\"Paranasal\" terimi yapının nerede olduğunu söyler?", o: ["Burun boşluğunun yanında", "Burun boşluğunun içinde", "Burun boşluğunun altında", "Burun boşluğunun karşısında", "Burun boşluğundan uzakta"], c: 0, a: "Para- yanında demektir. İçinde olsaydı intra-, altında olsaydı infra- gelirdi." }
+  - { s: "Os metacarpale quintum ifadesindeki quintum kaçıncı demektir?", o: ["İkinci", "Üçüncü", "Dördüncü", "Beşinci", "Altıncı"], c: 3, a: "Primus 1, secundus 2, tertius 3, quartus 4, quintus 5." }
+  - { s: "Eklem açısının küçülmesi hangi harekettir?", o: ["Extensio", "Flexio", "Supinatio", "Rotatio externa", "Circumductio"], c: 1, a: "Flexor kas açıyı daraltır, extensor kas genişletir." }
+uzun:
+  - s: "Dört vücut düzlemini tanımla ve her birinin vücudu nasıl ayırdığını yaz."
+    c: |
+      Tanımlar, dört ayağı üzerinde duran hayvana göre yapılır.
+
+      - **Planum medianum:** Baştan kuyruğa, sırttan karna, tam ortadan geçer. Sağ ile solu ayırır.
+      - **Planum sagittale:** Baştan kuyruğa, sırttan karna, planum medianum'a paralel geçer. İçte kalanla (medialis) dışta kalanı (lateralis) ayırır.
+      - **Planum transversale:** Sırttan karna, sağdan sola ya da soldan sağa geçer. Baş tarafıyla kuyruk tarafını ayırır.
+      - **Planum horizontale:** Sırta paralel, yatay düzlemdir. Sırt tarafıyla karın tarafını ayırır.
+    olcut: ["Dört düzlemin geçiş yönleri doğru", "Medianum ile sagittale farkı belirtilmiş", "Her düzlemin ayırdığı taraflar yazılmış"]
+  - s: "Latincede c, t ve j harflerinin okunuş kurallarını birer örnekle açıkla."
+    c: |
+      **C:** Ünsüzden ve a, o, u'dan önce k okunur (cortex, korteks). E, i, ae, oe ve y'den önce s okunur (cellula, sellula).
+
+      **T:** Normalde t okunur (tibia). Ia, io ve iu'dan önce s okunur (portio, porsyo).
+
+      **J:** Ünlüden önce y okunur (junctura, yunktura).
+    olcut: ["C için iki ayrı durum yazılmış", "T'nin s okunduğu durum doğru", "Her kurala örnek verilmiş"]
+  - s: "Terimlerin çoğul yapılmasında kullanılan ekleri örnekleriyle sırala. Çoğulu -a ile biten bir terimin tekilini neden yalnız kurala bakarak bulamazsın?"
+    c: |
+      - -um, -a olur: ligamentum, ligamenta
+      - -us, -i olur: nucleus, nuclei
+      - -a, -ae olur: vena, venae
+      - -is, -es olur: unguis, ungues
+      - -ix ve -ex, -ices olur: cervix, cervices; apex, apices
+      - -on, -a olur: ganglion, ganglia
+
+      Çoğulu -a ile biten terimin tekili **-um** da olabilir, **-on** da. Ostia'nın tekili ostium, ganglia'nın tekili ganglion'dur. Bu yüzden sözcüğün kendisini bilmek gerekir.
+    olcut: ["En az beş kural doğru örnekle verilmiş", "-um ve -on eklerinin aynı çoğulu verdiği görülmüş"]
+  - s: "Latincede sıfatın yeri, cinsi ve derecesi hakkında bildiklerini magnus sıfatı üzerinden anlat."
+    c: |
+      **Yeri:** Sıfat isimden sonra gelir.
+
+      **Cinsi:** İsmin cinsine uyar. Masculinum'da magnus (m. adductor magnus), femininum'da magna (v. saphena magna), neutrum'da magnum (for. magnum) olur. Sözlükte (magnus, -a, -um) diye yazılır.
+
+      **Derecesi:** Pozitif magnus (büyük), komparatif major (daha büyük), süperlatif maximus (en büyük). Bu sıfat düzensizdir, düzenli bir sıfat longus, longior, longissimus diye gider.
+    olcut: ["Sıfatın isimden sonra geldiği yazılmış", "Üç cins biçimi örnekli", "Üç derece doğru sırada"]
